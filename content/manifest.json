@@ -2232,6 +2232,30 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L027.option1.v2": {
+      "src": "/assets/images/l027-1-draft-v2.svg",
+      "alt": "小朋友拿抹布擦桌上的水",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L027.option2.v2": {
+      "src": "/assets/images/l027-2-draft-v2.svg",
+      "alt": "小朋友继续往桌上倒水",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L027.option3.v2": {
+      "src": "/assets/images/l027-3-draft-v2.svg",
+      "alt": "小朋友离开有水的桌子",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

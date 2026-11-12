@@ -9,6 +9,20 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the L027 spill-action candidates while preserving earlier drafts', () => {
+    const q = validateBank(listen).find(item => item.id === 'L027');
+    if (!q || q.type !== 'picture_select') throw new Error('Missing L027');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.L027.option${i}.v2`));
+    for (const i of [1, 2, 3]) {
+      const entry = manifest.images[`listen.L027.option${i}.v2` as keyof typeof manifest.images];
+      expect(entry.status).toBe('draft');
+      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L027/option${i}.svg`));
+      expect(Object.keys(manifest.images)).toContain(`listen.L027.option${i}.v1`);
+    }
+  });
   it('uses the three L025 weather candidates without discarding previous resources', () => {
     const q = validateBank(listen).find(item => item.id === 'L025');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L025');

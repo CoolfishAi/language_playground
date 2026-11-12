@@ -1812,23 +1812,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "拿抹布擦水",
-        "imageKey": "listen.L027.option1.v1"
+        "imageKey": "listen.L027.option1.v2"
       },
       {
         "id": "option2",
         "label": "继续倒水",
-        "imageKey": "listen.L027.option2.v1"
+        "imageKey": "listen.L027.option2.v2"
       },
       {
         "id": "option3",
         "label": "跑开",
-        "imageKey": "listen.L027.option3.v1"
+        "imageKey": "listen.L027.option3.v2"
       }
     ],
     "acceptedOptionIds": [
