@@ -22,6 +22,7 @@ T01 已建立基础脚本，T03 已补齐内容校验、资源校验和索引生
 | `pnpm test:e2e` | Playwright E2E |
 | `pnpm validate:content` | 全库 Schema、ID、引用与题型规则 |
 | `pnpm validate:assets` | published 资源存在与 manifest 完整性 |
+| `pnpm build:published` | 生成仅含发布题目及其引用资源的浏览器静态 bundle |
 | `pnpm build` | Next.js production build |
 
 Playwright 本地可用开发服务器调试，最终验收针对 production build 启动的服务运行；不得假设浏览器已安装或已有服务可用。
@@ -131,5 +132,7 @@ Playwright 本地可用开发服务器调试，最终验收针对 production bui
 这些结果仅覆盖工程基础。三模块流程、正式素材、数据恢复、家长后台、移动端与 iPad 布局等完整产品验收仍按后续阶段和 T10 执行。
 
 T03 已通过 8 项内容单测、66 题结构校验、发布资源引用校验和索引生成；整合时 lint、typecheck 与 production build 通过。当前 published 数量为 0，资源引用校验通过不构成正式图片/音频完整或可播放的证据。
+
+静态发布 bundle 扩展后，内容单测共 12 项；隔离检出中的全库 29 项测试、lint、typecheck、bundle 导出和资源校验通过。测试覆盖 draft/review 过滤、缺失资源阻断、共享资源去重及合法空发布集；dev/build 前自动执行导出。
 
 T02 已通过 15 项组件单测和 8 项 Chromium 浏览器组件验收，后者覆盖 320/375/430/768/1024/1440px、图片比例、48px 按钮、键盘 Tab/Enter/Space、系统 reduced motion 与家长关闭动画。375px 与 768px 截图已检查；证据保存在本地忽略目录 output/playwright。临时验收路由已删除，随后 production build 与基础首页 E2E 再次通过。以上属于桌面 Chromium 视口模拟，不代表真实手机或 iPad 验收。

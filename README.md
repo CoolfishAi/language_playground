@@ -69,12 +69,15 @@ pnpm test
 pnpm validate:content
 pnpm validate:assets
 pnpm build:question-index
+pnpm build:published
 pnpm build
 pnpm exec playwright install chromium
 pnpm test:e2e
 ```
 
 E2E 使用独立的 3100 端口启动 production 服务，需先构建。当前仅覆盖基础页面，完整产品验收见 TESTING.md。内容校验覆盖全部 66 组草稿；资源校验只检查 published 引用，当前没有发布题目，校验通过不表示正式素材已齐全。题目索引包含状态，儿童加载器只返回资源与审核均通过的 published 题目。
+
+`pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 的 questions 为空；新增发布内容后重新导出或构建即可更新。
 
 最低系统及浏览器版本尚待确认；Next.js 当前基线为 Chrome/Edge 111、Firefox 111、Safari 16.4，不能代替目标设备实测。
 

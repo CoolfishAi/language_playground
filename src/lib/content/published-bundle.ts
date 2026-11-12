@@ -1,0 +1,32 @@
+import { z } from 'zod';
+import { exerciseSchema, manifestSchema, validateBank } from './schema.ts';
+import { collectReferences, validateAssets } from './assets.ts';
+import type { ResourceKind } from './assets.ts';
+import type { Manifest } from './schema.ts';
+
+export const publishedBundleSchema = z.strictObject({ version: z.literal(1), questions: z.array(exerciseSchema), manifest: manifestSchema }).superRefine((bundle, ctx) => {
+  const ids = new Set<string>();
+  for (const question of bundle.questions) {
+    if (question.status !== 'published') ctx.addIssue({ code: 'custom', message: `Unpublished question ${question.id}` });
+    if (ids.has(question.id)) ctx.addIssue({ code: 'custom', message: `Duplicate question ${question.id}` });
+    ids.add(question.id);
+  }
+  for (const error of validateAssets(bundle.questions, bundle.manifest, () => true)) ctx.addIssue({ code: 'custom', message: error });
+});
+export type PublishedBundle = z.infer<typeof publishedBundleSchema>;
+export function parsePublishedBundle(input: unknown): PublishedBundle { return publishedBundleSchema.parse(input); }
+
+export function buildPublishedBundle(input: unknown, manifestInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean): PublishedBundle {
+  const questions = validateBank(input);
+  const manifest = manifestSchema.parse(manifestInput);
+  const errors = validateAssets(questions, manifest, fileExists);
+  if (errors.length) throw new Error(errors.join('\n'));
+  const published = questions.filter(q => q.status === 'published');
+  const selected: Manifest = { version: manifest.version, images: {}, audio: {}, animations: {} };
+  for (const question of published) for (const ref of collectReferences(question)) {
+    if (ref.kind === 'images') selected.images[ref.key] = manifest.images[ref.key];
+    else if (ref.kind === 'audio') selected.audio[ref.key] = manifest.audio[ref.key];
+    else if (manifest.animations && selected.animations) selected.animations[ref.key] = manifest.animations[ref.key];
+  }
+  return parsePublishedBundle({ version: 1, questions: published, manifest: selected });
+}
