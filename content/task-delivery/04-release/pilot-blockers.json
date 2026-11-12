@@ -1,0 +1,155 @@
+{
+  "ready": false,
+  "publishedGate": "现有 published bundle 门禁通过，实际发布 0/3 题",
+  "questions": [
+    {
+      "id": "L001",
+      "moduleId": "listen",
+      "version": 1,
+      "references": [
+        {
+          "exerciseId": "L001",
+          "kind": "audio",
+          "key": "listen.L001.prompt.v1"
+        },
+        {
+          "exerciseId": "L001",
+          "kind": "images",
+          "key": "listen.L001.option1.v1"
+        },
+        {
+          "exerciseId": "L001",
+          "kind": "images",
+          "key": "listen.L001.option2.v1"
+        },
+        {
+          "exerciseId": "L001",
+          "kind": "images",
+          "key": "listen.L001.option3.v1"
+        }
+      ],
+      "blockers": [
+        "audio common.encourage.v1: missing manifest entry",
+        "题目状态为 draft，尚未发布",
+        "缺少题目人工审核记录",
+        "L001: audio listen.L001.prompt.v1: missing manifest entry",
+        "L001: images listen.L001.option1.v1: resource is not published",
+        "L001: images listen.L001.option2.v1: resource is not published",
+        "L001: images listen.L001.option3.v1: resource is not published",
+        "listen.L001.option1.v1: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/l001-cat.svg",
+        "listen.L001.option2.v1: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/l001-dog.svg",
+        "listen.L001.option3.v1: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/l001-rabbit.svg",
+        "审核台账: 人工批准或题目 review 不匹配",
+        "审核台账: objective 缺少通过结果或人工证据",
+        "审核台账: image 缺少通过结果或人工证据",
+        "审核台账: hints 缺少通过结果或人工证据",
+        "审核台账: audio 缺少通过结果或人工证据",
+        "审核台账: parent 缺少通过结果或人工证据",
+        "审核台账: childUnderstanding 缺少通过结果或人工证据"
+      ]
+    },
+    {
+      "id": "S001",
+      "moduleId": "speak",
+      "version": 1,
+      "references": [
+        {
+          "exerciseId": "S001",
+          "kind": "audio",
+          "key": "speak.S001.prompt.v1"
+        },
+        {
+          "exerciseId": "S001",
+          "kind": "images",
+          "key": "speak.S001.scene.v1"
+        },
+        {
+          "exerciseId": "S001",
+          "kind": "audio",
+          "key": "speak.S001.followup1.v1"
+        },
+        {
+          "exerciseId": "S001",
+          "kind": "audio",
+          "key": "speak.S001.followup2.v1"
+        }
+      ],
+      "blockers": [
+        "audio common.encourage.v1: missing manifest entry",
+        "题目状态为 draft，尚未发布",
+        "缺少题目人工审核记录",
+        "S001: audio speak.S001.prompt.v1: missing manifest entry",
+        "S001: images speak.S001.scene.v1: resource is not published",
+        "S001: audio speak.S001.followup1.v1: missing manifest entry",
+        "S001: audio speak.S001.followup2.v1: missing manifest entry",
+        "speak.S001.scene.v1: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/s001-sleeping-cat.svg",
+        "审核台账: 人工批准或题目 review 不匹配",
+        "审核台账: objective 缺少通过结果或人工证据",
+        "审核台账: image 缺少通过结果或人工证据",
+        "审核台账: hints 缺少通过结果或人工证据",
+        "审核台账: audio 缺少通过结果或人工证据",
+        "审核台账: parent 缺少通过结果或人工证据",
+        "审核台账: childUnderstanding 缺少通过结果或人工证据"
+      ]
+    },
+    {
+      "id": "ST001",
+      "moduleId": "story",
+      "version": 2,
+      "references": [
+        {
+          "exerciseId": "ST001",
+          "kind": "audio",
+          "key": "story.ST001.prompt.v1"
+        },
+        {
+          "exerciseId": "ST001",
+          "kind": "images",
+          "key": "story.ST001.card1.v2"
+        },
+        {
+          "exerciseId": "ST001",
+          "kind": "images",
+          "key": "story.ST001.card2.v2"
+        },
+        {
+          "exerciseId": "ST001",
+          "kind": "images",
+          "key": "story.ST001.card3.v2"
+        },
+        {
+          "exerciseId": "ST001",
+          "kind": "images",
+          "key": "story.ST001.card4.v2"
+        },
+        {
+          "exerciseId": "ST001",
+          "kind": "audio",
+          "key": "story.ST001.model.v1"
+        }
+      ],
+      "blockers": [
+        "audio common.encourage.v1: missing manifest entry",
+        "题目状态为 draft，尚未发布",
+        "缺少题目人工审核记录",
+        "ST001: audio story.ST001.prompt.v1: missing manifest entry",
+        "ST001: images story.ST001.card1.v2: resource is not published",
+        "ST001: images story.ST001.card2.v2: resource is not published",
+        "ST001: images story.ST001.card3.v2: resource is not published",
+        "ST001: images story.ST001.card4.v2: resource is not published",
+        "ST001: audio story.ST001.model.v1: missing manifest entry",
+        "story.ST001.card1.v2: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/st001-draft-v2-1.svg",
+        "story.ST001.card2.v2: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/st001-draft-v2-2.svg",
+        "story.ST001.card3.v2: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/st001-draft-v2-3.svg",
+        "story.ST001.card4.v2: 正式图片须为 GPT-image2.6 的 PNG/JPG，当前 /assets/images/st001-draft-v2-4.svg",
+        "审核台账: 人工批准或题目 review 不匹配",
+        "审核台账: objective 缺少通过结果或人工证据",
+        "审核台账: image 缺少通过结果或人工证据",
+        "审核台账: hints 缺少通过结果或人工证据",
+        "审核台账: audio 缺少通过结果或人工证据",
+        "审核台账: parent 缺少通过结果或人工证据",
+        "审核台账: childUnderstanding 缺少通过结果或人工证据"
+      ]
+    }
+  ]
+}
