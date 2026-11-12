@@ -511,7 +511,7 @@
   },
   {
     "id": "S021",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "speak",
     "difficulty": 3,
@@ -531,7 +531,7 @@
   },
   {
     "id": "S023",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "speak",
     "difficulty": 3,
@@ -541,7 +541,7 @@
   },
   {
     "id": "S024",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "speak",
     "difficulty": 3,

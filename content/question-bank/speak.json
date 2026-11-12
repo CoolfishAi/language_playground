@@ -1202,8 +1202,7 @@
     "skillId": "turn_taking",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "等待与轮流",
+    "objective": "先表达轮流想法，再回应对方。",
     "prompt": {
       "text": "我们来聊一聊：等待玩具。",
       "audioKey": "speak.S021.prompt.v1"
@@ -1212,32 +1211,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：等待玩具。"
+        "text": "先表达轮流想法，再回应对方"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：等朋友玩完后你想怎样轮流？"
+        "text": "想想如何知道什么时候轮到自己"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：你玩完可以告诉我吗？"
+        "text": "家长按需示范：“你玩完告诉我好吗。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不强迫等待或实际分享，允许提出其他合理安排。",
       "exampleAnswers": [
-        "你玩完可以告诉我吗？"
+        "你玩完告诉我好吗",
+        "好，我等一会儿"
       ],
       "observationPoints": [
-        "是否围绕“等待与轮流”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先表达轮流想法，再回应对方；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S021.scene.v1",
     "followUpQuestions": [
@@ -1251,6 +1250,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",
@@ -1364,8 +1364,7 @@
     "skillId": "caring_expression",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "关心与求助",
+    "objective": "先表达关心，再回应对方。",
     "prompt": {
       "text": "我们来聊一聊：朋友摔倒。",
       "audioKey": "speak.S023.prompt.v1"
@@ -1374,32 +1373,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：朋友摔倒。"
+        "text": "先表达关心，再回应对方"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你可以怎样关心朋友？"
+        "text": "想想可以向谁求助"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：你还好吗？我去叫老师"
+        "text": "家长按需示范：“你还好吗。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不要求孩子处理伤情、扶起或移动朋友，可向大人求助。",
       "exampleAnswers": [
-        "你还好吗？我去叫老师"
+        "你还好吗",
+        "我们去找大人帮忙"
       ],
       "observationPoints": [
-        "是否围绕“关心与求助”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先表达关心，再回应对方；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S023.scene.v1",
     "followUpQuestions": [
@@ -1413,6 +1412,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",
@@ -1445,8 +1445,7 @@
     "skillId": "active_question",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "主动提问",
+    "objective": "先提一个游戏问题，再接对方的话。",
     "prompt": {
       "text": "我们来聊一聊：和朋友聊天。",
       "audioKey": "speak.S024.prompt.v1"
@@ -1455,32 +1454,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：和朋友聊天。"
+        "text": "先提一个游戏问题，再接对方的话"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：朋友回答后你想说什么？"
+        "text": "想想你想知道对方的什么"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：你今天最喜欢玩什么？"
+        "text": "家长按需示范：“你喜欢什么游戏。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不要求双方喜好相同，孩子可以表达不同喜好或提问。",
       "exampleAnswers": [
-        "你今天最喜欢玩什么？"
+        "你喜欢什么游戏",
+        "我也喜欢搭积木"
       ],
       "observationPoints": [
-        "是否围绕“主动提问”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先提一个游戏问题，再接对方的话；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S024.scene.v1",
     "followUpQuestions": [
@@ -1494,6 +1493,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",
