@@ -12,7 +12,7 @@ describe('draft illustration samples', () => {
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
     expect(new Set(keys).size).toBe(178);
-    expect(Object.keys(manifest.images).sort()).toEqual([...new Set(keys)].sort());
+    expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());
     for (const key of keys) {
@@ -28,6 +28,18 @@ describe('draft illustration samples', () => {
       expect(doc.documentElement.tagName.toLowerCase()).toBe('svg');
       expect(doc.documentElement.getAttribute('viewBox')).toBe('0 0 480 360');
       expect(doc.querySelector('text')).toBeNull();
+    }
+  });
+  it('uses versioned planting candidates while preserving the prior draft resources', () => {
+    const planting = validateBank(story).find(q => q.id === 'ST002');
+    expect(planting?.version).toBe(2);
+    expect(planting?.status).toBe('draft');
+    expect(planting && 'cards' in planting ? planting.cards.map(card => card.imageKey) : []).toEqual(
+      [1, 2, 3, 4].map(i => `story.ST002.card${i}.v2`),
+    );
+    for (const i of [1, 2, 3, 4]) {
+      expect(Object.keys(manifest.images)).toContain(`story.ST002.card${i}.v1`);
+      expect(Object.keys(manifest.images)).toContain(`story.ST002.card${i}.v2`);
     }
   });
 });

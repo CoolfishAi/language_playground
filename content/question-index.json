@@ -551,7 +551,7 @@
   },
   {
     "id": "ST002",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,

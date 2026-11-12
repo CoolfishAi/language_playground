@@ -123,27 +123,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST002.card1.v1",
+        "imageKey": "story.ST002.card1.v2",
         "description": "准备花盆"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST002.card2.v1",
+        "imageKey": "story.ST002.card2.v2",
         "description": "放入种子"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST002.card3.v1",
+        "imageKey": "story.ST002.card3.v2",
         "description": "浇水"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST002.card4.v1",
+        "imageKey": "story.ST002.card4.v2",
         "description": "种子发芽"
       }
     ],

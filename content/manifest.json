@@ -1424,6 +1424,38 @@
       "height": 360,
       "version": 1,
       "status": "draft"
+    },
+    "story.ST002.card1.v2": {
+      "src": "/assets/images/st002-plant-v2-1.svg",
+      "alt": "小女孩准备花盆，旁边有种子",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "story.ST002.card2.v2": {
+      "src": "/assets/images/st002-plant-v2-2.svg",
+      "alt": "小女孩把一粒种子放入花盆",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "story.ST002.card3.v2": {
+      "src": "/assets/images/st002-plant-v2-3.svg",
+      "alt": "小女孩用水壶给花盆浇水",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "story.ST002.card4.v2": {
+      "src": "/assets/images/st002-plant-v2-4.svg",
+      "alt": "过了许多天，花盆里长出小芽",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

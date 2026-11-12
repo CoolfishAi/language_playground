@@ -18,6 +18,8 @@ time_passing='''<rect x="345" y="48" width="77" height="59" rx="6" fill="#fff"/>
 scenes=[child+pot+soil,child+pot+soil+seed+'<path d="M171 189 Q227 175 279 201" fill="none" stroke="#f3c8a7" stroke-width="13"/>',child+pot+soil+'<path d="M171 183 Q237 150 308 153" fill="none" stroke="#f3c8a7" stroke-width="13"/>'+watering,child+pot+soil+plant+time_passing]
 for i,(card,body) in enumerate(zip(q['cards'],scenes),1):
  name=f'st002-plant-{i}.svg'; (root/name).write_text(wrap(body),encoding='utf-8')
- manifest['images'][card['imageKey']]={'src':'/assets/images/'+name,'alt':card['description'],'width':480,'height':360,'version':1,'status':'draft'}
+ # This generator reconstructs the original v1 assets; newer draft references
+ # must not be silently overwritten when the question uses a later image key.
+ manifest['images'][f'story.ST002.card{i}.v1']={'src':'/assets/images/'+name,'alt':card['description'],'width':480,'height':360,'version':1,'status':'draft'}
 path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Registered four planting frames')
