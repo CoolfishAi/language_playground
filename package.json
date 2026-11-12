@@ -21,7 +21,8 @@
     "build:question-index": "node --experimental-strip-types scripts/build-question-index.ts",
     "predev": "pnpm build:published",
     "prebuild": "pnpm build:published",
-    "build:published": "node --experimental-strip-types scripts/build-published-content.ts"
+    "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
+    "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "6.3.1",
