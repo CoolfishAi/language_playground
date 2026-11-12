@@ -906,23 +906,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "红球入盒",
-        "imageKey": "listen.L015.option1.v1"
+        "imageKey": "listen.L015.option1.v2"
       },
       {
         "id": "option2",
         "label": "蓝球入盒",
-        "imageKey": "listen.L015.option2.v1"
+        "imageKey": "listen.L015.option2.v2"
       },
       {
         "id": "option3",
         "label": "红球在盒上",
-        "imageKey": "listen.L015.option3.v1"
+        "imageKey": "listen.L015.option3.v2"
       }
     ],
     "acceptedOptionIds": [
@@ -968,23 +968,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "熊在椅上",
-        "imageKey": "listen.L016.option1.v1"
+        "imageKey": "listen.L016.option1.v2"
       },
       {
         "id": "option2",
         "label": "熊在椅下",
-        "imageKey": "listen.L016.option2.v1"
+        "imageKey": "listen.L016.option2.v2"
       },
       {
         "id": "option3",
         "label": "熊在床上",
-        "imageKey": "listen.L016.option3.v1"
+        "imageKey": "listen.L016.option3.v2"
       }
     ],
     "acceptedOptionIds": [
@@ -1030,23 +1030,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "书在桌上",
-        "imageKey": "listen.L017.option1.v1"
+        "imageKey": "listen.L017.option1.v2"
       },
       {
         "id": "option2",
         "label": "书在地上",
-        "imageKey": "listen.L017.option2.v1"
+        "imageKey": "listen.L017.option2.v2"
       },
       {
         "id": "option3",
         "label": "书在包里",
-        "imageKey": "listen.L017.option3.v1"
+        "imageKey": "listen.L017.option3.v2"
       }
     ],
     "acceptedOptionIds": [

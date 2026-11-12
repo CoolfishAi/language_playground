@@ -27,6 +27,6 @@ scenes=[
 for q,variants in zip(questions[15:18],scenes):
     for i,(option,body) in enumerate(zip(q['options'],variants),1):
         name=f'{q["id"].lower()}-{i}.svg'; (root/name).write_text(wrap(body),encoding='utf-8')
-        manifest['images'][option['imageKey']]={'src':'/assets/images/'+name,'alt':option['label'],'width':480,'height':360,'version':1,'status':'draft'}
+        manifest['images'][f'listen.{q["id"]}.option{i}.v1']={'src':'/assets/images/'+name,'alt':option['label'],'width':480,'height':360,'version':1,'status':'draft'}
 path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Registered nine position and handover references')

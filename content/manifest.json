@@ -1912,6 +1912,78 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L015.option1.v2": {
+      "src": "/assets/images/l015-draft-v2-1.svg",
+      "alt": "红球在打开的盒子里",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L015.option2.v2": {
+      "src": "/assets/images/l015-draft-v2-2.svg",
+      "alt": "蓝球在打开的盒子里",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L015.option3.v2": {
+      "src": "/assets/images/l015-draft-v2-3.svg",
+      "alt": "红球在盒盖上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L016.option1.v2": {
+      "src": "/assets/images/l016-draft-v2-1.svg",
+      "alt": "小熊坐在椅子上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L016.option2.v2": {
+      "src": "/assets/images/l016-draft-v2-2.svg",
+      "alt": "小熊在椅子下面",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L016.option3.v2": {
+      "src": "/assets/images/l016-draft-v2-3.svg",
+      "alt": "小熊坐在床上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L017.option1.v2": {
+      "src": "/assets/images/l017-draft-v2-1.svg",
+      "alt": "书放在桌面上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L017.option2.v2": {
+      "src": "/assets/images/l017-draft-v2-2.svg",
+      "alt": "书放在地上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L017.option3.v2": {
+      "src": "/assets/images/l017-draft-v2-3.svg",
+      "alt": "书部分露在书包口",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
