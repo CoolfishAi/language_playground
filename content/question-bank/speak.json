@@ -465,7 +465,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "在画画的基础句中补充画的对象。",
     "prompt": {
       "text": "她画了什么？",
       "audioKey": "speak.S009.prompt.v1"
@@ -474,32 +474,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：她画了什么？"
+        "text": "看看纸上画的是什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小女孩画了什么？"
+        "text": "看看纸上的花，把它加到“小女孩画画”里试试。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小女孩在画一朵红色的花"
+        "text": "家长按需示范：“小女孩画了一朵花。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，不要求颜色、固定句式或逐字复述。想象追问按意愿进行；区分画面与想象，记录额外提示和示范。",
       "exampleAnswers": [
-        "小女孩在画一朵红色的花"
+        "她画了一朵花",
+        "小女孩画花"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否表达画的对象，不按字数或速度判断",
+        "想象追问可选；记录实际额外线索与示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S009.scene.v1",
     "followUpQuestions": [
