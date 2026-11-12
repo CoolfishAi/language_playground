@@ -16,3 +16,4 @@
 @media (max-width:600px) { .hero { padding:24px; } .hero svg { width:105px; height:105px; flex:none; } .modules { grid-template-columns:1fr; } .module { min-height:100px; flex-direction:row; align-items:center; gap:16px; } .module span:nth-child(2) { flex:1; } }
 .start { display:inline-block; padding:16px 32px; min-height:56px; border-radius:18px; background:var(--color-primary); color:var(--color-text); font-weight:700; text-decoration:none; }
 .start:focus-visible { outline:3px solid var(--color-focus); outline-offset:3px; }
+.level { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; padding:16px 24px; background:var(--color-surface); border-radius:var(--radius-card); box-shadow:var(--shadow-card); }

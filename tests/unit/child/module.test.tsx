@@ -1,6 +1,7 @@
-import { describe, expect, it, vi } from 'vitest';
-import { fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { ModuleView } from '@/features/child-app/module';
+afterEach(cleanup);
 const { push } = vi.hoisted(() => ({push:vi.fn()}));
 vi.mock('next/navigation', () => ({useRouter: () => ({push})}));
 describe('模块页面', () => {
@@ -14,10 +15,25 @@ describe('模块页面', () => {
   expect(screen.getByText('暂时无法加载游戏')).toBeInTheDocument();
  });
  it('只提供已发布内容中的主题并带入开始入口', () => {
-  render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',skillId:'animal_recognition'}]} />);
+  render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',version:1,skillId:'animal_recognition'}]} />);
   fireEvent.click(screen.getByRole('button',{name:'认识动物'}));
   fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
   expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/L001\?module=listen&session=.+&new=1&theme=animal_recognition$/));
   expect(screen.queryByRole('button',{name:'认识物品'})).not.toBeInTheDocument();
  });
+});
+it('显示当前关卡并随主题切换已完成状态', () => {
+ const questions = [{id:'A',version:1,skillId:'animal_recognition'},{id:'B',version:1,skillId:'object_recognition'}];
+ render(<ModuleView moduleId="listen" status="ready" difficulty={2} questions={questions} skills={questions.map(q=>q.skillId)} completedRefs={[{id:'A',version:1}]} />);
+ expect(screen.getByText('L2 关卡')).toBeInTheDocument();
+ expect(screen.getByText('还没全部玩过')).toBeInTheDocument();
+ fireEvent.click(screen.getByRole('button',{name:'认识动物'})); expect(screen.getByText('已完成')).toBeInTheDocument();
+ fireEvent.click(screen.getByRole('button',{name:'认识物品'})); expect(screen.getByText('还没全部玩过')).toBeInTheDocument();
+});
+it('可用主题变化后回退全部主题，开始入口仍可用', () => {
+ const {rerender} = render(<ModuleView moduleId="listen" status="ready" difficulty={1} skills={['animal_recognition']} questions={[{id:'A',version:1,skillId:'animal_recognition'}]} />);
+ fireEvent.click(screen.getByRole('button',{name:'认识动物'}));
+ rerender(<ModuleView moduleId="listen" status="ready" difficulty={1} skills={['object_recognition']} questions={[{id:'B',version:1,skillId:'object_recognition'}]} />);
+ expect(screen.getByRole('button',{name:'全部主题'})).toHaveAttribute('aria-pressed','true');
+ fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'})); expect(push).toHaveBeenLastCalledWith(expect.stringMatching(/^\/child\/exercise\/B\?module=listen&session=.+&new=1$/));
 });
