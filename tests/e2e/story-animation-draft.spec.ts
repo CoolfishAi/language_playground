@@ -12,6 +12,9 @@ const findingAnimation=pathToFileURL(resolve('content/course-production/ST007/ca
 const sharingAnimation=pathToFileURL(resolve('content/course-production/ST009/card4-animated.svg')).href;
 const washingAnimation=pathToFileURL(resolve('content/course-production/ST001/card2-animated.svg')).href;
 const buildingAnimation=pathToFileURL(resolve('content/course-production/ST008/card3-animated.svg')).href;
+const feelingsAnimation=pathToFileURL(resolve('content/course-production/ST010/card4-animated.svg')).href;
+const packingAnimation=pathToFileURL(resolve('content/course-production/ST011/card4-animated.svg')).href;
+const sharingDayAnimation=pathToFileURL(resolve('content/course-production/ST012/st012-evening-animated.svg')).href;
 const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
 for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
@@ -66,6 +69,9 @@ for (const [name, url, selector, animationName, course, steps, source] of [
  ['轮流玩', sharingAnimation, '#shared-toy', 'pass-toy', 'ST009', 3, 'ST009/card4-animated.svg'],
  ['洗手水流', washingAnimation, '#water-flow', 'flow-water', 'ST001', 1, 'ST001/card2-animated.svg'],
  ['积木调整', buildingAnimation, '#loose-block', 'steady-block', 'ST008', 2, 'ST008/card3-animated.svg'],
+ ['朋友表达', feelingsAnimation, '#speech-dots', 'speech-appear', 'ST010', 3, 'ST010/card4-animated.svg'],
+ ['检查书包', packingAnimation, '#checklist-marks', 'checks-appear', 'ST011', 3, 'ST011/card4-animated.svg'],
+ ['分享一天', sharingDayAnimation, '#shared-memory', 'memory-appear', 'ST012', 2, 'ST012/st012-evening-animated.svg'],
 ] as const) {
  test(`${name}样片只播放一次并支持减少动态效果`, async ({page}) => {
   await page.emulateMedia({reducedMotion:'no-preference'}); await page.goto(url);
