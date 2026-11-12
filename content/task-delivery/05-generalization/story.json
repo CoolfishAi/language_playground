@@ -26,7 +26,7 @@
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。"
       }
     ],
     "parentGuide": {
@@ -40,7 +40,7 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "variantOf": "ST002",
     "cards": [

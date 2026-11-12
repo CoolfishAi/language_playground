@@ -31,6 +31,13 @@ describe('generalization delivery 05', () => {
     expect(st.type === 'picture_order' && st.assessmentMode).toBe('auto_order_parent_recall');
     expect(st.type === 'picture_order' && st.orderRule.kind).toBe('accepted_sequences');
   });
+  it('provides the full story when the third hint records a modeled response', () => {
+    const exercise = bank.find(q => q.id === 'STG001');
+    expect(exercise?.type).toBe('picture_order');
+    if (!exercise || exercise.type !== 'picture_order') throw new Error('STG001 must be a picture-order story');
+    expect(exercise.version).toBe(2);
+    expect(exercise.hints.find(h => h.level === 3)?.text).toContain(exercise.modelStory);
+  });
   it('distinguishes real resources from explicitly pending keys', () => {
     const pending = new Set(['listen.LG001.option1.v1','listen.LG001.option2.v1','listen.LG001.option3.v1','story.STG001.card1.v1','story.STG001.card2.v1','story.STG001.card3.v1','story.STG001.card4.v1','listen.LG001.prompt.v1','speak.SG001.prompt.v1','speak.SG001.followup1.v1','story.STG001.prompt.v1','story.STG001.model.v1']);
     const actualPending = new Set<string>();
