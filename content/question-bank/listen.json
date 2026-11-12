@@ -378,8 +378,7 @@
     "skillId": "action_comprehension",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
     "prompt": {
       "text": "找出正在刷牙的小朋友",
       "audioKey": "listen.L007.prompt.v1"
@@ -388,30 +387,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意小朋友在做什么"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看哪张图里有牙刷"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“刷牙”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“找出正在刷牙的小朋友”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -502,8 +502,7 @@
     "skillId": "action_comprehension",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
     "prompt": {
       "text": "找出正在跳绳的小女孩",
       "audioKey": "listen.L009.prompt.v1"
@@ -512,30 +511,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意小女孩在做什么"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看哪张图里有绳子"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“跳绳”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“找出正在跳绳的小女孩”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -564,8 +564,7 @@
     "skillId": "action_comprehension",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
     "prompt": {
       "text": "找出正在洗手的小朋友",
       "audioKey": "listen.L010.prompt.v1"
@@ -574,30 +573,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意小朋友在做什么"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看哪张图里双手在水边"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“洗手”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“找出正在洗手的小朋友”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -750,8 +750,7 @@
     "skillId": "spatial_comprehension",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
     "prompt": {
       "text": "找出书在桌子上的图片",
       "audioKey": "listen.L013.prompt.v1"
@@ -760,30 +759,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意书和桌子的位置"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看书与桌面的关系"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“书在桌子上”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“找出书在桌子上的图片”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -874,8 +874,7 @@
     "skillId": "single_instruction",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
     "prompt": {
       "text": "请找出把红色的球放进盒子里的图片。",
       "audioKey": "listen.L015.prompt.v1"
@@ -884,30 +883,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意球的颜色和位置"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "比较球与盒子的关系"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“红球在盒子里”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“把红色的球放进盒子里”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -936,8 +936,7 @@
     "skillId": "single_instruction",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“把小熊放在椅子上”并选择对应图片",
     "prompt": {
       "text": "请找出把小熊放在椅子上的图片。",
       "audioKey": "listen.L016.prompt.v1"
@@ -946,30 +945,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意小熊和椅子的位置"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "比较小熊与椅子的关系"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“小熊在椅子上”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“把小熊放在椅子上”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -998,8 +998,7 @@
     "skillId": "single_instruction",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“把书放在桌子上”并选择对应图片",
     "prompt": {
       "text": "请找出把书放在桌子上的图片。",
       "audioKey": "listen.L017.prompt.v1"
@@ -1008,30 +1007,31 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "注意书和桌子的位置"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "比较书与桌面的关系"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着“书在桌子上”的图片说：我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否理解“把书放在桌子上”的关键对象、动作或关系",
+        "记录重听、额外提示和直接示范；不要把重听自动计为提示"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",

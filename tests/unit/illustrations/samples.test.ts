@@ -44,7 +44,7 @@ describe('draft illustration samples', () => {
   });
   it.each(['L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017'])('keeps both versions of %s pictures', id => {
     const exercise = validateBank(listen).find(q => q.id === id);
-    expect(exercise?.version).toBe(2);
+    expect(exercise?.version).toBe(id === 'L012' ? 2 : 3);
     expect(exercise?.status).toBe('draft');
     if (!exercise || exercise.type !== 'picture_select') throw new Error(`Missing ${id}`);
     expect(exercise.acceptedOptionIds).toEqual(['option1']);
