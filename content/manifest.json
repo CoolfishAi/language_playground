@@ -2304,6 +2304,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S017.scene.v2": {
+      "src": "/assets/images/s017-scene-draft-v2.svg",
+      "alt": "两个孩子站在一起，一位皱着眉、嘴角向下，另一位站在旁边。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

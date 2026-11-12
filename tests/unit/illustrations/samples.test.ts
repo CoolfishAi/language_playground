@@ -9,6 +9,19 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S017 emotion scene and respects the friend’s wishes', () => {
+    const q = validateBank(speak).find(item => item.id === 'S017');
+    if (!q || q.type !== 'question_answer') throw new Error('Missing S017');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S017.scene.v2');
+    expect(q.parentGuide.instruction).toContain('安静');
+    expect(q.parentGuide.instruction).toContain('不强迫');
+    const entry = manifest.images['speak.S017.scene.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S017/scene-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('speak.S017.scene.v1');
+  });
   it('uses the S016 rainy-day scene and open-ended guidance', () => {
     const q = validateBank(speak).find(item => item.id === 'S016');
     if (!q || q.type !== 'question_answer') throw new Error('Missing S016');

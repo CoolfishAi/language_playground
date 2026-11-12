@@ -928,7 +928,7 @@
     "difficulty": 4,
     "mode": "teaching",
     "type": "question_answer",
-    "objective": "情绪沟通",
+    "objective": "尝试用自己的话关心、询问或支持朋友。",
     "prompt": {
       "text": "朋友不开心，你可以说什么？",
       "audioKey": "speak.S017.prompt.v1"
@@ -937,34 +937,35 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：朋友不开心，你可以说什么？"
+        "text": "看看朋友的表情，想想你想对朋友说什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你可以怎样问问朋友？"
+        "text": "你可以问问朋友，还是告诉朋友你愿意怎么陪伴？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：你怎么了？我可以陪你"
+        "text": "家长按需示范：“你怎么了？我可以陪你。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先倾听孩子的表达，追问可选，不要求逐字复述。朋友想安静时尊重其意愿，不强迫拥抱或陪伴；记录实际提示和示范。",
       "exampleAnswers": [
-        "你怎么了？我可以陪你"
+        "你还好吗？",
+        "你想让我陪你吗？",
+        "你先安静一会儿。"
       ],
       "observationPoints": [
-        "是否围绕“情绪沟通”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否尝试关心、询问或表达支持，不要求猜出原因",
+        "观察实际帮助；不按语速或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S017.scene.v1",
+    "sceneImageKey": "speak.S017.scene.v2",
     "followUpQuestions": [
       {
         "text": "你可以怎样问问朋友？",
