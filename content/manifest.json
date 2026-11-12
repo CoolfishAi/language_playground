@@ -2264,6 +2264,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S003.scene.v2": {
+      "src": "/assets/images/s003-scene-draft-v2.svg",
+      "alt": "小朋友在水龙头下洗手。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

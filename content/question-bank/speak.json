@@ -155,9 +155,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S003.scene.v1",
+    "sceneImageKey": "speak.S003.scene.v2",
     "followUpQuestions": [
       {
         "text": "小朋友用什么洗手？",
