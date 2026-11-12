@@ -8,9 +8,18 @@ if (question.type !== 'picture_order') throw new Error('Invalid fixture');
 test('故事可通过按钮排序并分别记录复述', async ({page}) => {
  await installChildFixtures(page); await page.goto('/child/module/story'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
  const cards = question.cards;
+ await expect(page.getByRole('listitem')).toHaveCount(cards.length);
  for (let i=0;i<cards.length;i++) {
   const card = page.getByRole('listitem').filter({hasText:cards[i].description});
-  for (let tries=0;tries<cards.length;tries++) { const texts = await page.getByRole('listitem').allTextContents(); if (texts[i]?.includes(cards[i].description)) break; await card.getByRole('button',{name:`将${cards[i].description}上移`}).click(); }
+  for (let tries=0;tries<cards.length;tries++) {
+   const texts = await page.getByRole('listitem').allTextContents();
+   const position = texts.findIndex(text => text.includes(cards[i].description));
+   if (position === i) break;
+   expect(position).toBeGreaterThan(i);
+   await card.getByRole('button',{name:`将${cards[i].description}上移`}).click();
+   await expect.poll(async () => (await page.getByRole('listitem').allTextContents()).findIndex(text => text.includes(cards[i].description))).toBe(position - 1);
+  }
+  await expect(page.getByRole('listitem').nth(i)).toContainText(cards[i].description);
  }
  await page.getByRole('button',{name:'排好了'}).click(); await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();

@@ -75,6 +75,8 @@ pnpm exec playwright install chromium
 pnpm test:e2e
 ```
 
+跨浏览器检查先执行 `pnpm exec playwright install chromium firefox webkit`，构建后运行 `pnpm test:e2e:compat`。该配置复用生产服务，串行运行三种引擎，并将产物写入 `test-results/compat`；同一时间只运行一个验收进程。
+
 E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖全部 66 组草稿；资源校验只检查 published 引用，当前没有发布题目，校验通过不表示正式素材已齐全。题目索引包含状态，儿童加载器只返回资源与审核均通过的 published 题目。
 
 `pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 的 questions 为空；新增发布内容后重新导出或构建即可更新。

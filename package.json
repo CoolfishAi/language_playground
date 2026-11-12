@@ -22,7 +22,8 @@
     "predev": "pnpm build:published",
     "prebuild": "pnpm build:published",
     "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
-    "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts"
+    "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
+    "test:e2e:compat": "playwright test --config playwright.compat.config.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "6.3.1",
