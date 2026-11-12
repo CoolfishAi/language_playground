@@ -7,6 +7,16 @@ const bank = ['listen', 'speak', 'story'].flatMap(name => read(`content/question
 const revisions = read('content/task-delivery/07-guidance/revisions.json');
 
 describe('guidance delivery', () => {
+  it('uses comparison guidance for the largest-block draft', () => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'L012'));
+    if (q.type !== 'picture_select') throw new Error('Expected picture selection: L012');
+    expect(q.version).toBe(4);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.hints[1].text).toContain('比较');
+    expect(q.hints[2].text).toContain('大');
+    expect(q.parentGuide.instruction).toContain('重听');
+  });
   it.each([['L025', '挡雨', '遮阳'], ['L026', '猫粮', '其他'], ['L027', '擦水', '大人']])('keeps %s context and alternative discussion', (id, example, alternative) => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
     if (q.type !== 'picture_select') throw new Error(`Expected picture selection: ${id}`);
