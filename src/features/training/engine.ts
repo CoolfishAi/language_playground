@@ -378,8 +378,8 @@ export function createTrainingEngine(ports: TrainingPorts): TrainingEngine {
         if (token === generation) {
           const local = snapshot();
           started = ports.now();
-          const attempt = { ...stored, activeDurationMs: Math.max(stored.activeDurationMs, local.attempt?.activeDurationMs ?? 0) };
-          update({ attempt, settled: true, awardedStars: cp.awardedStars, activeDurationMs: Math.max(cp.activeDurationMs, local.activeDurationMs), updatedAt: cp.updatedAt, revision: Math.max(state.revision + 1, cp.revision), saving: false }, false);
+          const ownSettlement = JSON.stringify(stored) === JSON.stringify(savedAttempt);
+          update({ attempt: stored, settled: true, awardedStars: cp.awardedStars, activeDurationMs: ownSettlement ? Math.max(cp.activeDurationMs, local.activeDurationMs) : cp.activeDurationMs, updatedAt: cp.updatedAt, revision: Math.max(state.revision + 1, cp.revision), saving: false }, false);
         }
       }).catch((error: unknown) => {
         if (token === generation) update({ saving: false, saveError: true });
