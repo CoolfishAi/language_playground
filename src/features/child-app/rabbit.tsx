@@ -1,0 +1,4 @@
+import type { JSX } from 'react';
+export function Rabbit(): JSX.Element {
+ return <svg aria-hidden="true" viewBox="0 0 150 150" width="150" height="150"><ellipse cx="75" cy="139" rx="58" ry="8" fill="#d5eee0"/><path d="M45 63C29 30 38 10 50 17c8 5 12 23 13 39M87 56c2-17 7-35 15-39 12-6 18 15 3 46" fill="#fff" stroke="#344054" strokeWidth="3" strokeLinecap="round"/><ellipse cx="75" cy="89" rx="50" ry="45" fill="#fff" stroke="#344054" strokeWidth="3"/><circle cx="58" cy="87" r="3" fill="#344054"/><circle cx="92" cy="87" r="3" fill="#344054"/><path d="M69 102q6 7 12 0" fill="none" stroke="#344054" strokeWidth="3" strokeLinecap="round"/><circle cx="47" cy="99" r="6" fill="#ffdce0"/><circle cx="103" cy="99" r="6" fill="#ffdce0"/><path d="M75 44c-7-14-2-24 0-25 8 3 12 12 8 21 6-9 15-10 19-8-1 9-8 16-18 16" fill="#78cda9" stroke="#176644" strokeWidth="2"/></svg>;
+}

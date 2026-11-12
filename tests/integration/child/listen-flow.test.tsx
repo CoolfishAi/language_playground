@@ -1,0 +1,42 @@
+import 'fake-indexeddb/auto';
+import { afterEach, expect, it, vi } from 'vitest';
+import { fireEvent, render, screen, waitFor, cleanup } from '@testing-library/react';
+import { ResultPage } from '@/features/child-app/result';
+import { ExercisePage } from '@/features/child-app/exercise';
+import { getBrowserRepository } from '@/lib/db';
+import { collectReferences } from '@/lib/content/assets';
+import { exerciseSchema } from '@/lib/content/schema';
+import questions from '../../../content/question-bank/listen.json';
+vi.mock('next/navigation', () => { const router = {push: vi.fn(), replace: vi.fn()}; return {useRouter: () => router}; });
+afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+it('听一听加载发布题目，答错重试并保存奖励', async () => {
+ const repo = getBrowserRepository(); await repo.clearLocalData();
+ const q = exerciseSchema.parse({...questions[0], status:'published', review:{reviewedAt:'2026-01-01T00:00:00Z',reviewer:'测试夹具'}});
+ const images: Record<string,unknown> = {}; const audio: Record<string,unknown> = {};
+ for (const ref of collectReferences(q)) {
+  if (ref.kind === 'images') images[ref.key] = {src:'/test.svg',version:1,status:'published',alt:'测试图片',width:100,height:100};
+  if (ref.kind === 'audio') audio[ref.key] = {src:'/test.mp3',version:1,status:'published',text:'测试',locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:100,contentHash:'fixture'};
+ }
+ vi.stubGlobal('fetch', vi.fn(async () => ({ok:true,json:async () => ({version:1,questions:[q],manifest:{version:1,images,audio,animations:{}}})})));
+ render(<ExercisePage moduleId="listen" />);
+ fireEvent.click(await screen.findByRole('button', {name:'小狗'}));
+ await waitFor(() => expect(screen.getByRole('button', {name:'再试一次'})).toBeEnabled());
+ fireEvent.click(screen.getByRole('button', {name:'再试一次'}));
+ await waitFor(() => expect(screen.getByRole('button', {name:'小猫'})).toBeEnabled());
+ fireEvent.click(screen.getByRole('button', {name:'小猫'}));
+ await waitFor(() => expect(screen.getByRole('button', {name:'完成'})).toBeEnabled());
+ fireEvent.click(screen.getByRole('button', {name:'完成'}));
+ await screen.findByText('你完成了这一题！');
+ const profile = await repo.getOrCreateProfile();
+ expect(await repo.totalStars(profile.id)).toBe(1);
+ const session = await repo.findResumableSession(profile.id,'listen');
+ expect(session?.checkpoint?.attempt?.result).toBe('prompted');
+ await waitFor(() => expect(session?.checkpoint?.settled).toBe(true));
+ fireEvent.click(screen.getByRole('button', {name:'下一题'}));
+ await waitFor(async () => expect((await repo.getSession(session!.id))?.status).toBe('completed'));
+ cleanup();
+ render(<ResultPage sessionId={session!.id} />);
+ expect(await screen.findByRole('heading', {name:'玩得真棒！'})).toBeInTheDocument();
+ expect(screen.getByLabelText('获得 1 颗星星')).toBeInTheDocument();
+ expect(await repo.totalStars(profile.id)).toBe(1);
+});

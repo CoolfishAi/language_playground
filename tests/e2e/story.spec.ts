@@ -1,0 +1,40 @@
+import { expect, test } from '../fixtures/child/test';
+import { installChildFixtures } from '../fixtures/child/bundle';
+import { readFileSync } from 'node:fs';
+import { exerciseSchema } from '../../src/lib/content/schema';
+const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
+const question = story[0];
+if (question.type !== 'picture_order') throw new Error('Invalid fixture');
+test('故事可通过按钮排序并分别记录复述', async ({page}) => {
+ await installChildFixtures(page); await page.goto('/child/module/story'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
+ const cards = question.cards;
+ for (let i=0;i<cards.length;i++) {
+  const card = page.getByRole('listitem').filter({hasText:cards[i].description});
+  for (let tries=0;tries<cards.length;tries++) { const texts = await page.getByRole('listitem').allTextContents(); if (texts[i]?.includes(cards[i].description)) break; await card.getByRole('button',{name:`将${cards[i].description}上移`}).click(); }
+ }
+ await page.getByRole('button',{name:'排好了'}).click(); await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
+test('故事图片可拖动调整', async ({page}) => {
+ await installChildFixtures(page); await page.goto('/child/exercise/story');
+ const items = page.getByRole('listitem'); const before = await items.allTextContents();
+ const first = items.nth(0).getByRole('button',{name:/拖动/}); const second = items.nth(1).getByRole('button',{name:/拖动/});
+ const a = await first.boundingBox(); const b = await second.boundingBox();
+ if (!a || !b) throw new Error('卡片不可见');
+ await page.mouse.move(a.x + a.width / 2,a.y + a.height / 2); await page.mouse.down();
+ await page.mouse.move(b.x + b.width / 2,b.y + b.height / 2,{steps:12}); await page.mouse.up();
+ await expect.poll(async () => (await items.allTextContents())[0]).not.toBe(before[0]);
+});
+test('允许家长审核其他合理顺序并单独确认复述', async ({page}) => {
+ await installChildFixtures(page,['ST008']); await page.goto('/child/exercise/story');
+ await page.getByRole('button',{name:'排好了'}).click();
+ await expect(page.getByText('结合画面判断合理顺序，允许其他合理安排。')).toBeVisible();
+ await page.getByRole('button',{name:'提示后完成'}).click();
+ await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
+test('故事复述由家长记录', async ({page}) => {
+ await installChildFixtures(page,['TEST-RECALL']); await page.goto('/child/exercise/story');
+ await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});

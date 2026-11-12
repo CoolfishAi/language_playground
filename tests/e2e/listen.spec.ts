@@ -1,0 +1,50 @@
+import { expect, test } from '../fixtures/child/test';
+import { installChildFixtures } from '../fixtures/child/bundle';
+test('听一听重试、刷新恢复和奖励只保存一次', async ({page}) => {
+ await installChildFixtures(page); await page.goto('/child/module/listen');
+ await page.getByRole('button',{name:'开始新游戏 →'}).click();
+ await page.getByRole('button',{name:'小狗'}).click(); await page.getByRole('button',{name:'再试一次'}).click();
+ await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled(); await page.reload();
+ await page.getByRole('button',{name:'小猫'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible(); await page.reload();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await page.getByRole('button',{name:'下一题'}).click(); await expect(page.getByRole('heading',{name:'玩得真棒！'})).toBeVisible();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
+test('连续图片选择支持提示后完成', async ({page}) => {
+ await installChildFixtures(page,['L019']); await page.goto('/child/exercise/listen');
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
+ await page.getByRole('button',{name:/正确顺序/}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
+test('真实动作由家长确认，跳过不发星星', async ({page}) => {
+ await installChildFixtures(page,['TEST-INSTRUCTION']); await page.goto('/child/exercise/listen');
+ await expect(page.getByText('请家长记录完成情况')).toBeVisible();
+ await page.getByRole('button',{name:'跳过'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 0 颗星星')).toBeVisible();
+});
+test('真实动作由家长确认完成', async ({page}) => {
+ await installChildFixtures(page,['TEST-INSTRUCTION']); await page.goto('/child/exercise/listen');
+ await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
+test('两个标签页新场次刷新各自恢复', async ({page, context}) => {
+ const other = await context.newPage(); await installChildFixtures(page); await installChildFixtures(other);
+ await page.goto('/child/module/listen'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
+ await expect(page).toHaveURL(/\/child\/exercise\/L001\?module=listen&session=/); const firstUrl = page.url();
+ await other.goto('/child/module/listen'); await other.getByRole('button',{name:'开始新游戏 →'}).click();
+ await expect(other.getByRole('button',{name:'提示',exact:true})).toBeVisible(); await expect(other).toHaveURL(/\/child\/exercise\/L001\?module=listen&session=/);
+ expect(other.url()).not.toBe(firstUrl); await page.reload(); await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
+ await other.reload(); await expect(other.getByRole('region',{name:'小提示'})).toHaveCount(0); await other.close();
+});
+test('下一题更新题目 URL，刷新保持同场次', async ({page}) => {
+ await installChildFixtures(page,['L001','L002']); await page.goto('/child/module/listen');
+ await page.getByRole('button',{name:'开始新游戏 →'}).click();
+ await page.getByRole('button',{name:'小猫'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await page.getByRole('button',{name:'下一题'}).click();
+ await expect(page).toHaveURL(/\/child\/exercise\/L002\?module=listen&session=/); const nextUrl = page.url();
+ await expect(page.getByRole('heading',{name:'请找到小狗'})).toBeVisible(); await page.reload();
+ await expect(page).toHaveURL(nextUrl); await expect(page.getByRole('heading',{name:'请找到小狗'})).toBeVisible();
+});

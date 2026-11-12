@@ -1,0 +1,70 @@
+'use client';
+import Image from 'next/image';
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, ResponsiveContainer, StarReward, SuccessFeedback } from '@/components/ui';
+import { AudioPlayer, audioSources, type AudioState } from '@/lib/audio';
+import { parsePublishedBundle, type PublishedBundle } from '@/lib/content/published-bundle';
+import { getBrowserRepository } from '@/lib/db';
+import type { ModuleId } from '@/types/exercise';
+import type { TrainingState } from '@/types/training';
+import { ListenChoices } from '@/features/listen/choices';
+import { SpeakContent } from '@/features/speak/content';
+import { StoryCards } from '@/features/story/cards';
+import { createChildSession, type ChildSession } from './session';
+import styles from './child.module.css';
+
+type Ready = { session: ChildSession; bundle: PublishedBundle; player: AudioPlayer; motionEnabled: boolean };
+export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme = '', startNew = false }: { moduleId: ModuleId; exerciseId?: string; sessionId?: string; theme?: string; startNew?: boolean }): React.JSX.Element {
+ const router = useRouter(); const retryAction = useRef<(() => Promise<void>) | null>(null); const [ready, setReady] = useState<Ready | null>(null); const [state, setState] = useState<TrainingState | null>(null); const [audio, setAudio] = useState<AudioState | null>(null); const [error, setError] = useState(''); const [busy, setBusy] = useState(false);
+ useEffect(() => { let live = true; let cleanup = (): void => {}; const load = async (): Promise<void> => { try {
+  const repo = getBrowserRepository(); const [response, settings, profile] = await Promise.all([fetch('/content/published.json'), repo.readSettings(), repo.getOrCreateProfile()]);
+  if (!response.ok) throw new Error('题目加载失败');
+  const bundle = parsePublishedBundle(await response.json()); const config = settings.modules[moduleId]; if (!config.enabled) throw new Error('这个游戏暂时休息');
+  const saved = sessionId ? await repo.getSession(sessionId) : startNew ? undefined : await repo.findResumableSession(profile.id, moduleId);
+  if (saved && (saved.childId !== profile.id || saved.moduleId !== moduleId)) throw new Error('Session mismatch');
+  if (saved?.status === 'completed') { router.replace(`/child/result?session=${encodeURIComponent(saved.id)}`); return; }
+  if ((sessionId && !saved && !startNew) || (saved && (saved.status !== 'in_progress' || !saved.checkpoint))) throw new Error('Session unavailable');
+  const items = saved?.checkpoint ? saved.checkpoint.refs.map(ref => bundle.questions.find(q => q.id === ref.id && q.version === ref.version)).filter(q => q !== undefined) : bundle.questions.filter(q => q.moduleId === moduleId && q.difficulty === config.difficulty && q.mode === config.mode && (!config.themes.length || config.themes.includes(q.skillId)) && (!theme || q.skillId === theme));
+  if (!items.length || (saved?.checkpoint && items.length !== saved.checkpoint.refs.length) || (!saved && exerciseId !== moduleId && items[0]?.id !== exerciseId)) throw new Error('暂时没有可以继续的游戏');
+  const player = new AudioPlayer(audioSources(bundle.manifest)); player.setVolume(settings.volume);
+  const context = saved?.checkpoint ?? { childId: profile.id, moduleId, difficulty: items[0].difficulty, mode: items[0].mode };
+  const stableId = sessionId ?? saved?.id ?? crypto.randomUUID();
+  const session = await createChildSession(repo, items, context, player, saved?.checkpoint, stableId);
+  if (live) { const snap = session.engine.snapshot(); window.history.replaceState(null, '', `/child/exercise/${encodeURIComponent(snap.refs[snap.index].id)}?module=${moduleId}&session=${encodeURIComponent(stableId)}`); }
+  if (!live) { session.dispose(); player.dispose(); return; }
+  const off = session.store.subscribe(value => setState(value)); const offAudio = player.subscribe(setAudio);
+  setReady({ session, bundle, player, motionEnabled: settings.motionEnabled }); setState(session.store.getState()); setAudio(player.getState());
+  const save = (): void => { player.pause(); session.engine.pauseTiming(); if (session.engine.getState().phase !== 'completed') void session.save().catch(() => { if (live) setError('保存未完成，请再试一次。'); }); };
+  const visibility = (): void => { if (document.hidden) save(); else void session.refresh().then(result => { if (!live) return; if (result === 'completed') router.replace(`/child/result?session=${encodeURIComponent(session.engine.getState().sessionId)}`); else if (result === 'missing') { player.stop(); setReady(null); setError('当前游戏无法继续，请返回重新开始。'); } else session.engine.resumeTiming(); }).catch(() => { if (live) setError('暂时无法读取训练进度，请再试一次。'); }); };
+  document.addEventListener('visibilitychange', visibility); window.addEventListener('pagehide', save); window.addEventListener('pageshow', visibility); if (document.hidden) save();
+  cleanup = () => { save(); document.removeEventListener('visibilitychange', visibility); window.removeEventListener('pagehide', save); window.removeEventListener('pageshow', visibility); off(); offAudio(); session.dispose(); player.dispose(); };
+ } catch { if (live) setError('暂时无法加载游戏，请返回后再试。'); } }; void load(); return () => { live = false; cleanup(); }; }, [moduleId, theme, startNew, sessionId, exerciseId, router]);
+ const run = async (action: () => Promise<void>, retry = action): Promise<void> => { if (busy) return; setBusy(true); try { await action(); retryAction.current = null; setError(''); } catch { retryAction.current = retry; setError('保存未完成，请再试一次。'); } finally { setBusy(false); } };
+ if (!ready || !state || !state.attempt) return <main><ResponsiveContainer className={styles.shell}><Link href={`/child/module/${moduleId}`}>← 返回</Link>{error ? <EmptyState title={error} /> : <p role="status">正在准备游戏…</p>}</ResponsiveContainer></main>;
+ const { session, bundle, player } = ready; const q = bundle.questions.find(item => item.id === state.refs[state.index].id && item.version === state.refs[state.index].version)!; const attempt = state.attempt;
+ const images = Object.fromEntries(Object.entries(bundle.manifest.images).map(([key, value]) => [key, value.src]));
+ const change = (fn: () => void): void => { void run(() => session.change(fn), () => session.save()); };
+ const play = (): void => { if (audio?.status === 'playing') player.pause(); else void player.play(q.prompt.audioKey); };
+ const select = (id: string): void => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.select(id); });
+ const confirm = (result: 'independent'|'prompted'|'modeled'|'not_completed'): void => change(() => { if (session.engine.getState().phase === 'presenting' || session.engine.getState().phase === 'hinting') session.engine.answer(); session.engine.confirm(result); });
+ return <main><ResponsiveContainer className={styles.shell}><header className={styles.header}><Link href={`/child/module/${moduleId}`}>← 返回</Link><ExerciseProgress current={state.index + 1} total={state.refs.length} /></header><section className={styles.hero}><div><h1>{q.prompt.text}</h1><AudioPlayButton state={audio?.error === 'missing' ? 'missing' : audio?.status ?? 'idle'} onClick={play} />{!state.settled && <ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { player.stop(); const playback = session.engine.replay(); await session.save(); await playback; }); }}>重听</ChildButton>}{audio?.error && <p role="status">音频暂时无法播放，请再试一次。</p>}</div></section>
+ {q.type === 'picture_select' || q.type === 'sequence_select' ? <ListenChoices question={q} order={attempt.optionOrder} images={images} onSelect={select} disabled={busy || state.phase === 'reviewing'} /> : null}
+ {q.prompt.imageKey && <Image unoptimized src={images[q.prompt.imageKey]} alt={q.title} width={400} height={400} />}
+ {'sceneImageKey' in q && <Image unoptimized src={images[q.sceneImageKey]} alt={q.title} width={400} height={400} />}
+ {q.type === 'instruction_parent_confirm' && state.phase !== 'reviewing' && <ParentConfirm disabled={busy} onConfirm={confirm} />}
+ {q.moduleId === 'speak' && <><SpeakContent key={q.id} disabled={busy || state.phase === 'reviewing'} question={q} turn={attempt.dialogueTurn} onTurn={turn => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.dialogueTurn(turn); })} onPlay={key => { void player.play(key); }} onExample={() => change(() => session.engine.showExample())} />{state.phase !== 'reviewing' && (q.type !== 'dialogue' || attempt.dialogueTurn === q.dialogueTurns.length - 1) && <ParentConfirm disabled={busy} onConfirm={confirm} />}</>}
+ {q.type === 'picture_order' && <><StoryCards cards={q.cards} order={attempt.cardOrder} images={images} onChange={ids => change(() => session.engine.setCardOrder(ids))} disabled={busy || state.phase === 'reviewing'} />{state.phase !== 'reviewing' && <ChildButton disabled={busy} onClick={() => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.order(attempt.cardOrder); })}>排好了</ChildButton>}{state.phase === 'reviewing' && attempt.orderResult === null && q.orderRule.kind === 'parent_review' && <><p>{q.orderRule.guidance}</p><ParentConfirm disabled={busy} onConfirm={result => change(() => session.engine.confirmOrder(result))} /></>}{attempt.orderResult !== null && attempt.result === null && <><p>{q.recallPrompt}</p><ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { const playback = session.engine.model(); await session.save(); await playback; }); }}>听示范故事</ChildButton><ParentConfirm disabled={busy} onConfirm={confirm} /></>}</>}
+ {q.type === 'story_recall' && <><div className="grid gap-4 sm:grid-cols-3">{q.cards.map(card => <Image unoptimized key={card.id} src={images[card.imageKey]} alt={card.description} width={220} height={220} />)}</div>{state.phase !== 'reviewing' && <ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { const playback = session.engine.model(); await session.save(); await playback; }); }}>听示范故事</ChildButton>}{state.phase !== 'reviewing' && <ParentConfirm disabled={busy} onConfirm={confirm} />}</>}
+
+ {attempt.hintCount > 0 && <HintPanel title="小提示">{q.hints[attempt.hintCount - 1]?.text}{q.hints[attempt.hintCount - 1]?.imageKey && <Image unoptimized src={images[q.hints[attempt.hintCount - 1].imageKey!]} alt="提示图片" width={240} height={240} />}{q.hints[attempt.hintCount - 1]?.audioKey && <ChildButton variant="secondary" onClick={() => { const key = q.hints[attempt.hintCount - 1].audioKey; if (key) void player.play(key); }}>播放提示</ChildButton>}</HintPanel>}
+ {state.phase === 'reviewing' && !state.settled && attempt.result === null && (q.type === 'picture_select' || q.type === 'sequence_select' || (q.type === 'picture_order' && q.orderRule.kind === 'accepted_sequences' && attempt.orderResult === null)) && <><p>再试一次吧！</p><ChildButton disabled={busy} onClick={() => change(() => session.engine.retry())}>再试一次</ChildButton></>}
+ {state.phase === 'reviewing' && attempt.result !== null && !state.settled && <ChildButton loading={busy} onClick={() => { void run(() => session.finish()); }}>完成</ChildButton>}
+ {state.settled && <><SuccessFeedback>{attempt.result === 'not_completed' ? '我们继续下一题吧！' : '你完成了这一题！'}</SuccessFeedback><StarReward motionEnabled={ready.motionEnabled} count={attempt.result === 'not_completed' ? 0 : q.rewardStars} /><ChildButton loading={busy} onClick={() => { void run(async () => { await session.next(); const nextState = session.engine.getState(); if (nextState.phase === 'completed') router.push(`/child/result?session=${encodeURIComponent(state.sessionId)}`); else window.history.replaceState(null, '', `/child/exercise/${encodeURIComponent(nextState.refs[nextState.index].id)}?module=${moduleId}&session=${encodeURIComponent(nextState.sessionId)}`); }); }}>下一题</ChildButton></>}
+ {state.phase !== 'reviewing' && <div className="flex flex-wrap gap-3 mt-6"><ChildButton variant="secondary" disabled={busy || attempt.hintCount >= q.hints.length} onClick={() => change(() => { const nextHint = q.hints[attempt.hintCount]; session.engine.hint(); if (nextHint?.type === 'example') session.engine.showExample(); })}>提示</ChildButton><ChildButton variant="secondary" disabled={busy} onClick={() => change(() => session.engine.skip())}>跳过</ChildButton></div>}
+ {error && <div role="alert">{error} <ChildButton variant="secondary" onClick={() => { void run(retryAction.current ?? (() => session.save())); }}>重试保存</ChildButton></div>}</ResponsiveContainer></main>;
+}
+export function ParentConfirm({ onConfirm, disabled = false }: { onConfirm: (result: 'independent'|'prompted'|'modeled'|'not_completed') => void; disabled?: boolean }): React.JSX.Element {
+ return <section><h2>请家长记录完成情况</h2><div className="flex flex-wrap gap-3">{([['independent','独立完成'],['prompted','提示后完成'],['modeled','示范后完成'],['not_completed','暂未完成']] as const).map(([value,label]) => <ChildButton key={value} variant="secondary" disabled={disabled} onClick={() => onConfirm(value)}>{label}</ChildButton>)}</div></section>;
+}

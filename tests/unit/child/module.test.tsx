@@ -1,0 +1,23 @@
+import { describe, expect, it, vi } from 'vitest';
+import { fireEvent, render, screen } from '@testing-library/react';
+import { ModuleView } from '@/features/child-app/module';
+const { push } = vi.hoisted(() => ({push:vi.fn()}));
+vi.mock('next/navigation', () => ({useRouter: () => ({push})}));
+describe('模块页面', () => {
+ it('正式题库为空时展示插画空态', () => {
+  render(<ModuleView moduleId="listen" status="empty" />);
+  expect(screen.getByRole('heading', {name:'听一听'})).toBeInTheDocument();
+  expect(screen.getByText('这里的游戏还在准备中')).toBeInTheDocument();
+ });
+ it('加载失败与空题库分开', () => {
+  render(<ModuleView moduleId="story" status="error" />);
+  expect(screen.getByText('暂时无法加载游戏')).toBeInTheDocument();
+ });
+ it('只提供已发布内容中的主题并带入开始入口', () => {
+  render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',skillId:'animal_recognition'}]} />);
+  fireEvent.click(screen.getByRole('button',{name:'认识动物'}));
+  fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
+  expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/L001\?module=listen&session=.+&new=1&theme=animal_recognition$/));
+  expect(screen.queryByRole('button',{name:'认识物品'})).not.toBeInTheDocument();
+ });
+});
