@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "purpose": "首批试听及三模块代表课程；文件尚未生成",
+  "exercises": [
+    {
+      "id": "L001",
+      "version": 2
+    },
+    {
+      "id": "S001",
+      "version": 2
+    },
+    {
+      "id": "ST001",
+      "version": 3
+    }
+  ],
+  "items": [
+    {
+      "audioKey": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "version": 1,
+      "targetFile": "listen/listen.L001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L019.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+      "version": 1,
+      "targetFile": "listen/listen.L019.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "version": 1,
+      "targetFile": "speak/speak.S020.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST002.model.v1",
+      "text": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+      "version": 1,
+      "targetFile": "story/story.ST002.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "common.encourage.v1",
+      "text": "太棒啦！",
+      "version": 1,
+      "targetFile": "common/common.encourage.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.followup2.v1",
+      "text": "小猫为什么可能想休息？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST001.prompt.v1",
+      "text": "请把图片排好，再讲一讲洗手。",
+      "version": 1,
+      "targetFile": "story/story.ST001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST001.model.v1",
+      "text": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+      "version": 1,
+      "targetFile": "story/story.ST001.model.v1.mp3",
+      "status": "pending"
+    }
+  ]
+}

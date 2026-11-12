@@ -16,6 +16,8 @@ node --experimental-strip-types scripts/tts/export-delivery.ts
 
 输出 `content/task-delivery/03-audio/inventory.json`、`inventory.csv` 和首批 `audition.json`、`audition.csv`。清单取校验后的当前题库全部状态和 `content/common-audio.json`，包括题干、带音频键的提示、追问、非儿童对话及故事示范；同一键文本冲突会报错。文案按现有收集器去除首尾空白并作 Unicode NFC 规范化；版本取 audioKey 尾部的 v 数字。每次题库变更后重新导出并审核差异。儿童回合留给孩子，不生成系统代答。
 
+本轮按“试听 → 代表课程 → 小批验收”推进。可直接用于制作的正文见 [FIRST_BATCH.md](content/task-delivery/03-audio/FIRST_BATCH.md)；同次导出的 `first-batch.json/csv` 合并 6 条试听及 L001、S001、ST001 的全部现有音频引用，按键去重，目前共 10 项，保留三题版本。先制作并试听 6 条，再用确认的统一音色制作其余 4 条；仍未生成任何 MP3。三题无 audioKey 的文字提示不在本包中，不能视作已具备语音提示。任一候选缺失或引用没有对应文案时导出失败，不交付不完整包。
+
 同时导出 `unkeyed-hints-review.json`：逐题列出没有 audioKey 的提示原文、题目版本、状态及提示级别，供产品和内容人员决定实际需要配音的文本。该文件是待决清单，不创建音频键、目标文件或播放能力；不得直接作为导入回执。`matchingAudioKeys` 只提示规范化文本相同的现有引用，不证明文件存在、听检通过或可直接复用；示范提示与故事示范即使文字相同，也须核对播放时机和帮助记录。文案或版本改变后重新导出并复核，不自动沿用旧决定。
 
 `targetFile` 是交付方在待接收目录下使用的相对文件名建议，不是 manifest 的 src，也不表示文件存在。最终文件由 FileBatchStore 按请求哈希和内容哈希命名。不要通过改名覆盖已发布资源。首批试听覆盖 L001、L019、S001、S020 成人回合、ST002 完整故事和公共鼓励；试听通过后才能确定批量制作参数。
