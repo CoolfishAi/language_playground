@@ -21,7 +21,16 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'S001', 'S006', 'S007', 'S008', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'S001', 'S006', 'S007', 'S008', 'S010', 'S013', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+  });
+  it('allows a child to say they did not play or cannot remember without inventing an experience', () => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S013'));
+    expect(q.status).toBe('draft');
+    expect(q.version).toBe(2);
+    expect(q.parentGuide.exampleAnswers).toEqual(expect.arrayContaining(['今天没玩', '我忘了']));
+    expect(q.parentGuide.instruction).toContain('不冒充当天经历');
+    expect(q.parentGuide.instruction).toContain('可选');
+    expect(q.hints[2].text).toContain('例如');
   });
   it('keeps picture clues and open parent review for the two speaking drafts', () => {
     for (const id of ['S006', 'S008']) {

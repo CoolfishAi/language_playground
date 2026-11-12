@@ -431,7 +431,7 @@
   },
   {
     "id": "S013",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "speak",
     "difficulty": 2,

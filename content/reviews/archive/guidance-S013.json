@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "经历表达提示整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "S013",
+      "version": 1,
+      "questionHash": "c9effabb30d947a8a82d224c11cc17acfc08ad92030137732f238e9eb9c95e53",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S013.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S013.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S013.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S013.scene.v1",
+          "version": 1,
+          "metadataHash": "e728a17f2c54541fc6bf97211de42e62a1da8f6e43bdfb49633bf05208ba08b8",
+          "fileHash": "e2ef8f51d4a28a6d7d059cb1979b0b9ad013506aab1216732c22c4525e7254b5"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

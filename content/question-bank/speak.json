@@ -696,8 +696,7 @@
     "skillId": "experience_expression",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "question_answer",
-    "objective": "描述经历",
+    "objective": "用自己的话回应关于活动的问题。",
     "prompt": {
       "text": "你今天在幼儿园玩了什么？",
       "audioKey": "speak.S013.prompt.v1"
@@ -706,32 +705,34 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：你今天在幼儿园玩了什么？"
+        "text": "想一想，今天有没有玩过什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你是和谁一起玩的？"
+        "text": "是在外面玩，还是在屋里玩？也可以说别的。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我今天玩了滑梯"
+        "text": "家长可以示范一种说法，例如：“我玩了滑梯。”你也可以说自己的想法。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的回答；没玩、忘了或今天没去幼儿园都可如实说。追问是可选拓展，不要求透露姓名；若孩子愿意改说其他时间或想象的活动，说明是变通或想象，不冒充当天经历。不愿继续可跳过。示例仅供参考，不要求逐字复述。",
       "exampleAnswers": [
-        "我今天玩了滑梯"
+        "我玩了滑梯",
+        "我搭了积木",
+        "今天没玩",
+        "我忘了"
       ],
       "observationPoints": [
-        "是否围绕“描述经历”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否回应问题或表达自己暂时想不起来",
+        "按实际使用记录额外提示或示范，不按句长和速度判断"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S013.scene.v1",
     "followUpQuestions": [
@@ -744,7 +745,8 @@
         "audioKey": "speak.S013.followup2.v1"
       }
     ],
-    "assessmentMode": "parent_review"
+    "assessmentMode": "parent_review",
+    "type": "question_answer"
   },
   {
     "id": "S014",

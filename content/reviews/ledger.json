@@ -2859,8 +2859,8 @@
     },
     {
       "id": "S013",
-      "version": 1,
-      "questionHash": "c9effabb30d947a8a82d224c11cc17acfc08ad92030137732f238e9eb9c95e53",
+      "version": 2,
+      "questionHash": "5017df5b76d5a9c6217ae7a279054e937a2645b58cb96b2b37d1eab73fcf0c4d",
       "resources": [
         {
           "kind": "audio",
