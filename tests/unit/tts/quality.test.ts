@@ -30,5 +30,5 @@ describe('MP3 validation', () => {
       if (cleanupPath !== checked || dirname(cleanupPath) !== resolve(tempRoot) || !basename(cleanupPath).startsWith('tts-quality-test-')) throw new Error('Unsafe test cleanup');
       await rm(cleanupPath, { recursive: true, force: true });
     }
-  });
+  }, 20000); // Multiple real encoder/probe processes also run during parallel browser QA.
 });
