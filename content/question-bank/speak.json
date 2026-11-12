@@ -291,8 +291,7 @@
     "skillId": "picture_description",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "说说两人在做什么。",
     "prompt": {
       "text": "他们在一起做什么？",
       "audioKey": "speak.S006.prompt.v1"
@@ -301,32 +300,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：他们在一起做什么？"
+        "text": "看看这两个小朋友的手。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小朋友们在搭什么？"
+        "text": "他们在一起玩什么？用积木做什么呢？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：他们在一起搭积木"
+        "text": "家长按需示范：“他们在一起搭积木。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子自由表达，任务自带追问是可选拓展，不强制回答；额外线索和完整示范按实际使用记录。示例仅供参考，不要求逐字一致。",
       "exampleAnswers": [
-        "他们在一起搭积木"
+        "他们在搭积木",
+        "两个小朋友一起搭积木"
       ],
       "observationPoints": [
-        "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：说说两人在做什么",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S006.scene.v2",
     "followUpQuestions": [
@@ -339,7 +338,8 @@
         "audioKey": "speak.S006.followup2.v1"
       }
     ],
-    "assessmentMode": "parent_review"
+    "assessmentMode": "parent_review",
+    "type": "picture_description"
   },
   {
     "id": "S007",
@@ -406,8 +406,7 @@
     "skillId": "sentence_expansion",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "在原句中补充跑步的地方。",
     "prompt": {
       "text": "小狗在哪里跑？",
       "audioKey": "speak.S008.prompt.v1"
@@ -416,32 +415,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：小狗在哪里跑？"
+        "text": "看看小狗脚下是什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小狗在哪里跑？"
+        "text": "指一指小狗脚下的地方，小狗在这里做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小狗在草地上跑"
+        "text": "家长按需示范：“小狗在草地上跑。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子自由表达，任务自带追问是可选拓展，不强制回答；额外线索和完整示范按实际使用记录。示例仅供参考，不要求逐字一致。",
       "exampleAnswers": [
-        "小狗在草地上跑"
+        "小狗在草地上跑",
+        "它在草地上跑"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：在原句中补充跑步的地方",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S008.scene.v2",
     "followUpQuestions": [
@@ -455,6 +454,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "sentence_expansion",
     "baseSentence": "小狗跑"
   },
   {

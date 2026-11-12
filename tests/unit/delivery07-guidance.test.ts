@@ -21,7 +21,19 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'S001', 'S006', 'S007', 'S008', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+  });
+  it('keeps picture clues and open parent review for the two speaking drafts', () => {
+    for (const id of ['S006', 'S008']) {
+      const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
+      expect(q.status).toBe('draft');
+      expect(q.version).toBe(3);
+      expect(q.hints.map(h => h.type)).toEqual(['text', 'text', 'example']);
+      expect(q.parentGuide.instruction).toContain('可选');
+      expect(q.parentGuide.instruction).toContain('不要求逐字');
+    }
+    expect(exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S006')).hints[0].text).toContain('手');
+    expect(exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S008')).hints[0].text).toContain('脚下');
   });
   it('aligns the social story example with all four cards without requiring a particular feeling', () => {
     const question = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === 'ST010'));

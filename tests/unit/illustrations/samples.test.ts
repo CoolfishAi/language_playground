@@ -53,7 +53,7 @@ describe('draft illustration samples', () => {
   });
   it.each(['S006', 'S007', 'S008', 'S010'])('keeps both versions of %s scene', id => {
     const exercise = validateBank(speak).find(q => q.id === id);
-    expect(exercise?.version).toBe(id === 'S007' || id === 'S010' ? 3 : 2);
+    expect(exercise?.version).toBe(3);
     expect(exercise?.status).toBe('draft');
     if (!exercise || !('sceneImageKey' in exercise)) throw new Error(`Missing scene for ${id}`);
     expect(exercise.sceneImageKey).toBe(`speak.${id}.scene.v2`);

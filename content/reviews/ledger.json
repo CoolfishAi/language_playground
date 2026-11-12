@@ -2404,8 +2404,8 @@
     },
     {
       "id": "S006",
-      "version": 2,
-      "questionHash": "c83a1e1c289d6153dd9a2bd66c04ba6dbeb893be9ecf91891af2ec3ec5f14d81",
+      "version": 3,
+      "questionHash": "114f211006d852280a91af1abc954ac0fe00aa3b98a96cb6f1bf5bc8555af44f",
       "resources": [
         {
           "kind": "audio",
@@ -2534,8 +2534,8 @@
     },
     {
       "id": "S008",
-      "version": 2,
-      "questionHash": "7b32cbb3d549f061c6af01e76fc88ec8ba0df1c8f32364f845f70886f068ab31",
+      "version": 3,
+      "questionHash": "5c29a817876f364042bb005701e9a09314f5d7e1e07a4d3dc5111b90e4a19f5b",
       "resources": [
         {
           "kind": "audio",
