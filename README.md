@@ -6,9 +6,7 @@
 
 ## 当前状态
 
-2026-11-12：开发文档准备阶段。仓库已有以下 10 份 Markdown，尚未初始化 Next.js 工程，没有 package.json、应用代码、正式题库 JSON、图片或音频。
-
-本次补齐文档不等于应用已经开发完成。66 组题目是内容制作草稿，尚未审核发布；应用自动化测试与构建待工程建立后执行。
+2026-11-12：T01 工程初始化。基础路由与测试工具已建立；当前页面仅为工程占位，不包含训练功能。66 组题目仍是草稿，尚未审核发布，正式图片和音频尚未制作。
 
 ## 文档导航
 
@@ -42,7 +40,7 @@
 
 Next.js App Router、React、TypeScript strict、pnpm、Tailwind CSS、Motion、Zustand、Dexie/IndexedDB、Zod、dnd-kit、Vitest 与 Playwright。
 
-当前没有锁定依赖版本。T01 核对框架、运行环境与包管理器版本后创建锁文件；新增依赖前先检查已有能力。无需后端、注册账号或实时 AI 服务即可完成 MVP。
+依赖版本由 package.json 和 pnpm-lock.yaml 锁定；使用 Node.js 22.12 及以上的 22.x 或 24.x（本次 pnpm 脚本使用 22.23.4）及 pnpm 10.33.0。无需后端、注册账号或实时 AI 服务即可完成 MVP。
 
 ## 开发方式
 
@@ -50,33 +48,32 @@ Next.js App Router、React、TypeScript strict、pnpm、Tailwind CSS、Motion、
 
 开发顺序：T01 初始化 → T02 设计系统 → T03 题库 → T04 音频 → T05 引擎 → T06 三模块 → T07 本地存储 → T08 家长后台 → T09 适配 → T10 验收。
 
-下一步可使用的任务：
+## 启动与检查
 
-> 请阅读项目 10 份开发文档，只执行 CODEX_TASKS.md 的 T01。先检查仓库，给出简短计划和验收条件，再初始化工程、配置测试并运行适用检查。保留所有文档，不提前实现训练业务，不自动进入 T02。
-
-此处提示词是后续操作入口，本次文档整理没有执行 T01。
-
-## 启动与检查（工程初始化后）
-
-以下是目标脚本约定，当前不能运行。T01 实现基础脚本，T03/T04 补齐内容校验与 TTS 脚本后再使用。
+启用 Corepack 并安装项目指定的 pnpm 后，执行：
 
 ```sh
-pnpm install
+corepack enable
+pnpm install --frozen-lockfile
 pnpm dev
 ```
+
+访问 http://localhost:3000。生产模式使用 `pnpm build` 后运行 `pnpm start`。
 
 ```sh
 pnpm lint
 pnpm typecheck
 pnpm test:unit
 pnpm test:integration
-pnpm test:e2e
-pnpm validate:content
-pnpm validate:assets
+pnpm test
 pnpm build
+pnpm exec playwright install chromium
+pnpm test:e2e
 ```
 
-`pnpm test` 应单次执行全部 unit + integration。最终 E2E 针对 production build 启动的服务运行，实际端口、浏览器安装和配置在工程初始化后补充。详细用例见 TESTING.md。
+E2E 使用独立的 3100 端口启动 production 服务，需先构建。当前仅覆盖基础页面，完整产品验收见 TESTING.md。内容与资源校验脚本将在 T03/T04 实现。
+
+最低系统及浏览器版本尚待确认；Next.js 当前基线为 Chrome/Edge 111、Firefox 111、Safari 16.4，不能代替目标设备实测。
 
 真实 TTS 生成需已确认的服务商、音色与私有环境凭据；开发、测试和浏览页面不应隐式产生 TTS 请求。统一音色未确认前先做适配器与测试替身。
 
@@ -94,6 +91,6 @@ pnpm build
 
 ## 待后续实施
 
-应用工程初始化、正式题库 JSON 与 Zod Schema、插画/音频制作、音色确认、内容审核、难度规则参数、所有产品功能及完整测试验收尚待对应阶段完成。
+正式题库 JSON 与 Zod Schema、插画/音频制作、音色确认、内容审核、难度规则参数、所有产品功能及完整测试验收尚待对应阶段完成。
 
 本地数据仅存在当前浏览器存储中，浏览器数据清理会造成丢失。后续实现提供家长主动导出与删除；不默认上传儿童资料，不采集录音、个人照片或精确生日。
