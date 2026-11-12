@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>候选图片盲看 · 草稿</title>
+  <style>
+    body { margin: 0; padding: 20px; background: #fff9f1; color: #344054; font: 18px/1.5 system-ui, sans-serif; }
+    main { max-width: 1100px; margin: auto; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; }
+    a, button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border: 0; border-radius: 12px; background: #d9eee3; color: #173e31; font: inherit; cursor: pointer; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #285e49; outline-offset: 3px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; margin: 20px 0; }
+    figure { margin: 0; padding: 10px; border-radius: 16px; background: white; }
+    img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+    figcaption { text-align: center; padding: 6px; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">返回课程审阅</a></p>
+  <h1 id="title">候选图片盲看</h1>
+  <p>草稿，仅供陪伴下观察。先不解释图意，请孩子逐幅说说看到了什么；再按课程审阅稿进行听题和讨论。可结束或休息。</p>
+  <nav aria-label="选择课程">
+    <a href="#L028">L028</a><a href="#L029">L029</a><a href="#L030">L030</a>
+  </nav>
+  <div id="pictures" class="grid"></div>
+  <button id="shuffle" type="button">重新排列</button>
+  <p>页面不保存回答或录音。图片含义、情境及结果由陪伴的成人按审阅稿记录与判断。此页采用中性图片名称以避免提前解释，不能替代非视觉方式的无障碍审阅。</p>
+  <p id="status" role="status" aria-live="polite"></p>
+</main>
+<script>
+  const files = {
+    L028: [1, 2, 3].map(n => `L028/option${n}-candidate.svg`),
+    L029: [1, 2, 3].map(n => `L029/option${n}-candidate.svg`),
+    L030: [1, 2, 3].map(n => `L030/option${n}.svg`),
+  };
+  const title = document.getElementById('title');
+  const pictures = document.getElementById('pictures');
+  const status = document.getElementById('status');
+  const shuffleButton = document.getElementById('shuffle');
+  function show() {
+    const id = location.hash.slice(1);
+    pictures.replaceChildren();
+    if (!Object.prototype.hasOwnProperty.call(files, id)) {
+      title.textContent = '候选图片盲看';
+      status.textContent = '请选择课程。';
+      shuffleButton.disabled = true;
+      return;
+    }
+    title.textContent = `${id} 候选图片盲看`;
+    shuffleButton.disabled = false;
+    const ordered = [...files[id]];
+    for (let i = ordered.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [ordered[i], ordered[j]] = [ordered[j], ordered[i]];
+    }
+    ordered.forEach((src, index) => {
+      const figure = document.createElement('figure');
+      const image = document.createElement('img');
+      image.src = src;
+      image.alt = `候选图 ${index + 1}`;
+      image.width = 480;
+      image.height = 360;
+      const caption = document.createElement('figcaption');
+      caption.textContent = `图 ${index + 1}`;
+      figure.append(image, caption);
+      pictures.append(figure);
+    });
+    status.textContent = '图片已排列。';
+  }
+  shuffleButton.addEventListener('click', show);
+  window.addEventListener('hashchange', show);
+  show();
+</script>
+</body>
+</html>

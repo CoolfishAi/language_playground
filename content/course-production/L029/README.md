@@ -1,5 +1,7 @@
 # L029 课程内容与图片候选（draft）
 
+> [候选图盲看页](../blind-review.html#L029)：随机排列并隐藏选项说明，仅供陪伴观察；不能据此认定画面已表达完整话语或通过审核。
+
 ## 题目依据
 
 - 现有题库：L029 v1，listen / social_comprehension / L4 / teaching / picture_select，状态 draft。
