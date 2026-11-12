@@ -850,10 +850,10 @@
       "status": "pending"
     },
     {
-      "audioKey": "story.ST003.model.v1",
-      "text": "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。",
-      "version": 1,
-      "targetFile": "story/story.ST003.model.v1.mp3",
+      "audioKey": "story.ST003.model.v2",
+      "text": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。",
+      "version": 2,
+      "targetFile": "story/story.ST003.model.v2.mp3",
       "status": "pending"
     },
     {

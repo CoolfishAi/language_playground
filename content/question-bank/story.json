@@ -188,13 +188,13 @@
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
+        "text": "家长可以示范：小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
       }
     ],
     "parentGuide": {
       "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
-        "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
+        "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
       ],
       "observationPoints": [
         "排序是否表达“穿鞋出门”的合理先后",
@@ -202,7 +202,7 @@
       ]
     },
     "rewardStars": 1,
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "type": "picture_order",
     "cards": [
@@ -232,8 +232,8 @@
         ]
       ]
     },
-    "modelStory": "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。",
-    "modelAudioKey": "story.ST003.model.v1",
+    "modelStory": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。",
+    "modelAudioKey": "story.ST003.model.v2",
     "recallPrompt": "请用自己的话讲讲这个故事。",
     "assessmentMode": "auto_order_parent_recall"
   },

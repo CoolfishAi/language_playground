@@ -71,11 +71,20 @@ describe('guidance delivery', () => {
       const question = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === id));
       const proposal = revisions.find((r: {id:string}) => r.id === id);
       if (question.type !== 'picture_order') throw new Error(`Expected story ordering: ${id}`);
-      expect(question.version).toBe(proposal.sourceVersion + 1);
+      expect(question.version).toBe(proposal.sourceVersion + (id === 'ST003' ? 2 : 1));
       expect(question.status).toBe('draft');
       expect(question.hints[2].text).toContain(question.modelStory);
       if (id === 'ST008' || id === 'ST009') expect(question.orderRule.kind).toBe('parent_review');
     }
+  });
+  it('aligns the shoe story model with its preparation picture and a new audio key', () => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'ST003'));
+    if (q.type !== 'picture_order') throw new Error('Expected story ordering');
+    expect(q.modelStory).toContain('先准备好鞋子');
+    expect(q.modelAudioKey).toBe('story.ST003.model.v2');
+    expect(q.hints[2].text).toContain(q.modelStory);
+    expect(q.parentGuide.exampleAnswers).toContain(q.modelStory);
+    expect(q.status).toBe('draft');
   });
   it('integrates the selected drafts without turning examples into unique answers', () => {
     for (const id of ['S007','S010','S018','S020','ST011']) {

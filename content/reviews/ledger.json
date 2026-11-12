@@ -3881,12 +3881,12 @@
     },
     {
       "id": "ST003",
-      "version": 3,
-      "questionHash": "39ab3d99eadc5330368985aae1ec0cff48705c88578ef956ea9960ed42df9c94",
+      "version": 4,
+      "questionHash": "ff30423477bd3a27a25eef5c05117fc0d9248ab6162d82aaa0213c94d71eeea3",
       "resources": [
         {
           "kind": "audio",
-          "key": "story.ST003.model.v1",
+          "key": "story.ST003.model.v2",
           "version": null,
           "metadataHash": null,
           "fileHash": null

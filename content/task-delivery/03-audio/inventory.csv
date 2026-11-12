@@ -120,7 +120,7 @@
 "story.ST002.prompt.v1","请把图片排好，再讲一讲种花。","1","story/story.ST002.prompt.v1.mp3","pending"
 "story.ST002.model.v1","小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。","1","story/story.ST002.model.v1.mp3","pending"
 "story.ST003.prompt.v1","请把图片排好，再讲一讲穿鞋出门。","1","story/story.ST003.prompt.v1.mp3","pending"
-"story.ST003.model.v1","小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。","1","story/story.ST003.model.v1.mp3","pending"
+"story.ST003.model.v2","小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。","2","story/story.ST003.model.v2.mp3","pending"
 "story.ST004.prompt.v1","请把图片排好，再讲一讲画画。","1","story/story.ST004.prompt.v1.mp3","pending"
 "story.ST004.model.v1","她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。","1","story/story.ST004.model.v1.mp3","pending"
 "story.ST005.prompt.v1","请把图片排好，再讲一讲准备点心。","1","story/story.ST005.prompt.v1.mp3","pending"

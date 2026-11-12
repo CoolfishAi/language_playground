@@ -1,0 +1,78 @@
+{
+  "formatVersion": 1,
+  "reason": "穿鞋故事示范修改前的待审核记录快照",
+  "entries": [
+    {
+      "id": "ST003",
+      "version": 3,
+      "questionHash": "39ab3d99eadc5330368985aae1ec0cff48705c88578ef956ea9960ed42df9c94",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST003.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST003.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card1.v2",
+          "version": 2,
+          "metadataHash": "697276f54b0c540cebbbd38b10dac82a0b63e00610fe10808c6ab1f1154a2b0b",
+          "fileHash": "16fcb31c5b58b613efc3fae0799a3c33394354f2bc973caa91c9b2476afd9fdb"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card2.v2",
+          "version": 2,
+          "metadataHash": "1f01890273cf994e22676fd0559a8aac262c693e713dd9cd5fb0bdc04d4a7629",
+          "fileHash": "c5704ce84cd637982da8f4e30e1f84de150718bb2a955bff0fe83517e8b85d96"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card3.v2",
+          "version": 2,
+          "metadataHash": "5b3796d8c83f1ef419e06942d36b09411b75c6782027e1bf9a32ea9e67b1a6d7",
+          "fileHash": "76754af9e3e6529220bb3ea7df5470fa55499d24cf40f1579ab8895e7dcc7061"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}
