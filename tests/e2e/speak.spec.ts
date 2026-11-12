@@ -98,7 +98,7 @@ test('S015 喜好提问支持分层提示与家长确认', async ({page}) => {
 test('S014 共同玩耍草稿支持提示和家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S014'],true); await page.goto('/child/exercise/speak');
- const image=page.locator('img[src*="s014-scene-draft-v2"]');
+ const image=page.locator('img[src*="s014-scene-draft-v3"]');
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

@@ -2344,6 +2344,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S014.scene.v3": {
+      "src": "/assets/images/s014-scene-draft-v3.svg",
+      "alt": "两个小朋友坐在球的两旁，手靠近球。",
+      "width": 480,
+      "height": 360,
+      "version": 3,
+      "status": "draft"
     }
   },
   "audio": {},

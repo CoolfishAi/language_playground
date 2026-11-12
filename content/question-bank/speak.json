@@ -791,9 +791,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
-    "sceneImageKey": "speak.S014.scene.v2",
+    "sceneImageKey": "speak.S014.scene.v3",
     "followUpQuestions": [
       {
         "text": "你们一起玩了什么？",
