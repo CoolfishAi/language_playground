@@ -23,7 +23,8 @@
     "prebuild": "pnpm build:published",
     "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
     "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
-    "test:e2e:compat": "playwright test --config playwright.compat.config.ts"
+    "test:e2e:compat": "playwright test --config playwright.compat.config.ts",
+    "test:e2e:webkit:remote": "playwright test --config playwright.webkit-remote.config.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "6.3.1",
