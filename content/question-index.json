@@ -241,7 +241,7 @@
   },
   {
     "id": "L025",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "listen",
     "difficulty": 4,

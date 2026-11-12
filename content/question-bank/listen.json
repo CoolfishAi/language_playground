@@ -1656,7 +1656,6 @@
     "skillId": "cause_effect",
     "difficulty": 4,
     "mode": "teaching",
-    "type": "picture_select",
     "objective": "听懂任务并选择符合情境的图片",
     "prompt": {
       "text": "外面下雨了，小朋友为什么拿伞？",
@@ -1688,23 +1687,24 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
         "label": "防止淋湿",
-        "imageKey": "listen.L025.option1.v1"
+        "imageKey": "listen.L025.option1.v2"
       },
       {
         "id": "option2",
         "label": "因为很热",
-        "imageKey": "listen.L025.option2.v1"
+        "imageKey": "listen.L025.option2.v2"
       },
       {
         "id": "option3",
         "label": "因为太阳大",
-        "imageKey": "listen.L025.option3.v1"
+        "imageKey": "listen.L025.option3.v2"
       }
     ],
     "acceptedOptionIds": [

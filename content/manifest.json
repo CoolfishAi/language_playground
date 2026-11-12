@@ -2208,6 +2208,30 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L025.option1.v2": {
+      "src": "/assets/images/l025-1-draft-v2.svg",
+      "alt": "雨中小朋友站在伞下",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L025.option2.v2": {
+      "src": "/assets/images/l025-2-draft-v2.svg",
+      "alt": "太阳下小朋友旁边有汗滴和热浪",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L025.option3.v2": {
+      "src": "/assets/images/l025-3-draft-v2.svg",
+      "alt": "阳光下小朋友站在伞下",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

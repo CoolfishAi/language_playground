@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "天气候选图片整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L025",
+      "version": 1,
+      "questionHash": "56f23bf6d7829e613a9e0cfe935bae4218a957d49db146a8d9ab4797472552d6",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L025.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option1.v1",
+          "version": 1,
+          "metadataHash": "c9a3d27a37e833201c18815edb1bbf624bc7d4e8ffa5b58881ddae24189dd284",
+          "fileHash": "fd31dbf927160ed19c7232b7d59d270e2f772ad3c2e823c976a3e3af1a9645c2"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option2.v1",
+          "version": 1,
+          "metadataHash": "c5c6b8b77cc547bb7166f5efc1c47fdb88acc2bf6194f11b95afdf439472713e",
+          "fileHash": "2f1e3521851856595ee9f0336ed4df7a8b003bc623cfecc7b653937ba13188cb"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option3.v1",
+          "version": 1,
+          "metadataHash": "2e98a199eb073380f803f762e7bf02a7a8eb5f5483b409eed4e0bd96ec84a28a",
+          "fileHash": "7244cf026503e3f44590c011381efd82e868848e80e7696944642c27cebd6260"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}
