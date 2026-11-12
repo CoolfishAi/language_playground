@@ -21,7 +21,21 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'S001', 'S006', 'S007', 'S008', 'S010', 'S013', 'S018', 'S020', 'S021', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'S001', 'S006', 'S007', 'S008', 'S010', 'S013', 'S018', 'S019', 'S020', 'S021', 'S022', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+  });
+  it('keeps joining and negotiation open across both child turns', () => {
+    for (const id of ['S019','S022']) {
+      const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
+      if (q.type !== 'dialogue') throw new Error(`Expected dialogue: ${id}`);
+      expect(q.version).toBe(2);
+      expect(q.status).toBe('draft');
+      expect(q.dialogueTurns.map(turn => turn.role)).toEqual(['system','child','system','child']);
+      expect(q.parentGuide.instruction).toContain('两次');
+    }
+    const guide = (id:string) => exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id)).parentGuide.instruction;
+    expect(guide('S019')).toContain('其他玩法');
+    expect(guide('S022')).toContain('不强迫等待');
+    expect(guide('S022')).toContain('选择轮流时');
   });
   it('preserves two child turns and open choices in the revised dialogues', () => {
     for (const id of ['S021','S023','S024']) {

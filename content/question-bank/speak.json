@@ -1040,8 +1040,7 @@
     "skillId": "turn_taking",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "主动加入",
+    "objective": "先提出加入，再回应对方。",
     "prompt": {
       "text": "我们来聊一聊：加入小朋友的游戏。",
       "audioKey": "speak.S019.prompt.v1"
@@ -1050,32 +1049,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：加入小朋友的游戏。"
+        "text": "你想和他们一起做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你想加入他们玩什么？"
+        "text": "你可以问问他们能不能一起玩，也可以说其他玩法。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我可以和你们一起玩吗？"
+        "text": "家长按需示范：“我可以和你们一起玩吗？”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子在两次儿童回合的表达，不代答；固定台词和追问按需使用，不要求逐字复述。按实际额外帮助记录提示或示范。孩子可提出其他玩法；如果不想加入或继续，尊重并结束，不假装孩子已经请求。",
       "exampleAnswers": [
-        "我可以和你们一起玩吗？"
+        "我可以一起玩吗",
+        "我想和你们搭积木"
       ],
       "observationPoints": [
-        "是否围绕“主动加入”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先提出加入，再回应对方；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S019.scene.v1",
     "followUpQuestions": [
@@ -1089,6 +1088,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",
@@ -1283,8 +1283,7 @@
     "skillId": "turn_taking",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "协商",
+    "objective": "先提出商量，再回应对方。",
     "prompt": {
       "text": "我们来聊一聊：两人都想玩。",
       "audioKey": "speak.S022.prompt.v1"
@@ -1293,32 +1292,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：两人都想玩。"
+        "text": "你想和朋友商量什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你们还可以商量什么玩法？"
+        "text": "你可以问问朋友的想法，也可以说说你的主意。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我们可以轮流玩吗？"
+        "text": "家长按需示范：“我们可以轮流玩吗？”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子在两次儿童回合的表达，不代答；固定台词和追问按需使用，不要求逐字复述。按实际额外帮助记录提示或示范。允许一起玩、轮流或其他合理方案，不强迫等待或分享；只有选择轮流时才使用关于轮到朋友的追问。",
       "exampleAnswers": [
-        "我们可以轮流玩吗？"
+        "我们可以轮流玩",
+        "你先玩，我等一下"
       ],
       "observationPoints": [
-        "是否围绕“协商”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先提出商量，再回应对方；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S022.scene.v1",
     "followUpQuestions": [
@@ -1332,6 +1331,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",

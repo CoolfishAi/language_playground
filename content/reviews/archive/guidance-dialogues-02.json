@@ -1,0 +1,164 @@
+{
+  "formatVersion": 1,
+  "reason": "加入与协商对话整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "S019",
+      "version": 1,
+      "questionHash": "97e77813a0681d8d3251f780616b1ff4fc26c438cfca85ec7fb551cbe77fed1c",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S019.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S019.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S019.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S019.turn1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S019.turn3.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S019.scene.v1",
+          "version": 1,
+          "metadataHash": "489d194f58dd4456ccadf2619077f6a66e262fb2014e19472a3750e2fc805065",
+          "fileHash": "dd69bee7d11ed5e5f6cbec5eef705283b0d3395a7d70b05347b738d590c718cd"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "S022",
+      "version": 1,
+      "questionHash": "03277930c134a6d3381dab3c99b11f04394d441290c993118e3c3c0a30fbf477",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S022.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S022.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S022.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S022.turn1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S022.turn3.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S022.scene.v1",
+          "version": 1,
+          "metadataHash": "95dc8fa07f96a73f98e61d4de2ad5cf7950159e3481871f625ee5bd68c4fdff5",
+          "fileHash": "32c753462df78766779ef24d41932d5d04e0dc9ff279f395a88926353e113fcd"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

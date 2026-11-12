@@ -28,7 +28,7 @@ for (const id of ['S007','S013']) test(`${id} 开放表达支持家长确认`, a
  await page.getByRole('button',{name:'示范后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
-for (const id of ['S021','S023','S024']) test(`${id} 两次儿童回合后由家长确认`, async ({page}) => {
+for (const id of ['S019','S021','S022','S023','S024']) test(`${id} 两次儿童回合后由家长确认`, async ({page}) => {
  await installChildFixtures(page,[id]); await page.goto('/child/exercise/speak');
  await expect(page.getByRole('button',{name:'独立完成'})).toHaveCount(0);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一回合'}).click();
