@@ -53,7 +53,7 @@ describe('draft illustration samples', () => {
   });
   it.each(['S006', 'S007', 'S008', 'S010'])('keeps both versions of %s scene', id => {
     const exercise = validateBank(speak).find(q => q.id === id);
-    expect(exercise?.version).toBe(2);
+    expect(exercise?.version).toBe(id === 'S007' || id === 'S010' ? 3 : 2);
     expect(exercise?.status).toBe('draft');
     if (!exercise || !('sceneImageKey' in exercise)) throw new Error(`Missing scene for ${id}`);
     expect(exercise.sceneImageKey).toBe(`speak.${id}.scene.v2`);
@@ -62,7 +62,7 @@ describe('draft illustration samples', () => {
   });
   it('references versioned draft images for every story without discarding v1', () => {
     for (const question of validateBank(story).filter(q => q.type === 'picture_order')) {
-      expect(question.version, question.id).toBe(question.id === 'ST001' ? 3 : 2);
+      expect(question.version, question.id).toBe(question.id === 'ST001' || question.id === 'ST011' ? 3 : 2);
       expect(question.status, question.id).toBe('draft');
       question.cards.forEach((card, index) => {
         const base = `story.${question.id}.card${index + 1}`;

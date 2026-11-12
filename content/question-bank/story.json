@@ -799,8 +799,7 @@
     "skillId": "daily_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲整理书包。",
       "audioKey": "story.ST011.prompt.v1"
@@ -809,33 +808,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "怎样准备书包？今天需要什么？"
+        "text": "看看“整理书包”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "装好后还要检查什么？"
+        "text": "比较“整理书本”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。 书本和水杯可互换先后。",
       "exampleAnswers": [
         "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“整理书包”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",

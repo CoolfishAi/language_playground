@@ -348,8 +348,7 @@
     "skillId": "sentence_expansion",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "在原句中补充吃东西的地方。",
     "prompt": {
       "text": "在哪里吃？",
       "audioKey": "speak.S007.prompt.v1"
@@ -358,32 +357,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：在哪里吃？"
+        "text": "在原句中补充吃东西的地方"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小朋友在哪里吃苹果？"
+        "text": "看看桌子与小朋友的位置"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小朋友在桌子旁吃苹果"
+        "text": "家长按需示范：“他在桌边吃苹果。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
       "exampleAnswers": [
+        "他在桌边吃苹果",
         "小朋友在桌子旁吃苹果"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：在原句中补充吃东西的地方",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S007.scene.v2",
     "followUpQuestions": [
@@ -397,6 +396,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "sentence_expansion",
     "baseSentence": "小朋友吃苹果"
   },
   {
@@ -522,8 +522,7 @@
     "skillId": "sentence_expansion",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "在原句中补充一起搭的人。",
     "prompt": {
       "text": "和谁一起搭？",
       "audioKey": "speak.S010.prompt.v1"
@@ -532,32 +531,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：和谁一起搭？"
+        "text": "在原句中补充一起搭的人"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小朋友和谁一起搭积木？"
+        "text": "看看还有谁在搭"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我和朋友一起搭城堡"
+        "text": "家长按需示范：“他们两个一起搭积木。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
       "exampleAnswers": [
-        "我和朋友一起搭城堡"
+        "他们两个一起搭积木",
+        "她和另一个小朋友一起搭"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：在原句中补充一起搭的人",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S010.scene.v2",
     "followUpQuestions": [
@@ -571,6 +570,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "sentence_expansion",
     "baseSentence": "小朋友搭积木"
   },
   {
@@ -981,8 +981,7 @@
     "skillId": "reason_and_repair",
     "difficulty": 4,
     "mode": "teaching",
-    "type": "question_answer",
-    "objective": "沟通修复",
+    "objective": "想想怎样请对方帮助你听懂。",
     "prompt": {
       "text": "如果没听懂别人说的话，你可以怎么说？",
       "audioKey": "speak.S018.prompt.v1"
@@ -991,32 +990,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：如果没听懂别人说的话，你可以怎么说？"
+        "text": "想想怎样请对方帮助你听懂"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：你还可以怎样请对方解释？"
+        "text": "想想你希望对方再做什么"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：你可以再说一遍吗？"
+        "text": "家长按需示范：“请再说一次。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
       "exampleAnswers": [
-        "你可以再说一遍吗？"
+        "请再说一次",
+        "能说慢一点吗"
       ],
       "observationPoints": [
-        "是否围绕“沟通修复”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：想想怎样请对方帮助你听懂",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S018.scene.v1",
     "followUpQuestions": [
@@ -1029,7 +1028,8 @@
         "audioKey": "speak.S018.followup2.v1"
       }
     ],
-    "assessmentMode": "parent_review"
+    "assessmentMode": "parent_review",
+    "type": "question_answer"
   },
   {
     "id": "S019",
@@ -1119,8 +1119,7 @@
     "skillId": "turn_taking",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "dialogue",
-    "objective": "礼貌请求",
+    "objective": "先提出借用，再回应对方。",
     "prompt": {
       "text": "我们来聊一聊：想借别人的玩具。",
       "audioKey": "speak.S020.prompt.v1"
@@ -1129,32 +1128,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：我们来聊一聊：想借别人的玩具。"
+        "text": "先提出借用，再回应对方"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：如果朋友还想玩一会儿，你可以怎么说？"
+        "text": "想想怎样说出自己的想法"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我可以玩一下这个吗？"
+        "text": "家长按需示范：“我可以等你玩好再玩吗。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
       "exampleAnswers": [
-        "我可以玩一下这个吗？"
+        "我可以等你玩好再玩吗",
+        "我先玩别的"
       ],
       "observationPoints": [
-        "是否围绕“礼貌请求”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "基础目标：先提出借用，再回应对方；观察两次儿童回合",
+        "拓展追问按孩子意愿进行；记录实际额外提示和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S020.scene.v1",
     "followUpQuestions": [
@@ -1168,6 +1167,7 @@
       }
     ],
     "assessmentMode": "parent_review",
+    "type": "dialogue",
     "dialogueTurns": [
       {
         "role": "system",

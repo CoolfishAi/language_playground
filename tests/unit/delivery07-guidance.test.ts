@@ -21,7 +21,20 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'S001', 'ST001']);
+    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST011']);
+  });
+  it('integrates the selected drafts without turning examples into unique answers', () => {
+    for (const id of ['S007','S010','S018','S020','ST011']) {
+      const current = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === id));
+      const proposal = revisions.find((r: {id:string}) => r.id === id);
+      expect(current.version).toBe(proposal.sourceVersion + 1);
+      expect(current.status).toBe('draft');
+      expect(current.hints.map(h => h.type)).toEqual(['text','text','example']);
+    }
+    const story = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === 'ST011'));
+    if (story.type !== 'picture_order') throw new Error('Expected story ordering');
+    expect(story.orderRule.kind).toBe('parent_review');
+    expect(story.hints[2].text).toContain(story.modelStory);
   });
   it('preserves special review and assistance semantics', () => {
     const get = (id: string) => revisions.find((r: {id: string}) => r.id === id).changes.parentGuide;
