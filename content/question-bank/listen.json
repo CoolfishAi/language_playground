@@ -2020,5 +2020,53 @@
     "acceptedOptionIds": [
       "option1"
     ]
+  },
+  {
+    "id": "LA001",
+    "title": "把红球放进盒子",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "instruction_parent_confirm",
+    "variantOf": "L015",
+    "objective": "听懂指令并将红球实际放进盒子，由家长观察完成方式。",
+    "prompt": {
+      "text": "把红色的球放进盒子里。",
+      "audioKey": "listen.LA001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，要拿什么颜色的球？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看盒子在哪里。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长拿起红球放进盒子示范，再邀请孩子自己试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "准备大小适宜的红球、蓝球和盒子，在旁看护。图片只作辅助；观察孩子实际操作后按帮助程度确认。家长代放、孩子点图或只说好了不算孩子独立完成；可以重试或暂未完成。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "孩子是否把红球放在盒子里面",
+        "是否需要颜色或位置提示，或完整动作示范",
+        "使用哪只手、先观察或调整位置不影响完成"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "sceneImageKey": "listen.L015.option1.v2",
+    "steps": [
+      "把红色的球放进盒子里。"
+    ]
   }
 ]

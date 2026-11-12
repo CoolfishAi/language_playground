@@ -61,10 +61,9 @@ describe('draft illustration samples', () => {
     expect(Object.keys(manifest.images)).toContain(`speak.${id}.scene.v2`);
   });
   it('references versioned draft images for every story without discarding v1', () => {
-    for (const question of validateBank(story)) {
+    for (const question of validateBank(story).filter(q => q.type === 'picture_order')) {
       expect(question.version, question.id).toBe(2);
       expect(question.status, question.id).toBe('draft');
-      if (!('cards' in question)) throw new Error(`${question.id} is missing cards`);
       question.cards.forEach((card, index) => {
         const base = `story.${question.id}.card${index + 1}`;
         expect(card.imageKey).toBe(`${base}.v2`);

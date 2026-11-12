@@ -48,6 +48,13 @@ test('真实动作由家长确认完成', async ({page}) => {
  await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('LA001 真实动作草稿由家长确认', async ({page}) => {
+ await installChildFixtures(page,['LA001']); await page.goto('/child/exercise/listen');
+ await expect(page.getByText('请家长记录完成情况')).toBeVisible();
+ await expect(page.getByRole('button',{name:'独立完成'})).toBeVisible();
+ await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 test('两个标签页新场次刷新各自恢复', async ({page, context}) => {
  const other = await context.newPage(); await installChildFixtures(page); await installChildFixtures(other);
  await page.goto('/child/module/listen'); await page.getByRole('button',{name:'开始新游戏 →'}).click();

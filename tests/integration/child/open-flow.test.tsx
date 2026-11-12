@@ -34,8 +34,10 @@ it('看到示范后即使选择独立完成也记录示范', async () => {
  expect(session?.checkpoint?.attempt?.result).toBe('modeled');
 });
 it('故事排序和复述分开保存，只结算一次', async () => {
- await setup(story[0], 'story');
- const cards = story[0].cards;
+ const question = exerciseSchema.parse(story[0]);
+ if (question.type !== 'picture_order') throw new Error('Expected a story-order fixture');
+ await setup(question, 'story');
+ const cards = question.cards;
  for (let i=0;i<cards.length;i++) {
   for (let n=0;n<cards.length;n++) {
    const items = screen.getAllByRole('listitem'); if (items[i].textContent?.includes(cards[i].description)) break;
@@ -46,7 +48,7 @@ it('故事排序和复述分开保存，只结算一次', async () => {
   }
  }
  fireEvent.click(screen.getByRole('button',{name:'排好了'}));
- await screen.findByText(story[0].recallPrompt);
+ await screen.findByText(question.recallPrompt);
  vi.spyOn(HTMLMediaElement.prototype, 'play').mockResolvedValue(undefined);
  await waitFor(() => expect(screen.getByRole('button',{name:'听示范故事'})).toBeEnabled());
  fireEvent.click(screen.getByRole('button',{name:'听示范故事'}));

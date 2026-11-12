@@ -30,6 +30,7 @@
 "listen.L028.prompt.v1","找不到妈妈时，可以怎么做？","1","listen/listen.L028.prompt.v1.mp3","pending"
 "listen.L029.prompt.v1","朋友摔倒了，可以先说什么？","1","listen/listen.L029.prompt.v1.mp3","pending"
 "listen.L030.prompt.v1","别人正在玩玩具，你也想玩，可以怎么说？","1","listen/listen.L030.prompt.v1.mp3","pending"
+"listen.LA001.prompt.v1","把红色的球放进盒子里。","1","listen/listen.LA001.prompt.v1.mp3","pending"
 "speak.S001.prompt.v1","你看到了什么？","1","speak/speak.S001.prompt.v1.mp3","pending"
 "speak.S001.followup1.v1","小猫在哪里睡觉？","1","speak/speak.S001.followup1.v1.mp3","pending"
 "speak.S001.followup2.v1","小猫为什么可能想休息？","1","speak/speak.S001.followup2.v1.mp3","pending"
@@ -138,3 +139,4 @@
 "story.ST011.model.v1","小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。","1","story/story.ST011.model.v1.mp3","pending"
 "story.ST012.prompt.v1","请把图片排好，再讲一讲分享一天。","1","story/story.ST012.prompt.v1.mp3","pending"
 "story.ST012.model.v1","早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。","1","story/story.ST012.model.v1.mp3","pending"
+"story.STR001.prompt.v1","看着图片，讲一讲小朋友的一天。","1","story/story.STR001.prompt.v1.mp3","pending"

@@ -47,6 +47,13 @@ test('故事复述由家长记录', async ({page}) => {
  await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('STR001 按固定图片讲述，由家长确认', async ({page}) => {
+ await installChildFixtures(page,['STR001']); await page.goto('/child/exercise/story');
+ await expect(page.getByRole('button',{name:'排好了'})).toHaveCount(0);
+ for (const name of ['早上和家长出门','白天和朋友游戏','晚上回家分享']) await expect(page.getByRole('img',{name})).toBeVisible();
+ await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 test('示范音频播放失败不记作已听示范', async ({page}) => {
  await page.addInitScript(() => { HTMLMediaElement.prototype.play = () => Promise.reject(new Error('blocked')); });
  await installChildFixtures(page,['TEST-RECALL']); await page.goto('/child/exercise/story');

@@ -7,9 +7,10 @@ import candidates from '../../content/task-delivery/06-exercise-types/exercises.
 
 describe('task 06 exercise candidates', () => {
   it('validates unique draft variants alongside the real bank', () => {
-    const all = validateBank([...listen, ...speak, ...story, ...candidates]);
+    const all = validateBank([...listen, ...speak, ...story]);
     expect(all.filter(q => q.id === 'LA001' || q.id === 'STR001')).toHaveLength(2);
     expect(candidates.every(q => exerciseSchema.safeParse(q).success && q.status === 'draft')).toBe(true);
+    for (const candidate of candidates) expect(all.find(q => q.id === candidate.id)).toEqual(exerciseSchema.parse(candidate));
   });
   it('models real action and standalone recall without automatic answers or sorting', () => {
     const action = exerciseSchema.parse(candidates[0]);

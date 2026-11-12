@@ -1,5 +1,7 @@
 # 任务 06 交付报告
 
+> 整合更新：LA001 和 STR001 已以 draft 加入题库并生成索引及待审核台账。STR001 第三级文字提示已改为完整示范，以匹配示范记录语义；下文未入库表述为交付时的历史状态。
+
 ## 交付与合并
 
 - `exercises.json` 是两道完整候选题的 JSON 数组，非测试夹具，也尚未进入运行时题库。主协调可将 LA001 追加至 `content/question-bank/listen.json`，将 STR001 追加至 `content/question-bank/story.json`，保留独立 ID、`variantOf` 和 `draft`；不要修改原 L015、ST012 的题型。合并时重新检查共享工作树中的 ID 和引用，并按项目流程更新索引及题库文档。

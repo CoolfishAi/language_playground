@@ -942,5 +942,72 @@
     "modelAudioKey": "story.ST012.model.v1",
     "recallPrompt": "请用自己的话讲讲这个故事。",
     "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STR001",
+    "title": "讲讲小朋友的一天",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "variantOf": "ST012",
+    "objective": "看着按时间展示的图片，用自己的话讲述小朋友一天的主要事件。",
+    "prompt": {
+      "text": "看着图片，讲一讲小朋友的一天。",
+      "audioKey": "story.STR001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "早上发生了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来呢？白天和晚上发生了什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先邀请孩子自由讲述，按需提示或手动播放示范。家长根据讲述及实际帮助确认；不要求排序、逐字复述或提供个人信息。孩子不想讲时可选择暂未完成。",
+      "exampleAnswers": [
+        "早上出门，白天玩，晚上给家人讲。",
+        "小朋友先和家长出门，后来跟朋友玩，回家分享今天的事。"
+      ],
+      "observationPoints": [
+        "是否表达一天中的主要事件及先后",
+        "是否需要连接提示或完整示范",
+        "表达方式可以不同，不按字数或语速判断"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST012.card1.v2",
+        "description": "早上和家长出门"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST012.card2.v2",
+        "description": "白天和朋友游戏"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST012.card3.v2",
+        "description": "晚上回家分享"
+      }
+    ],
+    "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+    "modelAudioKey": "story.ST012.model.v1",
+    "assessmentMode": "parent_review"
   }
 ]

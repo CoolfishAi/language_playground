@@ -6,17 +6,19 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { isValidPublicAsset } from '../../../src/lib/content/file-validation';
 import { commonAudioSchema } from '../../../src/lib/content/common-audio';
 import { buildPublishedBundle, parsePublishedBundle } from '../../../src/lib/content/published-bundle';
+import { exerciseSchema } from '../../../src/lib/content/schema';
 import listen from '../../../content/question-bank/listen.json';
 
 const common = { version: 1, encouragement: { key: 'common.encourage.v1', text: '太棒啦！' } };
 const empty = { version: 1, images: {}, audio: {}, animations: {} };
-const draft = listen[0];
+const draft = exerciseSchema.parse(listen[0]);
+if (draft.type !== 'picture_select') throw new Error('Expected a picture-selection fixture');
 const review = { ...draft, id: 'review', status: 'review' };
 const published = { ...draft, status: 'published', review: { reviewedAt: '2026-01-01T00:00:00Z', reviewer: 'editor' } };
 const image = { src: '/sample.png', alt: '图片', width: 1, height: 1, version: 1, status: 'published' };
 const audio = { src: '/sample.mp3', text: '声音', locale: 'zh-CN', voiceId: 'v', provider: 'p', durationMs: 1, contentHash: 'x', version: 1, status: 'published' };
 const encouragement = { ...audio, src: '/common.mp3', text: '太棒啦！' };
-const images = Object.fromEntries(draft.options.map(o => ['imageKey' in o ? o.imageKey : o.frames[0].imageKey, image]));
+const images = Object.fromEntries(draft.options.map(o => [o.imageKey, image]));
 const manifest = { ...empty, images: { ...images, unused: { ...image, status: 'draft' } }, audio: { [draft.prompt.audioKey]: audio, 'common.encourage.v1': encouragement, unused: { ...audio, status: 'draft' } } };
 const build = (questions: unknown, assets: unknown, exists: (src: string) => boolean) => buildPublishedBundle(questions, assets, exists, common);
 

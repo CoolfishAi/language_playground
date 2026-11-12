@@ -300,6 +300,16 @@
     "type": "picture_select"
   },
   {
+    "id": "LA001",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 2,
+    "mode": "teaching",
+    "skillId": "single_instruction",
+    "type": "instruction_parent_confirm"
+  },
+  {
     "id": "S001",
     "version": 1,
     "status": "draft",
@@ -658,5 +668,15 @@
     "mode": "teaching",
     "skillId": "experience_narrative",
     "type": "picture_order"
+  },
+  {
+    "id": "STR001",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 4,
+    "mode": "teaching",
+    "skillId": "experience_narrative",
+    "type": "story_recall"
   }
 ]

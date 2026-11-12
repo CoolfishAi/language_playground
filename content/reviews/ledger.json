@@ -4654,6 +4654,129 @@
       "changeReason": "",
       "conclusion": "pending",
       "review": null
+    },
+    {
+      "id": "LA001",
+      "version": 1,
+      "questionHash": "36aa0eee892d6a41b1aa2fdd7ea0e52ad8c98821fd44acd424d9fd1f58bf5e66",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.LA001.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L015.option1.v2",
+          "version": 2,
+          "metadataHash": "8e31291f1bd31dbc675e9735b75e0319171265e90402c077ff841c7a0e1ce957",
+          "fileHash": "fa3dfabe66521a0956c91953f301e334c75f38ab798d2a6476346e657268d6ae"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "STR001",
+      "version": 1,
+      "questionHash": "810ceb75fa0c1c5b0e1d553189e11a370a7be50c7df284e99dd9fcc7eead230d",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST012.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.STR001.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card1.v2",
+          "version": 2,
+          "metadataHash": "b55353228f043b6db812e3038a0e4df68de976f15222b7122872e88a7010afc5",
+          "fileHash": "cce12e6f4b6d960e3c262b11472290e364bff028a146ff87349066797382b64b"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card2.v2",
+          "version": 2,
+          "metadataHash": "18a46845d361a7c2d4d569f67725d292f9bb3ea83a1008b765e0e723fbfabd1b",
+          "fileHash": "c7bda640fd6d071ddb036a0d850c7c49b2ae541678d78012eb3e1e7542f5be91"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card3.v2",
+          "version": 2,
+          "metadataHash": "4da3fff8eba8eb2f458fb487a3719b1246b0b19dc427ea927a3f82013277c751",
+          "fileHash": "73e38ae853469d6f4d90d6b06ba7cc270c8461478155a94a84f98ed7f8691911"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
     }
   ]
 }

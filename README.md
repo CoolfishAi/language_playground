@@ -8,6 +8,8 @@
 
 2026-11-12：工程、统一引擎、儿童端三模块、播放器、IndexedDB 与家长后台已接入，自动化证据见 TESTING.md。66 组 JSON 与 157 个简化 SVG 均为草稿，正式发布集为 0，音频 manifest 为空；人工内容审核、统一语音与真机验收尚未完成。
 
+2026-11-13：在首批 66 组之外新增 LA001 真实动作和 STR001 单独复述两个独立草稿，题库共 68 道；现有图片仍为草稿，正式音频与人工审核尚未完成。
+
 文档已补充 12 个家庭陪伴案例、SCN 使用场景、REQ 验收追踪和 R01～R07 后续任务。可从 [题型案例](QUESTION_BANK.md#10-家庭陪伴案例补充) → [PRD 需求](PRD.md#十七可追踪需求与完成规则补充) → [后续计划](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划) 阅读。2026-11-13 用户最终决定使用 GPT 生成的音频文件，取消阿里云/Azure方案，不继续新的 API 改造；当前文件交付与缺口见 [TTS_GUIDE.md](TTS_GUIDE.md)。本轮 1～11 项已分别创建独立执行会话，见 [TASK_SESSIONS.md](TASK_SESSIONS.md)。
 
 ## 文档导航
@@ -87,7 +89,7 @@ docker run --rm --init --name language-playground-webkit -p 127.0.0.1:3900:3900 
 
 另一终端从项目根目录执行 `pnpm build` 和 `pnpm test:e2e:webkit:remote`。该入口自动管理 3100 生产服务，通过 `<loopback>` 访问本机应用，默认连接 `ws://127.0.0.1:3900/`；可用 `PLAYWRIGHT_WEBKIT_WS_ENDPOINT` 指定浏览器服务地址。日志/JSON 报告在 `output/qa/linux-webkit`，trace 在 `test-results/webkit-remote`。结束后执行 `docker stop language-playground-webkit`。升级项目 Playwright 时同步更新镜像与容器内服务版本。
 
-E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖全部 66 组草稿；资源校验只检查 published 引用，当前没有发布题目，校验通过不表示正式素材已齐全。题目索引包含状态，儿童加载器只返回资源与审核均通过的 published 题目。
+E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖首批 66 组及两道变体，共 68 道草稿；资源校验只检查 published 引用，当前没有发布题目，校验通过不表示正式素材已齐全。题目索引包含状态，儿童加载器只返回资源与审核均通过的 published 题目。
 
 `pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 的 questions 为空；新增发布内容后重新导出或构建即可更新。
 

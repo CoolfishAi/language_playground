@@ -7,7 +7,7 @@ const bank = ['listen', 'speak', 'story'].flatMap(name => read(`content/question
 const revisions = read('content/task-delivery/07-guidance/revisions.json');
 
 describe('guidance delivery', () => {
-  it('covers every current question once with an exact source version and allowed fields', () => {
+  it('covers the original 66 questions once with an exact source version and allowed fields', () => {
     expect(revisions).toHaveLength(66);
     expect(new Set(revisions.map((r: {id: string}) => r.id)).size).toBe(66);
     for (const r of revisions) {

@@ -220,6 +220,13 @@
       "status": "pending"
     },
     {
+      "audioKey": "listen.LA001.prompt.v1",
+      "text": "把红色的球放进盒子里。",
+      "version": 1,
+      "targetFile": "listen/listen.LA001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
       "audioKey": "speak.S001.prompt.v1",
       "text": "你看到了什么？",
       "version": 1,
@@ -973,6 +980,13 @@
       "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
       "version": 1,
       "targetFile": "story/story.ST012.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.STR001.prompt.v1",
+      "text": "看着图片，讲一讲小朋友的一天。",
+      "version": 1,
+      "targetFile": "story/story.STR001.prompt.v1.mp3",
       "status": "pending"
     }
   ]
