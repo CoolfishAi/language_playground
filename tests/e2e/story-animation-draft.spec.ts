@@ -6,6 +6,8 @@ const preview=pathToFileURL(resolve('content/course-production/ST002/story-previ
 const animation=pathToFileURL(resolve('content/course-production/ST002/card4-animated.svg')).href;
 const shoeAnimation=pathToFileURL(resolve('content/course-production/ST003/card2-animated.svg')).href;
 const paintingAnimation=pathToFileURL(resolve('content/course-production/ST004/card3-animated.svg')).href;
+const cleaningAnimation=pathToFileURL(resolve('content/course-production/ST005/card4-animated.svg')).href;
+const rainAnimation=pathToFileURL(resolve('content/course-production/ST006/card1-animated.svg')).href;
 const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
 for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
@@ -53,6 +55,24 @@ test('画画故事样片第三幅使用涂色草稿', async ({page}) => {
  await expect.poll(()=>page.locator('#scene').evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.locator('#caption')).toHaveText('涂上颜色');
 });
+for (const [name, url, selector, animationName, course, steps, source] of [
+ ['擦桌', cleaningAnimation, '#cleaning-arm', 'wipe-table', 'ST005', 3, 'ST005/card4-animated.svg'],
+ ['下雨', rainAnimation, '#rain', 'rain-appear', 'ST006', 0, 'ST006/card1-animated.svg'],
+] as const) {
+ test(`${name}样片只播放一次并支持减少动态效果`, async ({page}) => {
+  await page.emulateMedia({reducedMotion:'no-preference'}); await page.goto(url);
+  const element=page.locator(selector); await expect(element).toHaveCount(1);
+  expect(await element.evaluate(el=>getComputedStyle(el).animationName)).toBe(animationName);
+  expect(await element.evaluate(el=>getComputedStyle(el).animationIterationCount)).toBe('1');
+  await page.emulateMedia({reducedMotion:'reduce'});
+  expect(await element.evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
+  expect(await element.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
+  await page.goto(`${generalPreview}#${course}`);
+  for (let i=0;i<steps;i++) await page.getByRole('button',{name:'下一幅'}).click();
+  await expect(page.locator('#scene')).toHaveAttribute('src',source);
+  await expect.poll(()=>page.locator('#scene').evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ });
+}
 test('种花动画由用户切换，发芽帧表达时间经过', async ({page}) => {
  await page.setViewportSize({width:320,height:700}); await page.goto(preview);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一幅'}).click();
