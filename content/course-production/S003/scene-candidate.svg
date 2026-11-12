@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-label="小朋友在水龙头下搓手洗手">
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="319" rx="190" ry="18" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M270 240h169v67H270z" fill="#e5d2bb"/>
+<path d="M276 240h155q-10 57-76 57t-79-57z" fill="#f8ffff"/>
+<path d="M400 235v-90q0-25-25-25h-27v20" fill="none" stroke="#819ba0" stroke-width="15"/>
+<path d="M347 151v54m-9-44v32m18-32v32" fill="none" stroke="#69b9e1" stroke-width="6"/>
+<circle cx="145" cy="98" r="39" fill="#f3c8a7"/>
+<path d="M107 88q2-45 40-36 35-8 38 35-18-18-39-13-21-6-39 14z" fill="#68585a"/>
+<circle cx="133" cy="101" r="3" fill="#665b59" stroke="none"/><circle cx="157" cy="101" r="3" fill="#665b59" stroke="none"/><path d="M136 117q9 7 18 0" fill="none"/>
+<path d="M108 151q37-25 76 0l16 110h-99z" fill="#b6dcae"/>
+<path d="M124 261v43m48-43v43" fill="none" stroke-width="10"/>
+<path d="M174 165q40 10 72 35l54 19" fill="none" stroke="#665b59" stroke-width="25"/><path d="M174 165q40 10 72 35l54 19" fill="none" stroke="#b6dcae" stroke-width="17"/>
+<path d="M155 183q44 39 91 45l58 1" fill="none" stroke="#665b59" stroke-width="25"/><path d="M155 183q44 39 91 45l58 1" fill="none" stroke="#b6dcae" stroke-width="17"/>
+<path d="M296 209q17-7 28 3l20 9q6 5 0 9l-26-4-17 3q-13-2-15-10z" fill="#f3c8a7"/>
+<path d="M299 230q12 8 27 3l19-7q6-4 1-9l-23 3-14-5q-12-2-17 5z" fill="#f3c8a7"/>
+<circle cx="320" cy="207" r="7" fill="#fff" stroke="#9ed7e5" stroke-width="3"/><circle cx="333" cy="207" r="5" fill="#fff" stroke="#9ed7e5" stroke-width="3"/><circle cx="328" cy="195" r="4" fill="#fff" stroke="#9ed7e5" stroke-width="3"/>
+</g></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+<title>雨天的屋内</title><desc>小朋友在屋里，窗外下着雨，旁边有积木和画纸。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<path d="M0 271H480V332Q480 360 452 360H28Q0 360 0 332Z" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<rect x="250" y="43" width="180" height="145" rx="8" fill="#e9f6fb"/>
+<path d="M340 43V188M250 116H430" fill="none"/>
+<path d="M274 82Q281 59 301 66Q316 47 334 65Q352 55 362 73Q382 70 385 86H274Z" fill="#b9cfd8" stroke="#879ca6" stroke-width="3"/>
+<path d="M281 96l-7 15m32-15l-7 15m35-15l-7 15m35-15l-7 15m36-15l-7 15M283 136l-7 15m33-15l-7 15m34-15l-7 15m35-15l-7 15m35-15l-7 15" stroke="#71b9dc" stroke-width="5"/>
+<g transform="translate(136 95)"><circle cx="0" cy="34" r="31" fill="#f3c8a7"/><path d="M-30 25Q-27-9 0 0Q27-9 30 25Q12 8-3 15Q-18 8-30 25" fill="#68585a"/><circle cx="-10" cy="35" r="3" fill="#665b59"/><circle cx="10" cy="35" r="3" fill="#665b59"/><path d="M-8 48Q0 54 8 48" fill="none"/><path d="M-30 82Q0 61 30 82L39 150H-39Z" fill="#f3b9a1"/><path d="M-28 92l-25 24m81-24l29 18m-75 40v43m36-43v43" fill="none" stroke-width="7"/></g>
+<rect x="225" y="253" width="36" height="36" fill="#8cccf2"/><rect x="263" y="253" width="36" height="36" fill="#ffd17a"/><rect x="244" y="215" width="36" height="36" fill="#b7d7ad"/>
+<path d="M333 251h84v48h-84z" fill="#fff"/><path d="M347 282q13-20 26-2q10-13 25 2" fill="none" stroke="#8bc79e" stroke-width="4"/><path d="M336 239l50-13" stroke="#e98580" stroke-width="7"/>
+</g></svg>

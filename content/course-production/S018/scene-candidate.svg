@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">面对面交谈</title><desc id="desc">两位小朋友面对面交谈，一位说话，另一位侧耳倾听。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><ellipse cx="240" cy="310" rx="180" ry="22" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 47h124q16 0 16 16v42q0 16-16 16h-37l-24 18 4-18H70q-16 0-16-16V63q0-16 16-16z" fill="#fff" stroke-width="4"/><circle cx="96" cy="84" r="4" fill="#78b88b" stroke="none"/><circle cx="131" cy="84" r="4" fill="#78b88b" stroke="none"/><circle cx="166" cy="84" r="4" fill="#78b88b" stroke="none"/>
+<g stroke-width="5"><circle cx="145" cy="172" r="37" fill="#f3c8a7"/><path d="M109 164q1-39 37-37 35 0 36 37-19-17-38-13-20-1-35 13z" fill="#68585a"/><circle cx="134" cy="172" r="3" fill="#665b59" stroke="none"/><circle cx="158" cy="172" r="3" fill="#665b59" stroke="none"/><ellipse cx="154" cy="187" rx="5" ry="6" fill="#a96d65" stroke="none"/><path d="M109 226q36-26 72 0l13 70h-98z" fill="#f3b9a1"/><path d="M111 237l-22 24m90-24 28 11M123 296v20m44-20v20" fill="none" stroke-width="7"/>
+<circle cx="329" cy="172" r="37" fill="#f3c8a7"/><path d="M293 162q0-37 36-37 35 0 37 37-15-14-35-12-22-2-38 12z" fill="#8c705f"/><circle cx="317" cy="172" r="3" fill="#665b59" stroke="none"/><circle cx="341" cy="172" r="3" fill="#665b59" stroke="none"/><path d="M318 188q10 7 20 0" fill="none"/><path d="M293 226q36-26 72 0l13 70h-98z" fill="#a8d7c0"/><path d="M296 237l-19 20m86-20 18-35-8-14M307 296v20m44-20v20" fill="none" stroke-width="7"/>
+</g><path d="M224 165q11 8 0 16m14-25q19 16 0 33" fill="none" stroke="#d8ac72" stroke-width="4"/>
+</g></svg>

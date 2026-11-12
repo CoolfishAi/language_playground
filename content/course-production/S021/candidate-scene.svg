@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+<title id="title">一个小朋友正在玩小汽车，另一个小朋友在旁边看</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="312" rx="194" ry="25" fill="#e6f5ec"/>
+<!-- Looking child -->
+<g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 242 L84 297 M132 242 L143 297" stroke-width="10" fill="none"/>
+<path d="M83 160 Q110 145 137 160 L147 242 H74 Z" fill="#f3b9a1" stroke-width="5"/>
+<path d="M83 177 L64 211 M137 177 L158 204" fill="none" stroke-width="9"/>
+<circle cx="110" cy="116" r="39" fill="#f3c8a7" stroke-width="5"/>
+<path d="M72 108 Q74 69 110 76 Q146 69 148 108 Q130 92 109 97 Q88 91 72 108Z" fill="#68585a" stroke-width="5"/>
+<circle cx="103" cy="116" r="3.5" fill="#665b59" stroke="none"/><circle cx="126" cy="116" r="3.5" fill="#665b59" stroke="none"/>
+<path d="M106 134 Q114 140 122 134" fill="none" stroke-width="4"/>
+<!-- Playing child -->
+<path d="M335 241 L326 297 M375 241 L386 297" stroke-width="10" fill="none"/>
+<path d="M326 160 Q353 145 380 160 L390 241 H317 Z" fill="#a9d8c5" stroke-width="5"/>
+<path d="M379 177 L401 210 M327 177 L302 205 L278 221" fill="none" stroke-width="9"/>
+<circle cx="353" cy="116" r="39" fill="#f3c8a7" stroke-width="5"/>
+<path d="M315 108 Q317 69 353 76 Q389 69 391 108 Q373 92 352 97 Q331 91 315 108Z" fill="#876749" stroke-width="5"/>
+<circle cx="339" cy="116" r="3.5" fill="#665b59" stroke="none"/><circle cx="361" cy="116" r="3.5" fill="#665b59" stroke="none"/>
+<path d="M341 134 Q350 140 359 134" fill="none" stroke-width="4"/>
+<!-- Car beneath the player's hand -->
+<path d="M190 231 H286 Q299 231 299 245 V259 H178 V245 Q178 231 190 231Z M207 231 L220 214 H260 L275 231" fill="#8cccf2" stroke-width="5"/>
+<circle cx="203" cy="260" r="12" fill="#665b59" stroke-width="4"/><circle cx="273" cy="260" r="12" fill="#665b59" stroke-width="4"/>
+<circle cx="278" cy="221" r="7" fill="#f3c8a7" stroke-width="3"/>
+</g>
+</svg>

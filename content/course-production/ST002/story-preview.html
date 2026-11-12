@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>种花 · 故事动画样片</title>
+<style>
+:root { font-family: system-ui, sans-serif; color: #403633; background: #faf5ed; }
+body { max-width: 680px; margin: 0 auto; padding: 1rem; }
+main { background: white; padding: 1rem; border-radius: 1.25rem; }
+.stage { overflow: hidden; border-radius: 1rem; background: #fff9f1; }
+.stage img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.stage img.entering { animation: enter 450ms ease-out; }
+@keyframes enter { from { opacity: .4; transform: scale(.98); } to { opacity: 1; transform: scale(1); } }
+.controls { display: flex; flex-wrap: wrap; gap: .75rem; }
+button { min-width: 100px; min-height: 48px; border: 0; border-radius: .75rem; padding: .65rem 1rem; background: #79543b; color: white; font: inherit; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+button:focus-visible { outline: 3px solid #ce9050; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .stage img.entering { animation: none; } }
+</style>
+</head>
+<body>
+<p><a href="../index.html#ST002">返回课程审阅</a></p>
+<main>
+<h1>小芽长出来了</h1>
+<p>故事动画样片 · 草稿 · 无配音。点击按钮继续看。</p>
+<div class="stage"><img id="scene" src="card1.svg" alt="小女孩准备花盆，旁边有种子。" width="480" height="360"></div>
+<p id="caption" aria-live="polite">先，小女孩准备好花盆。</p>
+<p id="progress">第 1 幅，共 4 幅</p>
+<div class="controls"><button type="button" id="previous" disabled>上一幅</button><button type="button" id="next">下一幅</button><button type="button" id="restart">从头看</button></div>
+</main>
+<script>
+const scenes = [
+  { src: 'card1.svg', alt: '小女孩准备花盆，旁边有种子。', caption: '先，小女孩准备好花盆。' },
+  { src: 'card2.svg', alt: '小女孩把种子放进花盆。', caption: '然后，她把种子放进土里。' },
+  { src: 'card3.svg', alt: '小女孩给花盆浇水。', caption: '她用水壶给种子浇水。' },
+  { src: 'card4.svg', alt: '过了一些日子，花盆里长出了小芽。', caption: '过了一些日子，小芽长出来了。' }
+];
+let current = 0;
+const image = document.getElementById('scene');
+const caption = document.getElementById('caption');
+const progress = document.getElementById('progress');
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+function show(index) {
+  current = index;
+  image.classList.remove('entering');
+  image.src = scenes[index].src;
+  image.alt = scenes[index].alt;
+  caption.textContent = scenes[index].caption;
+  progress.textContent = `第 ${index + 1} 幅，共 ${scenes.length} 幅`;
+  previous.disabled = index === 0;
+  next.disabled = index === scenes.length - 1;
+  void image.offsetWidth;
+  image.classList.add('entering');
+}
+previous.addEventListener('click', () => show(current - 1));
+next.addEventListener('click', () => show(current + 1));
+document.getElementById('restart').addEventListener('click', () => show(0));
+</script>
+</body>
+</html>

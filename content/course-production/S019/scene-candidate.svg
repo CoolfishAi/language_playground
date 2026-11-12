@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+<title id="title">两个孩子围着积木玩，另一个孩子朝他们走近并举手</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="244" cy="307" rx="205" ry="27" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<!-- approaching child -->
+<circle cx="82" cy="118" r="29" fill="#f3c8a7"/><path d="M54 111 Q56 78 82 88 Q107 80 111 111 Q96 99 83 103 Q67 98 54 111" fill="#68585a"/><circle cx="90" cy="119" r="3" fill="#665b59" stroke="none"/><path d="M84 133 Q92 138 99 131" fill="none"/>
+<path d="M55 164 Q80 147 106 164 L113 225 H49 Z" fill="#f3b9a1"/><path d="M55 174 L37 199 M105 174 L128 143 L136 127 M67 225 L59 268 M96 225 L110 266" fill="none" stroke-width="7"/>
+<!-- pair playing -->
+<circle cx="224" cy="126" r="29" fill="#f3c8a7"/><path d="M196 118 Q197 85 224 96 Q248 86 253 118 Q238 106 224 111 Q208 105 196 118" fill="#68585a"/><circle cx="233" cy="127" r="3" fill="#665b59" stroke="none"/><path d="M221 140 Q229 146 237 139" fill="none"/>
+<path d="M197 171 Q224 153 251 171 L258 229 H190 Z" fill="#8cccf2"/><path d="M200 180 L177 205 M249 181 L272 210 M207 229 L194 268 M241 229 L254 267" fill="none" stroke-width="7"/>
+<circle cx="365" cy="126" r="29" fill="#f3c8a7"/><path d="M337 118 Q338 85 365 96 Q389 86 394 118 Q379 106 365 111 Q349 105 337 118" fill="#68585a"/><circle cx="356" cy="127" r="3" fill="#665b59" stroke="none"/><path d="M352 139 Q360 146 368 140" fill="none"/>
+<path d="M338 171 Q365 153 392 171 L399 229 H331 Z" fill="#b7d7ad"/><path d="M340 181 L318 210 M390 180 L412 205 M345 229 L333 268 M379 229 L392 268" fill="none" stroke-width="7"/>
+<!-- blocks between the pair -->
+<rect x="268" y="244" width="35" height="35" fill="#ffd17a"/><rect x="304" y="244" width="35" height="35" fill="#e98580"/><rect x="286" y="208" width="35" height="35" fill="#c4add9"/>
+</g>
+</svg>

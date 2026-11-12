@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+<title id="title">两个小朋友面对面坐着，中间有一辆玩具汽车</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="305" rx="185" ry="28" fill="#e6f5ec"/>
+<!-- children face the shared toy; no arrows prescribe a solution -->
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="115" cy="110" r="33" fill="#f3c8a7"/><path d="M83 103 Q84 69 112 73 Q141 70 147 99 Q129 91 112 92 Q97 88 83 103Z" fill="#68585a"/><circle cx="123" cy="109" r="3" fill="#665b59" stroke="none"/><path d="M117 123 Q125 128 132 122" fill="none"/>
+<path d="M85 157 Q113 140 142 157 L151 222 H78Z" fill="#f3b9a1"/><path d="M135 168 Q160 180 180 199 M91 219 Q83 245 120 252 L150 252" fill="none" stroke-width="10"/>
+<circle cx="365" cy="110" r="33" fill="#efc19d"/><path d="M333 99 Q337 69 365 73 Q393 69 398 103 Q383 89 369 92 Q348 90 333 99Z" fill="#544c4d"/><circle cx="357" cy="109" r="3" fill="#665b59" stroke="none"/><path d="M348 122 Q355 128 363 123" fill="none"/>
+<path d="M337 157 Q365 140 393 157 L402 222 H329Z" fill="#a8d8cb"/><path d="M345 168 Q320 180 300 199 M389 219 Q397 245 360 252 L330 252" fill="none" stroke-width="10"/>
+<path d="M191 223 H289 Q300 223 300 237 V249 H180 V237 Q180 223 191 223Z M203 223 L216 204 H260 L276 223" fill="#8cccf2"/><path d="M217 207 H258 L269 222 H207Z" fill="#d9f2fa" stroke-width="3"/><circle cx="203" cy="250" r="12" fill="#665b59"/><circle cx="277" cy="250" r="12" fill="#665b59"/>
+</g></svg>

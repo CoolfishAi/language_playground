@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">一起搭积木</title><desc id="desc">两个小朋友坐在一起，用彩色积木搭一座城堡。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><ellipse cx="240" cy="307" rx="205" ry="29" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<!-- 两个孩子面对共同的作品 -->
+<g><path d="M75 253 Q70 220 100 210 L139 220 L153 266 L116 275 Z" fill="#8cccf2"/><circle cx="109" cy="164" r="36" fill="#f3c8a7"/><path d="M74 158 Q78 119 110 128 Q143 122 145 157 Q126 144 108 147 Q89 143 74 158Z" fill="#68585a"/><circle cx="99" cy="164" r="2.5" fill="#665b59"/><circle cx="120" cy="164" r="2.5" fill="#665b59"/><path d="M101 179 Q110 186 119 179" fill="none"/><path d="M129 226 Q157 222 177 244" fill="none" stroke="#f3c8a7" stroke-width="14"/><path d="M99 272 L72 290 M130 272 L151 292" fill="none" stroke-width="10"/></g>
+<g><path d="M405 253 Q410 220 380 210 L341 220 L327 266 L364 275 Z" fill="#f3b9a1"/><circle cx="371" cy="164" r="36" fill="#e9b995"/><path d="M335 159 Q332 119 369 126 Q405 120 407 160 L396 151 Q392 135 376 143 Q353 137 335 159Z" fill="#594a49"/><circle cx="360" cy="164" r="2.5" fill="#665b59"/><circle cx="381" cy="164" r="2.5" fill="#665b59"/><path d="M361 179 Q370 186 379 179" fill="none"/><path d="M350 226 Q323 222 303 244" fill="none" stroke="#e9b995" stroke-width="14"/><path d="M381 272 L408 290 M350 272 L329 292" fill="none" stroke-width="10"/></g>
+<!-- 城堡：相连的彩色积木、门与塔顶 -->
+<rect x="170" y="246" width="140" height="48" fill="#ffd17a"/><rect x="194" y="204" width="92" height="42" fill="#8cccf2"/><rect x="170" y="178" width="38" height="68" fill="#b7d7ad"/><rect x="272" y="178" width="38" height="68" fill="#c4add9"/><path d="M165 178 L189 150 L213 178Z" fill="#e98580"/><path d="M267 178 L291 150 L315 178Z" fill="#e98580"/><path d="M224 294 V271 Q240 251 256 271 V294" fill="#fff9f1"/><path d="M240 204 V246 M194 225 H286" fill="none"/>
+</g></svg>

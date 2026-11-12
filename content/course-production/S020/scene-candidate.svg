@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">一起玩小汽车</title><desc id="desc">一个孩子坐在地上推小汽车，另一个孩子坐在旁边看着。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><ellipse cx="240" cy="312" rx="196" ry="25" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<!-- 正在玩的小朋友 -->
+<circle cx="143" cy="117" r="37" fill="#f3c8a7"/><path d="M107 108 Q109 66 143 78 Q176 68 179 108 Q163 89 142 95 Q120 88 107 108" fill="#68585a"/><circle cx="133" cy="119" r="2.5" fill="#665b59"/><circle cx="154" cy="119" r="2.5" fill="#665b59"/><path d="M135 133 Q143 139 151 133" fill="none"/>
+<path d="M112 163 Q142 147 174 163 L183 228 H104 Z" fill="#f3b9a1"/><path d="M117 226 L92 270 H151 M167 226 L194 270 H222" fill="none" stroke-width="11"/><path d="M164 177 Q195 190 240 221" fill="none" stroke="#f3c8a7" stroke-width="14"/><path d="M111 178 L91 215" fill="none" stroke="#f3c8a7" stroke-width="14"/>
+<!-- 玩具车与手相接，明确当前使用者 -->
+<path d="M216 237 H294 Q308 237 308 249 V260 H205 V249 Q205 237 216 237 Z M228 237 L240 221 H275 L288 237" fill="#8cccf2"/><circle cx="227" cy="261" r="11" fill="#665b59"/><circle cx="287" cy="261" r="11" fill="#665b59"/><circle cx="240" cy="221" r="7" fill="#f3c8a7"/>
+<!-- 旁边等待交流的小朋友，双手留在身边 -->
+<circle cx="351" cy="117" r="37" fill="#eec19f"/><path d="M315 108 Q316 69 351 78 Q386 69 387 108 Q369 91 350 95 Q330 90 315 108" fill="#544b4b"/><circle cx="341" cy="119" r="2.5" fill="#665b59"/><circle cx="362" cy="119" r="2.5" fill="#665b59"/><path d="M343 133 Q351 139 359 133" fill="none"/>
+<path d="M320 163 Q351 147 382 163 L390 228 H313 Z" fill="#b7d9ba"/><path d="M324 226 L302 270 H325 M378 226 L400 270 H423" fill="none" stroke-width="11"/><path d="M322 180 L306 211 M379 180 L394 211" fill="none" stroke="#eec19f" stroke-width="14"/>
+</g></svg>

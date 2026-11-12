@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><ellipse cx="240" cy="309" rx="175" ry="21" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M192 132 Q192 94 240 94 Q288 94 288 132" fill="none"/><path d="M157 164 Q157 120 240 120 Q323 120 323 164 V276 H157 Z" fill="#c8a6d7"/><path d="M180 152 Q210 144 240 152 Q270 144 300 152 V217 Q270 209 240 217 Q210 209 180 217 Z" fill="#b7e0f2"/><path d="M240 152 V217" fill="none"/><path d="M157 199 Q240 217 323 199 V276 H157 Z" fill="#e6cae9"/><path d="M181 242 Q240 254 299 242" fill="none"/></g></svg>
