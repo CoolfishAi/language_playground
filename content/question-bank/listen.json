@@ -1389,7 +1389,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
       "audioKey": "listen.L022.prompt.v1"
@@ -1398,29 +1398,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组左边和右边，小朋友在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先穿鞋，再出门。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先穿鞋再出门的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [
@@ -1478,7 +1478,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先洗手再吃点心的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
       "audioKey": "listen.L023.prompt.v1"
@@ -1487,29 +1487,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组的第一张和第二张，小朋友分别在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先洗手，再吃点心。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先洗手再吃点心的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 3,
+    "version": 4,
     "status": "draft",
     "type": "sequence_select",
     "options": [
@@ -1567,7 +1567,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
       "audioKey": "listen.L024.prompt.v1"
@@ -1576,29 +1576,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组第一张和第二张，分别在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先倒水，再把水碗放在地上。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [

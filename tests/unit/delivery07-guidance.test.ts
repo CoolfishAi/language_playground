@@ -7,6 +7,15 @@ const bank = ['listen', 'speak', 'story'].flatMap(name => read(`content/question
 const revisions = read('content/task-delivery/07-guidance/revisions.json');
 
 describe('guidance delivery', () => {
+  it.each([['L022', 3, '穿鞋'], ['L023', 4, '洗手'], ['L024', 3, '倒水']])('uses two-step draft guidance for %s', (id, version, example) => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
+    if (q.type !== 'sequence_select') throw new Error(`Expected sequence: ${id}`);
+    expect(q.version).toBe(version);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.hints[2].text).toContain(example);
+    expect(q.parentGuide.instruction).toContain('重听');
+  });
   it.each([['L019', '苹果'], ['L020', '蓝色积木'], ['L021', '书']])('uses sequence-specific guidance for %s', (id, example) => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
     if (q.type !== 'sequence_select') throw new Error(`Expected sequence: ${id}`);

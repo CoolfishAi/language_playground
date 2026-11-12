@@ -211,16 +211,6 @@
   },
   {
     "id": "L022",
-    "version": 2,
-    "status": "draft",
-    "moduleId": "listen",
-    "difficulty": 3,
-    "mode": "teaching",
-    "skillId": "two_step_sequence",
-    "type": "sequence_select"
-  },
-  {
-    "id": "L023",
     "version": 3,
     "status": "draft",
     "moduleId": "listen",
@@ -230,8 +220,18 @@
     "type": "sequence_select"
   },
   {
+    "id": "L023",
+    "version": 4,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 3,
+    "mode": "teaching",
+    "skillId": "two_step_sequence",
+    "type": "sequence_select"
+  },
+  {
     "id": "L024",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "moduleId": "listen",
     "difficulty": 3,

@@ -137,7 +137,7 @@ test('L026 展示游泳草稿并保留既有选项', async ({page}) => {
  await page.getByRole('button',{name:'吃猫粮',exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
-for (const [id,answer,clue] of [['L019','第1张：拿苹果；第2张：把苹果放进盘子','苹果和盘子'],['L020','第1张：拿蓝色积木；第2张：把红色积木放进盒子','积木是什么颜色'],['L021','第1张：把书放在桌上；第2张：拿起球','书和球']] as const) test(`${id} 两步顺序草稿支持分层提示`, async ({page}) => {
+for (const [id,answer,clue] of [['L019','第1张：拿苹果；第2张：把苹果放进盘子','苹果和盘子'],['L020','第1张：拿蓝色积木；第2张：把红色积木放进盒子','积木是什么颜色'],['L021','第1张：把书放在桌上；第2张：拿起球','书和球'],['L022','第1张：穿鞋；第2张：出门','左边和右边'],['L023','第1张：洗手；第2张：吃点心','小朋友分别在做什么'],['L024','第1张：给小猫倒水；第2张：把水碗放在地上','分别在做什么']] as const) test(`${id} 两步顺序草稿支持分层提示`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,[id],true); await page.goto('/child/exercise/listen');
  await page.getByRole('button',{name:'提示',exact:true}).click();

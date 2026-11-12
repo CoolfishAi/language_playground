@@ -143,7 +143,7 @@ describe('draft illustration samples', () => {
   it('uses a single drying-hands draft for the last L023 distractor frame', () => {
     const q = validateBank(listen).find(item => item.id === 'L023');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L023');
-    expect(q.version).toBe(3);
+    expect(q.version).toBe(4);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options[2].frames[1].imageKey).toBe('listen.L023.dry-hands.v2');
@@ -177,7 +177,7 @@ describe('draft illustration samples', () => {
   it('uses the same L022 shoe and door drafts in both sequence orders', () => {
     const q = validateBank(listen).find(item => item.id === 'L022');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L022');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
@@ -231,7 +231,7 @@ describe('draft illustration samples', () => {
   it('uses distinguishable draft scenes for L024 while preserving previous resources', () => {
     const q = validateBank(listen).find(item => item.id === 'L024');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L024');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     const keys = q.options.map(option => option.frames.map(frame => frame.imageKey));
