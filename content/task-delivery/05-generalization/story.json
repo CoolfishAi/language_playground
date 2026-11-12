@@ -1,0 +1,84 @@
+[
+  {
+    "id": "STG001",
+    "title": "种菜苗",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "generalization",
+    "type": "picture_order",
+    "objective": "按事件先后排列种菜苗的图片并尝试讲述",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲种菜苗。",
+      "audioKey": "story.STG001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "开始种菜之前准备了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "浇水以后，菜苗马上就长出来了吗？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范仅供参考，整组完成一次结算。",
+      "exampleAnswers": [
+        "先准备菜地，再播种、浇水，过了些日子长出小苗。"
+      ],
+      "observationPoints": [
+        "是否表达主要事件及先后",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "ST002",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STG001.card1.v1",
+        "description": "准备菜地"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STG001.card2.v1",
+        "description": "播下种子"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STG001.card3.v1",
+        "description": "给菜地浇水"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.STG001.card4.v1",
+        "description": "许多天后长出菜苗"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+    "modelAudioKey": "story.STG001.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  }
+]
