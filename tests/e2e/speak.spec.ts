@@ -28,6 +28,9 @@ for (const [id,hint] of [['S002','看看她手里拿着什么。'],['S003','看�
 test('S011 小猫喝水支持提示与家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S011'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s011-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/喝完后的想象追问可选/)).toBeVisible();
  await page.getByRole('button',{name:'提示',exact:true}).click();
  await expect(page.getByText('想一想，小猫喝水的地方。')).toBeVisible();

@@ -3028,71 +3028,6 @@
       "review": null
     },
     {
-      "id": "S011",
-      "version": 2,
-      "questionHash": "7d2a66417bc0f55c7017dbb206e4c5df7b3cab6f5d57674bdd5396f3b11398d8",
-      "resources": [
-        {
-          "kind": "audio",
-          "key": "speak.S011.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "audio",
-          "key": "speak.S011.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "audio",
-          "key": "speak.S011.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "images",
-          "key": "speak.S011.scene.v1",
-          "version": 1,
-          "metadataHash": "e296471a9bfb5c848445dc4bc1efc3d950f87b74bf5f8f266faea837cf1c0d05",
-          "fileHash": "7598adcfb929c77f670b1b76799349a02993aec9312f788bfe810d3fb03d4e83"
-        }
-      ],
-      "machineStructure": "passed",
-      "checks": {
-        "objective": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "image": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "hints": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "audio": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "parent": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "childUnderstanding": {
-          "status": "pending",
-          "evidence": ""
-        }
-      },
-      "changeReason": "",
-      "conclusion": "pending",
-      "review": null
-    },
-    {
       "id": "L002",
       "version": 2,
       "questionHash": "e17455f531007efda46a735149e8918e3d0ab8553a96538aacc90359daa80f34",
@@ -4675,6 +4610,71 @@
           "version": 2,
           "metadataHash": "c0f327e2a32c5d6f15c6c0ac8149d032e3bc1e526ffbe47f5b620e8989ba746c",
           "fileHash": "8deb16b23ac2ca918a046693b04da73c45e37f01cd25cc58a38a194b78baa527"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "S011",
+      "version": 3,
+      "questionHash": "16241ec9417d6456bc9ba7e02c5626893f37b8bcc000c2028355742e17a53ff3",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S011.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S011.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S011.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S011.scene.v2",
+          "version": 2,
+          "metadataHash": "60a7516781d820931c2851dada85e1530a4840e8417499b400622aca45692608",
+          "fileHash": "65482bd80c011a564cc6d179b8a9a42631dba9288e4693f0dca7e98338121369"
         }
       ],
       "machineStructure": "passed",

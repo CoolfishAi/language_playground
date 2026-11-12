@@ -84,7 +84,7 @@ describe('guidance delivery', () => {
   it('keeps S011 location descriptions and imagined outcomes open', () => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S011'));
     expect(q.type).toBe('sentence_expansion');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.hints.map(h => h.type)).toEqual(['text', 'text', 'example']);
     expect(q.parentGuide.instruction).toContain('想象');

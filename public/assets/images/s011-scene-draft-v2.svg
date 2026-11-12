@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">小猫在碗边喝水</title>
+  <desc id="desc">一只小猫低头靠近蓝色水碗，舌头接触水面。</desc>
+  <rect width="480" height="360" rx="28" fill="#fff9f1"/>
+  <ellipse cx="240" cy="306" rx="190" ry="24" fill="#e6f5ec"/>
+  <g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 205 Q82 205 86 159" fill="none" stroke="#d9986a" stroke-width="17"/>
+    <ellipse cx="177" cy="210" rx="75" ry="47" fill="#efbb87" stroke-width="5"/>
+    <path d="M137 239 V275 M205 244 V275" fill="none" stroke="#d9986a" stroke-width="17"/>
+    <path d="M208 192 L205 154 L230 166 L251 157 L264 194" fill="#efbb87" stroke-width="5"/>
+    <ellipse cx="236" cy="195" rx="40" ry="34" fill="#efbb87" stroke-width="5"/>
+    <path d="M220 194 Q225 199 230 194 M245 194 Q250 199 255 194 M228 213 Q237 220 246 213" fill="none" stroke-width="4"/>
+    <path id="tongue" d="M246 218 Q253 228 260 237" fill="none" stroke="#dc8580" stroke-width="6"/>
+    <path d="M249 237 Q257 284 310 284 Q363 284 371 237Z" fill="#a9d7ea" stroke-width="5"/>
+    <ellipse id="water-surface" cx="310" cy="237" rx="61" ry="13" fill="#e8f7fb" stroke-width="5"/>
+    <path d="M254 234 Q258 238 263 237 M276 241 Q284 244 292 241 M313 241 Q321 244 329 241" fill="none" stroke="#75b7d2" stroke-width="3"/>
+    <path d="M246 218 Q253 228 260 237" fill="none" stroke="#dc8580" stroke-width="6"/>
+  </g>
+</svg>

@@ -2336,6 +2336,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S011.scene.v2": {
+      "src": "/assets/images/s011-scene-draft-v2.svg",
+      "alt": "小猫低头靠近蓝色水碗，舌头接触水面。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
