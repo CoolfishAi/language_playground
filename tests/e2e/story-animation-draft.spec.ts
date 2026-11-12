@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 
 const preview=pathToFileURL(resolve('content/course-production/ST002/story-preview.html')).href;
 const animation=pathToFileURL(resolve('content/course-production/ST002/card4-animated.svg')).href;
+const shoeAnimation=pathToFileURL(resolve('content/course-production/ST003/card2-animated.svg')).href;
 const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
 for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
@@ -18,6 +19,22 @@ for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${genera
   await expect(next).toBeFocused();
  });
 }
+test('穿鞋动作样片只播放一次，减少动态效果时静态显示', async ({page}) => {
+ await page.emulateMedia({reducedMotion:'no-preference'}); await page.goto(shoeAnimation);
+ const arm=page.locator('#shoe-arm');
+ await expect(arm).toHaveCount(1);
+ expect(await arm.evaluate(el=>getComputedStyle(el).animationIterationCount)).toBe('1');
+ expect(await arm.evaluate(el=>getComputedStyle(el).animationName)).toBe('put-on-shoe');
+ await page.emulateMedia({reducedMotion:'reduce'});
+ expect(await arm.evaluate(el=>getComputedStyle(el).animationName)).toBe('none');
+});
+test('穿鞋故事样片在第二幅使用动作草稿', async ({page}) => {
+ await page.goto(`${generalPreview}#ST003`);
+ await page.getByRole('button',{name:'下一幅'}).click();
+ await expect(page.locator('#scene')).toHaveAttribute('src','ST003/card2-animated.svg');
+ await expect.poll(()=>page.locator('#scene').evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ await expect(page.locator('#caption')).toHaveText('穿好鞋子');
+});
 test('种花动画由用户切换，发芽帧表达时间经过', async ({page}) => {
  await page.setViewportSize({width:320,height:700}); await page.goto(preview);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一幅'}).click();
