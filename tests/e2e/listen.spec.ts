@@ -15,7 +15,8 @@ test('连续图片选择支持提示后完成', async ({page}) => {
  await installChildFixtures(page,['L019']); await page.goto('/child/exercise/listen');
  await page.getByRole('button',{name:'提示',exact:true}).click();
  await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
- await page.getByRole('button',{name:/正确顺序/}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByText('正确顺序')).toHaveCount(0);
+ await page.getByRole('button',{name:'第1张：拿苹果；第2张：把苹果放进盘子'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('真实动作由家长确认，跳过不发星星', async ({page}) => {
