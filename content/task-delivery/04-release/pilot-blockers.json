@@ -5,7 +5,7 @@
     {
       "id": "L001",
       "moduleId": "listen",
-      "version": 1,
+      "version": 2,
       "references": [
         {
           "exerciseId": "L001",
@@ -51,7 +51,7 @@
     {
       "id": "S001",
       "moduleId": "speak",
-      "version": 1,
+      "version": 2,
       "references": [
         {
           "exerciseId": "S001",
@@ -95,7 +95,7 @@
     {
       "id": "ST001",
       "moduleId": "story",
-      "version": 2,
+      "version": 3,
       "references": [
         {
           "exerciseId": "ST001",

@@ -1,5 +1,7 @@
 # 任务 08 交付报告
 
+> 后续整合：实际 `build:published` 已对全部 published 题目调用候选检查器，强制检查对应台账、题目/资源快照、人工批准及证据、PNG/JPG 格式和音频文案。缺台账、过期素材或检查失败会在写发布包前退出非零。draft/review 不进入发布候选，空开发包仍允许构建；完整草稿台账覆盖与过期检查继续单独运行 `scripts/content-review/ledger.ts check`。这不自动完成内容审核、模型来源核验或真实音频听检。
+
 ## 交付
 
 - `content/reviews/ledger.json`：按当前题库生成 66 条逐题记录；含题目版本与 SHA-256、引用资源的版本、元数据及文件 SHA-256（缺失为 null）、结构检查、六项人工检查、修改理由、结论和符合 DATA_MODEL 的 review 字段。全部结论和人工检查为 pending；不伪造审核信息。
