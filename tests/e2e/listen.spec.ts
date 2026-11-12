@@ -102,6 +102,23 @@ test('L022 展示穿鞋出门草稿并保留反序与睡觉选项', async ({page
  await correct.click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('L023 使用单幅擦手干扰图并保留洗手吃点心顺序', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['L023'],true); await page.goto('/child/exercise/listen');
+ const correct=page.getByRole('button',{name:'第1张：洗手；第2张：吃点心'});
+ const reverse=page.getByRole('button',{name:'第1张：吃点心；第2张：洗手'});
+ const dry=page.getByRole('button',{name:'第1张：洗手；第2张：擦干双手'});
+ for (const button of [correct,reverse,dry]) {
+  await expect(button.locator('img')).toHaveCount(2);
+  for (const image of await button.locator('img').all()) await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ }
+ await expect(dry.locator('img').nth(1)).toHaveAttribute('src',/l023-dry-hands-draft-v2/);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/l023-real-320.png',fullPage:true});
+ await correct.click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const width of [320, 375]) test(`大小比较在 ${width}px 并排展示`, async ({page}) => {
  await page.setViewportSize({width,height:812});
  await installChildFixtures(page,['L012'],true); await page.goto('/child/exercise/listen');

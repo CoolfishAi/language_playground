@@ -1475,8 +1475,8 @@
     },
     {
       "id": "L023",
-      "version": 1,
-      "questionHash": "d8604c697add9fedeb4558815d95506aafd519268eaf338f9fb8321c0727f1b6",
+      "version": 2,
+      "questionHash": "54eed23902cb62dbca45d07bdc5a602768e5b0490eea9421bfb8904d5e372059",
       "resources": [
         {
           "kind": "audio",
@@ -1484,6 +1484,13 @@
           "version": null,
           "metadataHash": null,
           "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L023.dry-hands.v2",
+          "version": 2,
+          "metadataHash": "afbfcdf82ca9f5a1e62cd7335b6836e451f08e8ac71cab6344522618c0437fe4",
+          "fileHash": "c3d12570f1aff1e7dcee09aabd9a841916b09c334b0303cf629c622c2a98d659"
         },
         {
           "kind": "images",
@@ -1519,13 +1526,6 @@
           "version": 1,
           "metadataHash": "0baf2cdb3b01d27c6de86efa3917db2ddd24ed0e0ea8a10b752af2f69568fa68",
           "fileHash": "b11c3704de0c20707001a231c8af8f3e93fdccfdcbfc7ec974e96f1bb1fd8dc6"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L023.option3.frame2.v1",
-          "version": 1,
-          "metadataHash": "4dcd39ab630f8007b89c35c76940e00428b2d3f6621c8051c321b50e71d67596",
-          "fileHash": "fa9ef5838387589f42028361cabd34c5914550a4b85de6be70abfaa1a6506891"
         }
       ],
       "machineStructure": "passed",

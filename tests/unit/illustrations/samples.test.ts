@@ -9,6 +9,20 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses a single drying-hands draft for the last L023 distractor frame', () => {
+    const q = validateBank(listen).find(item => item.id === 'L023');
+    if (!q || q.type !== 'sequence_select') throw new Error('Missing L023');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options[2].frames[1].imageKey).toBe('listen.L023.dry-hands.v2');
+    const entry = manifest.images['listen.L023.dry-hands.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    expect(svg).toEqual(readFileSync('content/course-production/L023/dry-hands-v2.svg', 'utf8'));
+    expect(svg).toContain('id="towel-folds"');
+    expect(Object.keys(manifest.images)).toContain('listen.L023.option3.frame2.v1');
+  });
   it('uses distinct L019 action drafts with the placed apple resting on the plate', () => {
     const q = validateBank(listen).find(item => item.id === 'L019');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L019');

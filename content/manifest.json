@@ -2192,6 +2192,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L023.dry-hands.v2": {
+      "src": "/assets/images/l023-dry-hands-draft-v2.svg",
+      "alt": "双手用毛巾擦干",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

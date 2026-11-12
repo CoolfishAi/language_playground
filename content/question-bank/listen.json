@@ -1478,7 +1478,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
@@ -1510,8 +1509,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
@@ -1550,7 +1550,7 @@
             "description": "洗手"
           },
           {
-            "imageKey": "listen.L023.option3.frame2.v1",
+            "imageKey": "listen.L023.dry-hands.v2",
             "description": "擦干双手"
           }
         ]
