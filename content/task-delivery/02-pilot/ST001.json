@@ -1,0 +1,82 @@
+{
+  "id": "ST001",
+  "title": "洗手",
+  "moduleId": "story",
+  "skillId": "daily_sequence",
+  "difficulty": 2,
+  "mode": "teaching",
+  "type": "picture_order",
+  "objective": "按合理顺序组织图片并尝试讲述故事",
+  "prompt": {
+    "text": "请把图片排好，再讲一讲洗手。",
+    "audioKey": "story.ST001.prompt.v1"
+  },
+  "hints": [
+    {
+      "level": 1,
+      "type": "text",
+      "text": "小朋友怎样洗手？先做了什么？"
+    },
+    {
+      "level": 2,
+      "type": "text",
+      "text": "涂洗手液后还要做什么？"
+    },
+    {
+      "level": 3,
+      "type": "example",
+      "text": "家长可以示范：小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+    }
+  ],
+  "parentGuide": {
+    "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+    "exampleAnswers": [
+      "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+    ],
+    "observationPoints": [
+      "是否能表达故事涉及的人物和事件",
+      "是否能表达先后或相关原因",
+      "排序和讲述分别需要哪些帮助"
+    ]
+  },
+  "rewardStars": 1,
+  "version": 3,
+  "status": "draft",
+  "cards": [
+    {
+      "id": "card1",
+      "imageKey": "story.ST001.card1.v2",
+      "description": "打开水龙头"
+    },
+    {
+      "id": "card2",
+      "imageKey": "story.ST001.card2.v2",
+      "description": "打湿双手"
+    },
+    {
+      "id": "card3",
+      "imageKey": "story.ST001.card3.v2",
+      "description": "涂洗手液搓手"
+    },
+    {
+      "id": "card4",
+      "imageKey": "story.ST001.card4.v2",
+      "description": "冲洗、关水、擦干"
+    }
+  ],
+  "orderRule": {
+    "kind": "accepted_sequences",
+    "sequences": [
+      [
+        "card1",
+        "card2",
+        "card3",
+        "card4"
+      ]
+    ]
+  },
+  "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+  "modelAudioKey": "story.ST001.model.v1",
+  "recallPrompt": "请用自己的话讲讲这个故事。",
+  "assessmentMode": "auto_order_parent_recall"
+}

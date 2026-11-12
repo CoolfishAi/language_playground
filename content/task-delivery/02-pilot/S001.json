@@ -1,0 +1,57 @@
+{
+  "id": "S001",
+  "title": "小猫在沙发上睡觉",
+  "moduleId": "speak",
+  "skillId": "picture_description",
+  "difficulty": 1,
+  "mode": "teaching",
+  "type": "picture_description",
+  "objective": "看图表达小猫和它的动作",
+  "prompt": {
+    "text": "你看到了什么？",
+    "audioKey": "speak.S001.prompt.v1"
+  },
+  "hints": [
+    {
+      "level": 1,
+      "type": "text",
+      "text": "看看图里有谁？"
+    },
+    {
+      "level": 2,
+      "type": "text",
+      "text": "它在做什么？"
+    },
+    {
+      "level": 3,
+      "type": "example",
+      "text": "家长可以示范：小猫在沙发上睡觉。"
+    }
+  ],
+  "parentGuide": {
+    "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+    "exampleAnswers": [
+      "小猫在沙发上睡觉"
+    ],
+    "observationPoints": [
+      "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
+      "是否在追问时补充细节或回应对方",
+      "记录实际使用的提示与示范"
+    ]
+  },
+  "rewardStars": 1,
+  "version": 2,
+  "status": "draft",
+  "sceneImageKey": "speak.S001.scene.v1",
+  "followUpQuestions": [
+    {
+      "text": "小猫在哪里睡觉？",
+      "audioKey": "speak.S001.followup1.v1"
+    },
+    {
+      "text": "小猫为什么可能想休息？",
+      "audioKey": "speak.S001.followup2.v1"
+    }
+  ],
+  "assessmentMode": "parent_review"
+}

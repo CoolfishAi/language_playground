@@ -1,0 +1,62 @@
+{
+  "id": "L001",
+  "title": "请找到小猫",
+  "moduleId": "listen",
+  "skillId": "animal_recognition",
+  "difficulty": 1,
+  "mode": "teaching",
+  "type": "picture_select",
+  "objective": "听懂“小猫”并选择小猫图片",
+  "prompt": {
+    "text": "请找到小猫",
+    "audioKey": "listen.L001.prompt.v1"
+  },
+  "hints": [
+    {
+      "level": 1,
+      "type": "text",
+      "text": "看看这三只小动物。"
+    },
+    {
+      "level": 2,
+      "type": "text",
+      "text": "找一找有尖耳朵和胡须的小动物。"
+    },
+    {
+      "level": 3,
+      "type": "example",
+      "text": "家长指着小猫说：这是小猫，我选这张。然后邀请孩子自己试一试。"
+    }
+  ],
+  "parentGuide": {
+    "instruction": "先让孩子听音选择；需要时逐步提示。",
+    "exampleAnswers": [],
+    "observationPoints": [
+      "是否理解任务中的词语或动作",
+      "是否需要重听或提示"
+    ]
+  },
+  "rewardStars": 1,
+  "version": 2,
+  "status": "draft",
+  "options": [
+    {
+      "id": "option1",
+      "label": "小猫",
+      "imageKey": "listen.L001.option1.v1"
+    },
+    {
+      "id": "option2",
+      "label": "小狗",
+      "imageKey": "listen.L001.option2.v1"
+    },
+    {
+      "id": "option3",
+      "label": "小兔",
+      "imageKey": "listen.L001.option3.v1"
+    }
+  ],
+  "acceptedOptionIds": [
+    "option1"
+  ]
+}
