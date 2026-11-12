@@ -1211,7 +1211,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
@@ -1243,19 +1242,20 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
         "label": "蓝积木后红积木入盒",
         "frames": [
           {
-            "imageKey": "listen.L020.option1.frame1.v1",
+            "imageKey": "listen.L020.blue-pick.v2",
             "description": "拿蓝色积木"
           },
           {
-            "imageKey": "listen.L020.option1.frame2.v1",
+            "imageKey": "listen.L020.red-in-box.v2",
             "description": "把红色积木放进盒子"
           }
         ]
@@ -1265,11 +1265,11 @@
         "label": "反向",
         "frames": [
           {
-            "imageKey": "listen.L020.option2.frame1.v1",
+            "imageKey": "listen.L020.red-in-box.v2",
             "description": "把红色积木放进盒子"
           },
           {
-            "imageKey": "listen.L020.option2.frame2.v1",
+            "imageKey": "listen.L020.blue-after-red.v2",
             "description": "拿蓝色积木"
           }
         ]
@@ -1279,11 +1279,11 @@
         "label": "只拿红积木",
         "frames": [
           {
-            "imageKey": "listen.L020.option3.frame1.v1",
+            "imageKey": "listen.L020.red-pick.v2",
             "description": "拿红色积木"
           },
           {
-            "imageKey": "listen.L020.option3.frame2.v1",
+            "imageKey": "listen.L020.red-hold.v2",
             "description": "拿着红色积木"
           }
         ]

@@ -2064,6 +2064,46 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L020.blue-pick.v2": {
+      "src": "/assets/images/l020-blue-pick-draft-v2.svg",
+      "alt": "小朋友拿着蓝色积木，旁边是空盒",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L020.red-in-box.v2": {
+      "src": "/assets/images/l020-red-in-box-draft-v2.svg",
+      "alt": "小朋友把红色积木放向盒内",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L020.blue-after-red.v2": {
+      "src": "/assets/images/l020-blue-after-red-draft-v2.svg",
+      "alt": "小朋友拿着蓝色积木，盒内有红积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L020.red-pick.v2": {
+      "src": "/assets/images/l020-red-pick-draft-v2.svg",
+      "alt": "小朋友从桌面拿起红色积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L020.red-hold.v2": {
+      "src": "/assets/images/l020-red-hold-draft-v2.svg",
+      "alt": "小朋友拿着红色积木，旁边是空盒",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

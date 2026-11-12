@@ -9,6 +9,24 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the five L020 draft scenes in the intended two-step sequences', () => {
+    const q = validateBank(listen).find(item => item.id === 'L020');
+    if (!q || q.type !== 'sequence_select') throw new Error('Missing L020');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
+      ['listen.L020.blue-pick.v2','listen.L020.red-in-box.v2'],
+      ['listen.L020.red-in-box.v2','listen.L020.blue-after-red.v2'],
+      ['listen.L020.red-pick.v2','listen.L020.red-hold.v2'],
+    ]);
+    for (const name of ['blue-pick','red-in-box','blue-after-red','red-pick','red-hold']) {
+      const entry = manifest.images[`listen.L020.${name}.v2` as keyof typeof manifest.images];
+      expect(entry.status).toBe('draft');
+      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L020/${name}.svg`));
+    }
+    expect(Object.keys(manifest.images)).toContain('listen.L020.option1.frame1.v1');
+  });
   it('uses distinguishable draft scenes for L024 while preserving previous resources', () => {
     const q = validateBank(listen).find(item => item.id === 'L024');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L024');
@@ -55,7 +73,7 @@ describe('draft illustration samples', () => {
   });
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
-    expect(new Set(keys).size).toBe(175);
+    expect(new Set(keys).size).toBe(174);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());
