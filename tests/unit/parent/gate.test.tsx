@@ -1,0 +1,9 @@
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { ParentShell, exitParent } from '@/features/parent/shell';
+vi.mock('next/navigation',()=>({usePathname:()=>'/parent/settings',useRouter:()=>({replace:vi.fn()}),useSearchParams:()=>new URLSearchParams()}));
+afterEach(()=>{exitParent();cleanup();vi.restoreAllMocks();});
+describe('parent gate',()=>{
+ it('protects management, supports retry and exit',async()=>{render(<ParentShell><p>管理内容</p></ParentShell>);expect(await screen.findByText('家长确认')).toBeInTheDocument();expect(screen.queryByText('管理内容')).not.toBeInTheDocument();fireEvent.change(screen.getByLabelText('3 + 4 = ?'),{target:{value:'1'}});fireEvent.click(screen.getByRole('button',{name:'进入家长模式'}));expect(screen.getByRole('alert')).toHaveTextContent('再试一次');fireEvent.change(screen.getByLabelText('3 + 4 = ?'),{target:{value:'7'}});fireEvent.submit(screen.getByLabelText('3 + 4 = ?').closest('form')!);expect(screen.getByText('管理内容')).toBeInTheDocument();fireEvent.click(screen.getByRole('link',{name:'返回儿童模式'}));cleanup();render(<ParentShell><p>管理内容</p></ParentShell>);expect(await screen.findByText('家长确认')).toBeInTheDocument();});
+ it('falls back to memory when storage throws',async()=>{vi.spyOn(Storage.prototype,'getItem').mockImplementation(()=>{throw new Error('denied');});vi.spyOn(Storage.prototype,'setItem').mockImplementation(()=>{throw new Error('denied');});render(<ParentShell><p>管理内容</p></ParentShell>);fireEvent.change(await screen.findByLabelText('3 + 4 = ?'),{target:{value:'7'}});fireEvent.click(screen.getByRole('button',{name:'进入家长模式'}));expect(screen.getByText('管理内容')).toBeInTheDocument();cleanup();render(<ParentShell><p>管理内容</p></ParentShell>);expect(await screen.findByText('管理内容')).toBeInTheDocument();});
+});
