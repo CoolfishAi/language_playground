@@ -1,0 +1,7 @@
+﻿audioKey,text,version,targetFile,status
+"listen.L001.prompt.v1","请找到小猫","1","listen/listen.L001.prompt.v1.mp3","pending"
+"listen.L019.prompt.v1","哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。","1","listen/listen.L019.prompt.v1.mp3","pending"
+"speak.S001.prompt.v1","你看到了什么？","1","speak/speak.S001.prompt.v1.mp3","pending"
+"speak.S020.turn3.v1","我还想玩一会儿，你愿意等一下吗？","1","speak/speak.S020.turn3.v1.mp3","pending"
+"story.ST002.model.v1","小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。","1","story/story.ST002.model.v1.mp3","pending"
+"common.encourage.v1","太棒啦！","1","common/common.encourage.v1.mp3","pending"

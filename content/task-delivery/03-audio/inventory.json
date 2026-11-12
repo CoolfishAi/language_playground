@@ -1,0 +1,979 @@
+{
+  "schemaVersion": 1,
+  "targetRoot": "待交付文件目录（非 manifest 路径）",
+  "items": [
+    {
+      "audioKey": "common.encourage.v1",
+      "text": "太棒啦！",
+      "version": 1,
+      "targetFile": "common/common.encourage.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "version": 1,
+      "targetFile": "listen/listen.L001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L002.prompt.v1",
+      "text": "请找到小狗",
+      "version": 1,
+      "targetFile": "listen/listen.L002.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L003.prompt.v1",
+      "text": "请找到小兔",
+      "version": 1,
+      "targetFile": "listen/listen.L003.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L004.prompt.v1",
+      "text": "请找到苹果",
+      "version": 1,
+      "targetFile": "listen/listen.L004.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L005.prompt.v1",
+      "text": "请找到香蕉",
+      "version": 1,
+      "targetFile": "listen/listen.L005.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L006.prompt.v1",
+      "text": "请找到杯子",
+      "version": 1,
+      "targetFile": "listen/listen.L006.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L007.prompt.v1",
+      "text": "找出正在刷牙的小朋友",
+      "version": 1,
+      "targetFile": "listen/listen.L007.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L008.prompt.v1",
+      "text": "找出正在睡觉的小猫",
+      "version": 1,
+      "targetFile": "listen/listen.L008.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L009.prompt.v1",
+      "text": "找出正在跳绳的小女孩",
+      "version": 1,
+      "targetFile": "listen/listen.L009.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L010.prompt.v1",
+      "text": "找出正在洗手的小朋友",
+      "version": 1,
+      "targetFile": "listen/listen.L010.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L011.prompt.v1",
+      "text": "请找到红色的球",
+      "version": 1,
+      "targetFile": "listen/listen.L011.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L012.prompt.v1",
+      "text": "请找到最大的积木",
+      "version": 1,
+      "targetFile": "listen/listen.L012.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L013.prompt.v1",
+      "text": "找出书在桌子上的图片",
+      "version": 1,
+      "targetFile": "listen/listen.L013.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L014.prompt.v1",
+      "text": "找出球在椅子下面的图片",
+      "version": 1,
+      "targetFile": "listen/listen.L014.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L015.prompt.v1",
+      "text": "请找出把红色的球放进盒子里的图片。",
+      "version": 1,
+      "targetFile": "listen/listen.L015.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L016.prompt.v1",
+      "text": "请找出把小熊放在椅子上的图片。",
+      "version": 1,
+      "targetFile": "listen/listen.L016.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L017.prompt.v1",
+      "text": "请找出把书放在桌子上的图片。",
+      "version": 1,
+      "targetFile": "listen/listen.L017.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L018.prompt.v1",
+      "text": "请找出把杯子给妈妈的图片。",
+      "version": 1,
+      "targetFile": "listen/listen.L018.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L019.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+      "version": 1,
+      "targetFile": "listen/listen.L019.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L020.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+      "version": 1,
+      "targetFile": "listen/listen.L020.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L021.prompt.v1",
+      "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+      "version": 1,
+      "targetFile": "listen/listen.L021.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L022.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+      "version": 1,
+      "targetFile": "listen/listen.L022.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L023.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+      "version": 1,
+      "targetFile": "listen/listen.L023.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L024.prompt.v1",
+      "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+      "version": 1,
+      "targetFile": "listen/listen.L024.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L025.prompt.v1",
+      "text": "外面下雨了，小朋友为什么拿伞？",
+      "version": 1,
+      "targetFile": "listen/listen.L025.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L026.prompt.v1",
+      "text": "小猫饿了，它可能会做什么？",
+      "version": 1,
+      "targetFile": "listen/listen.L026.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L027.prompt.v1",
+      "text": "杯子里的水洒出来了，先做什么？",
+      "version": 1,
+      "targetFile": "listen/listen.L027.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L028.prompt.v1",
+      "text": "找不到妈妈时，可以怎么做？",
+      "version": 1,
+      "targetFile": "listen/listen.L028.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L029.prompt.v1",
+      "text": "朋友摔倒了，可以先说什么？",
+      "version": 1,
+      "targetFile": "listen/listen.L029.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "listen.L030.prompt.v1",
+      "text": "别人正在玩玩具，你也想玩，可以怎么说？",
+      "version": 1,
+      "targetFile": "listen/listen.L030.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S001.followup2.v1",
+      "text": "小猫为什么可能想休息？",
+      "version": 1,
+      "targetFile": "speak/speak.S001.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S002.prompt.v1",
+      "text": "小女孩在做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S002.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S002.followup1.v1",
+      "text": "小女孩在哪里跳绳？",
+      "version": 1,
+      "targetFile": "speak/speak.S002.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S002.followup2.v1",
+      "text": "她可能和谁一起玩？",
+      "version": 1,
+      "targetFile": "speak/speak.S002.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S003.prompt.v1",
+      "text": "图片里的小朋友在做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S003.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S003.followup1.v1",
+      "text": "小朋友用什么洗手？",
+      "version": 1,
+      "targetFile": "speak/speak.S003.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S003.followup2.v1",
+      "text": "洗手后还要做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S003.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S004.prompt.v1",
+      "text": "妈妈在哪里？她在做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S004.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S004.followup1.v1",
+      "text": "妈妈在厨房做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S004.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S004.followup2.v1",
+      "text": "你觉得她可能在做什么饭？",
+      "version": 1,
+      "targetFile": "speak/speak.S004.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S005.prompt.v1",
+      "text": "小狗在做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S005.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S005.followup1.v1",
+      "text": "小狗在哪里追球？",
+      "version": 1,
+      "targetFile": "speak/speak.S005.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S005.followup2.v1",
+      "text": "小狗追到球后可能做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S005.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S006.prompt.v1",
+      "text": "他们在一起做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S006.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S006.followup1.v1",
+      "text": "小朋友们在搭什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S006.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S006.followup2.v1",
+      "text": "他们可以怎样一起搭？",
+      "version": 1,
+      "targetFile": "speak/speak.S006.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S007.prompt.v1",
+      "text": "在哪里吃？",
+      "version": 1,
+      "targetFile": "speak/speak.S007.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S007.followup1.v1",
+      "text": "小朋友在哪里吃苹果？",
+      "version": 1,
+      "targetFile": "speak/speak.S007.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S007.followup2.v1",
+      "text": "他还可以和谁一起吃？",
+      "version": 1,
+      "targetFile": "speak/speak.S007.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S008.prompt.v1",
+      "text": "小狗在哪里跑？",
+      "version": 1,
+      "targetFile": "speak/speak.S008.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S008.followup1.v1",
+      "text": "小狗在哪里跑？",
+      "version": 1,
+      "targetFile": "speak/speak.S008.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S008.followup2.v1",
+      "text": "小狗为什么可能跑起来？",
+      "version": 1,
+      "targetFile": "speak/speak.S008.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S009.prompt.v1",
+      "text": "她画了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S009.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S009.followup1.v1",
+      "text": "小女孩画了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S009.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S009.followup2.v1",
+      "text": "她还可以给画加些什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S009.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S010.prompt.v1",
+      "text": "和谁一起搭？",
+      "version": 1,
+      "targetFile": "speak/speak.S010.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S010.followup1.v1",
+      "text": "小朋友和谁一起搭积木？",
+      "version": 1,
+      "targetFile": "speak/speak.S010.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S010.followup2.v1",
+      "text": "他们搭出来的东西是什么样的？",
+      "version": 1,
+      "targetFile": "speak/speak.S010.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S011.prompt.v1",
+      "text": "小猫在哪里喝水？",
+      "version": 1,
+      "targetFile": "speak/speak.S011.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S011.followup1.v1",
+      "text": "小猫在哪里喝水？",
+      "version": 1,
+      "targetFile": "speak/speak.S011.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S011.followup2.v1",
+      "text": "它喝完水可能做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S011.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S012.prompt.v1",
+      "text": "他为什么在找球？",
+      "version": 1,
+      "targetFile": "speak/speak.S012.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S012.followup1.v1",
+      "text": "他为什么在找球？",
+      "version": 1,
+      "targetFile": "speak/speak.S012.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S012.followup2.v1",
+      "text": "他可以去哪里找？",
+      "version": 1,
+      "targetFile": "speak/speak.S012.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S013.prompt.v1",
+      "text": "你今天在幼儿园玩了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S013.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S013.followup1.v1",
+      "text": "你是和谁一起玩的？",
+      "version": 1,
+      "targetFile": "speak/speak.S013.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S013.followup2.v1",
+      "text": "你喜欢这个游戏的什么地方？",
+      "version": 1,
+      "targetFile": "speak/speak.S013.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S014.prompt.v1",
+      "text": "你和谁一起玩？",
+      "version": 1,
+      "targetFile": "speak/speak.S014.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S014.followup1.v1",
+      "text": "你们一起玩了什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S014.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S014.followup2.v1",
+      "text": "你想问朋友什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S014.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S015.prompt.v1",
+      "text": "你最喜欢哪个游戏？为什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S015.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S015.followup1.v1",
+      "text": "这个游戏哪里有趣？",
+      "version": 1,
+      "targetFile": "speak/speak.S015.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S015.followup2.v1",
+      "text": "你想邀请谁一起玩？",
+      "version": 1,
+      "targetFile": "speak/speak.S015.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S016.prompt.v1",
+      "text": "如果下雨不能出去玩，你还可以玩什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S016.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S016.followup1.v1",
+      "text": "在家玩时需要准备什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S016.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S016.followup2.v1",
+      "text": "你还可以邀请谁一起玩？",
+      "version": 1,
+      "targetFile": "speak/speak.S016.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S017.prompt.v1",
+      "text": "朋友不开心，你可以说什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S017.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S017.followup1.v1",
+      "text": "你可以怎样问问朋友？",
+      "version": 1,
+      "targetFile": "speak/speak.S017.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S017.followup2.v1",
+      "text": "朋友想安静一会儿时可以怎么办？",
+      "version": 1,
+      "targetFile": "speak/speak.S017.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S018.prompt.v1",
+      "text": "如果没听懂别人说的话，你可以怎么说？",
+      "version": 1,
+      "targetFile": "speak/speak.S018.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S018.followup1.v1",
+      "text": "你还可以怎样请对方解释？",
+      "version": 1,
+      "targetFile": "speak/speak.S018.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S018.followup2.v1",
+      "text": "听明白以后你想怎么回应？",
+      "version": 1,
+      "targetFile": "speak/speak.S018.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S019.prompt.v1",
+      "text": "我们来聊一聊：加入小朋友的游戏。",
+      "version": 1,
+      "targetFile": "speak/speak.S019.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S019.followup1.v1",
+      "text": "你想加入他们玩什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S019.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S019.followup2.v1",
+      "text": "他们回答后你可以说什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S019.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S019.turn1.v1",
+      "text": "我们正在一起玩。",
+      "version": 1,
+      "targetFile": "speak/speak.S019.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S019.turn3.v1",
+      "text": "好呀，你想怎么玩？",
+      "version": 1,
+      "targetFile": "speak/speak.S019.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.prompt.v1",
+      "text": "我们来聊一聊：想借别人的玩具。",
+      "version": 1,
+      "targetFile": "speak/speak.S020.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.followup1.v1",
+      "text": "如果朋友还想玩一会儿，你可以怎么说？",
+      "version": 1,
+      "targetFile": "speak/speak.S020.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.followup2.v1",
+      "text": "你等待时还想做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S020.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.turn1.v1",
+      "text": "我正在玩这辆小汽车。",
+      "version": 1,
+      "targetFile": "speak/speak.S020.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S020.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "version": 1,
+      "targetFile": "speak/speak.S020.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S021.prompt.v1",
+      "text": "我们来聊一聊：等待玩具。",
+      "version": 1,
+      "targetFile": "speak/speak.S021.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S021.followup1.v1",
+      "text": "等朋友玩完后你想怎样轮流？",
+      "version": 1,
+      "targetFile": "speak/speak.S021.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S021.followup2.v1",
+      "text": "等待的时候可以做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S021.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S021.turn1.v1",
+      "text": "我还在玩这个玩具。",
+      "version": 1,
+      "targetFile": "speak/speak.S021.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S021.turn3.v1",
+      "text": "我玩完后告诉你，好吗？",
+      "version": 1,
+      "targetFile": "speak/speak.S021.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S022.prompt.v1",
+      "text": "我们来聊一聊：两人都想玩。",
+      "version": 1,
+      "targetFile": "speak/speak.S022.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S022.followup1.v1",
+      "text": "你们还可以商量什么玩法？",
+      "version": 1,
+      "targetFile": "speak/speak.S022.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S022.followup2.v1",
+      "text": "轮到朋友时你可以做什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S022.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S022.turn1.v1",
+      "text": "我们都想玩这个玩具。",
+      "version": 1,
+      "targetFile": "speak/speak.S022.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S022.turn3.v1",
+      "text": "我们可以怎么安排？",
+      "version": 1,
+      "targetFile": "speak/speak.S022.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S023.prompt.v1",
+      "text": "我们来聊一聊：朋友摔倒。",
+      "version": 1,
+      "targetFile": "speak/speak.S023.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S023.followup1.v1",
+      "text": "你可以怎样关心朋友？",
+      "version": 1,
+      "targetFile": "speak/speak.S023.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S023.followup2.v1",
+      "text": "需要帮助时可以找谁？",
+      "version": 1,
+      "targetFile": "speak/speak.S023.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S023.turn1.v1",
+      "text": "朋友摔倒了。",
+      "version": 1,
+      "targetFile": "speak/speak.S023.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S023.turn3.v1",
+      "text": "谢谢你关心，我们可以找大人帮忙。",
+      "version": 1,
+      "targetFile": "speak/speak.S023.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S024.prompt.v1",
+      "text": "我们来聊一聊：和朋友聊天。",
+      "version": 1,
+      "targetFile": "speak/speak.S024.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S024.followup1.v1",
+      "text": "朋友回答后你想说什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S024.followup1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S024.followup2.v1",
+      "text": "你还想问朋友什么？",
+      "version": 1,
+      "targetFile": "speak/speak.S024.followup2.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S024.turn1.v1",
+      "text": "我们来聊聊今天的游戏。",
+      "version": 1,
+      "targetFile": "speak/speak.S024.turn1.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "speak.S024.turn3.v1",
+      "text": "我喜欢搭积木，你呢？",
+      "version": 1,
+      "targetFile": "speak/speak.S024.turn3.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST001.prompt.v1",
+      "text": "请把图片排好，再讲一讲洗手。",
+      "version": 1,
+      "targetFile": "story/story.ST001.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST001.model.v1",
+      "text": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+      "version": 1,
+      "targetFile": "story/story.ST001.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST002.prompt.v1",
+      "text": "请把图片排好，再讲一讲种花。",
+      "version": 1,
+      "targetFile": "story/story.ST002.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST002.model.v1",
+      "text": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+      "version": 1,
+      "targetFile": "story/story.ST002.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST003.prompt.v1",
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "version": 1,
+      "targetFile": "story/story.ST003.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST003.model.v1",
+      "text": "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。",
+      "version": 1,
+      "targetFile": "story/story.ST003.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST004.prompt.v1",
+      "text": "请把图片排好，再讲一讲画画。",
+      "version": 1,
+      "targetFile": "story/story.ST004.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST004.model.v1",
+      "text": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。",
+      "version": 1,
+      "targetFile": "story/story.ST004.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST005.prompt.v1",
+      "text": "请把图片排好，再讲一讲准备点心。",
+      "version": 1,
+      "targetFile": "story/story.ST005.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST005.model.v1",
+      "text": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。",
+      "version": 1,
+      "targetFile": "story/story.ST005.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST006.prompt.v1",
+      "text": "请把图片排好，再讲一讲下雨带伞。",
+      "version": 1,
+      "targetFile": "story/story.ST006.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST006.model.v1",
+      "text": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。",
+      "version": 1,
+      "targetFile": "story/story.ST006.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST007.prompt.v1",
+      "text": "请把图片排好，再讲一讲寻找小球。",
+      "version": 1,
+      "targetFile": "story/story.ST007.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST007.model.v1",
+      "text": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。",
+      "version": 1,
+      "targetFile": "story/story.ST007.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST008.prompt.v1",
+      "text": "请把图片排好，再讲一讲搭积木。",
+      "version": 1,
+      "targetFile": "story/story.ST008.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST008.model.v1",
+      "text": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。",
+      "version": 1,
+      "targetFile": "story/story.ST008.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST009.prompt.v1",
+      "text": "请把图片排好，再讲一讲玩具轮流玩。",
+      "version": 1,
+      "targetFile": "story/story.ST009.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST009.model.v1",
+      "text": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。",
+      "version": 1,
+      "targetFile": "story/story.ST009.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST010.prompt.v1",
+      "text": "请把图片排好，再讲一讲朋友不开心。",
+      "version": 1,
+      "targetFile": "story/story.ST010.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST010.model.v1",
+      "text": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。",
+      "version": 1,
+      "targetFile": "story/story.ST010.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST011.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "version": 1,
+      "targetFile": "story/story.ST011.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST011.model.v1",
+      "text": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。",
+      "version": 1,
+      "targetFile": "story/story.ST011.model.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST012.prompt.v1",
+      "text": "请把图片排好，再讲一讲分享一天。",
+      "version": 1,
+      "targetFile": "story/story.ST012.prompt.v1.mp3",
+      "status": "pending"
+    },
+    {
+      "audioKey": "story.ST012.model.v1",
+      "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+      "version": 1,
+      "targetFile": "story/story.ST012.model.v1.mp3",
+      "status": "pending"
+    }
+  ]
+}
