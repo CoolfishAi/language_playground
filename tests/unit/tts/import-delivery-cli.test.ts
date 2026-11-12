@@ -30,8 +30,14 @@ describe('offline audio import CLI', () => {
    const provenance=JSON.parse(await readFile(join(dir,'content','audio-import-receipts',receipts[0]),'utf8'));
    expect(provenance).toMatchObject({kind:'source-receipt',audioKey:receipt.items[0].audioKey,sha256:receipt.items[0].sha256,generatedAt:receipt.generatedAt});
    expect((await command('--apply')).stdout).toContain('reused');
-   manifest.audio[receipt.items[0].audioKey].status='published'; await writeFile(join(dir,'content','manifest.json'),JSON.stringify(manifest));
-   await expect(command('--apply')).rejects.toThrow();
+   manifest.audio[receipt.items[0].audioKey].voiceId='incorrect'; await writeFile(join(dir,'content','manifest.json'),JSON.stringify(manifest));
+   expect((await command('--apply')).stdout).toContain('imported draft');
+   const repaired=JSON.parse(await readFile(join(dir,'content','manifest.json'),'utf8'));
+   expect(repaired.audio[receipt.items[0].audioKey].voiceId).toBe('test-only');
+   for (const status of ['review','published']) {
+    manifest.audio[receipt.items[0].audioKey].status=status; await writeFile(join(dir,'content','manifest.json'),JSON.stringify(manifest));
+    await expect(command('--apply')).rejects.toThrow();
+   }
   } finally { await rm(dir,{recursive:true,force:true}); }
  },30000);
 });

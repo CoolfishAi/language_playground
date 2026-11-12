@@ -29,7 +29,7 @@ node --experimental-strip-types scripts/tts/export-delivery.ts
    node --experimental-strip-types scripts/tts/import-delivery.ts <回执路径> --apply
    ```
 
-   默认也是 dry-run：按当前题库核对键和文案、哈希、MP3 容器与完整解码，全部通过才允许显式 `--apply`。导入写为 draft，并在 `content/audio-import-receipts/` 保存不包含本机路径的来源记录；相同内容和参数可复用，已发布资源不可覆盖。导入器的锁仅协调本导入器，**其他 manifest 写入进程仍须提前停止**；中途写入失败可能已有部分草稿，下次按输出核对并重试，不要删除锁文件来绕过正在运行的导入。
+   默认也是 dry-run：按当前题库核对键和文案、哈希、MP3 容器与完整解码，全部通过才允许显式 `--apply`。导入写为 draft，并在 `content/audio-import-receipts/` 保存不包含本机路径的来源记录；文件和清单元数据均匹配才复用，待审核或已发布资源不可覆盖。导入器的锁仅协调本导入器，**其他 manifest 写入进程仍须提前停止**；中途写入失败可能已有部分草稿，下次按输出核对并重试，不要删除锁文件来绕过正在运行的导入。
 4. 清单与当前题库、文件、manifest 逐项核对；进行实际浏览器和目标设备播放验证。音频和题目只有经人工内容及素材审核后才能按现有发布流程发布；校验通过或生成成功不等于审核通过。文本或音色变更需要重新审核，已发布资源不得静默替换。
 
 ## 音质与播放器

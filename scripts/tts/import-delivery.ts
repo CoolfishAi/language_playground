@@ -58,7 +58,7 @@ async function run():Promise<void> {
  const tasks=collectTasks(validateBank(all).map(q=>({...q,status:'draft' as const})),[common.encouragement]);
  const plan=await prepareAudioDelivery(raw,tasks,dirname(receiptPath));
  const manifestPath=join(root,'content','manifest.json');const manifest=manifestSchema.parse(JSON.parse(await readFile(manifestPath,'utf8')));
- for(const item of plan) if(manifest.audio[item.task.key]?.status==='published') throw new Error(`Published audio cannot be replaced: ${item.task.key}`);
+ for(const item of plan) if(manifest.audio[item.task.key] && manifest.audio[item.task.key].status!=='draft') throw new Error(`Non-draft audio cannot be replaced: ${item.task.key}`);
  if(!apply) { console.log(`Validated ${plan.length} files; dry-run, no project files written.`);return; }
  // This lock coordinates only importers using this CLI; other manifest writers must be stopped separately.
  const lockPath=join(root,'content','.audio-import.lock');const lock=await open(lockPath,'wx');
@@ -66,6 +66,8 @@ async function run():Promise<void> {
   const store=new FileBatchStore(root,plan[0].provider);
   const provenanceDir=join(root,'content','audio-import-receipts');await mkdir(provenanceDir,{recursive:true});
   for(const item of plan) {
+   const latest=manifestSchema.parse(JSON.parse(await readFile(manifestPath,'utf8'))).audio[item.task.key];
+   if(latest && latest.status!=='draft') throw new Error(`Non-draft audio cannot be replaced: ${item.task.key}`);
    const provenance={schemaVersion:1,kind:'source-receipt',audioKey:item.task.key,text:item.task.text,source:'GPT',provider:item.provider,voiceId:item.request.voiceId,speed:item.request.speed,generatedAt:item.generatedAt,sha256:item.contentHash};
    const serialized=JSON.stringify(provenance,null,2)+'\n';
    const receiptHash=createHash('sha256').update(serialized).digest('hex');
@@ -73,7 +75,8 @@ async function run():Promise<void> {
    try { await writeFile(path,serialized,{flag:'wx'}); } catch(error:unknown) {
     if(!(error instanceof Error && 'code' in error && error.code==='EEXIST') || await readFile(path,'utf8')!==serialized) throw error;
    }
-   if(await store.isReusable(item.task.key,item.hash)) { console.log(`${item.task.key}: reused`);continue; }
+   const matches=latest && latest.text===item.task.text && latest.locale===item.request.locale && latest.voiceId===item.request.voiceId && latest.provider===item.provider && latest.contentHash===item.contentHash && latest.durationMs===item.quality.durationMs;
+   if(matches && await store.isReusable(item.task.key,item.hash)) { console.log(`${item.task.key}: reused`);continue; }
    await store.commit(item.task,item.hash,item.request,item.output,item.quality);console.log(`${item.task.key}: imported draft`);
   }
  } finally { await lock.close();await rm(lockPath,{force:true}); }
