@@ -1389,7 +1389,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
@@ -1421,19 +1420,20 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
         "label": "穿鞋后出门",
         "frames": [
           {
-            "imageKey": "listen.L022.option1.frame1.v1",
+            "imageKey": "listen.L022.shoe.v2",
             "description": "穿鞋"
           },
           {
-            "imageKey": "listen.L022.option1.frame2.v1",
+            "imageKey": "listen.L022.door.v2",
             "description": "出门"
           }
         ]
@@ -1443,11 +1443,11 @@
         "label": "先出门",
         "frames": [
           {
-            "imageKey": "listen.L022.option2.frame1.v1",
+            "imageKey": "listen.L022.door.v2",
             "description": "出门"
           },
           {
-            "imageKey": "listen.L022.option2.frame2.v1",
+            "imageKey": "listen.L022.shoe.v2",
             "description": "穿鞋"
           }
         ]

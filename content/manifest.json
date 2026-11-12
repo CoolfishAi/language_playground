@@ -2144,6 +2144,22 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L022.shoe.v2": {
+      "src": "/assets/images/l022-shoe-draft-v2.svg",
+      "alt": "小朋友坐着穿鞋",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L022.door.v2": {
+      "src": "/assets/images/l022-door-draft-v2.svg",
+      "alt": "小朋友从打开的门向外走",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

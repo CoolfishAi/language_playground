@@ -9,6 +9,24 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the same L022 shoe and door drafts in both sequence orders', () => {
+    const q = validateBank(listen).find(item => item.id === 'L022');
+    if (!q || q.type !== 'sequence_select') throw new Error('Missing L022');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
+      ['listen.L022.shoe.v2','listen.L022.door.v2'],
+      ['listen.L022.door.v2','listen.L022.shoe.v2'],
+      ['listen.L022.option3.frame1.v1','listen.L022.option3.frame2.v1'],
+    ]);
+    for (const name of ['shoe','door']) {
+      const entry = manifest.images[`listen.L022.${name}.v2` as keyof typeof manifest.images];
+      expect(entry.status).toBe('draft');
+      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L022/${name}.svg`));
+    }
+    expect(Object.keys(manifest.images)).toContain('listen.L022.option1.frame1.v1');
+  });
   it('keeps the L021 draft scenes consistent across the three sequences', () => {
     const q = validateBank(listen).find(item => item.id === 'L021');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L021');
@@ -91,7 +109,7 @@ describe('draft illustration samples', () => {
   });
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
-    expect(new Set(keys).size).toBe(173);
+    expect(new Set(keys).size).toBe(171);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());

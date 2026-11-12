@@ -1417,8 +1417,8 @@
     },
     {
       "id": "L022",
-      "version": 1,
-      "questionHash": "62d39a47d93c7adcd04052371894c094cfa44604dfa193a849d3af4c32b23a8e",
+      "version": 2,
+      "questionHash": "83df76536d51784038e5fd1fd6ef5bdeae044d50a099d351ccd52dea4149aba5",
       "resources": [
         {
           "kind": "audio",
@@ -1429,31 +1429,10 @@
         },
         {
           "kind": "images",
-          "key": "listen.L022.option1.frame1.v1",
-          "version": 1,
-          "metadataHash": "08fa2b19af1ab2bfadf695fdce35338a60c573f52ac76dc1f1355484e9120eb8",
-          "fileHash": "8a2f99f514136609b39a17d899fb9e6ddea4fdcf1b90aaad41fa93a7dbfccf73"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L022.option1.frame2.v1",
-          "version": 1,
-          "metadataHash": "8b14577f1f89c626680bdb07f4f99f91765d5f54a46ca730627aa65457bf4277",
-          "fileHash": "d8ae47ccd980d745965947387f31aed5131566d412c479c88d8a9bd4cb3fdb0f"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L022.option2.frame1.v1",
-          "version": 1,
-          "metadataHash": "8b14577f1f89c626680bdb07f4f99f91765d5f54a46ca730627aa65457bf4277",
-          "fileHash": "d8ae47ccd980d745965947387f31aed5131566d412c479c88d8a9bd4cb3fdb0f"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L022.option2.frame2.v1",
-          "version": 1,
-          "metadataHash": "08fa2b19af1ab2bfadf695fdce35338a60c573f52ac76dc1f1355484e9120eb8",
-          "fileHash": "8a2f99f514136609b39a17d899fb9e6ddea4fdcf1b90aaad41fa93a7dbfccf73"
+          "key": "listen.L022.door.v2",
+          "version": 2,
+          "metadataHash": "6ce5eb7244cf99032505a555816fc65ee33caedceb46deddbd2e0509077beb90",
+          "fileHash": "5d7584ed4866dcac7b8217f0f4636a312a1667a93806b82416278460c7198163"
         },
         {
           "kind": "images",
@@ -1468,6 +1447,13 @@
           "version": 1,
           "metadataHash": "50e9528efe8cc0225b2c830da5675587a34b2b01a93be85b4e76b559c5cb6c9d",
           "fileHash": "1441dbd6228bceaf6efba70432da5c718153bed3e5c451714a09d992748bf144"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.shoe.v2",
+          "version": 2,
+          "metadataHash": "c6984b0418b3e5752906a0a79a63e84f18903e9356829b4b4a3c491964f8a798",
+          "fileHash": "43d995e4fc73fd846eaa17976cbc46578b3918a1bede0083bb5e01ff2921819d"
         }
       ],
       "machineStructure": "passed",

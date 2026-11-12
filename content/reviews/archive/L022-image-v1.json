@@ -1,0 +1,92 @@
+{
+  "formatVersion": 1,
+  "reason": "穿鞋出门候选图片整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L022",
+      "version": 1,
+      "questionHash": "62d39a47d93c7adcd04052371894c094cfa44604dfa193a849d3af4c32b23a8e",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L022.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option1.frame1.v1",
+          "version": 1,
+          "metadataHash": "08fa2b19af1ab2bfadf695fdce35338a60c573f52ac76dc1f1355484e9120eb8",
+          "fileHash": "8a2f99f514136609b39a17d899fb9e6ddea4fdcf1b90aaad41fa93a7dbfccf73"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option1.frame2.v1",
+          "version": 1,
+          "metadataHash": "8b14577f1f89c626680bdb07f4f99f91765d5f54a46ca730627aa65457bf4277",
+          "fileHash": "d8ae47ccd980d745965947387f31aed5131566d412c479c88d8a9bd4cb3fdb0f"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option2.frame1.v1",
+          "version": 1,
+          "metadataHash": "8b14577f1f89c626680bdb07f4f99f91765d5f54a46ca730627aa65457bf4277",
+          "fileHash": "d8ae47ccd980d745965947387f31aed5131566d412c479c88d8a9bd4cb3fdb0f"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option2.frame2.v1",
+          "version": 1,
+          "metadataHash": "08fa2b19af1ab2bfadf695fdce35338a60c573f52ac76dc1f1355484e9120eb8",
+          "fileHash": "8a2f99f514136609b39a17d899fb9e6ddea4fdcf1b90aaad41fa93a7dbfccf73"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option3.frame1.v1",
+          "version": 1,
+          "metadataHash": "81bc0e43da7ca8b7139570b58faabe5c4031706bb3828e10ff4cddc4d28ddf85",
+          "fileHash": "1441dbd6228bceaf6efba70432da5c718153bed3e5c451714a09d992748bf144"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L022.option3.frame2.v1",
+          "version": 1,
+          "metadataHash": "50e9528efe8cc0225b2c830da5675587a34b2b01a93be85b4e76b559c5cb6c9d",
+          "fileHash": "1441dbd6228bceaf6efba70432da5c718153bed3e5c451714a09d992748bf144"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}
