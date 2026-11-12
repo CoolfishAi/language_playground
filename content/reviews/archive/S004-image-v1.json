@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "厨房场景候选图整合前的待审核快照",
+  "entries": [
+    {
+      "id": "S004",
+      "version": 1,
+      "questionHash": "43677a1a342455421d4734dc3d531e05b6804adf19a4ab7deb6e1bae350d97e4",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S004.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S004.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S004.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S004.scene.v1",
+          "version": 1,
+          "metadataHash": "a155ae0cf5eeac4f6da052eb6cd5b125145108b6abf694b24bece030da5dfd1f",
+          "fileHash": "32b1171f27885ddfd285a2f6191162e524186b926ba946a55f28a7c47a1b1979"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

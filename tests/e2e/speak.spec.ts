@@ -1,6 +1,18 @@
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { mkdirSync } from 'node:fs';
+test('S004 展示厨房草稿并由家长确认', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['S004'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s004-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/s004-real-320.png',fullPage:true});
+ await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 test('S005 展示小狗追球草稿并由家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S005'],true); await page.goto('/child/exercise/speak');

@@ -2280,6 +2280,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S004.scene.v2": {
+      "src": "/assets/images/s004-scene-draft-v2.svg",
+      "alt": "一位大人在厨房的锅旁拿着勺子。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

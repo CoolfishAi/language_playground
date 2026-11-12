@@ -212,9 +212,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S004.scene.v1",
+    "sceneImageKey": "speak.S004.scene.v2",
     "followUpQuestions": [
       {
         "text": "妈妈在厨房做什么？",
