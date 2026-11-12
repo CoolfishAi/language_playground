@@ -7,6 +7,6 @@ describe('native Node TTS modules', () => {
     }
   });
   it('runs the CLI dry-run under native type stripping', () => {
-    expect(execFileSync(process.execPath, ['--experimental-strip-types', 'scripts/tts/generate.ts', '--dry-run'], { cwd: process.cwd(), encoding: 'utf8' })).toContain('Total:');
+    const output = execFileSync(process.execPath, ['--experimental-strip-types', 'scripts/tts/generate.ts', '--dry-run'], { cwd: process.cwd(), encoding: 'utf8' }); expect(output).toContain('Total:'); expect(output).toContain('common.encourage.v1'); expect(output).toContain('太棒啦！');
   });
 });

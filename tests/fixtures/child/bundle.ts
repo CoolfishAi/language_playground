@@ -19,6 +19,7 @@ export async function installChildFixtures(page: Page, ids: string[] = ['L001', 
   if (ref.kind === 'images') images[ref.key] = {src:'/fixture/image.svg',version:1,status:'published',alt:'测试插画',width:100,height:100};
   if (ref.kind === 'audio') audio[ref.key] = {src:'/fixture/tone.mp3',version:1,status:'published',text:'测试音',locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:300,contentHash:'fixture'};
  }
+ audio['common.encourage.v1'] = {src:'/fixture/tone.mp3',version:1,status:'published',text:'太棒啦！',locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:300,contentHash:'fixture'};
  await page.route('**/content/published.json', route => route.fulfill({json:{version:1,questions,manifest:{version:1,images,audio,animations:{}}}}));
  await page.route('**/fixture/image.svg', route => route.fulfill({contentType:'image/svg+xml',body:readFileSync('tests/fixtures/child/test-image.svg')}));
  await page.route('**/fixture/tone.mp3', route => route.fulfill({contentType:'audio/mpeg',body:readFileSync('tests/fixtures/child/test-tone.mp3')}));

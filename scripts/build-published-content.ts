@@ -9,7 +9,7 @@ try {
     if (!Array.isArray(input)) throw new Error(`${name} must be an array`);
     return input as unknown[];
   });
-  const bundle = buildPublishedBundle(questions, read('content/manifest.json'), isValidPublicAsset);
+  const bundle = buildPublishedBundle(questions, read('content/manifest.json'), isValidPublicAsset, read('content/common-audio.json'));
   mkdirSync('public/content', { recursive: true });
   writeFileSync('public/content/published.json', `${JSON.stringify(bundle, null, 2)}\n`, 'utf8');
   console.log(`Published bundle: ${bundle.questions.length} exercises`);

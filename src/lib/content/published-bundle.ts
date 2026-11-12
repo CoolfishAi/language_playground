@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { exerciseSchema, manifestSchema, validateBank } from './schema.ts';
 import { collectReferences, validateAssets } from './assets.ts';
+import { commonAudioSchema, ENCOURAGEMENT_AUDIO_KEY, validateCommonAudio } from './common-audio.ts';
 import type { ResourceKind } from './assets.ts';
 import type { Manifest } from './schema.ts';
 
@@ -12,21 +13,25 @@ export const publishedBundleSchema = z.strictObject({ version: z.literal(1), que
     ids.add(question.id);
   }
   for (const error of validateAssets(bundle.questions, bundle.manifest, () => true)) ctx.addIssue({ code: 'custom', message: error });
+  if (bundle.questions.length) for (const error of validateCommonAudio(bundle.manifest, () => true)) ctx.addIssue({ code: 'custom', message: error });
 });
 export type PublishedBundle = z.infer<typeof publishedBundleSchema>;
 export function parsePublishedBundle(input: unknown): PublishedBundle { return publishedBundleSchema.parse(input); }
 
-export function buildPublishedBundle(input: unknown, manifestInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean): PublishedBundle {
+export function buildPublishedBundle(input: unknown, manifestInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean, commonInput: unknown): PublishedBundle {
   const questions = validateBank(input);
   const manifest = manifestSchema.parse(manifestInput);
-  const errors = validateAssets(questions, manifest, fileExists);
-  if (errors.length) throw new Error(errors.join('\n'));
+  const common = commonAudioSchema.parse(commonInput);
   const published = questions.filter(q => q.status === 'published');
+  const errors = validateAssets(questions, manifest, fileExists);
+  if (published.length) errors.push(...validateCommonAudio(manifest, fileExists, common.encouragement.text));
+  if (errors.length) throw new Error(errors.join('\n'));
   const selected: Manifest = { version: manifest.version, images: {}, audio: {}, animations: {} };
   for (const question of published) for (const ref of collectReferences(question)) {
     if (ref.kind === 'images') selected.images[ref.key] = manifest.images[ref.key];
     else if (ref.kind === 'audio') selected.audio[ref.key] = manifest.audio[ref.key];
     else if (manifest.animations && selected.animations) selected.animations[ref.key] = manifest.animations[ref.key];
   }
+  if (published.length) selected.audio[ENCOURAGEMENT_AUDIO_KEY] = manifest.audio[ENCOURAGEMENT_AUDIO_KEY];
   return parsePublishedBundle({ version: 1, questions: published, manifest: selected });
 }
