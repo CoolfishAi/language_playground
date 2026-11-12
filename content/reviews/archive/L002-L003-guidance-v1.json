@@ -1,0 +1,136 @@
+{
+  "formatVersion": 1,
+  "reason": "动物识别课程引导草稿整合前的待审核快照",
+  "entries": [
+    {
+      "id": "L002",
+      "version": 1,
+      "questionHash": "20e65381cf5fe1186c30ca1f522c8b7dd1bc1b5e1b518ba94eae2e727b0c7a8a",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L002.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L002.option1.v1",
+          "version": 1,
+          "metadataHash": "c1665a7d50f0f5f1ce096a920e6d95cf5f941fe3da3ffd8f494116d18f5d9591",
+          "fileHash": "084cb08af73084cc48def3ad29e6177b59758e479b05c40768752e3dcf8d0da6"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L002.option2.v1",
+          "version": 1,
+          "metadataHash": "23ca6a3e43d88076779fa94d116c2b932743129d2739e26094a780b2296d71b1",
+          "fileHash": "4488037749ff6ddbdad95c2f98e5a0479f700a0cbe03a062390e0d777626e544"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L002.option3.v1",
+          "version": 1,
+          "metadataHash": "4cd032396d92483bd100ba19fdb8cb263f93d0adf4fb0ce1f60424f94fe382e7",
+          "fileHash": "a68b050a4a3b5a2f9d3742f8f803c553e811aabe5193fe4d60e412832eab9c19"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L003",
+      "version": 1,
+      "questionHash": "73beb1e4ce33cef7fd3bad145ccda1a2d835ac591b8899d6f06184b62b890e00",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L003.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L003.option1.v1",
+          "version": 1,
+          "metadataHash": "36455ac0f4051522738dd899d9b7f32fde4ac698e72675d9f8ed02b6288d6820",
+          "fileHash": "72b41219581ce9110ece1717aeb04f31fad8af242b3e79a5cf57888204d30d12"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L003.option2.v1",
+          "version": 1,
+          "metadataHash": "e5fdd9bbc98b65a54869eef3948b051bd683809eccc3c4fe168ed9b84ccc572f",
+          "fileHash": "3818633bc2a09c7d60c45155913a29aac08b8d75feb8bb534f44fde6a2d57183"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L003.option3.v1",
+          "version": 1,
+          "metadataHash": "23ca6a3e43d88076779fa94d116c2b932743129d2739e26094a780b2296d71b1",
+          "fileHash": "4488037749ff6ddbdad95c2f98e5a0479f700a0cbe03a062390e0d777626e544"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

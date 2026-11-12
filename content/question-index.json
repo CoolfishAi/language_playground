@@ -11,7 +11,7 @@
   },
   {
     "id": "L002",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "listen",
     "difficulty": 1,
@@ -21,7 +21,7 @@
   },
   {
     "id": "L003",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "listen",
     "difficulty": 1,
