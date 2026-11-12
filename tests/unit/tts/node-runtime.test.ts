@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { describe, expect, it } from 'vitest';
 describe('native Node TTS modules', () => {
   it('imports every reusable runtime module without transpilation', () => {
-    for (const file of ['core', 'batch', 'file-store', 'quality']) {
+    for (const file of ['core', 'batch', 'file-store', 'quality', 'azure', 'generation-plan']) {
       expect(() => execFileSync(process.execPath, ['--experimental-strip-types', '--input-type=module', '-e', `await import('./scripts/tts/${file}.ts')`], { cwd: process.cwd(), stdio: 'pipe' })).not.toThrow();
     }
   });
