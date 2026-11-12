@@ -193,7 +193,7 @@
     "difficulty": 1,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“请找到苹果”并选择对应图片。",
     "prompt": {
       "text": "请找到苹果",
       "audioKey": "listen.L004.prompt.v1"
@@ -202,29 +202,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "再听一听，要找什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每张图，哪一张是苹果？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“这是苹果。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否将听到的“苹果”与图像对应",
+        "记录重听、额外线索与示范；观察图片特征是否清楚"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
@@ -255,7 +255,7 @@
     "difficulty": 1,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“请找到香蕉”并选择对应图片。",
     "prompt": {
       "text": "请找到香蕉",
       "audioKey": "listen.L005.prompt.v1"
@@ -264,29 +264,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "再听一听，要找什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "找一找弯弯的水果。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“这是香蕉。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否将听到的“香蕉”与图像对应",
+        "记录重听、额外线索与示范；观察图片特征是否清楚"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
@@ -317,7 +317,7 @@
     "difficulty": 1,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“请找到杯子”并选择对应图片。",
     "prompt": {
       "text": "请找到杯子",
       "audioKey": "listen.L006.prompt.v1"
@@ -326,29 +326,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "再听一听，要找什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "找一找哪个有杯子的把手。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“这是杯子。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "是否将听到的“杯子”与图像对应",
+        "记录重听、额外线索与示范；观察图片特征是否清楚"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {

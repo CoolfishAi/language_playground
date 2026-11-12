@@ -137,6 +137,17 @@ test('L026 展示游泳草稿并保留既有选项', async ({page}) => {
  await page.getByRole('button',{name:'吃猫粮',exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+for (const [id,object,clue] of [['L004','苹果','哪一张是苹果'],['L005','香蕉','弯弯的水果'],['L006','杯子','杯子的把手']] as const) test(`${id} 物品识别草稿支持分层提示`, async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,[id],true); await page.goto('/child/exercise/listen');
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByText('再听一听，要找什么？')).toBeVisible();
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByText(new RegExp(clue))).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.getByRole('button',{name:object,exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const [id,animal,clue] of [['L002','小狗','垂耳朵'],['L003','小兔','长长的耳朵']] as const) test(`${id} 动物识别草稿支持分层提示`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,[id],true); await page.goto('/child/exercise/listen');

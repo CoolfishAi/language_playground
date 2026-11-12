@@ -7,6 +7,15 @@ const bank = ['listen', 'speak', 'story'].flatMap(name => read(`content/question
 const revisions = read('content/task-delivery/07-guidance/revisions.json');
 
 describe('guidance delivery', () => {
+  it.each([['L004', '苹果'], ['L005', '香蕉'], ['L006', '杯子']])('uses object-specific guidance for %s', (id, object) => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
+    if (q.type !== 'picture_select') throw new Error(`Expected picture selection: ${id}`);
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.hints[2].text).toContain(object);
+    expect(q.parentGuide.instruction).toContain('重听');
+  });
   it.each([['L002', '小狗', '垂耳'], ['L003', '小兔', '耳朵']])('uses animal-specific draft guidance for %s', (id, animal, clue) => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
     if (q.type !== 'picture_select') throw new Error(`Expected picture selection: ${id}`);
@@ -60,7 +69,7 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'L002', 'L003', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'L019', 'L020', 'L021', 'L022', 'L023', 'L024', 'L025', 'L026', 'L027', 'S001', 'S002', 'S003', 'S004', 'S005', 'S006', 'S007', 'S008', 'S009', 'S010', 'S011', 'S013', 'S014', 'S015', 'S016', 'S017', 'S018', 'S019', 'S020', 'S021', 'S022', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'L002', 'L003', 'L004', 'L005', 'L006', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'L019', 'L020', 'L021', 'L022', 'L023', 'L024', 'L025', 'L026', 'L027', 'S001', 'S002', 'S003', 'S004', 'S005', 'S006', 'S007', 'S008', 'S009', 'S010', 'S011', 'S013', 'S014', 'S015', 'S016', 'S017', 'S018', 'S019', 'S020', 'S021', 'S022', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
   });
   it('keeps joining and negotiation open across both child turns', () => {
     for (const id of ['S019','S022']) {
