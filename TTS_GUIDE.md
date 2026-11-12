@@ -22,7 +22,14 @@ node --experimental-strip-types scripts/tts/export-delivery.ts
 
 1. 按试听清单以精确文案生成并交付 MP3，逐项保留来源、实际使用的模型/音色标识、参数及生成日期；无法确认的参数记录为未知，不编造。确保文件名与键一一对应，并对照清单检查缺失、额外文件和文案版本。
 2. 在隔离的接收目录检查文件完整性、计算 SHA-256；使用 `scripts/tts/quality.ts` 的 `validateMp3` 和本机 ffprobe/ffmpeg 检查 MP3 容器、音轨、时长和完整解码。文件扩展名和 MIME 不足以证明有效。逐项人工听检文字、漏读、停顿、音量、噪声及故事时间顺序，记录听检人、日期和结论。孩子实际理解与设备播放必须分别验证。
-3. 当前尚无无 API 的批量导入 CLI。协调会话可在核对真实参数与数据后实现或审查导入工具，复用 `validateMp3`、`taskHash` 和 `FileBatchStore.commit`：校验键、文本和完整参数后计算请求哈希，按实际文件计算内容哈希，写入 draft；不得为未知音色或语速伪造参数，不得覆盖 published。导入前重新读取 manifest，避免共享工作树并发覆盖；FileBatchStore 的单文件原子替换不提供跨进程并发锁。
+3. 使用离线导入器前，准备 UTF-8 JSON 交付回执：顶层字段为 `schemaVersion: 1`、`source: "GPT"`、实际 `provider`、已确认 `voiceId`、实际数值 `speed`、UTC ISO `generatedAt`，以及非空 `items` 数组。每项包含当前题库的 `audioKey`、精确 `text`、相对回执目录的 MP3 `file` 和实际文件的 64 位小写 `sha256`。未知音色或速度不能编造；先完成试听和确认。文件路径不得指向回执目录之外。
+
+   ```sh
+   node --experimental-strip-types scripts/tts/import-delivery.ts <回执路径> --dry-run
+   node --experimental-strip-types scripts/tts/import-delivery.ts <回执路径> --apply
+   ```
+
+   默认也是 dry-run：按当前题库核对键和文案、哈希、MP3 容器与完整解码，全部通过才允许显式 `--apply`。导入写为 draft，并在 `content/audio-import-receipts/` 保存不包含本机路径的来源记录；相同内容和参数可复用，已发布资源不可覆盖。导入器的锁仅协调本导入器，**其他 manifest 写入进程仍须提前停止**；中途写入失败可能已有部分草稿，下次按输出核对并重试，不要删除锁文件来绕过正在运行的导入。
 4. 清单与当前题库、文件、manifest 逐项核对；进行实际浏览器和目标设备播放验证。音频和题目只有经人工内容及素材审核后才能按现有发布流程发布；校验通过或生成成功不等于审核通过。文本或音色变更需要重新审核，已发布资源不得静默替换。
 
 ## 音质与播放器
