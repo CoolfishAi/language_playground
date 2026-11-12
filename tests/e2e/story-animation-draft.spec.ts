@@ -96,6 +96,27 @@ test('种花动画由用户切换，发芽帧表达时间经过', async ({page})
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.getByRole('button',{name:'从头看'}).click(); await expect(page.locator('#scene')).toHaveAttribute('src','card1.svg');
 });
+test('通用故事预览中的种花也使用发芽动画并说明时间经过', async ({page}) => {
+ await page.goto(`${generalPreview}#ST002`);
+ for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一幅'}).click();
+ await expect(page.locator('#scene')).toHaveAttribute('src','ST002/card4-animated.svg');
+ await expect(page.locator('#caption')).toContainText('过了一些日子');
+ await expect.poll(()=>page.locator('#scene').evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+});
+for (let n=1;n<=12;n++) {
+ const id=`ST${String(n).padStart(3,'0')}`;
+ test(`${id} 所有分镜在手机宽度可加载`, async ({page}) => {
+  await page.setViewportSize({width:320,height:700}); await page.goto(`${generalPreview}#${id}`);
+  const image=page.locator('#scene'), next=page.getByRole('button',{name:'下一幅'});
+  for (let count=0;count<4;count++) {
+   await expect.poll(()=>image.evaluate(el=>{ const img=el as HTMLImageElement; return img.complete && img.naturalWidth > 0; })).toBe(true);
+   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+   if (await next.isDisabled()) break;
+   await next.click();
+  }
+  await expect(next).toBeDisabled();
+ });
+}
 test('减少动态效果时发芽保持静态可见', async ({page}) => {
  await page.emulateMedia({reducedMotion:'reduce'}); await page.goto(animation);
  const sprout=page.locator('#sprout'); await expect(sprout).toHaveCount(1);
