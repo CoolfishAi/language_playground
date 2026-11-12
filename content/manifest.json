@@ -2256,6 +2256,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S002.scene.v2": {
+      "src": "/assets/images/s002-scene-draft-v2.svg",
+      "alt": "草地和长椅旁，一个小女孩双手拿着跳绳，双脚离地。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

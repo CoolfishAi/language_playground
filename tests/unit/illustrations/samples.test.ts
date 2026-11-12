@@ -9,6 +9,17 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S002 skipping-rope candidate and retains the previous scene', () => {
+    const q = validateBank(speak).find(item => item.id === 'S002');
+    if (!q || q.type !== 'picture_description') throw new Error('Missing S002');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S002.scene.v2');
+    const entry = manifest.images['speak.S002.scene.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S002/scene-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('speak.S002.scene.v1');
+  });
   it('uses the L027 spill-action candidates while preserving earlier drafts', () => {
     const q = validateBank(listen).find(item => item.id === 'L027');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L027');

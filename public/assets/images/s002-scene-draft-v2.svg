@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">公园里跳绳</title><desc id="desc">公园的草地和长椅旁，一个小女孩双手拿着跳绳，双脚离地。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><path d="M0 242 Q240 205 480 242 V360 H0Z" fill="#dff1de"/><path d="M0 315 Q235 270 480 315 V360 H0Z" fill="#f3e5cf"/>
+<g stroke="#765f55" stroke-linecap="round" stroke-linejoin="round">
+<path d="M388 225V115" stroke="#a97e5c" stroke-width="19"/><g fill="#a8d9b1" stroke="none"><circle cx="388" cy="104" r="42"/><circle cx="359" cy="121" r="30"/><circle cx="417" cy="121" r="30"/></g>
+<g stroke-width="7" fill="none"><path d="M49 231h83M54 211h73M58 209v48M123 209v48" stroke="#a77a5d"/><path d="M50 232h81" stroke="#a77a5d"/></g>
+<!-- 绳子从两只手延伸至身体上方及脚下 -->
+<path d="M183 194 C115 151 145 43 240 45 C335 43 365 151 297 194" fill="none" stroke="#70b7da" stroke-width="8"/><path d="M183 194 C145 251 177 289 240 289 C303 289 335 251 297 194" fill="none" stroke="#70b7da" stroke-width="8"/>
+<path d="M207 100 Q209 65 240 70 Q271 65 273 100 V117 H207Z" fill="#65534e" stroke-width="4"/><circle cx="240" cy="108" r="31" fill="#f3c9a8" stroke-width="4"/><path d="M208 98 Q225 101 239 80 Q255 101 272 98" fill="#65534e" stroke-width="4"/><circle cx="229" cy="109" r="2.8" fill="#665b59" stroke="none"/><circle cx="251" cy="109" r="2.8" fill="#665b59" stroke="none"/><path d="M232 122 Q240 128 248 122" fill="none" stroke-width="3"/>
+<path d="M216 147 Q240 135 264 147 L273 211 H207Z" fill="#f4a990" stroke-width="4"/><path d="M216 158 L186 192 M264 158 L294 192" fill="none" stroke="#f3c9a8" stroke-width="12"/><path d="M181 189l9 10 M290 199l9-10" stroke="#e58b6e" stroke-width="6"/>
+<path d="M224 211 L216 237 L225 247 M256 211 L264 237 L255 247" fill="none" stroke="#765f55" stroke-width="9"/><path d="M211 248h17 M252 248h17" stroke="#e58b6e" stroke-width="8"/>
+</g><ellipse cx="240" cy="267" rx="36" ry="5" fill="#b9d6b8" opacity=".65"/>
+</svg>
