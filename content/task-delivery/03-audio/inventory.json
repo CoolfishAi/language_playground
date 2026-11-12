@@ -948,10 +948,10 @@
       "status": "pending"
     },
     {
-      "audioKey": "story.ST010.model.v1",
-      "text": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。",
-      "version": 1,
-      "targetFile": "story/story.ST010.model.v1.mp3",
+      "audioKey": "story.ST010.model.v2",
+      "text": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。",
+      "version": 2,
+      "targetFile": "story/story.ST010.model.v2.mp3",
       "status": "pending"
     },
     {

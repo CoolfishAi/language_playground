@@ -4427,12 +4427,12 @@
     },
     {
       "id": "ST010",
-      "version": 2,
-      "questionHash": "b5f423b05fe15c2e653b8e34daa5d44329743a9b4f0d8fb2de6b1d69111cf976",
+      "version": 3,
+      "questionHash": "d8d3c4efa1486c4b1b09a2a2f203e916dbfb593d38e5e0f0299938d0dc45013e",
       "resources": [
         {
           "kind": "audio",
-          "key": "story.ST010.model.v1",
+          "key": "story.ST010.model.v2",
           "version": null,
           "metadataHash": null,
           "fileHash": null

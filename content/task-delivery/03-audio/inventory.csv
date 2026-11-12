@@ -134,7 +134,7 @@
 "story.ST009.prompt.v1","请把图片排好，再讲一讲玩具轮流玩。","1","story/story.ST009.prompt.v1.mp3","pending"
 "story.ST009.model.v1","两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。","1","story/story.ST009.model.v1.mp3","pending"
 "story.ST010.prompt.v1","请把图片排好，再讲一讲朋友不开心。","1","story/story.ST010.prompt.v1.mp3","pending"
-"story.ST010.model.v1","小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。","1","story/story.ST010.model.v1.mp3","pending"
+"story.ST010.model.v2","小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。","2","story/story.ST010.model.v2.mp3","pending"
 "story.ST011.prompt.v1","请把图片排好，再讲一讲整理书包。","1","story/story.ST011.prompt.v1.mp3","pending"
 "story.ST011.model.v1","小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。","1","story/story.ST011.model.v1.mp3","pending"
 "story.ST012.prompt.v1","请把图片排好，再讲一讲分享一天。","1","story/story.ST012.prompt.v1.mp3","pending"

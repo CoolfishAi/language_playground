@@ -1,0 +1,85 @@
+{
+  "formatVersion": 1,
+  "reason": "故事示范与提示整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "ST010",
+      "version": 2,
+      "questionHash": "b5f423b05fe15c2e653b8e34daa5d44329743a9b4f0d8fb2de6b1d69111cf976",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST010.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST010.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST010.card1.v2",
+          "version": 2,
+          "metadataHash": "0755c923e2d22c9a24d2d210727611cc329ca501af072d901638f81cb352d034",
+          "fileHash": "29e55d559b48c5a9315df2f1015515ac3c91e7cd041c39d6b88c981336c72e45"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST010.card2.v2",
+          "version": 2,
+          "metadataHash": "e445c67cf6079100d779bc2f395fa0bb6d270f130ee825a0c3d619ad587b2ae9",
+          "fileHash": "0745439e724857c114dc226d7587d8c29b4088d56db3d6febb2e26c970bf95d5"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST010.card3.v2",
+          "version": 2,
+          "metadataHash": "e8c858a1313ca7f6005b4e021c4cf4c79cd32951609bffaabcaaf44d7fa7482b",
+          "fileHash": "33c8098f0134f3b935b5fc562a3e8a6194025222a9f815a64e4f2a0c1678fa8a"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST010.card4.v2",
+          "version": 2,
+          "metadataHash": "5a63c51fe89dc6e41ec90edaa83008f4d33f1d07a4cc8c65dc4a8612bdeae9a3",
+          "fileHash": "9c3675f2617ab2cbcb4321b28c206ed8a839857b339d00c41328224df55005ac"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

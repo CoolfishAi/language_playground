@@ -21,7 +21,17 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+  });
+  it('aligns the social story example with all four cards without requiring a particular feeling', () => {
+    const question = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === 'ST010'));
+    if (question.type !== 'picture_order') throw new Error('Expected story ordering');
+    expect(question.status).toBe('draft');
+    expect(question.orderRule.kind).toBe('parent_review');
+    expect(question.modelStory).toContain('朋友又说了自己的感受');
+    expect(question.modelAudioKey).toBe('story.ST010.model.v2');
+    expect(question.hints[2].text).toContain(question.modelStory);
+    expect(question.parentGuide.instruction).toContain('不要求朋友立刻开心');
   });
   it('keeps complete story examples and open ordering in the integrated story drafts', () => {
     for (const id of ['ST002','ST003','ST004','ST005','ST006','ST007','ST008','ST009','ST012']) {
