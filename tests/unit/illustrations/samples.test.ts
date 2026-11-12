@@ -32,7 +32,7 @@ describe('draft illustration samples', () => {
   });
   it('uses versioned planting candidates while preserving the prior draft resources', () => {
     const planting = validateBank(story).find(q => q.id === 'ST002');
-    expect(planting?.version).toBe(2);
+    expect(planting?.version).toBe(3);
     expect(planting?.status).toBe('draft');
     expect(planting && 'cards' in planting ? planting.cards.map(card => card.imageKey) : []).toEqual(
       [1, 2, 3, 4].map(i => `story.ST002.card${i}.v2`),
@@ -62,7 +62,7 @@ describe('draft illustration samples', () => {
   });
   it('references versioned draft images for every story without discarding v1', () => {
     for (const question of validateBank(story).filter(q => q.type === 'picture_order')) {
-      expect(question.version, question.id).toBe(question.id === 'ST001' || question.id === 'ST011' ? 3 : 2);
+      expect(question.version, question.id).toBe(question.id === 'ST010' ? 2 : 3);
       expect(question.status, question.id).toBe('draft');
       question.cards.forEach((card, index) => {
         const base = `story.${question.id}.card${index + 1}`;

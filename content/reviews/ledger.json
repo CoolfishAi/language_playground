@@ -3802,8 +3802,8 @@
     },
     {
       "id": "ST002",
-      "version": 2,
-      "questionHash": "69f98429c1a1ac543408aea189dc32272315d6e64e1a5f6bd06acf8896742cac",
+      "version": 3,
+      "questionHash": "e5e4846e4f0312ff7c2b373587a6cfa3a7fe03f677bb100aef5a89c79707b03b",
       "resources": [
         {
           "kind": "audio",
@@ -3881,8 +3881,8 @@
     },
     {
       "id": "ST003",
-      "version": 2,
-      "questionHash": "f74d9bb592632ca8edb2040ac8056d2d43626d7a3c712e7d7f5613844baed74b",
+      "version": 3,
+      "questionHash": "39ab3d99eadc5330368985aae1ec0cff48705c88578ef956ea9960ed42df9c94",
       "resources": [
         {
           "kind": "audio",
@@ -3953,8 +3953,8 @@
     },
     {
       "id": "ST004",
-      "version": 2,
-      "questionHash": "d6ac91e2686dd564afbc6b7ce2986aa8b00c4eebc67bb6dcff98f341416e7d04",
+      "version": 3,
+      "questionHash": "59b7d754dc0cf31f557df85036243cab697e45ef38d164fa91a3c9e7032f848b",
       "resources": [
         {
           "kind": "audio",
@@ -4032,8 +4032,8 @@
     },
     {
       "id": "ST005",
-      "version": 2,
-      "questionHash": "05b8bdc1ddaed547d98f663335376917593537b92c6438e1e4a8bed33f014581",
+      "version": 3,
+      "questionHash": "8ba84936ac3c38684edf8d05ebf7fcd6ab432bf5bb73c7f930ab882a63eb0b2a",
       "resources": [
         {
           "kind": "audio",
@@ -4111,8 +4111,8 @@
     },
     {
       "id": "ST006",
-      "version": 2,
-      "questionHash": "6d8a5896843cd3f77188373a4d56732fb252cbb93cd536b66a4c9359c4a2bd02",
+      "version": 3,
+      "questionHash": "84090963adcbb93b5a5d580a3f15b1bf5ce1f7b96f96287fd00fa0da2bdc2c48",
       "resources": [
         {
           "kind": "audio",
@@ -4190,8 +4190,8 @@
     },
     {
       "id": "ST007",
-      "version": 2,
-      "questionHash": "c4d4f850592493f01a957704fdbaf336ad190a4f446d6c171877dc1bf4f5ecef",
+      "version": 3,
+      "questionHash": "ff70c9ed1e2115e059d059b0f4911464573811cc7cc8db56bbf7810e7cabb5bb",
       "resources": [
         {
           "kind": "audio",
@@ -4269,8 +4269,8 @@
     },
     {
       "id": "ST008",
-      "version": 2,
-      "questionHash": "d8b38b091c794388983d2facb0e2bfadf66a2c0bca5ee8818583972343d5206d",
+      "version": 3,
+      "questionHash": "bc32603f8dc324c2e4c7ef9167313e003a4f69d5a9b4a2d6d903cdd58dc99b5b",
       "resources": [
         {
           "kind": "audio",
@@ -4348,8 +4348,8 @@
     },
     {
       "id": "ST009",
-      "version": 2,
-      "questionHash": "6f0ce0132e8da34e40d513b42148102850f870a2f4bb72f31ca7186bd649e760",
+      "version": 3,
+      "questionHash": "10468c0631857e9f1a6480ba57cdc010a6539f0cfdf6378dc64909131edfb2ad",
       "resources": [
         {
           "kind": "audio",
@@ -4585,8 +4585,8 @@
     },
     {
       "id": "ST012",
-      "version": 2,
-      "questionHash": "1e331c2a6dbe97ed7eea878d695ad0960466c5a3a4782c907d81d39e1c77f60e",
+      "version": 3,
+      "questionHash": "00b144c98b825d8487f38015404edddb357b63994bf5eaf2a080db04c1fece55",
       "resources": [
         {
           "kind": "audio",

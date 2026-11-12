@@ -1,0 +1,703 @@
+{
+  "formatVersion": 1,
+  "reason": "故事提示草稿整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "ST002",
+      "version": 2,
+      "questionHash": "69f98429c1a1ac543408aea189dc32272315d6e64e1a5f6bd06acf8896742cac",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST002.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST002.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST002.card1.v2",
+          "version": 2,
+          "metadataHash": "a6fcddc82b0b4b52793f899f8fbd2e1b0c34cd4d965cb6bf4d8d2b78b38be9a9",
+          "fileHash": "0ca681a08627e9299ddce15d1a83f9591ad6f20940688f685d506414b5aae6ab"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST002.card2.v2",
+          "version": 2,
+          "metadataHash": "7198399be89eaf209f1e8446d8fd724e321070e31372bdc7073d459cd49fddb6",
+          "fileHash": "255484b028b8453431a4d079df6297c26ed9b850ffb272c563e848505322244a"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST002.card3.v2",
+          "version": 2,
+          "metadataHash": "02758cb9215a7d500ed51afac31f95cafcffd329864432daecaaf5de92bc40a6",
+          "fileHash": "6f3f9bc634ba7f0639004b5a3a8034b9626c83d0168d7040ce2ed6b488819b07"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST002.card4.v2",
+          "version": 2,
+          "metadataHash": "a6f71c5dabbd36d2a4ed3b932c64a7587476b733ff77d39222ce862d0b9853b0",
+          "fileHash": "361581a93d1a4f3a8e802a86b4de4830005c5b9febecd49a700d4a2a96dbd264"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST003",
+      "version": 2,
+      "questionHash": "f74d9bb592632ca8edb2040ac8056d2d43626d7a3c712e7d7f5613844baed74b",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST003.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST003.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card1.v2",
+          "version": 2,
+          "metadataHash": "697276f54b0c540cebbbd38b10dac82a0b63e00610fe10808c6ab1f1154a2b0b",
+          "fileHash": "16fcb31c5b58b613efc3fae0799a3c33394354f2bc973caa91c9b2476afd9fdb"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card2.v2",
+          "version": 2,
+          "metadataHash": "1f01890273cf994e22676fd0559a8aac262c693e713dd9cd5fb0bdc04d4a7629",
+          "fileHash": "c5704ce84cd637982da8f4e30e1f84de150718bb2a955bff0fe83517e8b85d96"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST003.card3.v2",
+          "version": 2,
+          "metadataHash": "5b3796d8c83f1ef419e06942d36b09411b75c6782027e1bf9a32ea9e67b1a6d7",
+          "fileHash": "76754af9e3e6529220bb3ea7df5470fa55499d24cf40f1579ab8895e7dcc7061"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST004",
+      "version": 2,
+      "questionHash": "d6ac91e2686dd564afbc6b7ce2986aa8b00c4eebc67bb6dcff98f341416e7d04",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST004.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST004.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST004.card1.v2",
+          "version": 2,
+          "metadataHash": "164cd5cdd0ac5a5844f23cdf20039f51a86fcbbb6d8159a8037734db5efa603f",
+          "fileHash": "44f57a138c9fb088ac76041a877874bb315eeb61e36e3432b7c19e789c1ae0f1"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST004.card2.v2",
+          "version": 2,
+          "metadataHash": "d67e6ab21e1fae88ac0a741ef52f89f02d6ec94d17af1362065008e359c4c636",
+          "fileHash": "cc256090308af0ab6c58f60c43e404763369dfe354d3dc25aa9778dc39f0f81a"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST004.card3.v2",
+          "version": 2,
+          "metadataHash": "e0130a22b8379e699f6e5763088485da766fc9e12c683bb516869954f083a1b0",
+          "fileHash": "0fcecc9347bed4998005e2b75705de2ff928403573a65dba4122431b2af49954"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST004.card4.v2",
+          "version": 2,
+          "metadataHash": "e5cd09a96a1914baae0f642ae233a14769b47b947ad84b14d88823b82ac494c6",
+          "fileHash": "08c1391ba61ae4a8f8c9767a5f43272a27af6b2c516e63c4b017c886c2316fb9"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST005",
+      "version": 2,
+      "questionHash": "05b8bdc1ddaed547d98f663335376917593537b92c6438e1e4a8bed33f014581",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST005.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST005.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST005.card1.v2",
+          "version": 2,
+          "metadataHash": "2303c9a1b3c559a6215fe0dfd89829ea2d93c0d565ba68490b1de5677f26da2e",
+          "fileHash": "e5cdc3ec7d9bd938b8cecef5256c793978b859eaf57c8bb850de741320dc11cb"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST005.card2.v2",
+          "version": 2,
+          "metadataHash": "61704fe1ababe9f345e795f83b616c48afc8b2789d819c2589d33527a45696f1",
+          "fileHash": "e101c1b91916ec701c4f652d45bdf3217432c70fc4c3266fbeb42fa23acfdbd8"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST005.card3.v2",
+          "version": 2,
+          "metadataHash": "68f9b19470c4561fef7db04ac6380cf81e3d5c0d0650146a0206e275d3073f7a",
+          "fileHash": "9e33fa592cb333d4e5353166897af6d82238f96082b1f3259337aa1396c484b5"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST005.card4.v2",
+          "version": 2,
+          "metadataHash": "effbfab60c63b3cb2bc8dcd5dd63e96513a284f58abac2331dd730ed1d6a9be5",
+          "fileHash": "a4624a9c5531c91531881946c4b29dc3bc0c9cd4fd3086f52f0e11606fd35c17"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST006",
+      "version": 2,
+      "questionHash": "6d8a5896843cd3f77188373a4d56732fb252cbb93cd536b66a4c9359c4a2bd02",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST006.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST006.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST006.card1.v2",
+          "version": 2,
+          "metadataHash": "d96395a5cbbdf9501e324c820fe4929a144c7638ad578a0a12e5711f23ece705",
+          "fileHash": "f7a80dbd400d6abeead687f38387bf128abf5c05c0a18b3903c524b4d6865a78"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST006.card2.v2",
+          "version": 2,
+          "metadataHash": "88bce249a511752561865e97fa407ad9122c45662c627c88230dc37caf0ae75f",
+          "fileHash": "f61c109ad513da0a5f17bd41343ab3ff969396927f4f021e7e7af947b483531c"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST006.card3.v2",
+          "version": 2,
+          "metadataHash": "cd158bae292682295c75b88bbc90fdd6b9855dcac561de74437f97aba8633ed8",
+          "fileHash": "2f480edc67a210076df048ab79934199a554dd8579d8bcc12ad6fd52d570468f"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST006.card4.v2",
+          "version": 2,
+          "metadataHash": "3c8fbcaf5e9ab822d83af690f0a67d85da00ec39363f999023d90ebb7f5b9a3b",
+          "fileHash": "8e24ea023eb293aaada6829a1cb2e501f606d364afba9c33db253195e9b3a1c2"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST007",
+      "version": 2,
+      "questionHash": "c4d4f850592493f01a957704fdbaf336ad190a4f446d6c171877dc1bf4f5ecef",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST007.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST007.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST007.card1.v2",
+          "version": 2,
+          "metadataHash": "21c4406900aac34756dc24a8bbe7f4c8f32e382a35100f541549c94306c5bbe2",
+          "fileHash": "6c1a18652046765b3068cb674b81910fdf9405d6138a363079e13c87f9e1a73e"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST007.card2.v2",
+          "version": 2,
+          "metadataHash": "8ede80d2d6e1fd8fe310c0af4d2297cf7ca8a67e5fe29c73db9940684fa48d2c",
+          "fileHash": "e4681bae49213a93365850b5d4631d00f871e4831600c4d39c1b6828f83b8922"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST007.card3.v2",
+          "version": 2,
+          "metadataHash": "395ed41d540b795d1b1c9b2630f0f99722812f3a02b6f4e5ca7eeed6a0d87480",
+          "fileHash": "99ae7b48e6b8f83b3c98050553bdd17e0d78e80f89fe9aa0e3903e046ee74cdd"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST007.card4.v2",
+          "version": 2,
+          "metadataHash": "e52174c2fafd84d523f092ca5e0742e9d1d341b75297da69d1c8d2c0e506042f",
+          "fileHash": "0e89b7ddb401b8b94a7383e354809c8878473d81545a491eb27f3ca3ed131f86"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST008",
+      "version": 2,
+      "questionHash": "d8b38b091c794388983d2facb0e2bfadf66a2c0bca5ee8818583972343d5206d",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST008.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST008.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST008.card1.v2",
+          "version": 2,
+          "metadataHash": "79b000b855cad3fcbe93a6db378edc656375cf24e4845c0078cd86d37cb29212",
+          "fileHash": "f5241791957738e887c56bd6c64865062e7be991514d497507491def0631346f"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST008.card2.v2",
+          "version": 2,
+          "metadataHash": "a4d65e564686678868f4e15c098ae7d36b3a62e3c89127576057bd4a3b8a5a7c",
+          "fileHash": "79b3ed8b477f890c4a8d2fc6308fc12fa62b3233591ee2579a4f22f6c50af48f"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST008.card3.v2",
+          "version": 2,
+          "metadataHash": "b8b20f64cb8fee71f3fbac8f643a98af13aec5a25450e1a1f46af8c1d5a6561f",
+          "fileHash": "38e17370a9b28d6afbc3b7d6719857fa3761d5418a6bec6627890a29f636bb91"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST008.card4.v2",
+          "version": 2,
+          "metadataHash": "a52693d1f5e6e064d48dfc2f826a780dfd882a002f95ba23621fb6e13b7d6b03",
+          "fileHash": "d3783ed18075bca231b98aa29c7afb625249f2055da128b26f4371961ffd124e"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST009",
+      "version": 2,
+      "questionHash": "6f0ce0132e8da34e40d513b42148102850f870a2f4bb72f31ca7186bd649e760",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST009.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST009.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST009.card1.v2",
+          "version": 2,
+          "metadataHash": "c6e3b972ad364f6fb2a552b87c8782ebbf0e0ed6f4c8883f7cfcf12cb7a7cd3c",
+          "fileHash": "d880c8a6931132c04d9912d2b930a31bf08b07b63709d9caca9c17430b87ca95"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST009.card2.v2",
+          "version": 2,
+          "metadataHash": "5daa1d9cefa317ff1846472c9b5b98d75d15a588dbb5bf633b77985f1d8ad909",
+          "fileHash": "e6853a8fbf206228919bd7c0eca502ea5df4bf6770af235967bcfa6df227db7b"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST009.card3.v2",
+          "version": 2,
+          "metadataHash": "71a81ab1639b7fd6774c385f07a20669e44f5f791fb69c55229e1b1f00eadc98",
+          "fileHash": "c9ee8dfb889e5eb6dcc9af8458bb08f5246b4637211a85654d2502ef7c958ae7"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST009.card4.v2",
+          "version": 2,
+          "metadataHash": "42ccdf80b4ea6d405924c0fd7bb39456ea08756d9d99fbb30249a478ab39bad7",
+          "fileHash": "be60c52fb9e0f6821d83fb4f85882c6774d7efe1b8441a2bbe9652faba08c19a"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "ST012",
+      "version": 2,
+      "questionHash": "1e331c2a6dbe97ed7eea878d695ad0960466c5a3a4782c907d81d39e1c77f60e",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "story.ST012.model.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "story.ST012.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card1.v2",
+          "version": 2,
+          "metadataHash": "b55353228f043b6db812e3038a0e4df68de976f15222b7122872e88a7010afc5",
+          "fileHash": "cce12e6f4b6d960e3c262b11472290e364bff028a146ff87349066797382b64b"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card2.v2",
+          "version": 2,
+          "metadataHash": "18a46845d361a7c2d4d569f67725d292f9bb3ea83a1008b765e0e723fbfabd1b",
+          "fileHash": "c7bda640fd6d071ddb036a0d850c7c49b2ae541678d78012eb3e1e7542f5be91"
+        },
+        {
+          "kind": "images",
+          "key": "story.ST012.card3.v2",
+          "version": 2,
+          "metadataHash": "4da3fff8eba8eb2f458fb487a3719b1246b0b19dc427ea927a3f82013277c751",
+          "fileHash": "73e38ae853469d6f4d90d6b06ba7cc270c8461478155a94a84f98ed7f8691911"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

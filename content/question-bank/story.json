@@ -88,8 +88,7 @@
     "skillId": "cause_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲种花。",
       "audioKey": "story.ST002.prompt.v1"
@@ -98,33 +97,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "小女孩怎样种花？开始准备了什么？"
+        "text": "看看“种花”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "种子刚放进去就马上发芽吗？"
+        "text": "比较“放入种子”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“种花”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -170,8 +169,7 @@
     "skillId": "daily_sequence",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲穿鞋出门。",
       "audioKey": "story.ST003.prompt.v1"
@@ -180,33 +178,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "小朋友怎样出门？出门前要做什么？"
+        "text": "看看“穿鞋出门”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "鞋子穿好以后呢？"
+        "text": "比较“穿好鞋子”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“穿鞋出门”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -246,8 +244,7 @@
     "skillId": "event_sequence",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲画画。",
       "audioKey": "story.ST004.prompt.v1"
@@ -256,33 +253,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "小女孩怎样画画？开始要准备什么？"
+        "text": "看看“画画”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "画好线条后做了什么？"
+        "text": "比较“画出小花”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“画画”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -328,8 +325,7 @@
     "skillId": "daily_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲准备点心。",
       "audioKey": "story.ST005.prompt.v1"
@@ -338,33 +334,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "小朋友怎样吃点心？吃之前做什么？"
+        "text": "看看“准备点心”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "吃完以后呢？"
+        "text": "比较“把点心放盘中”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“准备点心”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -410,8 +406,7 @@
     "skillId": "cause_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲下雨带伞。",
       "audioKey": "story.ST006.prompt.v1"
@@ -420,33 +415,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "下雨天怎样出门？为什么要拿伞？"
+        "text": "看看“下雨带伞”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "到地方后把伞放哪里？"
+        "text": "比较“拿好雨伞”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“下雨带伞”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -492,8 +487,7 @@
     "skillId": "problem_solution",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲寻找小球。",
       "audioKey": "story.ST007.prompt.v1"
@@ -502,33 +496,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "小朋友怎样找球？发现了什么问题？"
+        "text": "看看“寻找小球”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "后来在哪里找到了？"
+        "text": "比较“和家长一起寻找”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
       "exampleAnswers": [
         "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“寻找小球”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -574,8 +568,7 @@
     "skillId": "cooperative_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲搭积木。",
       "audioKey": "story.ST008.prompt.v1"
@@ -584,33 +577,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "两个朋友怎样搭城堡？他们先商量什么？"
+        "text": "看看“搭积木”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "哪里需要调整？"
+        "text": "比较“分工搭建”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
       "exampleAnswers": [
         "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“搭积木”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -649,8 +642,7 @@
     "skillId": "social_narrative",
     "difficulty": 4,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲玩具轮流玩。",
       "audioKey": "story.ST009.prompt.v1"
@@ -659,33 +651,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "两个人都想玩，怎么办？他们想了什么办法？"
+        "text": "看看“玩具轮流玩”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "等待时可以做什么？"
+        "text": "比较“提出轮流建议”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
       "exampleAnswers": [
         "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“玩具轮流玩”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",
@@ -873,8 +865,7 @@
     "skillId": "experience_narrative",
     "difficulty": 4,
     "mode": "teaching",
-    "type": "picture_order",
-    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
     "prompt": {
       "text": "请把图片排好，再讲一讲分享一天。",
       "audioKey": "story.ST012.prompt.v1"
@@ -883,33 +874,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "讲一讲小朋友的一天。早上做什么？"
+        "text": "看看“分享一天”中事情怎样开始。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "白天和晚上呢？"
+        "text": "比较“白天和朋友游戏”和其他画面的先后。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
       }
     ],
     "parentGuide": {
-      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 可以讲虚构人物，不索取真实个人信息。",
       "exampleAnswers": [
         "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
       ],
       "observationPoints": [
-        "是否能表达故事涉及的人物和事件",
-        "是否能表达先后或相关原因",
-        "排序和讲述分别需要哪些帮助"
+        "排序是否表达“分享一天”的合理先后",
+        "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",

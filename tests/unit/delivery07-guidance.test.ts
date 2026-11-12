@@ -21,7 +21,18 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST011']);
+    expect(stale.sort()).toEqual(['L001', 'S001', 'S007', 'S010', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST011', 'ST012']);
+  });
+  it('keeps complete story examples and open ordering in the integrated story drafts', () => {
+    for (const id of ['ST002','ST003','ST004','ST005','ST006','ST007','ST008','ST009','ST012']) {
+      const question = exerciseSchema.parse(bank.find((q: {id:string}) => q.id === id));
+      const proposal = revisions.find((r: {id:string}) => r.id === id);
+      if (question.type !== 'picture_order') throw new Error(`Expected story ordering: ${id}`);
+      expect(question.version).toBe(proposal.sourceVersion + 1);
+      expect(question.status).toBe('draft');
+      expect(question.hints[2].text).toContain(question.modelStory);
+      if (id === 'ST008' || id === 'ST009') expect(question.orderRule.kind).toBe('parent_review');
+    }
   });
   it('integrates the selected drafts without turning examples into unique answers', () => {
     for (const id of ['S007','S010','S018','S020','ST011']) {
