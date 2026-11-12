@@ -282,4 +282,21 @@ ST001、ST002 主题和顺序来自可读聊天；其余故事、难度、提示
 
 内容审核逐题核对指令明确、图片唯一性或多解标注、场景合理、鼓励语温和、家长引导不过度代答。补充故事需重点确认顺序规则与年龄适配。
 
-当前完成的是 66 组草稿规格，生产题库 JSON、66 组正式素材、统一音色与内容审核仍待后续阶段完成，不计为已发布可运行题库。
+当前已有 66 组通过结构校验的 JSON 草稿。178 个图片引用对应 157 个原创简化卡通 SVG，同语义素材复用；图片仍为 draft。统一音色、正式音频、人工内容审核与目标儿童实际理解情况尚未验收，不计为已发布可运行题库。
+
+## 9. 草稿插画与逐题审阅图重现
+
+以下命令从项目根目录执行，需要 Python 3、Node 和已安装的 Playwright Chromium。脚本会更新草稿 SVG 与 manifest 图片条目；不生成音频、不批准题目发布。脚本间通过共享绘图逻辑重现各批次，按此顺序执行：
+
+```sh
+python scripts/illustrations/generate-common.py
+python scripts/illustrations/generate-attributes.py
+python scripts/illustrations/generate-planting.py
+python scripts/illustrations/generate-story-social.py
+python scripts/illustrations/generate-listen-context.py
+python scripts/illustrations/review.py
+node scripts/illustrations/screenshot-review.mjs
+pnpm exec vitest run tests/unit/illustrations
+```
+
+本地忽略目录 `output/content-review` 中的 listen.html、speak.html、story.html 展示全部题目与图片；`*-final.png` 为每六题一组的渲染审阅图。自动检查覆盖引用、真实文件、XML、尺寸、alt 和草稿状态；人工审核还需确认动作与关系可辨认、选择题无歧义、故事连续合理，不能以文件数量或结构检查替代。

@@ -1,6 +1,1431 @@
 {
   "version": 1,
-  "images": {},
+  "images": {
+    "listen.L001.option1.v1": {
+      "src": "/assets/images/l001-cat.svg",
+      "alt": "一只坐着的小猫",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L001.option2.v1": {
+      "src": "/assets/images/l001-dog.svg",
+      "alt": "一只坐着的小狗",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L001.option3.v1": {
+      "src": "/assets/images/l001-rabbit.svg",
+      "alt": "一只坐着的小兔",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S001.scene.v1": {
+      "src": "/assets/images/s001-sleeping-cat.svg",
+      "alt": "小猫在沙发上睡觉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST001.card1.v1": {
+      "src": "/assets/images/st001-wash-1.svg",
+      "alt": "打开水龙头",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST001.card2.v1": {
+      "src": "/assets/images/st001-wash-2.svg",
+      "alt": "水流下，双手伸向水流",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST001.card3.v1": {
+      "src": "/assets/images/st001-wash-3.svg",
+      "alt": "双手搓出洗手液泡沫",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST001.card4.v1": {
+      "src": "/assets/images/st001-wash-4.svg",
+      "alt": "擦干双手，水龙头关闭",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L002.option1.v1": {
+      "src": "/assets/images/l001-dog.svg",
+      "alt": "小狗",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L002.option2.v1": {
+      "src": "/assets/images/l001-cat.svg",
+      "alt": "小猫",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L002.option3.v1": {
+      "src": "/assets/images/bird.svg",
+      "alt": "小鸟",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L003.option1.v1": {
+      "src": "/assets/images/l001-rabbit.svg",
+      "alt": "小兔",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L003.option2.v1": {
+      "src": "/assets/images/fish.svg",
+      "alt": "小鱼",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L003.option3.v1": {
+      "src": "/assets/images/l001-cat.svg",
+      "alt": "小猫",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L004.option1.v1": {
+      "src": "/assets/images/apple.svg",
+      "alt": "苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L004.option2.v1": {
+      "src": "/assets/images/banana.svg",
+      "alt": "香蕉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L004.option3.v1": {
+      "src": "/assets/images/orange.svg",
+      "alt": "橘子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L005.option1.v1": {
+      "src": "/assets/images/banana.svg",
+      "alt": "香蕉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L005.option2.v1": {
+      "src": "/assets/images/pear.svg",
+      "alt": "梨子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L005.option3.v1": {
+      "src": "/assets/images/grapes.svg",
+      "alt": "葡萄",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L006.option1.v1": {
+      "src": "/assets/images/cup.svg",
+      "alt": "杯子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L006.option2.v1": {
+      "src": "/assets/images/bowl.svg",
+      "alt": "碗",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L006.option3.v1": {
+      "src": "/assets/images/plate.svg",
+      "alt": "盘子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L011.option1.v1": {
+      "src": "/assets/images/l011-1.svg",
+      "alt": "红球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L011.option2.v1": {
+      "src": "/assets/images/l011-2.svg",
+      "alt": "蓝球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L011.option3.v1": {
+      "src": "/assets/images/l011-3.svg",
+      "alt": "黄球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L012.option1.v1": {
+      "src": "/assets/images/l012-1.svg",
+      "alt": "大积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L012.option2.v1": {
+      "src": "/assets/images/l012-2.svg",
+      "alt": "中积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L012.option3.v1": {
+      "src": "/assets/images/l012-3.svg",
+      "alt": "小积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L013.option1.v1": {
+      "src": "/assets/images/l013-1.svg",
+      "alt": "桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L013.option2.v1": {
+      "src": "/assets/images/l013-2.svg",
+      "alt": "桌下",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L013.option3.v1": {
+      "src": "/assets/images/l013-3.svg",
+      "alt": "书包里",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L014.option1.v1": {
+      "src": "/assets/images/l014-1.svg",
+      "alt": "椅子下",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L014.option2.v1": {
+      "src": "/assets/images/l014-2.svg",
+      "alt": "桌子上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L014.option3.v1": {
+      "src": "/assets/images/l014-3.svg",
+      "alt": "盒子里",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L015.option1.v1": {
+      "src": "/assets/images/l015-1.svg",
+      "alt": "红球入盒",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L015.option2.v1": {
+      "src": "/assets/images/l015-2.svg",
+      "alt": "蓝球入盒",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L015.option3.v1": {
+      "src": "/assets/images/l015-3.svg",
+      "alt": "红球在盒上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L016.option1.v1": {
+      "src": "/assets/images/l016-1.svg",
+      "alt": "熊在椅上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L016.option2.v1": {
+      "src": "/assets/images/l016-2.svg",
+      "alt": "熊在椅下",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L016.option3.v1": {
+      "src": "/assets/images/l016-3.svg",
+      "alt": "熊在床上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L017.option1.v1": {
+      "src": "/assets/images/l017-1.svg",
+      "alt": "书在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L017.option2.v1": {
+      "src": "/assets/images/l017-2.svg",
+      "alt": "书在地上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L017.option3.v1": {
+      "src": "/assets/images/l017-3.svg",
+      "alt": "书在包里",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L018.option1.v1": {
+      "src": "/assets/images/l018-1.svg",
+      "alt": "给妈妈杯子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L018.option2.v1": {
+      "src": "/assets/images/l018-2.svg",
+      "alt": "给爸爸杯子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L018.option3.v1": {
+      "src": "/assets/images/l018-3.svg",
+      "alt": "给妈妈球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option1.frame1.v1": {
+      "src": "/assets/images/seq-01.svg",
+      "alt": "拿苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option1.frame2.v1": {
+      "src": "/assets/images/seq-02.svg",
+      "alt": "把苹果放进盘子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option2.frame1.v1": {
+      "src": "/assets/images/seq-02.svg",
+      "alt": "把苹果放进盘子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option2.frame2.v1": {
+      "src": "/assets/images/seq-01.svg",
+      "alt": "拿苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option3.frame1.v1": {
+      "src": "/assets/images/seq-01.svg",
+      "alt": "拿苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L019.option3.frame2.v1": {
+      "src": "/assets/images/seq-03.svg",
+      "alt": "拿着苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option1.frame1.v1": {
+      "src": "/assets/images/seq-04.svg",
+      "alt": "拿蓝色积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option1.frame2.v1": {
+      "src": "/assets/images/seq-05.svg",
+      "alt": "把红色积木放进盒子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option2.frame1.v1": {
+      "src": "/assets/images/seq-05.svg",
+      "alt": "把红色积木放进盒子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option2.frame2.v1": {
+      "src": "/assets/images/seq-04.svg",
+      "alt": "拿蓝色积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option3.frame1.v1": {
+      "src": "/assets/images/seq-06.svg",
+      "alt": "拿红色积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L020.option3.frame2.v1": {
+      "src": "/assets/images/seq-07.svg",
+      "alt": "拿着红色积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option1.frame1.v1": {
+      "src": "/assets/images/seq-08.svg",
+      "alt": "把书放在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option1.frame2.v1": {
+      "src": "/assets/images/seq-09.svg",
+      "alt": "拿起球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option2.frame1.v1": {
+      "src": "/assets/images/seq-09.svg",
+      "alt": "拿起球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option2.frame2.v1": {
+      "src": "/assets/images/seq-08.svg",
+      "alt": "把书放在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option3.frame1.v1": {
+      "src": "/assets/images/seq-08.svg",
+      "alt": "把书放在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L021.option3.frame2.v1": {
+      "src": "/assets/images/seq-10.svg",
+      "alt": "书留在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option1.frame1.v1": {
+      "src": "/assets/images/seq-11.svg",
+      "alt": "穿鞋",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option1.frame2.v1": {
+      "src": "/assets/images/seq-12.svg",
+      "alt": "出门",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option2.frame1.v1": {
+      "src": "/assets/images/seq-12.svg",
+      "alt": "出门",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option2.frame2.v1": {
+      "src": "/assets/images/seq-11.svg",
+      "alt": "穿鞋",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option3.frame1.v1": {
+      "src": "/assets/images/seq-13.svg",
+      "alt": "睡觉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L022.option3.frame2.v1": {
+      "src": "/assets/images/seq-14.svg",
+      "alt": "继续睡觉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option1.frame1.v1": {
+      "src": "/assets/images/seq-15.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option1.frame2.v1": {
+      "src": "/assets/images/seq-16.svg",
+      "alt": "吃点心",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option2.frame1.v1": {
+      "src": "/assets/images/seq-16.svg",
+      "alt": "吃点心",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option2.frame2.v1": {
+      "src": "/assets/images/seq-15.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option3.frame1.v1": {
+      "src": "/assets/images/seq-15.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L023.option3.frame2.v1": {
+      "src": "/assets/images/seq-17.svg",
+      "alt": "擦干双手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option1.frame1.v1": {
+      "src": "/assets/images/seq-18.svg",
+      "alt": "给小猫倒水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option1.frame2.v1": {
+      "src": "/assets/images/seq-19.svg",
+      "alt": "把水碗放在地上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option2.frame1.v1": {
+      "src": "/assets/images/seq-19.svg",
+      "alt": "把水碗放在地上",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option2.frame2.v1": {
+      "src": "/assets/images/seq-18.svg",
+      "alt": "给小猫倒水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option3.frame1.v1": {
+      "src": "/assets/images/seq-18.svg",
+      "alt": "给小猫倒水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L024.option3.frame2.v1": {
+      "src": "/assets/images/seq-20.svg",
+      "alt": "拿着水碗",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST002.card1.v1": {
+      "src": "/assets/images/st002-plant-1.svg",
+      "alt": "准备花盆",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST002.card2.v1": {
+      "src": "/assets/images/st002-plant-2.svg",
+      "alt": "放入种子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST002.card3.v1": {
+      "src": "/assets/images/st002-plant-3.svg",
+      "alt": "浇水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST002.card4.v1": {
+      "src": "/assets/images/st002-plant-4.svg",
+      "alt": "种子发芽",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L007.option1.v1": {
+      "src": "/assets/images/l007-1.svg",
+      "alt": "刷牙",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L007.option2.v1": {
+      "src": "/assets/images/l007-2.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L007.option3.v1": {
+      "src": "/assets/images/l007-3.svg",
+      "alt": "吃饭",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L008.option1.v1": {
+      "src": "/assets/images/l008-1.svg",
+      "alt": "睡觉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L008.option2.v1": {
+      "src": "/assets/images/l008-2.svg",
+      "alt": "跑步",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L008.option3.v1": {
+      "src": "/assets/images/l008-3.svg",
+      "alt": "吃饭",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L009.option1.v1": {
+      "src": "/assets/images/l009-1.svg",
+      "alt": "跳绳",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L009.option2.v1": {
+      "src": "/assets/images/l009-2.svg",
+      "alt": "看书",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L009.option3.v1": {
+      "src": "/assets/images/l009-3.svg",
+      "alt": "画画",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L010.option1.v1": {
+      "src": "/assets/images/l010-1.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L010.option2.v1": {
+      "src": "/assets/images/l010-2.svg",
+      "alt": "刷牙",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L010.option3.v1": {
+      "src": "/assets/images/l010-3.svg",
+      "alt": "洗脸",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S002.scene.v1": {
+      "src": "/assets/images/s002-scene.svg",
+      "alt": "小女孩在公园跳绳",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S003.scene.v1": {
+      "src": "/assets/images/s003-scene.svg",
+      "alt": "小朋友在洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S004.scene.v1": {
+      "src": "/assets/images/s004-scene.svg",
+      "alt": "妈妈在厨房做饭",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S005.scene.v1": {
+      "src": "/assets/images/s005-scene.svg",
+      "alt": "小狗在草地上追球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S006.scene.v1": {
+      "src": "/assets/images/s006-scene.svg",
+      "alt": "两个小朋友搭积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST003.card1.v1": {
+      "src": "/assets/images/st003-1.svg",
+      "alt": "准备鞋子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST003.card2.v1": {
+      "src": "/assets/images/st003-2.svg",
+      "alt": "穿好鞋子",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST003.card3.v1": {
+      "src": "/assets/images/st003-3.svg",
+      "alt": "和家长一起出门",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST004.card1.v1": {
+      "src": "/assets/images/st004-1.svg",
+      "alt": "准备纸笔",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST004.card2.v1": {
+      "src": "/assets/images/st004-2.svg",
+      "alt": "画出小花",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST004.card3.v1": {
+      "src": "/assets/images/st004-3.svg",
+      "alt": "涂上颜色",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST004.card4.v1": {
+      "src": "/assets/images/st004-4.svg",
+      "alt": "展示画作",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST005.card1.v1": {
+      "src": "/assets/images/st005-1.svg",
+      "alt": "洗手",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST005.card2.v1": {
+      "src": "/assets/images/st005-2.svg",
+      "alt": "把点心放盘中",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST005.card3.v1": {
+      "src": "/assets/images/st005-3.svg",
+      "alt": "坐好吃点心",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST005.card4.v1": {
+      "src": "/assets/images/st005-4.svg",
+      "alt": "整理桌面",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S007.scene.v1": {
+      "src": "/assets/images/s007-scene.svg",
+      "alt": "小朋友吃苹果",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S008.scene.v1": {
+      "src": "/assets/images/s008-scene.svg",
+      "alt": "小狗跑",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S009.scene.v1": {
+      "src": "/assets/images/s009-scene.svg",
+      "alt": "小女孩画画",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S010.scene.v1": {
+      "src": "/assets/images/s010-scene.svg",
+      "alt": "小朋友搭积木",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S011.scene.v1": {
+      "src": "/assets/images/s011-scene.svg",
+      "alt": "小猫喝水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S012.scene.v1": {
+      "src": "/assets/images/s012-scene.svg",
+      "alt": "男孩找球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST006.card1.v1": {
+      "src": "/assets/images/st006-1.svg",
+      "alt": "看见外面下雨",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST006.card2.v1": {
+      "src": "/assets/images/st006-2.svg",
+      "alt": "拿好雨伞",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST006.card3.v1": {
+      "src": "/assets/images/st006-3.svg",
+      "alt": "和家长撑伞出门",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST006.card4.v1": {
+      "src": "/assets/images/st006-4.svg",
+      "alt": "到达后收伞",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST007.card1.v1": {
+      "src": "/assets/images/st007-1.svg",
+      "alt": "发现球不见了",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST007.card2.v1": {
+      "src": "/assets/images/st007-2.svg",
+      "alt": "和家长一起寻找",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST007.card3.v1": {
+      "src": "/assets/images/st007-3.svg",
+      "alt": "在椅子下发现球",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST007.card4.v1": {
+      "src": "/assets/images/st007-4.svg",
+      "alt": "把球收好",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST011.card1.v1": {
+      "src": "/assets/images/st011-1.svg",
+      "alt": "看今天需要的物品",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST011.card2.v1": {
+      "src": "/assets/images/st011-2.svg",
+      "alt": "整理书本",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST011.card3.v1": {
+      "src": "/assets/images/st011-3.svg",
+      "alt": "放好水杯",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST011.card4.v1": {
+      "src": "/assets/images/st011-4.svg",
+      "alt": "检查并关好书包",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S013.scene.v1": {
+      "src": "/assets/images/s013-scene.svg",
+      "alt": "你今天在幼儿园玩了什么？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S014.scene.v1": {
+      "src": "/assets/images/s014-scene.svg",
+      "alt": "你和谁一起玩？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S015.scene.v1": {
+      "src": "/assets/images/s015-scene.svg",
+      "alt": "你最喜欢哪个游戏？为什么？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S016.scene.v1": {
+      "src": "/assets/images/s016-scene.svg",
+      "alt": "如果下雨不能出去玩，你还可以玩什么？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S017.scene.v1": {
+      "src": "/assets/images/s017-scene.svg",
+      "alt": "朋友不开心，你可以说什么？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S018.scene.v1": {
+      "src": "/assets/images/s018-scene.svg",
+      "alt": "如果没听懂别人说的话，你可以怎么说？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S019.scene.v1": {
+      "src": "/assets/images/s019-scene.svg",
+      "alt": "加入小朋友的游戏",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S020.scene.v1": {
+      "src": "/assets/images/s020-scene.svg",
+      "alt": "想借别人的玩具",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S021.scene.v1": {
+      "src": "/assets/images/s021-scene.svg",
+      "alt": "等待玩具",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S022.scene.v1": {
+      "src": "/assets/images/s022-scene.svg",
+      "alt": "两人都想玩",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S023.scene.v1": {
+      "src": "/assets/images/s023-scene.svg",
+      "alt": "朋友摔倒",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "speak.S024.scene.v1": {
+      "src": "/assets/images/s024-scene.svg",
+      "alt": "和朋友聊天",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST008.card1.v1": {
+      "src": "/assets/images/st008-1.svg",
+      "alt": "一起商量",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST008.card2.v1": {
+      "src": "/assets/images/st008-2.svg",
+      "alt": "分工搭建",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST008.card3.v1": {
+      "src": "/assets/images/st008-3.svg",
+      "alt": "共同调整",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST008.card4.v1": {
+      "src": "/assets/images/st008-4.svg",
+      "alt": "欣赏城堡",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST009.card1.v1": {
+      "src": "/assets/images/st009-1.svg",
+      "alt": "两人都想玩",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST009.card2.v1": {
+      "src": "/assets/images/st009-2.svg",
+      "alt": "提出轮流建议",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST009.card3.v1": {
+      "src": "/assets/images/st009-3.svg",
+      "alt": "一人玩另一人等待",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST009.card4.v1": {
+      "src": "/assets/images/st009-4.svg",
+      "alt": "交换玩具",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST010.card1.v1": {
+      "src": "/assets/images/st010-1.svg",
+      "alt": "注意到朋友低落",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST010.card2.v1": {
+      "src": "/assets/images/st010-2.svg",
+      "alt": "询问并听他说",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST010.card3.v1": {
+      "src": "/assets/images/st010-3.svg",
+      "alt": "提供陪伴",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST010.card4.v1": {
+      "src": "/assets/images/st010-4.svg",
+      "alt": "朋友表达感受",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST012.card1.v1": {
+      "src": "/assets/images/st012-1.svg",
+      "alt": "早上和家长出门",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST012.card2.v1": {
+      "src": "/assets/images/st012-2.svg",
+      "alt": "白天和朋友游戏",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "story.ST012.card3.v1": {
+      "src": "/assets/images/st012-3.svg",
+      "alt": "晚上回家分享",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L025.option1.v1": {
+      "src": "/assets/images/l025-1.svg",
+      "alt": "防止淋湿",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L025.option2.v1": {
+      "src": "/assets/images/l025-2.svg",
+      "alt": "因为很热",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L025.option3.v1": {
+      "src": "/assets/images/l025-3.svg",
+      "alt": "因为太阳大",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L026.option1.v1": {
+      "src": "/assets/images/l026-1.svg",
+      "alt": "吃猫粮",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L026.option2.v1": {
+      "src": "/assets/images/l026-2.svg",
+      "alt": "睡觉",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L026.option3.v1": {
+      "src": "/assets/images/l026-3.svg",
+      "alt": "游泳",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L027.option1.v1": {
+      "src": "/assets/images/l027-1.svg",
+      "alt": "拿抹布擦水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L027.option2.v1": {
+      "src": "/assets/images/l027-2.svg",
+      "alt": "继续倒水",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L027.option3.v1": {
+      "src": "/assets/images/l027-3.svg",
+      "alt": "跑开",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L028.option1.v1": {
+      "src": "/assets/images/l028-1.svg",
+      "alt": "留在安全的地方并找老师帮忙",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L028.option2.v1": {
+      "src": "/assets/images/l028-2.svg",
+      "alt": "跟陌生人走",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L028.option3.v1": {
+      "src": "/assets/images/l028-3.svg",
+      "alt": "自己乱跑",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L029.option1.v1": {
+      "src": "/assets/images/l029-1.svg",
+      "alt": "你还好吗？我去叫老师",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L029.option2.v1": {
+      "src": "/assets/images/l029-2.svg",
+      "alt": "哈哈",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L029.option3.v1": {
+      "src": "/assets/images/l029-3.svg",
+      "alt": "不理他",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L030.option1.v1": {
+      "src": "/assets/images/l030-1.svg",
+      "alt": "我可以等你玩好再玩吗？",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L030.option2.v1": {
+      "src": "/assets/images/l030-2.svg",
+      "alt": "抢过来",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    },
+    "listen.L030.option3.v1": {
+      "src": "/assets/images/l030-3.svg",
+      "alt": "大声喊",
+      "width": 480,
+      "height": 360,
+      "version": 1,
+      "status": "draft"
+    }
+  },
   "audio": {},
   "animations": {}
 }
