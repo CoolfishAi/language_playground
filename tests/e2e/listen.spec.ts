@@ -137,6 +137,16 @@ test('L026 展示游泳草稿并保留既有选项', async ({page}) => {
  await page.getByRole('button',{name:'吃猫粮',exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+for (const [id,answer,clue] of [['L019','第1张：拿苹果；第2张：把苹果放进盘子','苹果和盘子'],['L020','第1张：拿蓝色积木；第2张：把红色积木放进盒子','积木是什么颜色'],['L021','第1张：把书放在桌上；第2张：拿起球','书和球']] as const) test(`${id} 两步顺序草稿支持分层提示`, async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,[id],true); await page.goto('/child/exercise/listen');
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByText(new RegExp(clue))).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.getByRole('button',{name:answer,exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const [id,answer,clue] of [['L008','睡觉','小猫的眼睛和身体'],['L011','红球','每个球是什么颜色'],['L014','椅子下','球和旁边的东西']] as const) test(`${id} 训练草稿支持分层提示`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,[id],true); await page.goto('/child/exercise/listen');

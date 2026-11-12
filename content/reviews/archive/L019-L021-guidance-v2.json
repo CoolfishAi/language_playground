@@ -1,0 +1,236 @@
+{
+  "formatVersion": 1,
+  "reason": "两步顺序课程引导整合前的待审核快照",
+  "entries": [
+    {
+      "id": "L019",
+      "version": 2,
+      "questionHash": "eeb44f9954cad2db4c3487f44252ffe00ff063bf777f104e0d2de8fc490ee1f3",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L019.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L019.hold.v2",
+          "version": 2,
+          "metadataHash": "0b98c68a871ddf0d2f12e181a09db5347d5ffea510b618e9afa60840275a3c3f",
+          "fileHash": "75dfbadf372fd695386f8138fc85e069157c1142caa54bccea17167370330bbe"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L019.place-plate.v2",
+          "version": 2,
+          "metadataHash": "c3887fe79eff5fc21188d4e6039c7197bece7a94895566ff651c9da117c289d8",
+          "fileHash": "47b33bdbb3ca9dbeb269f5e9d44f428bfe33b938ecb35c5c4ef5150f14b660ae"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L019.take-plate.v2",
+          "version": 2,
+          "metadataHash": "18feac1fcb9e4a744f902db45d0631d6c774f23e3982a498ce673532902efdee",
+          "fileHash": "122ffa98d2fa9f390d8aadafc202e73bdae1e109fe7dfb37c4fc379ba895aa3c"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L019.take-table.v2",
+          "version": 2,
+          "metadataHash": "03b5685885995ea4f2e4549ec5b7058d4d3f2e37cabe99c5d26f9984ba236e32",
+          "fileHash": "1593229c9957adec41b0d6e63081f9c4336bb710e9a3fe33d2ef57320cba9e45"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L020",
+      "version": 2,
+      "questionHash": "e1e0bcfd09eb2fe6e23b462a8e7c2e1baa117d2c8fb4d21c4974007d2b8cae8d",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L020.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L020.blue-after-red.v2",
+          "version": 2,
+          "metadataHash": "988eef638ec4cfb2bcdc466cd9deb563d66aa6d877cc1c068f1f0c5056b30cd2",
+          "fileHash": "8d28e8867321c8188166acb01cf31f31477ecd1445f01bf51cb4194378211b91"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L020.blue-pick.v2",
+          "version": 2,
+          "metadataHash": "1c4715bdf32145015713be29b82f78e8eb1839a32ce53d306b2f500ce19752a2",
+          "fileHash": "439a95ee295b52ca5dc2d732b7e39b34f8c03060d58a6b860b1f50e5d08cfcb1"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L020.red-hold.v2",
+          "version": 2,
+          "metadataHash": "bd1c86644bc0168e84d9167be461cfa88ff66ee0d26e7e2ffc6e9482b9c79d0b",
+          "fileHash": "dc11444e5ebdf5354beccf6f8ed20894fbf659915e2e87a2692249f7b4b7be8b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L020.red-in-box.v2",
+          "version": 2,
+          "metadataHash": "2eecb03accd10def2d0ee0ac8aad75ffa7baa3d74a6a9cd89375d98c2b9924b3",
+          "fileHash": "cfc7ae9d6fac07b4aaf8058ac9d090ca96f0c45af44e44767c07ae03cfb36d2a"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L020.red-pick.v2",
+          "version": 2,
+          "metadataHash": "53a965a9fd61d9de51241c0560b9e07d00829142657ea588cd867336858d9085",
+          "fileHash": "9b6ce343449ac366a91f117f4ad690925fa2fd6e59eb344077d0e3e8f9c446cf"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L021",
+      "version": 2,
+      "questionHash": "8990fec592a1b4f45c022555199637207eb0a5c8ca85edd58aa5950ae0747dbb",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L021.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.book-stays.v2",
+          "version": 2,
+          "metadataHash": "39ab60eb9026bd60a45f2ae679a106125721c1dffcbc0903be92bd11022f66c7",
+          "fileHash": "a16889fc69a02a566cdf3b48acb69e5a7dba2343939c97c99abc866ae41b4ca0"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.pick-ball-after-book.v2",
+          "version": 2,
+          "metadataHash": "4a8c8710fe4baf139eae1da4346033fb0d8658938aa4f6f4113f67d17ae7650b",
+          "fileHash": "1fc66409daafbd9ee476da973e5fe2c3c546c74e392e899474b6b39529feac39"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.pick-ball-first.v2",
+          "version": 2,
+          "metadataHash": "4972f56922eb356419046a670c9771f9e8f577849082e957fa8f8ca78936a331",
+          "fileHash": "50e471fc7cbefe5747d8e898efbdc482d991dd120daedbac484099288dcd3936"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.place-book-after-ball.v2",
+          "version": 2,
+          "metadataHash": "75d2c46c813c31196b630b11bb16a6a8a12e9a90b6fe13e58d820dad17dfda8c",
+          "fileHash": "194e2a6fd1258a340e37f4b7d64602373386c1edebcf49b580c0145125459586"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.place-book.v2",
+          "version": 2,
+          "metadataHash": "24137330ec4b24e0a95eb0a74d23d8d4e0dc23e4863c0b300cb3672ff752e4a8",
+          "fileHash": "ce7fbe4d48fe93b9c6913218e3f74e8d8e1f7e357ba2bcc287d3dabcb0d31344"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

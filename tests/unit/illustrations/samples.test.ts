@@ -159,7 +159,7 @@ describe('draft illustration samples', () => {
   it('uses distinct L019 action drafts with the placed apple resting on the plate', () => {
     const q = validateBank(listen).find(item => item.id === 'L019');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L019');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
@@ -195,7 +195,7 @@ describe('draft illustration samples', () => {
   it('keeps the L021 draft scenes consistent across the three sequences', () => {
     const q = validateBank(listen).find(item => item.id === 'L021');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L021');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
@@ -213,7 +213,7 @@ describe('draft illustration samples', () => {
   it('uses the five L020 draft scenes in the intended two-step sequences', () => {
     const q = validateBank(listen).find(item => item.id === 'L020');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L020');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([

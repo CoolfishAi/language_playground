@@ -1122,7 +1122,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
       "audioKey": "listen.L019.prompt.v1"
@@ -1131,29 +1131,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组第一张和第二张，苹果和盘子发生了什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先拿苹果，再把苹果放进盘子。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [
@@ -1211,7 +1211,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
       "audioKey": "listen.L020.prompt.v1"
@@ -1220,29 +1220,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组第一张和第二张，积木是什么颜色？发生了什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先拿蓝色积木，再把红色积木放进盒子。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [
@@ -1300,7 +1300,7 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片顺序",
+    "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
     "prompt": {
       "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
       "audioKey": "listen.L021.prompt.v1"
@@ -1309,29 +1309,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，先做什么，再做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每组左边和右边，书和球分别发生了什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指着两张图示范：“先把书放在桌上，再拿起球。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [
