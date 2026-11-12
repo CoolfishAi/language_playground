@@ -1864,6 +1864,54 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L012.option1.v2": {
+      "src": "/assets/images/l012-draft-v2-1.svg",
+      "alt": "一块大积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L012.option2.v2": {
+      "src": "/assets/images/l012-draft-v2-2.svg",
+      "alt": "一块中等大小的积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L012.option3.v2": {
+      "src": "/assets/images/l012-draft-v2-3.svg",
+      "alt": "一块小积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L013.option1.v2": {
+      "src": "/assets/images/l013-draft-v2-1.svg",
+      "alt": "书放在桌面上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L013.option2.v2": {
+      "src": "/assets/images/l013-draft-v2-2.svg",
+      "alt": "书放在桌子下方",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L013.option3.v2": {
+      "src": "/assets/images/l013-draft-v2-3.svg",
+      "alt": "书放在书包里面",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

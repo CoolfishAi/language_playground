@@ -21,6 +21,6 @@ for index, question in enumerate(questions[10:12]):
             x, y = 240-size/2, 287-size
             body = f'<path d="M91 287 H389" fill="none" stroke="#c7c0b8"/><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="8" fill="#8cccf2"/><path d="M86 123 V287 M80 123 H93 M80 164 H93 M80 205 H93 M80 246 H93 M80 287 H93" fill="none" stroke="#aab5b3"/>'
         (root/name).write_text(wrap(body), encoding='utf-8')
-        manifest['images'][option['imageKey']] = {'src':'/assets/images/'+name,'alt':option['label'],'width':480,'height':360,'version':1,'status':'draft'}
+        manifest['images'][f'listen.{question["id"]}.option{i+1}.v1'] = {'src':'/assets/images/'+name,'alt':option['label'],'width':480,'height':360,'version':1,'status':'draft'}
 path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
 print('Registered six colour and size option references')

@@ -720,23 +720,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "大积木",
-        "imageKey": "listen.L012.option1.v1"
+        "imageKey": "listen.L012.option1.v2"
       },
       {
         "id": "option2",
         "label": "中积木",
-        "imageKey": "listen.L012.option2.v1"
+        "imageKey": "listen.L012.option2.v2"
       },
       {
         "id": "option3",
         "label": "小积木",
-        "imageKey": "listen.L012.option3.v1"
+        "imageKey": "listen.L012.option3.v2"
       }
     ],
     "acceptedOptionIds": [
@@ -782,23 +782,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "桌上",
-        "imageKey": "listen.L013.option1.v1"
+        "imageKey": "listen.L013.option1.v2"
       },
       {
         "id": "option2",
         "label": "桌下",
-        "imageKey": "listen.L013.option2.v1"
+        "imageKey": "listen.L013.option2.v2"
       },
       {
         "id": "option3",
         "label": "书包里",
-        "imageKey": "listen.L013.option3.v1"
+        "imageKey": "listen.L013.option3.v2"
       }
     ],
     "acceptedOptionIds": [

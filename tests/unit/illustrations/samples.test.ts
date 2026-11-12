@@ -42,7 +42,7 @@ describe('draft illustration samples', () => {
       expect(Object.keys(manifest.images)).toContain(`story.ST002.card${i}.v2`);
     }
   });
-  it.each(['L007', 'L009', 'L010'])('keeps both versions of %s action pictures', id => {
+  it.each(['L007', 'L009', 'L010', 'L012', 'L013'])('keeps both versions of %s pictures', id => {
     const exercise = validateBank(listen).find(q => q.id === id);
     expect(exercise?.version).toBe(2);
     expect(exercise?.status).toBe('draft');
