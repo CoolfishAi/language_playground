@@ -1792,6 +1792,30 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L007.option1.v2": {
+      "src": "/assets/images/l007-action-v2-1.svg",
+      "alt": "小朋友把牙刷放在嘴边刷牙",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L007.option2.v2": {
+      "src": "/assets/images/l007-action-v2-2.svg",
+      "alt": "小朋友在水龙头的水流下洗手",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L007.option3.v2": {
+      "src": "/assets/images/l007-action-v2-3.svg",
+      "alt": "小朋友用勺子吃盘里的食物",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

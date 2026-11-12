@@ -410,23 +410,23 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
         "id": "option1",
         "label": "刷牙",
-        "imageKey": "listen.L007.option1.v1"
+        "imageKey": "listen.L007.option1.v2"
       },
       {
         "id": "option2",
         "label": "洗手",
-        "imageKey": "listen.L007.option2.v1"
+        "imageKey": "listen.L007.option2.v2"
       },
       {
         "id": "option3",
         "label": "吃饭",
-        "imageKey": "listen.L007.option3.v1"
+        "imageKey": "listen.L007.option3.v2"
       }
     ],
     "acceptedOptionIds": [

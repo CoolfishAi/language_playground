@@ -42,6 +42,15 @@ describe('draft illustration samples', () => {
       expect(Object.keys(manifest.images)).toContain(`story.ST002.card${i}.v2`);
     }
   });
+  it('keeps both versions of L007 while the draft uses the new action pictures', () => {
+    const exercise = validateBank(listen).find(q => q.id === 'L007');
+    expect(exercise?.version).toBe(2);
+    expect(exercise?.status).toBe('draft');
+    if (!exercise || exercise.type !== 'picture_select') throw new Error('Missing L007');
+    expect(exercise.acceptedOptionIds).toEqual(['option1']);
+    expect(exercise.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.L007.option${i}.v2`));
+    for (const i of [1, 2, 3]) expect(Object.keys(manifest.images)).toContain(`listen.L007.option${i}.v1`);
+  });
   it('references versioned draft images for every story without discarding v1', () => {
     for (const question of validateBank(story)) {
       expect(question.version, question.id).toBe(2);
