@@ -44,12 +44,21 @@ describe('draft illustration samples', () => {
   });
   it.each(['L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017'])('keeps both versions of %s pictures', id => {
     const exercise = validateBank(listen).find(q => q.id === id);
-    expect(exercise?.version).toBe(id === 'L012' ? 2 : 3);
+    expect(exercise?.version).toBe(3);
     expect(exercise?.status).toBe('draft');
     if (!exercise || exercise.type !== 'picture_select') throw new Error(`Missing ${id}`);
     expect(exercise.acceptedOptionIds).toEqual(['option1']);
-    expect(exercise.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.${id}.option${i}.v2`));
+    expect(exercise.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.${id}.option${i}.v${id === 'L012' ? 3 : 2}`));
     for (const i of [1, 2, 3]) expect(Object.keys(manifest.images)).toContain(`listen.${id}.option${i}.v1`);
+  });
+  it('enlarges all L012 blocks with the same transform while retaining the previous drafts', () => {
+    for (const i of [1, 2, 3]) {
+      const entry = manifest.images[`listen.L012.option${i}.v3` as keyof typeof manifest.images];
+      expect(entry.status).toBe('draft');
+      const doc = new DOMParser().parseFromString(readFileSync(resolve('public', `.${entry.src}`), 'utf8'), 'image/svg+xml');
+      expect(doc.querySelector('g')?.getAttribute('transform')).toBe('translate(-120 -141) scale(1.5)');
+      expect(Object.keys(manifest.images)).toContain(`listen.L012.option${i}.v2`);
+    }
   });
   it.each(['S006', 'S007', 'S008', 'S010'])('keeps both versions of %s scene', id => {
     const exercise = validateBank(speak).find(q => q.id === id);

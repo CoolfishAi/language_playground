@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360">
+<title>积木选项 3</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="300" rx="160" ry="17" fill="#e6f5ec"/>
+<path d="M80 282H400" stroke="#c7c0b8" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(-120 -141) scale(1.5)" fill="#8cccf2" stroke="#665b59" stroke-width="4" stroke-linejoin="round">
+<rect x="220.96" y="201.76" width="12.24" height="15.24" rx="3"/>
+<rect x="246.80" y="201.76" width="12.24" height="15.24" rx="3"/>
+<rect x="206.00" y="214.00" width="68" height="68" rx="7"/>
+</g></svg>

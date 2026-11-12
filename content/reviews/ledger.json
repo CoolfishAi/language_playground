@@ -718,8 +718,8 @@
     },
     {
       "id": "L012",
-      "version": 2,
-      "questionHash": "f10cc2a07f5b225bd6976b9a3e7a94e83ff61f357d17c631696c899bf34b7d36",
+      "version": 3,
+      "questionHash": "aca834cca2b26496bf11f89c40bb3bdbd1861c9779bfb54b3557e5fd67e352aa",
       "resources": [
         {
           "kind": "audio",
@@ -730,24 +730,24 @@
         },
         {
           "kind": "images",
-          "key": "listen.L012.option1.v2",
-          "version": 2,
-          "metadataHash": "ec2e0100f3c294863f13bfc19ccdc10ec3cea567363615f40eabadf6f1be9cc6",
-          "fileHash": "8d21c704c1d4070860ac7b2b9fe728e090168df185e957ea979d85dfb4a62ae6"
+          "key": "listen.L012.option1.v3",
+          "version": 3,
+          "metadataHash": "b3b4c45dd07a925edf8954a75a157acab7296eb8adc4e55611f4a60fff39224d",
+          "fileHash": "9c44d0ceab427dde3efc88def914c452a231fa3d29343a83b68562224f1b63a4"
         },
         {
           "kind": "images",
-          "key": "listen.L012.option2.v2",
-          "version": 2,
-          "metadataHash": "e643f2a33fd6e50ffaf743a810747ff9af519c5605c1c62ed5a4120da209f734",
-          "fileHash": "ccfeeacefed9adb8943e6d244e5b81500e88108138ebe44cee3f116f2fdbd5bd"
+          "key": "listen.L012.option2.v3",
+          "version": 3,
+          "metadataHash": "fe284729552a31cf81304d1a88e64fa88ccd6b59c4b598f72bc9d59bbd3c822b",
+          "fileHash": "d6b51258f5c58f9e80c27ec6e0312eda5f61b8a9041e50b03ab8d67a8ebfff6e"
         },
         {
           "kind": "images",
-          "key": "listen.L012.option3.v2",
-          "version": 2,
-          "metadataHash": "e0786a8c18e46afdf56f559a298cd872fca18632cea4cdc603994284a957123b",
-          "fileHash": "7932386b7947bcc4eae17abd9f03c48bdf80ddad10436fa100bb669beef2cb88"
+          "key": "listen.L012.option3.v3",
+          "version": 3,
+          "metadataHash": "f4e859eeddd3039850705d6c5ac46ee4e86982e3f5a297bdb86955475e8c9f60",
+          "fileHash": "a9ef2f9cd52c37d54e6fe37b856af0d245c96c45ee2a384d67481a7562c0c47e"
         }
       ],
       "machineStructure": "passed",

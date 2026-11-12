@@ -21,7 +21,7 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L013', 'L015', 'L016', 'L017', 'S001', 'S006', 'S007', 'S008', 'S010', 'S013', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'S001', 'S006', 'S007', 'S008', 'S010', 'S013', 'S018', 'S020', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
   });
   it('uses explicit examples that match the accepted image in revised listening drafts', () => {
     const expected: Record<string, string> = { L007:'刷牙', L009:'跳绳', L010:'洗手', L013:'书在桌子上', L015:'红球在盒子里', L016:'小熊在椅子上', L017:'书在桌子上' };

@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "放大积木草稿图片前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L012",
+      "version": 2,
+      "questionHash": "f10cc2a07f5b225bd6976b9a3e7a94e83ff61f357d17c631696c899bf34b7d36",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L012.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L012.option1.v2",
+          "version": 2,
+          "metadataHash": "ec2e0100f3c294863f13bfc19ccdc10ec3cea567363615f40eabadf6f1be9cc6",
+          "fileHash": "8d21c704c1d4070860ac7b2b9fe728e090168df185e957ea979d85dfb4a62ae6"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L012.option2.v2",
+          "version": 2,
+          "metadataHash": "e643f2a33fd6e50ffaf743a810747ff9af519c5605c1c62ed5a4120da209f734",
+          "fileHash": "ccfeeacefed9adb8943e6d244e5b81500e88108138ebe44cee3f116f2fdbd5bd"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L012.option3.v2",
+          "version": 2,
+          "metadataHash": "e0786a8c18e46afdf56f559a298cd872fca18632cea4cdc603994284a957123b",
+          "fileHash": "7932386b7947bcc4eae17abd9f03c48bdf80ddad10436fa100bb669beef2cb88"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

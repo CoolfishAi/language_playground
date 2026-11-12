@@ -688,7 +688,6 @@
     "skillId": "attribute_comprehension",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_select",
     "objective": "听懂任务并选择符合情境的图片",
     "prompt": {
       "text": "请找到最大的积木",
@@ -720,23 +719,24 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
         "label": "大积木",
-        "imageKey": "listen.L012.option1.v2"
+        "imageKey": "listen.L012.option1.v3"
       },
       {
         "id": "option2",
         "label": "中积木",
-        "imageKey": "listen.L012.option2.v2"
+        "imageKey": "listen.L012.option2.v3"
       },
       {
         "id": "option3",
         "label": "小积木",
-        "imageKey": "listen.L012.option3.v2"
+        "imageKey": "listen.L012.option3.v3"
       }
     ],
     "acceptedOptionIds": [

@@ -26,7 +26,7 @@ for (const width of [320, 375]) test(`大小比较在 ${width}px 并排展示`, 
  await page.setViewportSize({width,height:812});
  await installChildFixtures(page,['L012'],true); await page.goto('/child/exercise/listen');
  const cards = ['大积木','中积木','小积木'].map(name => page.getByRole('button',{name,exact:true}));
- for (const card of cards) await expect(card.locator('img')).toHaveAttribute('src', /l012-draft-v2-/);
+ for (const card of cards) await expect(card.locator('img')).toHaveAttribute('src', /l012-draft-v3-/);
  for (const card of cards) await expect.poll(() => card.locator('img').evaluate(img => (img as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText('大积木',{exact:true})).toHaveCount(0);
  const boxes = await Promise.all(cards.map(card => card.boundingBox()));

@@ -2016,6 +2016,30 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L012.option1.v3": {
+      "src": "/assets/images/l012-draft-v3-1.svg",
+      "alt": "一块大积木",
+      "width": 480,
+      "height": 360,
+      "version": 3,
+      "status": "draft"
+    },
+    "listen.L012.option2.v3": {
+      "src": "/assets/images/l012-draft-v3-2.svg",
+      "alt": "一块中等大小的积木",
+      "width": 480,
+      "height": 360,
+      "version": 3,
+      "status": "draft"
+    },
+    "listen.L012.option3.v3": {
+      "src": "/assets/images/l012-draft-v3-3.svg",
+      "alt": "一块小积木",
+      "width": 480,
+      "height": 360,
+      "version": 3,
+      "status": "draft"
     }
   },
   "audio": {},
