@@ -1338,8 +1338,8 @@
     },
     {
       "id": "L021",
-      "version": 1,
-      "questionHash": "c615719efcdd9ab11ea30b56113679bb32d17c9c58ff933b4c948a91c41a5bae",
+      "version": 2,
+      "questionHash": "8990fec592a1b4f45c022555199637207eb0a5c8ca85edd58aa5950ae0747dbb",
       "resources": [
         {
           "kind": "audio",
@@ -1350,45 +1350,38 @@
         },
         {
           "kind": "images",
-          "key": "listen.L021.option1.frame1.v1",
-          "version": 1,
-          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
-          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
+          "key": "listen.L021.book-stays.v2",
+          "version": 2,
+          "metadataHash": "39ab60eb9026bd60a45f2ae679a106125721c1dffcbc0903be92bd11022f66c7",
+          "fileHash": "a16889fc69a02a566cdf3b48acb69e5a7dba2343939c97c99abc866ae41b4ca0"
         },
         {
           "kind": "images",
-          "key": "listen.L021.option1.frame2.v1",
-          "version": 1,
-          "metadataHash": "d6c3e20961206aed58b39f44bcf109809c47c61d096d0438b136c7d3f6583116",
-          "fileHash": "2e4c934dc251ef1c9dbed92ec6ad58a01b848760ca296c5c775464ea39c1e7e5"
+          "key": "listen.L021.pick-ball-after-book.v2",
+          "version": 2,
+          "metadataHash": "4a8c8710fe4baf139eae1da4346033fb0d8658938aa4f6f4113f67d17ae7650b",
+          "fileHash": "1fc66409daafbd9ee476da973e5fe2c3c546c74e392e899474b6b39529feac39"
         },
         {
           "kind": "images",
-          "key": "listen.L021.option2.frame1.v1",
-          "version": 1,
-          "metadataHash": "d6c3e20961206aed58b39f44bcf109809c47c61d096d0438b136c7d3f6583116",
-          "fileHash": "2e4c934dc251ef1c9dbed92ec6ad58a01b848760ca296c5c775464ea39c1e7e5"
+          "key": "listen.L021.pick-ball-first.v2",
+          "version": 2,
+          "metadataHash": "4972f56922eb356419046a670c9771f9e8f577849082e957fa8f8ca78936a331",
+          "fileHash": "50e471fc7cbefe5747d8e898efbdc482d991dd120daedbac484099288dcd3936"
         },
         {
           "kind": "images",
-          "key": "listen.L021.option2.frame2.v1",
-          "version": 1,
-          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
-          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
+          "key": "listen.L021.place-book-after-ball.v2",
+          "version": 2,
+          "metadataHash": "75d2c46c813c31196b630b11bb16a6a8a12e9a90b6fe13e58d820dad17dfda8c",
+          "fileHash": "194e2a6fd1258a340e37f4b7d64602373386c1edebcf49b580c0145125459586"
         },
         {
           "kind": "images",
-          "key": "listen.L021.option3.frame1.v1",
-          "version": 1,
-          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
-          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L021.option3.frame2.v1",
-          "version": 1,
-          "metadataHash": "41d0cecf52cde2bce53c899f2bba7954be5637cfc674dc695192235ec7780d37",
-          "fileHash": "600e0d2dd19cdb206c62316f48a4aa8fffe9dbf56619e0361854cc5841cf7e46"
+          "key": "listen.L021.place-book.v2",
+          "version": 2,
+          "metadataHash": "24137330ec4b24e0a95eb0a74d23d8d4e0dc23e4863c0b300cb3672ff752e4a8",
+          "fileHash": "ce7fbe4d48fe93b9c6913218e3f74e8d8e1f7e357ba2bcc287d3dabcb0d31344"
         }
       ],
       "machineStructure": "passed",

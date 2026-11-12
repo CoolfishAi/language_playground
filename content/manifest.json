@@ -2104,6 +2104,46 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L021.place-book.v2": {
+      "src": "/assets/images/l021-place-book-draft-v2.svg",
+      "alt": "小朋友把书放向桌面",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L021.pick-ball-after-book.v2": {
+      "src": "/assets/images/l021-pick-ball-after-book-draft-v2.svg",
+      "alt": "书在桌上，小朋友拿起球",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L021.pick-ball-first.v2": {
+      "src": "/assets/images/l021-pick-ball-first-draft-v2.svg",
+      "alt": "书在地上，小朋友拿起球",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L021.place-book-after-ball.v2": {
+      "src": "/assets/images/l021-place-book-after-ball-draft-v2.svg",
+      "alt": "小朋友拿着球并把书放向桌面",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L021.book-stays.v2": {
+      "src": "/assets/images/l021-book-stays-draft-v2.svg",
+      "alt": "书和球留在桌上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

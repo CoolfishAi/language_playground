@@ -1,0 +1,92 @@
+{
+  "formatVersion": 1,
+  "reason": "放书拿球候选图片整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L021",
+      "version": 1,
+      "questionHash": "c615719efcdd9ab11ea30b56113679bb32d17c9c58ff933b4c948a91c41a5bae",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L021.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option1.frame1.v1",
+          "version": 1,
+          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
+          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option1.frame2.v1",
+          "version": 1,
+          "metadataHash": "d6c3e20961206aed58b39f44bcf109809c47c61d096d0438b136c7d3f6583116",
+          "fileHash": "2e4c934dc251ef1c9dbed92ec6ad58a01b848760ca296c5c775464ea39c1e7e5"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option2.frame1.v1",
+          "version": 1,
+          "metadataHash": "d6c3e20961206aed58b39f44bcf109809c47c61d096d0438b136c7d3f6583116",
+          "fileHash": "2e4c934dc251ef1c9dbed92ec6ad58a01b848760ca296c5c775464ea39c1e7e5"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option2.frame2.v1",
+          "version": 1,
+          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
+          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option3.frame1.v1",
+          "version": 1,
+          "metadataHash": "7416e5b16aaf58dab0ece715e833e90ec3f4b60616c838e1002aefbd034bdd59",
+          "fileHash": "b12e06adb7e915e7d79ac0f40569da1aca3f05c2ac1ff08cc73e8fe0fe79f11a"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L021.option3.frame2.v1",
+          "version": 1,
+          "metadataHash": "41d0cecf52cde2bce53c899f2bba7954be5637cfc674dc695192235ec7780d37",
+          "fileHash": "600e0d2dd19cdb206c62316f48a4aa8fffe9dbf56619e0361854cc5841cf7e46"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

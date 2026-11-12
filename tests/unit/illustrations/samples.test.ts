@@ -9,6 +9,24 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('keeps the L021 draft scenes consistent across the three sequences', () => {
+    const q = validateBank(listen).find(item => item.id === 'L021');
+    if (!q || q.type !== 'sequence_select') throw new Error('Missing L021');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options.map(option => option.frames.map(frame => frame.imageKey))).toEqual([
+      ['listen.L021.place-book.v2','listen.L021.pick-ball-after-book.v2'],
+      ['listen.L021.pick-ball-first.v2','listen.L021.place-book-after-ball.v2'],
+      ['listen.L021.place-book.v2','listen.L021.book-stays.v2'],
+    ]);
+    for (const name of ['place-book','pick-ball-after-book','pick-ball-first','place-book-after-ball','book-stays']) {
+      const entry = manifest.images[`listen.L021.${name}.v2` as keyof typeof manifest.images];
+      expect(entry.status).toBe('draft');
+      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L021/${name}.svg`));
+    }
+    expect(Object.keys(manifest.images)).toContain('listen.L021.option1.frame1.v1');
+  });
   it('uses the five L020 draft scenes in the intended two-step sequences', () => {
     const q = validateBank(listen).find(item => item.id === 'L020');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L020');
@@ -73,7 +91,7 @@ describe('draft illustration samples', () => {
   });
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
-    expect(new Set(keys).size).toBe(174);
+    expect(new Set(keys).size).toBe(173);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());

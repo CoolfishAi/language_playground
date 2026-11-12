@@ -1300,7 +1300,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
@@ -1332,19 +1331,20 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
         "label": "放书后拿球",
         "frames": [
           {
-            "imageKey": "listen.L021.option1.frame1.v1",
+            "imageKey": "listen.L021.place-book.v2",
             "description": "把书放在桌上"
           },
           {
-            "imageKey": "listen.L021.option1.frame2.v1",
+            "imageKey": "listen.L021.pick-ball-after-book.v2",
             "description": "拿起球"
           }
         ]
@@ -1354,11 +1354,11 @@
         "label": "先拿球",
         "frames": [
           {
-            "imageKey": "listen.L021.option2.frame1.v1",
+            "imageKey": "listen.L021.pick-ball-first.v2",
             "description": "拿起球"
           },
           {
-            "imageKey": "listen.L021.option2.frame2.v1",
+            "imageKey": "listen.L021.place-book-after-ball.v2",
             "description": "把书放在桌上"
           }
         ]
@@ -1368,11 +1368,11 @@
         "label": "只放书",
         "frames": [
           {
-            "imageKey": "listen.L021.option3.frame1.v1",
+            "imageKey": "listen.L021.place-book.v2",
             "description": "把书放在桌上"
           },
           {
-            "imageKey": "listen.L021.option3.frame2.v1",
+            "imageKey": "listen.L021.book-stays.v2",
             "description": "书留在桌上"
           }
         ]
