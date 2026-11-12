@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "L001",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到小猫”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种动物"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只动物有胡须、会喵喵叫"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到小猫”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L002",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到小狗”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种动物"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只动物会汪汪叫"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到小狗”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L003",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到小兔”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种动物"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只动物有长耳朵"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到小兔”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L004",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到苹果”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种水果"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪种水果通常圆圆的"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到苹果”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L005",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到香蕉”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种水果"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪种水果弯弯的"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到香蕉”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L006",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到杯子”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要找哪种餐具"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪一种可以拿来喝水"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到杯子”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L007",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小朋友在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里有牙刷"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在刷牙的小朋友”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L008",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“找出正在睡觉的小猫”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小猫在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里小猫闭着眼睛躺着"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在睡觉的小猫”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L009",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小女孩在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里有绳子"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在跳绳的小女孩”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L010",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小朋友在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里双手在水边"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在洗手的小朋友”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L011",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请找到红色的球”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听球的颜色"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较几个球的颜色"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到红色的球”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L012",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“请找到最大的积木”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意听要比较什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "把积木的大小比一比"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请找到最大的积木”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L013",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意书和桌子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看书与桌面的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出书在桌子上的图片”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L014",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“找出球在椅子下面的图片”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意球和椅子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看球与椅子的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出球在椅子下面的图片”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L015",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意球的颜色和位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较球与盒子的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把红色的球放进盒子里”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L016",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“把小熊放在椅子上”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小熊和椅子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较小熊与椅子的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把小熊放在椅子上”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L017",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "听懂“把书放在桌子上”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意书和桌子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较书与桌面的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把书放在桌子上”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L018",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“请把杯子给妈妈”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意给谁、给什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较人物和手里的物品"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“请把杯子给妈妈”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L019",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“先拿苹果，再把苹果放进盘子”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意先后的两个动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看每组两格画面"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L020",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“先拿蓝色积木，再把红色积木放进盒子”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意两个动作和积木颜色"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看每组两格画面"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L021",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“先把书放在桌上，再拿起球”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意先后的两个动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看书和球发生了什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L022",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“小朋友先穿鞋，再出门”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意先后的两个动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看穿鞋和出门发生的次序"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L023",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“小朋友先洗手，再吃点心”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意先后的两个动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看洗手和吃点心的次序"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L024",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“先给小猫倒水，再把水碗放在地上”并选择对应图片序列",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意先后的两个动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "分别看看倒水和放碗的次序"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认两步动作及先后；这是选图而非实际完成动作",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L025",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“外面下雨了，小朋友为什么拿伞？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想外面天气怎么样"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看伞能帮小朋友做什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“外面下雨了，小朋友为什么拿伞？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L026",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“小猫饿了，它可能会做什么？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想小猫现在需要什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看各图中小猫在做什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“小猫饿了，它可能会做什么？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L027",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“杯子里的水洒出来了，先做什么？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想地上的水需要怎样处理"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图有人在处理地面"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“杯子里的水洒出来了，先做什么？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L028",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“找不到妈妈时，可以怎么做？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想画面里可以向谁求助"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图有熟悉的负责大人"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。 限于图示熟悉场景；口头补充其他安全求助方式可讨论，不改变现有选项判定。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找不到妈妈时，可以怎么做？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L029",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“朋友摔倒了，可以先说什么？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想朋友可能需要什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里有人关心或求助"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“朋友摔倒了，可以先说什么？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "L030",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "听懂“别人正在玩玩具，你也想玩，可以怎么说？”并选择对应图片",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想怎样向对方表达想玩"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里两人正在交流"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按原任务指认对应图片，再邀请孩子自己试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“别人正在玩玩具，你也想玩，可以怎么说？”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S001",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说出图中是谁和在做什么。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说出图中是谁和在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小猫的姿势和眼睛"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小猫睡着了。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "小猫睡着了",
+          "小猫在沙发上睡觉"
+        ],
+        "observationPoints": [
+          "基础目标：说出图中是谁和在做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S002",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说图中的动作。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说图中的动作"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小女孩手里和身旁有什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“她在跳绳。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "她在跳绳",
+          "小女孩在公园跳绳"
+        ],
+        "observationPoints": [
+          "基础目标：说说图中的动作",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S003",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说小朋友在做什么。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说小朋友在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看他的手和水"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他在洗手。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他在洗手",
+          "小朋友正在洗手"
+        ],
+        "observationPoints": [
+          "基础目标：说说小朋友在做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S004",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "看看人物在哪里、做什么。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看人物在哪里、做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看周围的厨具"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“妈妈在厨房做饭。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "妈妈在厨房做饭",
+          "她在厨房做饭"
+        ],
+        "observationPoints": [
+          "基础目标：看看人物在哪里、做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S005",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说小狗在做什么。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说小狗在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看它和球的动作"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小狗在追球。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "小狗在追球",
+          "它正在草地上追球"
+        ],
+        "observationPoints": [
+          "基础目标：说说小狗在做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S006",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "说说两人在做什么。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说两人在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看他们面前的玩具"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他们在搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他们在搭积木",
+          "两个小朋友一起搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：说说两人在做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S007",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "在原句中补充吃东西的地方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充吃东西的地方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看桌子与小朋友的位置"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他在桌边吃苹果。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他在桌边吃苹果",
+          "小朋友在桌子旁吃苹果"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充吃东西的地方",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S008",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "在原句中补充跑步的地方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充跑步的地方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小狗脚下是什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小狗在草地上跑。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "小狗在草地上跑",
+          "它在草地上跑"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充跑步的地方",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S009",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "在原句中补充画的内容。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充画的内容"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看纸上的形状"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“她画了一朵花。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "她画了一朵花",
+          "小女孩画了一朵花"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充画的内容",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S010",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "在原句中补充一起搭的人。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充一起搭的人"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看还有谁在搭"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他们两个一起搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他们两个一起搭积木",
+          "她和另一个小朋友一起搭"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充一起搭的人",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S011",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "在原句中补充喝水的位置。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充喝水的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小猫和水碗的位置"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小猫在碗边喝水。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "小猫在碗边喝水",
+          "它在水碗旁喝水"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充喝水的位置",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S012",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说找球可能的原因。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说找球可能的原因"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想球发生了什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“球不见了，所以他在找。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "球不见了，所以他在找",
+          "他想找到球"
+        ],
+        "observationPoints": [
+          "基础目标：说说找球可能的原因",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S013",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说玩过什么，真实或虚构均可。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说玩过什么，真实或虚构均可"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想喜欢的一种活动"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我玩了滑梯。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "我玩了滑梯",
+          "我玩了搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：说说玩过什么，真实或虚构均可",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S014",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说和谁一起玩，不必说真实姓名。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说和谁一起玩，不必说真实姓名"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想一起玩的伙伴"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我和朋友一起玩。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "我和朋友一起玩",
+          "我和家人一起玩"
+        ],
+        "observationPoints": [
+          "基础目标：说说和谁一起玩，不必说真实姓名",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S015",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说出喜欢的游戏和自己的理由。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说出喜欢的游戏和自己的理由"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想游戏里有趣的地方"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我喜欢积木，因为能搭房子。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "我喜欢积木，因为能搭房子",
+          "我喜欢画画，因为可以画动物"
+        ],
+        "observationPoints": [
+          "基础目标：说出喜欢的游戏和自己的理由",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S016",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "说说下雨时可以做的室内活动。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "说说下雨时可以做的室内活动"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想屋里可以玩的东西"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "我可以搭积木",
+          "我可以在家画画"
+        ],
+        "observationPoints": [
+          "基础目标：说说下雨时可以做的室内活动",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S017",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "想想怎样关心朋友。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想怎样关心朋友"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想朋友可能需要什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你还好吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "你还好吗",
+          "我可以陪你吗"
+        ],
+        "observationPoints": [
+          "基础目标：想想怎样关心朋友",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S018",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "想想怎样请对方帮助你听懂。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想怎样请对方帮助你听懂"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想你希望对方再做什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“请再说一次。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "请再说一次",
+          "能说慢一点吗"
+        ],
+        "observationPoints": [
+          "基础目标：想想怎样请对方帮助你听懂",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S019",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先提出加入，再回应对方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提出加入，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想怎么表达想一起玩"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以一起玩吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "我可以一起玩吗",
+          "我想和你们搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：先提出加入，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S020",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先提出借用，再回应对方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提出借用，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想怎样说出自己的想法"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以等你玩好再玩吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "我可以等你玩好再玩吗",
+          "我先玩别的"
+        ],
+        "observationPoints": [
+          "基础目标：先提出借用，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S021",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先表达轮流想法，再回应对方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先表达轮流想法，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想如何知道什么时候轮到自己"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你玩完告诉我好吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "你玩完告诉我好吗",
+          "好，我等一会儿"
+        ],
+        "observationPoints": [
+          "基础目标：先表达轮流想法，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S022",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先提出商量，再回应对方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提出商量，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想两个人可以怎样安排"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我们可以轮流玩。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "我们可以轮流玩",
+          "你先玩，我等一下"
+        ],
+        "observationPoints": [
+          "基础目标：先提出商量，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S023",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先表达关心，再回应对方。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先表达关心，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想可以向谁求助"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你还好吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "你还好吗",
+          "我们去找大人帮忙"
+        ],
+        "observationPoints": [
+          "基础目标：先表达关心，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "S024",
+    "sourceVersion": 1,
+    "changes": {
+      "objective": "先提一个游戏问题，再接对方的话。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提一个游戏问题，再接对方的话"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想你想知道对方的什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你喜欢什么游戏。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "你喜欢什么游戏",
+          "我也喜欢搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：先提一个游戏问题，再接对方的话；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST001",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“洗手”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“洗手”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“打湿双手”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+        ],
+        "observationPoints": [
+          "排序是否表达“洗手”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST002",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“种花”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“放入种子”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        ],
+        "observationPoints": [
+          "排序是否表达“种花”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST003",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“穿鞋出门”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“穿好鞋子”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
+        ],
+        "observationPoints": [
+          "排序是否表达“穿鞋出门”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST004",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“画画”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“画出小花”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        ],
+        "observationPoints": [
+          "排序是否表达“画画”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST005",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“准备点心”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“把点心放盘中”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        ],
+        "observationPoints": [
+          "排序是否表达“准备点心”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST006",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“下雨带伞”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“拿好雨伞”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“下雨带伞”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST007",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“寻找小球”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“和家长一起寻找”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“寻找小球”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST008",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“搭积木”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“分工搭建”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
+        "exampleAnswers": [
+          "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        ],
+        "observationPoints": [
+          "排序是否表达“搭积木”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST009",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“玩具轮流玩”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“提出轮流建议”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
+        "exampleAnswers": [
+          "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        ],
+        "observationPoints": [
+          "排序是否表达“玩具轮流玩”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST010",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“朋友不开心”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“询问并听他说”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。 不要求朋友立刻开心或说明画面未显示的原因。",
+        "exampleAnswers": [
+          "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。"
+        ],
+        "observationPoints": [
+          "排序是否表达“朋友不开心”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST011",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“整理书包”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“整理书本”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。 书本和水杯可互换先后。",
+        "exampleAnswers": [
+          "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“整理书包”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ST012",
+    "sourceVersion": 2,
+    "changes": {
+      "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“分享一天”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“白天和朋友游戏”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "需要时家长示范完整故事，再邀请孩子用自己的话讲。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 可以讲虚构人物，不索取真实个人信息。",
+        "exampleAnswers": [
+          "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        ],
+        "observationPoints": [
+          "排序是否表达“分享一天”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      }
+    }
+  }
+]
