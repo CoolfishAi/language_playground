@@ -3,6 +3,16 @@ import { installChildFixtures } from '../fixtures/child/bundle';
 test('说一说由家长确认开放表达', async ({page}) => {
  await installChildFixtures(page); await page.goto('/child/module/speak'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
  await expect(page.getByText('参考表达仅供参考，孩子可以用自己的话回答。')).toBeVisible();
+ await expect(page.getByText('小猫在哪里睡觉？')).toHaveCount(0);
+ await expect(page.getByText('小猫为什么可能想休息？')).toHaveCount(0);
+ await page.getByRole('button',{name:'下一个问题'}).click();
+ await expect(page.getByText('小猫在哪里睡觉？')).toBeVisible();
+ await expect(page.getByText('小猫为什么可能想休息？')).toHaveCount(0);
+ await page.getByRole('button',{name:'下一个问题'}).click();
+ await expect(page.getByText('小猫为什么可能想休息？')).toBeVisible();
+ await expect(page.getByText('小猫在哪里睡觉？')).toHaveCount(0);
+ await page.getByRole('button',{name:'上一个问题'}).click();
+ await expect(page.getByText('小猫在哪里睡觉？')).toBeVisible();
  await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
