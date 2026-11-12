@@ -26,3 +26,12 @@ test('普通动效只播放一次并停在完整小芽', async ({page}) => {
  expect(await sprout.evaluate(el=>getComputedStyle(el).animationIterationCount)).toBe('1');
  await expect.poll(()=>sprout.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
 });
+test('独立复述课程在审阅页显示固定三幅图片', async ({page}) => {
+ await page.goto(pathToFileURL(resolve('content/course-production/index.html')).href);
+ const course=page.locator('#STR001');
+ await expect(course.getByRole('heading',{name:/STR001/})).toBeVisible();
+ await expect(course.getByText('按固定顺序讲述，无需排序')).toBeVisible();
+ await expect(course.locator('img')).toHaveCount(3);
+ for (const image of await course.locator('img').all()) await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ await expect(course.getByRole('link',{name:'查看课程审阅稿'})).toHaveAttribute('href','STR001/README.md');
+});
