@@ -2312,6 +2312,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L008.eating.v2": {
+      "src": "/assets/images/l008-eating-draft-v2.svg",
+      "alt": "小猫低头靠近食盆。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

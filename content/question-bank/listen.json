@@ -441,7 +441,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂睡觉动作并选择对应的小猫图片。",
     "prompt": {
       "text": "找出正在睡觉的小猫",
       "audioKey": "listen.L008.prompt.v1"
@@ -450,29 +450,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，要找小猫在做什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看小猫的眼睛和身体，它是在躺着休息、跑，还是吃东西？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“这只小猫躺着闭着眼睛，在睡觉。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂睡觉动作并选择对应的小猫图片。",
+        "记录重听、额外线索和示范；观察画面是否易于辨认"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
@@ -488,7 +488,7 @@
       {
         "id": "option3",
         "label": "吃饭",
-        "imageKey": "listen.L008.option3.v1"
+        "imageKey": "listen.L008.eating.v2"
       }
     ],
     "acceptedOptionIds": [
@@ -627,7 +627,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂红色并选择对应的球。",
     "prompt": {
       "text": "请找到红色的球",
       "audioKey": "listen.L011.prompt.v1"
@@ -636,29 +636,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，要找什么颜色的球？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每个球是什么颜色，再找一找红色。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“这是红色的球。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂红色并选择对应的球。",
+        "记录重听、额外线索和示范；观察画面是否易于辨认"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {
@@ -813,7 +813,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂球在椅子下面并选择对应图片。",
     "prompt": {
       "text": "找出球在椅子下面的图片",
       "audioKey": "listen.L014.prompt.v1"
@@ -822,29 +822,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，球在哪里？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每张图里的球和旁边的东西，球在哪里？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指认并示范：“球在椅子下面。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "听懂球在椅子下面并选择对应图片。",
+        "记录重听、额外线索和示范；观察画面是否易于辨认"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "options": [
       {

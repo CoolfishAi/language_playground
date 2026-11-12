@@ -9,6 +9,15 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the L008 eating candidate while retaining the prior image', () => {
+    const q = validateBank(listen).find(item => item.id === 'L008');
+    if (!q || q.type !== 'picture_select') throw new Error('Missing L008');
+    expect(q.options[2].imageKey).toBe('listen.L008.eating.v2');
+    const entry = manifest.images['listen.L008.eating.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/L008/option3-eating-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('listen.L008.option3.v1');
+  });
   it('uses the S017 emotion scene and respects the friend’s wishes', () => {
     const q = validateBank(speak).find(item => item.id === 'S017');
     if (!q || q.type !== 'question_answer') throw new Error('Missing S017');
