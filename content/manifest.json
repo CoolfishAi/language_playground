@@ -2200,6 +2200,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L026.swimming.v2": {
+      "src": "/assets/images/l026-swimming-draft-v2.svg",
+      "alt": "小猫在水中划动前爪",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

@@ -121,6 +121,22 @@ test('L023 使用单幅擦手干扰图并保留洗手吃点心顺序', async ({p
  await correct.click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('L026 展示游泳草稿并保留既有选项', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['L026'],true); await page.goto('/child/exercise/listen');
+ const swim=page.getByRole('button',{name:'游泳',exact:true});
+ await expect(swim.locator('img')).toHaveAttribute('src',/l026-swimming-draft-v2/);
+ for (const name of ['吃猫粮','睡觉','游泳']) {
+  const image=page.getByRole('button',{name,exact:true}).locator('img');
+  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+  await expect(page.getByText(name,{exact:true})).toHaveCount(0);
+ }
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/l026-real-320.png',fullPage:true});
+ await page.getByRole('button',{name:'吃猫粮',exact:true}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const width of [320, 375]) test(`大小比较在 ${width}px 并排展示`, async ({page}) => {
  await page.setViewportSize({width,height:812});
  await installChildFixtures(page,['L012'],true); await page.goto('/child/exercise/listen');

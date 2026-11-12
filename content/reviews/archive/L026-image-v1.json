@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "小猫游泳候选图片整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L026",
+      "version": 1,
+      "questionHash": "ebd0045eba955d21e17f764c248a18b56cdcb67a5ced016b55b5d4410a70278a",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L026.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.option1.v1",
+          "version": 1,
+          "metadataHash": "2aaff460c614affdb7985ad646139577fbb07474d4235b3c91cd9548b0a214b1",
+          "fileHash": "836e74999168eef0f1102591c9aa242931e8285bed93d12fbb52a60ec4140448"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.option2.v1",
+          "version": 1,
+          "metadataHash": "f35acc04f31e91c8794c04f75bdbe3ad566b5004dc8bd9573077f08089816374",
+          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.option3.v1",
+          "version": 1,
+          "metadataHash": "ae9a3e083e8b9d2967bb624fbb031acc99b4500f0d6785cf03c2d67b61f515a0",
+          "fileHash": "a82349a4425dd4c0f4a9195801a956185b0d4dba77cc250a75e4e804ca32e26c"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

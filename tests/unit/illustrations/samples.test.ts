@@ -9,6 +9,18 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the L026 swimming candidate while retaining the old illustration', () => {
+    const q = validateBank(listen).find(item => item.id === 'L026');
+    if (!q || q.type !== 'picture_select') throw new Error('Missing L026');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.acceptedOptionIds).toEqual(['option1']);
+    expect(q.options[2].imageKey).toBe('listen.L026.swimming.v2');
+    const entry = manifest.images['listen.L026.swimming.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/L026/option3-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('listen.L026.option3.v1');
+  });
   it('uses a single drying-hands draft for the last L023 distractor frame', () => {
     const q = validateBank(listen).find(item => item.id === 'L023');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L023');

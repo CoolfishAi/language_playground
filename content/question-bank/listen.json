@@ -1718,7 +1718,6 @@
     "skillId": "cause_effect",
     "difficulty": 4,
     "mode": "teaching",
-    "type": "picture_select",
     "objective": "听懂任务并选择符合情境的图片",
     "prompt": {
       "text": "小猫饿了，它可能会做什么？",
@@ -1750,8 +1749,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
@@ -1766,7 +1766,7 @@
       {
         "id": "option3",
         "label": "游泳",
-        "imageKey": "listen.L026.option3.v1"
+        "imageKey": "listen.L026.swimming.v2"
       }
     ],
     "acceptedOptionIds": [

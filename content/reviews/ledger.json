@@ -1684,8 +1684,8 @@
     },
     {
       "id": "L026",
-      "version": 1,
-      "questionHash": "ebd0045eba955d21e17f764c248a18b56cdcb67a5ced016b55b5d4410a70278a",
+      "version": 2,
+      "questionHash": "7960e6f7541efcb73d32762b41c169acf98b7e5789a0c1034d5c4e0ae90ec0a4",
       "resources": [
         {
           "kind": "audio",
@@ -1710,10 +1710,10 @@
         },
         {
           "kind": "images",
-          "key": "listen.L026.option3.v1",
-          "version": 1,
-          "metadataHash": "ae9a3e083e8b9d2967bb624fbb031acc99b4500f0d6785cf03c2d67b61f515a0",
-          "fileHash": "a82349a4425dd4c0f4a9195801a956185b0d4dba77cc250a75e4e804ca32e26c"
+          "key": "listen.L026.swimming.v2",
+          "version": 2,
+          "metadataHash": "6f34be7b726f0be38254b1293521c5e63774a230220a1660aa36480c23eb8309",
+          "fileHash": "eacdf7871d07d79746159dc590da9abea53da4e707b43e5b603f63a034e357e6"
         }
       ],
       "machineStructure": "passed",
