@@ -1816,6 +1816,54 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L009.option1.v2": {
+      "src": "/assets/images/l009-action-v2-1.svg",
+      "alt": "小女孩手握跳绳在跳",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L009.option2.v2": {
+      "src": "/assets/images/l009-action-v2-2.svg",
+      "alt": "小女孩拿着打开的书",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L009.option3.v2": {
+      "src": "/assets/images/l009-action-v2-3.svg",
+      "alt": "小女孩手拿画笔画画",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L010.option1.v2": {
+      "src": "/assets/images/l010-action-v2-1.svg",
+      "alt": "小朋友在流动的水下搓双手",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L010.option2.v2": {
+      "src": "/assets/images/l010-action-v2-2.svg",
+      "alt": "小朋友把牙刷放在嘴边刷牙",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L010.option3.v2": {
+      "src": "/assets/images/l010-action-v2-3.svg",
+      "alt": "小朋友双手放在脸上洗脸",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
