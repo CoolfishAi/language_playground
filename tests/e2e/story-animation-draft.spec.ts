@@ -4,6 +4,20 @@ import { resolve } from 'node:path';
 
 const preview=pathToFileURL(resolve('content/course-production/ST002/story-preview.html')).href;
 const animation=pathToFileURL(resolve('content/course-production/ST002/card4-animated.svg')).href;
+const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
+for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
+ test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
+  await page.goto(url);
+  const next=page.getByRole('button',{name:'下一幅'});
+  const previous=page.getByRole('button',{name:'上一幅'});
+  const total=name === '种花动画' ? 4 : 3;
+  await next.focus();
+  for (let i=1;i<total;i++) await next.press('Enter');
+  await expect(previous).toBeFocused();
+  for (let i=1;i<total;i++) await previous.press('Enter');
+  await expect(next).toBeFocused();
+ });
+}
 test('种花动画由用户切换，发芽帧表达时间经过', async ({page}) => {
  await page.setViewportSize({width:320,height:700}); await page.goto(preview);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一幅'}).click();

@@ -4,6 +4,6 @@ const requested=location.hash.slice(1); const course=courses[requested] || cours
 const image=document.getElementById('scene'), caption=document.getElementById('caption'), progress=document.getElementById('progress'), previous=document.getElementById('previous'), next=document.getElementById('next');
 document.getElementById('title').textContent=course.title;
 let current=0;
-function show(index){ current=index; const scene=course.scenes[index]; image.classList.remove('entering'); image.src=scene.src; image.alt=scene.text; caption.textContent=scene.text; progress.textContent=`第 ${index+1} 幅，共 ${course.scenes.length} 幅`; previous.disabled=index===0; next.disabled=index===course.scenes.length-1; void image.offsetWidth; image.classList.add('entering'); }
+function show(index){ const focused=document.activeElement; current=index; const scene=course.scenes[index]; image.classList.remove('entering'); image.src=scene.src; image.alt=scene.text; caption.textContent=scene.text; progress.textContent=`第 ${index+1} 幅，共 ${course.scenes.length} 幅`; previous.disabled=index===0; next.disabled=index===course.scenes.length-1; if(focused===previous && previous.disabled) next.focus(); if(focused===next && next.disabled) previous.focus(); void image.offsetWidth; image.classList.add('entering'); }
 previous.addEventListener('click',()=>show(current-1)); next.addEventListener('click',()=>show(current+1)); document.getElementById('restart').addEventListener('click',()=>show(0)); show(0);
 </script></body></html>

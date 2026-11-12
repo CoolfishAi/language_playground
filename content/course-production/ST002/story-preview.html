@@ -43,6 +43,7 @@ const progress = document.getElementById('progress');
 const previous = document.getElementById('previous');
 const next = document.getElementById('next');
 function show(index) {
+  const focused = document.activeElement;
   current = index;
   image.classList.remove('entering');
   image.src = scenes[index].src;
@@ -51,6 +52,8 @@ function show(index) {
   progress.textContent = `第 ${index + 1} 幅，共 ${scenes.length} 幅`;
   previous.disabled = index === 0;
   next.disabled = index === scenes.length - 1;
+  if (focused === previous && previous.disabled) next.focus();
+  if (focused === next && next.disabled) previous.focus();
   void image.offsetWidth;
   image.classList.add('entering');
 }
