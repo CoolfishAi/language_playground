@@ -10,6 +10,8 @@ const cleaningAnimation=pathToFileURL(resolve('content/course-production/ST005/c
 const rainAnimation=pathToFileURL(resolve('content/course-production/ST006/card1-animated.svg')).href;
 const findingAnimation=pathToFileURL(resolve('content/course-production/ST007/card3-animated.svg')).href;
 const sharingAnimation=pathToFileURL(resolve('content/course-production/ST009/card4-animated.svg')).href;
+const washingAnimation=pathToFileURL(resolve('content/course-production/ST001/card2-animated.svg')).href;
+const buildingAnimation=pathToFileURL(resolve('content/course-production/ST008/card3-animated.svg')).href;
 const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
 for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
@@ -62,6 +64,8 @@ for (const [name, url, selector, animationName, course, steps, source] of [
  ['下雨', rainAnimation, '#rain', 'rain-appear', 'ST006', 0, 'ST006/card1-animated.svg'],
  ['找到球', findingAnimation, '#found-ball', 'notice-ball', 'ST007', 2, 'ST007/card3-animated.svg'],
  ['轮流玩', sharingAnimation, '#shared-toy', 'pass-toy', 'ST009', 3, 'ST009/card4-animated.svg'],
+ ['洗手水流', washingAnimation, '#water-flow', 'flow-water', 'ST001', 1, 'ST001/card2-animated.svg'],
+ ['积木调整', buildingAnimation, '#loose-block', 'steady-block', 'ST008', 2, 'ST008/card3-animated.svg'],
 ] as const) {
  test(`${name}样片只播放一次并支持减少动态效果`, async ({page}) => {
   await page.emulateMedia({reducedMotion:'no-preference'}); await page.goto(url);
