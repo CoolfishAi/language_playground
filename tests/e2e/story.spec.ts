@@ -5,6 +5,20 @@ import { exerciseSchema } from '../../src/lib/content/schema';
 const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
 const question = story[0];
 if (question.type !== 'picture_order') throw new Error('Invalid fixture');
+test('键盘移动故事卡片到两端时焦点留在该卡片', async ({page}) => {
+ await installChildFixtures(page, ['ST001']); await page.goto('/child/exercise/story');
+ const items = page.getByRole('listitem');
+ const name = await items.nth(1).getByRole('img').getAttribute('alt');
+ if (!name) throw new Error('故事卡片缺少可访问名称');
+ const up = page.getByRole('button', {name:`将${name}上移`});
+ const down = page.getByRole('button', {name:`将${name}下移`});
+ await up.focus(); await up.press('Enter');
+ await expect(items.first().getByRole('img')).toHaveAttribute('alt', name);
+ await expect(down).toBeFocused();
+ for (let i = 0; i < 3; i++) { await down.press('Enter'); }
+ await expect(items.last().getByRole('img')).toHaveAttribute('alt', name);
+ await expect(up).toBeFocused();
+});
 test('故事可通过按钮排序并分别记录复述', async ({page}) => {
  await installChildFixtures(page); await page.goto('/child/module/story'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
  const cards = question.cards;
