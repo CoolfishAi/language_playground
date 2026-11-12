@@ -7,9 +7,9 @@ export function ChildButton({ children, loading = false, disabled, variant = "pr
   return <button {...props} type={props.type ?? "button"} disabled={disabled || loading} aria-busy={loading || undefined} className={`${styles.button} ${styles[variant]} ${className}`}>{children}</button>;
 }
 
-type PictureOptionCardProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "children"> & { label: string; imageSrc: string; selected?: boolean; feedback?: string };
-export function PictureOptionCard({ label, imageSrc, selected = false, feedback, className = "", ...props }: PictureOptionCardProps): JSX.Element {
-  return <button {...props} type={props.type ?? "button"} aria-label={label} aria-pressed={selected} className={`${styles.picture} ${className}`}><Image src={imageSrc} alt={label} width={400} height={400} /><span>{label}</span>{feedback && <span className={styles.feedbackText}>{feedback}</span>}</button>;
+type PictureOptionCardProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "children"> & { label: string; imageSrc: string; selected?: boolean; feedback?: string; hideLabel?: boolean };
+export function PictureOptionCard({ label, imageSrc, selected = false, feedback, hideLabel = false, className = "", ...props }: PictureOptionCardProps): JSX.Element {
+  return <button {...props} type={props.type ?? "button"} aria-label={label} aria-pressed={selected} className={`${styles.picture} ${className}`}><Image src={imageSrc} alt={label} width={400} height={400} />{!hideLabel && <span>{label}</span>}{feedback && <span className={styles.feedbackText}>{feedback}</span>}</button>;
 }
 
 export type AudioButtonState = "idle" | "loading" | "playing" | "paused" | "ended" | "error" | "missing";

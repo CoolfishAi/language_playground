@@ -19,6 +19,17 @@ test('连续图片选择支持提示后完成', async ({page}) => {
  await page.getByRole('button',{name:'第1张：拿苹果；第2张：把苹果放进盘子'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+for (const width of [320, 375]) test(`大小比较在 ${width}px 并排展示`, async ({page}) => {
+ await page.setViewportSize({width,height:812});
+ await installChildFixtures(page,['L012']); await page.goto('/child/exercise/listen');
+ const cards = ['大积木','中积木','小积木'].map(name => page.getByRole('button',{name,exact:true}));
+ await expect(page.getByText('大积木',{exact:true})).toHaveCount(0);
+ const boxes = await Promise.all(cards.map(card => card.boundingBox()));
+ expect(boxes.every(box => box !== null && box.width >= 48 && box.height >= 48)).toBe(true);
+ expect(Math.max(...boxes.map(box => box!.y)) - Math.min(...boxes.map(box => box!.y))).toBeLessThan(1);
+ expect(Math.max(...boxes.map(box => box!.width)) - Math.min(...boxes.map(box => box!.width))).toBeLessThan(1);
+ expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+});
 test('真实动作由家长确认，跳过不发星星', async ({page}) => {
  await installChildFixtures(page,['TEST-INSTRUCTION']); await page.goto('/child/exercise/listen');
  await expect(page.getByText('请家长记录完成情况')).toBeVisible();
