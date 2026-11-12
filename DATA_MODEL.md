@@ -153,13 +153,13 @@
 
 ## 7. IndexedDB 业务表
 
-数据库建议名 `language-playground`，初始业务版本 1；实际 Dexie stores 字符串与迁移在 T07 编写并测试。
+数据库名为 `language-playground`，当前 Dexie Schema 为 v3：v1 建立六张业务表，v2 补齐旧场次题目引用与快照 revision，v3 增加同场次位置唯一约束。升级失败保留原记录，不通过删库重建绕过迁移。
 
 | 表 | 主键与建议索引 | 核心字段 |
 |---|---|---|
 | children | id | nickname?、内置 avatarKey?、createdAt、updatedAt |
 | sessions | id；childId、moduleId、startedAt、status | difficulty、mode、questionRefs、status、activeDurationMs、endedAt?、checkpoint? |
-| attempts | id；sessionId、exerciseId、[sessionId+exerciseId] | childId、exerciseVersion、position、result、hintCount、replayCount、retryCount、selectedOptionId?、cardOrder?、orderResult?、recallResult?、completedAt |
+| attempts | id；sessionId、exerciseId、[sessionId+exerciseId]；唯一 [sessionId+position] | childId、exerciseVersion、position、非空 result、hintCount、replayCount、retryCount、selectedOptionId、optionOrder、cardOrder、orderResult、recallResult、completedAt、首次规范结算 checkpoint |
 | observations | id；childId、createdAt | category、note、sessionId? |
 | rewards | id；唯一 attemptId、sessionId | childId、stars、createdAt |
 | settings | key | value、updatedAt |
@@ -169,6 +169,10 @@
 sessions.status：`in_progress | completed | abandoned`。关闭页面不直接标记已完成；主动结束才 abandoned。checkpoint 只保存在进行中场次。
 
 家长设置保存在 settings，按键对应 Zod Schema：音量 0～1、动画偏好、各模块 difficulty、各模块 enabled、模式、主题和每日建议时间。训练时间只是偏好，不强制锁定或定时结束孩子操作。
+
+新用户默认 listen L1、speak L1、story L2，与首批题库的起始难度匹配。已保存设置及家长手动调整不会被默认值覆盖，不将初始化选择解释为能力判断或自动升级。
+
+settings 内部另有 `__generation`，用于拒绝清除前已发起的迟到写入；它不是家长偏好，不进入用户备份。旧实例遇到清除只拒绝旧操作，后续新操作可重新读取代次，不形成持续禁用。
 
 ## 8. Repository 与一致性
 
@@ -186,6 +190,8 @@ sessions.status：`in_progress | completed | abandoned`。关闭页面不直接�
 ## 9. 导出、删除与迁移
 
 导出备份包含 `formatVersion`、`exportedAt`、`appVersion`、全部六表数据；题库和媒体不打包，只保留题目版本引用。家长观察可能含个人备注，只在明确导出操作时生成本地文件，不上传。
+
+这里的六表数据指六张业务表中的用户数据，排除可重新生成的内部代次元数据。存储入口 `getBrowserRepository()` 惰性创建，界面仅通过其异步接口查询和修改数据，SSR 模块加载不打开 IndexedDB。
 
 清除前显示范围说明并确认，清除所有业务表和应用相关持久化状态；完成后可以重新建立默认设置和匿名本地档案，不保留旧训练记录。不得清理其他应用的数据。
 
