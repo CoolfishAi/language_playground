@@ -5,6 +5,22 @@ import { exerciseSchema } from '../../src/lib/content/schema';
 const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
 const question = story[0];
 if (question.type !== 'picture_order') throw new Error('Invalid fixture');
+test('故事家长引导按需展开且不记录为儿童示范', async ({page}) => {
+ await installChildFixtures(page, ['ST011']); await page.goto('/child/exercise/story');
+ const details = page.locator('details').filter({has:page.getByText('家长陪伴提示', {exact:true})});
+ await expect(details).not.toHaveAttribute('open', '');
+ await page.getByText('家长陪伴提示', {exact:true}).click();
+ await expect(details).toContainText('书本和水杯可互换先后');
+ await page.getByRole('button',{name:'排好了'}).click();
+ await page.getByRole('button',{name:'独立完成'}).click();
+ await page.getByRole('button',{name:'独立完成'}).click();
+ await page.getByRole('button',{name:'完成'}).click();
+ const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
+  const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
+  open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };
+ }));
+ expect(attempts).toHaveLength(1); expect(attempts[0]).toMatchObject({result:'independent',modelCount:0});
+});
 test('键盘移动故事卡片到两端时焦点留在该卡片', async ({page}) => {
  await installChildFixtures(page, ['ST001']); await page.goto('/child/exercise/story');
  const items = page.getByRole('listitem');
