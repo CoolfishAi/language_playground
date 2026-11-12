@@ -264,8 +264,16 @@ export function createTrainingEngine(ports: TrainingPorts): TrainingEngine {
       if (!audioKey
         || !(('modelAudioKey' in q && q.modelAudioKey === audioKey)
           || q.hints.some(h => h.type === 'example' && h.audioKey === audioKey))) throw new Error('No model audio');
-      attemptPatch({ modelCount: active().modelCount + 1 });
+      const previous = ports.audio.getState?.();
+      if (previous?.key === audioKey && (previous.status === 'loading' || previous.status === 'playing')) return;
+      const token = generation;
+      const attemptId = active().id;
       await ports.audio.play(audioKey);
+      const playback = ports.audio.getState?.();
+      if (playback && (playback.key !== audioKey || (playback.status !== 'playing' && playback.status !== 'ended'))) return;
+      if (disposed || generation !== token || state.attempt?.id !== attemptId || state.settled || state.saving) return;
+      try { requireExamplePhase(); } catch { return; }
+      attemptPatch({ modelCount: active().modelCount + 1 });
     },
     setOptionOrder: (ids: string[]): void => {
       requirePhase('presenting', 'answering', 'hinting');

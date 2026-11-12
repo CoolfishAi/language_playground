@@ -37,7 +37,7 @@ export type TrainingSettlement = z.infer<typeof settlementSchema>;
 export interface TrainingRepository {
   finalizeAttempt(input: TrainingSettlement): Promise<TrainingSettlement>;
 }
-export interface TrainingAudio { play(audioKey: string): Promise<void>; stop(): void }
+export interface TrainingAudio { play(audioKey: string): Promise<void>; stop(): void; getState?(): { key: string | null; status: string } }
 export interface TrainingPorts { repository: TrainingRepository; audio: TrainingAudio; id: () => string; now: () => number }
 export type DifficultyRule = (input: { moduleId: ModuleId; current: Difficulty; attempts: readonly TrainingAttempt[] }) => Difficulty;
 export function resolveDifficulty(moduleId: ModuleId, current: Difficulty, manual: Difficulty | undefined, attempts: readonly TrainingAttempt[], rule?: DifficultyRule): Difficulty {

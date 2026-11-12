@@ -1,10 +1,37 @@
 import { describe, expect, it, vi } from 'vitest';
 import { createTrainingEngine } from '../../../src/features/training/engine';
 import type { Exercise } from '../../../src/types/exercise';
+import { AudioPlayer, type AudioPort } from '../../../src/lib/audio/player';
 
 const contextFor = (q: Exercise) => ({ childId:'child', moduleId:q.moduleId, difficulty:q.difficulty, mode:q.mode });
 const question = { id:'story',title:'story',moduleId:'story',skillId:'s',difficulty:1,mode:'teaching',objective:'o',prompt:{text:'p',audioKey:'p'},hints:[],parentGuide:{instruction:'i',exampleAnswers:[],observationPoints:[]},rewardStars:1,version:1,status:'draft',type:'picture_order',cards:[{id:'a',imageKey:'a',description:'a'},{id:'b',imageKey:'b',description:'b'}],orderRule:{kind:'accepted_sequences',sequences:[['a','b'],['b','a']]},modelStory:'story',modelAudioKey:'model',recallPrompt:'r',assessmentMode:'auto_order_parent_recall' } satisfies Exercise;
 describe('story settlement',()=>{
+ it.each(['missing','playback'] as const)('does not record a model when audio fails: %s',async failure=>{
+  class FailedAudio extends EventTarget implements AudioPort { src=''; currentTime=0; volume=1; play=vi.fn().mockRejectedValue(new Error('unavailable')); pause=vi.fn(); }
+  const player=new AudioPlayer(failure==='missing'?{}:{model:'/model.mp3'},{createAudio:()=>new FailedAudio()});
+  const engine=createTrainingEngine({id:()=> 'id',now:()=>100,repository:{finalizeAttempt:async input=>input},audio:player});
+  engine.start([question],contextFor(question)); engine.answer(); engine.order(['a','b']);
+  await engine.model(); expect(player.getState().error).toBe(failure); expect(engine.getState().attempt?.modelCount).toBe(0);
+  engine.confirm('independent'); expect(engine.getState().attempt?.result).toBe('independent'); player.dispose();
+ });
+ it('records a model only after the audio player starts it',async()=>{
+  class WorkingAudio extends EventTarget implements AudioPort { src=''; currentTime=0; volume=1; play=vi.fn().mockResolvedValue(undefined); pause=vi.fn(); }
+  const player=new AudioPlayer({model:'/model.mp3'},{createAudio:()=>new WorkingAudio()});
+  const engine=createTrainingEngine({id:()=> 'id',now:()=>100,repository:{finalizeAttempt:async input=>input},audio:player});
+  engine.start([question],contextFor(question)); engine.answer(); engine.order(['a','b']);
+  await engine.model(); expect(player.getState().status).toBe('playing'); expect(engine.getState().attempt?.modelCount).toBe(1);
+  await engine.model(); expect(engine.getState().attempt?.modelCount).toBe(1);
+  engine.confirm('independent'); expect(engine.getState().attempt?.result).toBe('modeled'); player.dispose();
+ });
+ it('does not record a late model in a replacement session',async()=>{
+  let finish!:()=>void;
+  class SlowAudio extends EventTarget implements AudioPort { src=''; currentTime=0; volume=1; play=vi.fn(()=>new Promise<void>(resolve=>{finish=resolve;})); pause=vi.fn(); }
+  let id=0; const player=new AudioPlayer({model:'/model.mp3'},{createAudio:()=>new SlowAudio()});
+  const engine=createTrainingEngine({id:()=>String(++id),now:()=>100,repository:{finalizeAttempt:async input=>input},audio:player});
+  engine.start([question],contextFor(question)); engine.answer(); engine.order(['a','b']); const pending=engine.model();
+  engine.start([question],contextFor(question)); finish(); await pending;
+  expect(engine.getState().attempt?.modelCount).toBe(0); player.dispose();
+ });
  it('records order separately, retains failed save and retries same attempt without reward for skipped recall',async()=>{ let n=0; const save=vi.fn().mockRejectedValueOnce(new Error('offline')).mockResolvedValue(undefined); const play=vi.fn().mockResolvedValue(undefined); const engine=createTrainingEngine({id:()=>String(++n),now:()=>100,repository:{finalizeAttempt:async input=>{await save(input);return input;}},audio:{play,stop:()=>{}}}); engine.start([question],contextFor(question)); engine.answer(); engine.order(['b','a']); expect(engine.getState().attempt?.orderResult).toBe('independent'); expect(engine.getState().attempt?.result).toBeNull(); engine.confirm('not_completed'); const id=engine.getState().attempt?.id; await expect(engine.finalize()).rejects.toThrow('offline'); expect(engine.getState().saveError).toBe(true); expect(engine.getState().attempt?.cardOrder).toEqual(['b','a']); await engine.finalize(); expect(save.mock.calls[1][0].attempt.id).toBe(id); expect(save.mock.calls[1][0].stars).toBe(0); expect(engine.getState().awardedStars).toBe(0); expect(play).not.toHaveBeenCalled(); });
  it('does not let an old save change a new session',async()=>{ let n=0; let finish!:()=>void; const engine=createTrainingEngine({id:()=>String(++n),now:()=>100,repository:{finalizeAttempt:async input=>{await new Promise<void>(r=>{finish=r;});return input;}},audio:{play:async()=>{},stop:()=>{}}}); engine.start([question],contextFor(question)); engine.answer(); engine.order(['a','b']); engine.confirm('independent'); const pending=engine.finalize(); await Promise.resolve(); engine.start([question],contextFor(question)); const id=engine.getState().sessionId; finish(); await pending; expect(engine.getState().sessionId).toBe(id); expect(engine.getState().awardedStars).toBe(0); });
  it('accepts the repository��s first settlement when the same ID was previously settled differently',async()=>{let n=0; const engine=createTrainingEngine({id:()=>String(++n),now:()=>100,repository:{finalizeAttempt:async input=>{const attempt={...input.attempt,result:'not_completed' as const,recallResult:'not_completed' as const}; return {attempt,stars:0 as const,checkpoint:{...input.checkpoint,attempt,awardedStars:0}};}},audio:{play:async()=>{},stop:()=>{}}}); engine.start([question],contextFor(question)); engine.answer(); engine.order(['a','b']); engine.confirm('independent'); await engine.finalize(); expect(engine.getState().attempt?.result).toBe('not_completed'); expect(engine.getState().awardedStars).toBe(0);});

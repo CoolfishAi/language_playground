@@ -47,3 +47,28 @@ test('故事复述由家长记录', async ({page}) => {
  await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('示范音频播放失败不记作已听示范', async ({page}) => {
+ await page.addInitScript(() => { HTMLMediaElement.prototype.play = () => Promise.reject(new Error('blocked')); });
+ await installChildFixtures(page,['TEST-RECALL']); await page.goto('/child/exercise/story');
+ await page.getByRole('button',{name:'听示范故事'}).click();
+ await expect(page.getByText('音频暂时无法播放，请再试一次。')).toBeVisible();
+ await expect(page.getByText('保存未完成，请再试一次。')).toHaveCount(0);
+ await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
+  const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
+  open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };
+ }));
+ expect(attempts).toHaveLength(1); expect(attempts[0]).toMatchObject({result:'independent',modelCount:0});
+});
+test('成功播放示范后刷新仍保留示范记录', async ({page}) => {
+ await installChildFixtures(page,['TEST-RECALL']); await page.goto('/child/exercise/story');
+ const model = page.getByRole('button',{name:'听示范故事'});
+ await model.click(); await expect(model).toBeEnabled();
+ await page.reload(); await expect(page.getByRole('button',{name:'独立完成'})).toBeEnabled();
+ await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
+  const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
+  open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };
+ }));
+ expect(attempts).toHaveLength(1); expect(attempts[0]).toMatchObject({result:'modeled',modelCount:1});
+});
