@@ -62,7 +62,7 @@ describe('draft illustration samples', () => {
   });
   it('references versioned draft images for every story without discarding v1', () => {
     for (const question of validateBank(story).filter(q => q.type === 'picture_order')) {
-      expect(question.version, question.id).toBe(2);
+      expect(question.version, question.id).toBe(question.id === 'ST001' ? 3 : 2);
       expect(question.status, question.id).toBe('draft');
       question.cards.forEach((card, index) => {
         const base = `story.${question.id}.card${index + 1}`;

@@ -6,7 +6,6 @@
     "skillId": "daily_sequence",
     "difficulty": 2,
     "mode": "teaching",
-    "type": "picture_order",
     "objective": "按合理顺序组织图片并尝试讲述故事",
     "prompt": {
       "text": "请把图片排好，再讲一讲洗手。",
@@ -26,7 +25,7 @@
       {
         "level": 3,
         "type": "example",
-        "text": "可以听一听示范故事，再用自己的话讲。"
+        "text": "家长可以示范：小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
       }
     ],
     "parentGuide": {
@@ -41,8 +40,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
+    "type": "picture_order",
     "cards": [
       {
         "id": "card1",

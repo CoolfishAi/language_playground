@@ -6,8 +6,7 @@
     "skillId": "picture_description",
     "difficulty": 1,
     "mode": "teaching",
-    "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "看图表达小猫和它的动作",
     "prompt": {
       "text": "你看到了什么？",
       "audioKey": "speak.S001.prompt.v1"
@@ -16,17 +15,17 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：你看到了什么？"
+        "text": "看看图里有谁？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小猫在哪里睡觉？"
+        "text": "它在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小猫在沙发上睡觉"
+        "text": "家长可以示范：小猫在沙发上睡觉。"
       }
     ],
     "parentGuide": {
@@ -41,7 +40,7 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S001.scene.v1",
     "followUpQuestions": [
@@ -54,7 +53,8 @@
         "audioKey": "speak.S001.followup2.v1"
       }
     ],
-    "assessmentMode": "parent_review"
+    "assessmentMode": "parent_review",
+    "type": "picture_description"
   },
   {
     "id": "S002",

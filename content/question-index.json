@@ -1,7 +1,7 @@
 [
   {
     "id": "L001",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "listen",
     "difficulty": 1,
@@ -311,7 +311,7 @@
   },
   {
     "id": "S001",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "speak",
     "difficulty": 1,
@@ -551,7 +551,7 @@
   },
   {
     "id": "ST001",
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 2,

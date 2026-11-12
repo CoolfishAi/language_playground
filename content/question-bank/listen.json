@@ -6,8 +6,7 @@
     "skillId": "animal_recognition",
     "difficulty": 1,
     "mode": "teaching",
-    "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "听懂“小猫”并选择小猫图片",
     "prompt": {
       "text": "请找到小猫",
       "audioKey": "listen.L001.prompt.v1"
@@ -16,17 +15,17 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "看看这三只小动物。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "找一找有尖耳朵和胡须的小动物。"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长指着小猫说：这是小猫，我选这张。然后邀请孩子自己试一试。"
       }
     ],
     "parentGuide": {
@@ -38,8 +37,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "picture_select",
     "options": [
       {
         "id": "option1",
