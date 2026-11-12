@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">小朋友画花</title>
+  <desc id="desc">小朋友手持蜡笔，纸上画着一朵花。</desc>
+  <rect width="480" height="360" rx="28" fill="#fff9f1"/>
+  <ellipse cx="240" cy="310" rx="180" ry="23" fill="#e6f5ec"/>
+  <g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="218" y="103" width="194" height="172" rx="5" fill="#fff" stroke-width="5"/>
+    <g id="flower" stroke-width="4">
+      <path d="M321 235V190 M321 222 Q304 203 292 217 Q302 231 321 226 M321 215 Q339 196 350 210 Q342 224 321 220" fill="#b8dcae"/>
+      <circle cx="321" cy="175" r="13" fill="#ffd17a"/>
+      <circle cx="321" cy="153" r="11" fill="#e98580"/><circle cx="300" cy="168" r="11" fill="#e98580"/><circle cx="308" cy="191" r="11" fill="#e98580"/><circle cx="334" cy="191" r="11" fill="#e98580"/><circle cx="342" cy="168" r="11" fill="#e98580"/>
+      <circle cx="321" cy="175" r="10" fill="#ffd17a"/>
+    </g>
+    <g stroke-width="5">
+      <path d="M75 196 Q109 176 143 196 L153 268 H65Z" fill="#f3b9a1"/>
+      <path d="M83 213 L54 243 M92 268 V298 M128 268 V298" fill="none" stroke-width="8"/>
+      <circle cx="109" cy="156" r="35" fill="#f3c8a7"/>
+      <path d="M75 150 Q75 113 109 119 Q143 113 143 150 Q126 137 109 140 Q91 136 75 150Z" fill="#68585a"/>
+      <circle cx="98" cy="156" r="3" fill="#665b59" stroke="none"/><circle cx="120" cy="156" r="3" fill="#665b59" stroke="none"/><path d="M100 171 Q109 178 118 171" fill="none" stroke-width="3"/>
+      <path d="M139 213 L204 205 L278 153" fill="none" stroke="#f3c8a7" stroke-width="14"/>
+    </g>
+    <g id="crayon" transform="translate(278 153) rotate(-30)" stroke-width="3">
+      <path d="M-5 -4H5V43H-5Z" fill="#e98580"/><path d="M-5 43H5L0 53Z" fill="#f3c8a7"/><path d="M-2 49L0 53L2 49" fill="#665b59"/>
+    </g>
+    <circle cx="278" cy="153" r="7" fill="#f3c8a7" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "画花场景草稿更新前的待审核快照",
+  "entries": [
+    {
+      "id": "S009",
+      "version": 2,
+      "questionHash": "683cc09941518b0f0a59c0c7c62fa13f836e838e5b9454bb39c60f47e64e14f0",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S009.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S009.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S009.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S009.scene.v1",
+          "version": 1,
+          "metadataHash": "6f3147e3fb6f33a9a79b8497b640ba0a5e4ddf8df2c30bf8c60e59abf14caf38",
+          "fileHash": "116f33f8b8fea35b2c89d7d68bdc7ed831f3ac81422b1a044315890d23220228"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

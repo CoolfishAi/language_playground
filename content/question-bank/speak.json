@@ -499,9 +499,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
-    "sceneImageKey": "speak.S009.scene.v1",
+    "sceneImageKey": "speak.S009.scene.v2",
     "followUpQuestions": [
       {
         "text": "小女孩画了什么？",

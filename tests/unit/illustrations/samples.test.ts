@@ -9,6 +9,19 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S009 drawing candidate while preserving the earlier scene', () => {
+    const q = validateBank(speak).find(item => item.id === 'S009');
+    if (!q || q.type !== 'sentence_expansion') throw new Error('Missing S009');
+    expect(q.version).toBe(3);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S009.scene.v2');
+    const entry = manifest.images['speak.S009.scene.v2' as keyof typeof manifest.images];
+    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    expect(svg).toEqual(readFileSync('content/course-production/S009/scene-drawing-draft.svg', 'utf8'));
+    expect(svg).toContain('id="crayon"');
+    expect(svg).toContain('id="flower"');
+    expect(Object.keys(manifest.images)).toContain('speak.S009.scene.v1');
+  });
   it('uses the S012 search scene without placing the ball under the table', () => {
     const q = validateBank(speak).find(item => item.id === 'S012');
     if (!q || q.type !== 'sentence_expansion') throw new Error('Missing S012');

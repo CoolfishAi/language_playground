@@ -94,7 +94,7 @@ describe('guidance delivery', () => {
   it('keeps S009 flower description open and imagination optional', () => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S009'));
     expect(q.type).toBe('sentence_expansion');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.hints.map(h => h.type)).toEqual(['text', 'text', 'example']);
     expect(q.parentGuide.instruction).toContain('想象');

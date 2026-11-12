@@ -40,6 +40,9 @@ test('S011 小猫喝水支持提示与家长确认', async ({page}) => {
 test('S009 画画课程支持提示与家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S009'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s009-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/想象追问按意愿进行/)).toBeVisible();
  await page.getByRole('button',{name:'提示',exact:true}).click();
  await expect(page.getByText('看看纸上画的是什么。')).toBeVisible();

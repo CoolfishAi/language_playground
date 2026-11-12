@@ -2328,6 +2328,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S009.scene.v2": {
+      "src": "/assets/images/s009-scene-draft-v2.svg",
+      "alt": "小朋友手持蜡笔，纸上画着一朵花。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
