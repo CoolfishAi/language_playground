@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">小狗在草地上追球</title><desc id="desc">一只小狗朝前方滚动的球奔跑，脚下是草地。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/><path d="M0 246 Q110 220 230 243 T480 235 V360 H0Z" fill="#bce2b2"/><path d="M0 294 Q130 275 250 292 T480 284" fill="none" stroke="#9cca91" stroke-width="3"/>
+<g fill="none" stroke="#7aaa75" stroke-width="3" stroke-linecap="round"><path d="M48 278 l-5 -9 m5 9 l5 -8 M102 321 l-5 -8 m5 8 l5 -9 M323 318 l-5 -9 m5 9 l5 -8 M435 281 l-5 -9 m5 9 l5 -8"/></g>
+<g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round"><path d="M119 176 Q88 177 82 147" fill="none" stroke="#a87158" stroke-width="15"/><ellipse cx="181" cy="194" rx="62" ry="42" fill="#e7b88f" stroke-width="4"/><path d="M142 218 L117 244 M166 227 L145 251 M213 220 L239 241 M225 205 L258 217" fill="none" stroke="#b78365" stroke-width="15"/><ellipse cx="250" cy="158" rx="21" ry="36" fill="#a87158" stroke-width="4"/><circle cx="239" cy="166" r="35" fill="#e7b88f" stroke-width="4"/><circle cx="255" cy="160" r="4" fill="#665b59" stroke="none"/><ellipse cx="271" cy="174" rx="7" ry="5" fill="#665b59" stroke="none"/></g>
+<g fill="none" stroke="#b8a596" stroke-width="4" stroke-linecap="round"><path d="M67 203 h25 M57 218 h31 M285 234 h16 M291 245 h12"/></g>
+<circle cx="347" cy="231" r="27" fill="#e98580" stroke="#665b59" stroke-width="4"/><path d="M333 210 Q350 230 333 251" fill="none" stroke="#fff9f1" stroke-width="4"/>
+</svg>

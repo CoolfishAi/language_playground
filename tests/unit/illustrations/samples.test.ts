@@ -9,6 +9,17 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S005 dog-and-ball candidate and retains the previous scene', () => {
+    const q = validateBank(speak).find(item => item.id === 'S005');
+    if (!q || q.type !== 'picture_description') throw new Error('Missing S005');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S005.scene.v2');
+    const entry = manifest.images['speak.S005.scene.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S005/scene-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('speak.S005.scene.v1');
+  });
   it('uses the S003 handwashing candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S003');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S003');

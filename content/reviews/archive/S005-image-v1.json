@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "追球场景候选图整合前的待审核快照",
+  "entries": [
+    {
+      "id": "S005",
+      "version": 1,
+      "questionHash": "7ab97b54421b7ec474f4e15939ebb4f99b79f83be9c0fbff8ee1862515865f25",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S005.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S005.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S005.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S005.scene.v1",
+          "version": 1,
+          "metadataHash": "de624e95d1463b57a6668648eeec0806464b8a2b0e4ebc1febb0d9903df9ffb1",
+          "fileHash": "6cf3d6435910a5c6a53760037488b600dba22af8562064a1d673915dc53b904b"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}
