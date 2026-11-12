@@ -1,0 +1,946 @@
+[
+  {
+    "id": "ST001",
+    "title": "洗手",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲洗手。",
+      "audioKey": "story.ST001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小朋友怎样洗手？先做了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "涂洗手液后还要做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST001.card1.v1",
+        "description": "打开水龙头"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST001.card2.v1",
+        "description": "打湿双手"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST001.card3.v1",
+        "description": "涂洗手液搓手"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST001.card4.v1",
+        "description": "冲洗、关水、擦干"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+    "modelAudioKey": "story.ST001.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST002",
+    "title": "种花",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲种花。",
+      "audioKey": "story.ST002.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小女孩怎样种花？开始准备了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "种子刚放进去就马上发芽吗？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST002.card1.v1",
+        "description": "准备花盆"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST002.card2.v1",
+        "description": "放入种子"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST002.card3.v1",
+        "description": "浇水"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST002.card4.v1",
+        "description": "种子发芽"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+    "modelAudioKey": "story.ST002.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST003",
+    "title": "穿鞋出门",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "audioKey": "story.ST003.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小朋友怎样出门？出门前要做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "鞋子穿好以后呢？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST003.card1.v1",
+        "description": "准备鞋子"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST003.card2.v1",
+        "description": "穿好鞋子"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST003.card3.v1",
+        "description": "和家长一起出门"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "modelStory": "小朋友先拿好鞋子，再把鞋穿好，最后和家长一起出门。",
+    "modelAudioKey": "story.ST003.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST004",
+    "title": "画画",
+    "moduleId": "story",
+    "skillId": "event_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲画画。",
+      "audioKey": "story.ST004.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小女孩怎样画画？开始要准备什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "画好线条后做了什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST004.card1.v1",
+        "description": "准备纸笔"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST004.card2.v1",
+        "description": "画出小花"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST004.card3.v1",
+        "description": "涂上颜色"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST004.card4.v1",
+        "description": "展示画作"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。",
+    "modelAudioKey": "story.ST004.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST005",
+    "title": "准备点心",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲准备点心。",
+      "audioKey": "story.ST005.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小朋友怎样吃点心？吃之前做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "吃完以后呢？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST005.card1.v1",
+        "description": "洗手"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST005.card2.v1",
+        "description": "把点心放盘中"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST005.card3.v1",
+        "description": "坐好吃点心"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST005.card4.v1",
+        "description": "整理桌面"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。",
+    "modelAudioKey": "story.ST005.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST006",
+    "title": "下雨带伞",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲下雨带伞。",
+      "audioKey": "story.ST006.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "下雨天怎样出门？为什么要拿伞？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "到地方后把伞放哪里？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST006.card1.v1",
+        "description": "看见外面下雨"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST006.card2.v1",
+        "description": "拿好雨伞"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST006.card3.v1",
+        "description": "和家长撑伞出门"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST006.card4.v1",
+        "description": "到达后收伞"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。",
+    "modelAudioKey": "story.ST006.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST007",
+    "title": "寻找小球",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲寻找小球。",
+      "audioKey": "story.ST007.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "小朋友怎样找球？发现了什么问题？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来在哪里找到了？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST007.card1.v1",
+        "description": "发现球不见了"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST007.card2.v1",
+        "description": "和家长一起寻找"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST007.card3.v1",
+        "description": "在椅子下发现球"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST007.card4.v1",
+        "description": "把球收好"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。",
+    "modelAudioKey": "story.ST007.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST008",
+    "title": "搭积木",
+    "moduleId": "story",
+    "skillId": "cooperative_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲搭积木。",
+      "audioKey": "story.ST008.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "两个朋友怎样搭城堡？他们先商量什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "哪里需要调整？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST008.card1.v1",
+        "description": "一起商量"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST008.card2.v1",
+        "description": "分工搭建"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST008.card3.v1",
+        "description": "共同调整"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST008.card4.v1",
+        "description": "欣赏城堡"
+      }
+    ],
+    "orderRule": {
+      "kind": "parent_review",
+      "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+    },
+    "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。",
+    "modelAudioKey": "story.ST008.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST009",
+    "title": "玩具轮流玩",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲玩具轮流玩。",
+      "audioKey": "story.ST009.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "两个人都想玩，怎么办？他们想了什么办法？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "等待时可以做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST009.card1.v1",
+        "description": "两人都想玩"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST009.card2.v1",
+        "description": "提出轮流建议"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST009.card3.v1",
+        "description": "一人玩另一人等待"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST009.card4.v1",
+        "description": "交换玩具"
+      }
+    ],
+    "orderRule": {
+      "kind": "parent_review",
+      "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+    },
+    "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。",
+    "modelAudioKey": "story.ST009.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST010",
+    "title": "朋友不开心",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲朋友不开心。",
+      "audioKey": "story.ST010.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "朋友不开心时发生了什么？怎么问一问？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "朋友希望怎样被陪伴？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST010.card1.v1",
+        "description": "注意到朋友低落"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST010.card2.v1",
+        "description": "询问并听他说"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST010.card3.v1",
+        "description": "提供陪伴"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST010.card4.v1",
+        "description": "朋友表达感受"
+      }
+    ],
+    "orderRule": {
+      "kind": "parent_review",
+      "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+    },
+    "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。",
+    "modelAudioKey": "story.ST010.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST011",
+    "title": "整理书包",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "audioKey": "story.ST011.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "怎样准备书包？今天需要什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "装好后还要检查什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST011.card1.v1",
+        "description": "看今天需要的物品"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST011.card2.v1",
+        "description": "整理书本"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST011.card3.v1",
+        "description": "放好水杯"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST011.card4.v1",
+        "description": "检查并关好书包"
+      }
+    ],
+    "orderRule": {
+      "kind": "parent_review",
+      "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+    },
+    "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。",
+    "modelAudioKey": "story.ST011.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST012",
+    "title": "分享一天",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序组织图片并尝试讲述故事",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲分享一天。",
+      "audioKey": "story.ST012.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "讲一讲小朋友的一天。早上做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "白天和晚上呢？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "可以听一听示范故事，再用自己的话讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。",
+      "exampleAnswers": [
+        "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+      ],
+      "observationPoints": [
+        "是否能表达故事涉及的人物和事件",
+        "是否能表达先后或相关原因",
+        "排序和讲述分别需要哪些帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST012.card1.v1",
+        "description": "早上和家长出门"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST012.card2.v1",
+        "description": "白天和朋友游戏"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST012.card3.v1",
+        "description": "晚上回家分享"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+    "modelAudioKey": "story.ST012.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  }
+]

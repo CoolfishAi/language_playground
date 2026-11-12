@@ -1,0 +1,2024 @@
+[
+  {
+    "id": "L001",
+    "title": "请找到小猫",
+    "moduleId": "listen",
+    "skillId": "animal_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到小猫",
+      "audioKey": "listen.L001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小猫",
+        "imageKey": "listen.L001.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小狗",
+        "imageKey": "listen.L001.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小兔",
+        "imageKey": "listen.L001.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L002",
+    "title": "请找到小狗",
+    "moduleId": "listen",
+    "skillId": "animal_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到小狗",
+      "audioKey": "listen.L002.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小狗",
+        "imageKey": "listen.L002.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小猫",
+        "imageKey": "listen.L002.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小鸟",
+        "imageKey": "listen.L002.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L003",
+    "title": "请找到小兔",
+    "moduleId": "listen",
+    "skillId": "animal_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到小兔",
+      "audioKey": "listen.L003.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小兔",
+        "imageKey": "listen.L003.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小鱼",
+        "imageKey": "listen.L003.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小猫",
+        "imageKey": "listen.L003.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L004",
+    "title": "请找到苹果",
+    "moduleId": "listen",
+    "skillId": "object_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到苹果",
+      "audioKey": "listen.L004.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "苹果",
+        "imageKey": "listen.L004.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "香蕉",
+        "imageKey": "listen.L004.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "橘子",
+        "imageKey": "listen.L004.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L005",
+    "title": "请找到香蕉",
+    "moduleId": "listen",
+    "skillId": "object_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到香蕉",
+      "audioKey": "listen.L005.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "香蕉",
+        "imageKey": "listen.L005.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "梨子",
+        "imageKey": "listen.L005.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "葡萄",
+        "imageKey": "listen.L005.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L006",
+    "title": "请找到杯子",
+    "moduleId": "listen",
+    "skillId": "object_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到杯子",
+      "audioKey": "listen.L006.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "杯子",
+        "imageKey": "listen.L006.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "碗",
+        "imageKey": "listen.L006.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "盘子",
+        "imageKey": "listen.L006.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L007",
+    "title": "找出正在刷牙的小朋友",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出正在刷牙的小朋友",
+      "audioKey": "listen.L007.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "刷牙",
+        "imageKey": "listen.L007.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "洗手",
+        "imageKey": "listen.L007.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "吃饭",
+        "imageKey": "listen.L007.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L008",
+    "title": "找出正在睡觉的小猫",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出正在睡觉的小猫",
+      "audioKey": "listen.L008.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "睡觉",
+        "imageKey": "listen.L008.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "跑步",
+        "imageKey": "listen.L008.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "吃饭",
+        "imageKey": "listen.L008.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L009",
+    "title": "找出正在跳绳的小女孩",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出正在跳绳的小女孩",
+      "audioKey": "listen.L009.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "跳绳",
+        "imageKey": "listen.L009.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "看书",
+        "imageKey": "listen.L009.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "画画",
+        "imageKey": "listen.L009.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L010",
+    "title": "找出正在洗手的小朋友",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出正在洗手的小朋友",
+      "audioKey": "listen.L010.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "洗手",
+        "imageKey": "listen.L010.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "刷牙",
+        "imageKey": "listen.L010.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "洗脸",
+        "imageKey": "listen.L010.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L011",
+    "title": "请找到红色的球",
+    "moduleId": "listen",
+    "skillId": "attribute_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到红色的球",
+      "audioKey": "listen.L011.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "红球",
+        "imageKey": "listen.L011.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "蓝球",
+        "imageKey": "listen.L011.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "黄球",
+        "imageKey": "listen.L011.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L012",
+    "title": "请找到最大的积木",
+    "moduleId": "listen",
+    "skillId": "attribute_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找到最大的积木",
+      "audioKey": "listen.L012.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "大积木",
+        "imageKey": "listen.L012.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "中积木",
+        "imageKey": "listen.L012.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小积木",
+        "imageKey": "listen.L012.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L013",
+    "title": "找出书在桌子上的图片",
+    "moduleId": "listen",
+    "skillId": "spatial_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出书在桌子上的图片",
+      "audioKey": "listen.L013.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "桌上",
+        "imageKey": "listen.L013.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "桌下",
+        "imageKey": "listen.L013.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "书包里",
+        "imageKey": "listen.L013.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L014",
+    "title": "找出球在椅子下面的图片",
+    "moduleId": "listen",
+    "skillId": "spatial_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找出球在椅子下面的图片",
+      "audioKey": "listen.L014.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "椅子下",
+        "imageKey": "listen.L014.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "桌子上",
+        "imageKey": "listen.L014.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "盒子里",
+        "imageKey": "listen.L014.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L015",
+    "title": "把红色的球放进盒子里",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找出把红色的球放进盒子里的图片。",
+      "audioKey": "listen.L015.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "红球入盒",
+        "imageKey": "listen.L015.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "蓝球入盒",
+        "imageKey": "listen.L015.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "红球在盒上",
+        "imageKey": "listen.L015.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L016",
+    "title": "把小熊放在椅子上",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找出把小熊放在椅子上的图片。",
+      "audioKey": "listen.L016.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "熊在椅上",
+        "imageKey": "listen.L016.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "熊在椅下",
+        "imageKey": "listen.L016.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "熊在床上",
+        "imageKey": "listen.L016.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L017",
+    "title": "把书放在桌子上",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找出把书放在桌子上的图片。",
+      "audioKey": "listen.L017.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "书在桌上",
+        "imageKey": "listen.L017.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "书在地上",
+        "imageKey": "listen.L017.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "书在包里",
+        "imageKey": "listen.L017.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L018",
+    "title": "请把杯子给妈妈",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "请找出把杯子给妈妈的图片。",
+      "audioKey": "listen.L018.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "给妈妈杯子",
+        "imageKey": "listen.L018.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "给爸爸杯子",
+        "imageKey": "listen.L018.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "给妈妈球",
+        "imageKey": "listen.L018.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L019",
+    "title": "先拿苹果，再把苹果放进盘子",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+      "audioKey": "listen.L019.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "正确顺序",
+        "frames": [
+          {
+            "imageKey": "listen.L019.option1.frame1.v1",
+            "description": "拿苹果"
+          },
+          {
+            "imageKey": "listen.L019.option1.frame2.v1",
+            "description": "把苹果放进盘子"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先放盘子再拿苹果",
+        "frames": [
+          {
+            "imageKey": "listen.L019.option2.frame1.v1",
+            "description": "把苹果放进盘子"
+          },
+          {
+            "imageKey": "listen.L019.option2.frame2.v1",
+            "description": "拿苹果"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只拿苹果",
+        "frames": [
+          {
+            "imageKey": "listen.L019.option3.frame1.v1",
+            "description": "拿苹果"
+          },
+          {
+            "imageKey": "listen.L019.option3.frame2.v1",
+            "description": "拿着苹果"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L020",
+    "title": "先拿蓝色积木，再把红色积木放进盒子",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+      "audioKey": "listen.L020.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "蓝积木后红积木入盒",
+        "frames": [
+          {
+            "imageKey": "listen.L020.option1.frame1.v1",
+            "description": "拿蓝色积木"
+          },
+          {
+            "imageKey": "listen.L020.option1.frame2.v1",
+            "description": "把红色积木放进盒子"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "反向",
+        "frames": [
+          {
+            "imageKey": "listen.L020.option2.frame1.v1",
+            "description": "把红色积木放进盒子"
+          },
+          {
+            "imageKey": "listen.L020.option2.frame2.v1",
+            "description": "拿蓝色积木"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只拿红积木",
+        "frames": [
+          {
+            "imageKey": "listen.L020.option3.frame1.v1",
+            "description": "拿红色积木"
+          },
+          {
+            "imageKey": "listen.L020.option3.frame2.v1",
+            "description": "拿着红色积木"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L021",
+    "title": "先把书放在桌上，再拿起球",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+      "audioKey": "listen.L021.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "放书后拿球",
+        "frames": [
+          {
+            "imageKey": "listen.L021.option1.frame1.v1",
+            "description": "把书放在桌上"
+          },
+          {
+            "imageKey": "listen.L021.option1.frame2.v1",
+            "description": "拿起球"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先拿球",
+        "frames": [
+          {
+            "imageKey": "listen.L021.option2.frame1.v1",
+            "description": "拿起球"
+          },
+          {
+            "imageKey": "listen.L021.option2.frame2.v1",
+            "description": "把书放在桌上"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只放书",
+        "frames": [
+          {
+            "imageKey": "listen.L021.option3.frame1.v1",
+            "description": "把书放在桌上"
+          },
+          {
+            "imageKey": "listen.L021.option3.frame2.v1",
+            "description": "书留在桌上"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L022",
+    "title": "小朋友先穿鞋，再出门",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+      "audioKey": "listen.L022.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "穿鞋后出门",
+        "frames": [
+          {
+            "imageKey": "listen.L022.option1.frame1.v1",
+            "description": "穿鞋"
+          },
+          {
+            "imageKey": "listen.L022.option1.frame2.v1",
+            "description": "出门"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先出门",
+        "frames": [
+          {
+            "imageKey": "listen.L022.option2.frame1.v1",
+            "description": "出门"
+          },
+          {
+            "imageKey": "listen.L022.option2.frame2.v1",
+            "description": "穿鞋"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "先睡觉",
+        "frames": [
+          {
+            "imageKey": "listen.L022.option3.frame1.v1",
+            "description": "睡觉"
+          },
+          {
+            "imageKey": "listen.L022.option3.frame2.v1",
+            "description": "继续睡觉"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L023",
+    "title": "小朋友先洗手，再吃点心",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+      "audioKey": "listen.L023.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "洗手后吃点心",
+        "frames": [
+          {
+            "imageKey": "listen.L023.option1.frame1.v1",
+            "description": "洗手"
+          },
+          {
+            "imageKey": "listen.L023.option1.frame2.v1",
+            "description": "吃点心"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先吃点心",
+        "frames": [
+          {
+            "imageKey": "listen.L023.option2.frame1.v1",
+            "description": "吃点心"
+          },
+          {
+            "imageKey": "listen.L023.option2.frame2.v1",
+            "description": "洗手"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只洗手",
+        "frames": [
+          {
+            "imageKey": "listen.L023.option3.frame1.v1",
+            "description": "洗手"
+          },
+          {
+            "imageKey": "listen.L023.option3.frame2.v1",
+            "description": "擦干双手"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L024",
+    "title": "先给小猫倒水，再把水碗放在地上",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "sequence_select",
+    "objective": "听懂任务并选择符合情境的图片顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+      "audioKey": "listen.L024.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "倒水后放碗",
+        "frames": [
+          {
+            "imageKey": "listen.L024.option1.frame1.v1",
+            "description": "给小猫倒水"
+          },
+          {
+            "imageKey": "listen.L024.option1.frame2.v1",
+            "description": "把水碗放在地上"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先放碗",
+        "frames": [
+          {
+            "imageKey": "listen.L024.option2.frame1.v1",
+            "description": "把水碗放在地上"
+          },
+          {
+            "imageKey": "listen.L024.option2.frame2.v1",
+            "description": "给小猫倒水"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只倒水",
+        "frames": [
+          {
+            "imageKey": "listen.L024.option3.frame1.v1",
+            "description": "给小猫倒水"
+          },
+          {
+            "imageKey": "listen.L024.option3.frame2.v1",
+            "description": "拿着水碗"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L025",
+    "title": "外面下雨了，小朋友为什么拿伞？",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "外面下雨了，小朋友为什么拿伞？",
+      "audioKey": "listen.L025.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "防止淋湿",
+        "imageKey": "listen.L025.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "因为很热",
+        "imageKey": "listen.L025.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "因为太阳大",
+        "imageKey": "listen.L025.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L026",
+    "title": "小猫饿了，它可能会做什么？",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "小猫饿了，它可能会做什么？",
+      "audioKey": "listen.L026.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "吃猫粮",
+        "imageKey": "listen.L026.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "睡觉",
+        "imageKey": "listen.L026.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "游泳",
+        "imageKey": "listen.L026.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L027",
+    "title": "杯子里的水洒出来了，先做什么？",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "杯子里的水洒出来了，先做什么？",
+      "audioKey": "listen.L027.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "拿抹布擦水",
+        "imageKey": "listen.L027.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "继续倒水",
+        "imageKey": "listen.L027.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "跑开",
+        "imageKey": "listen.L027.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L028",
+    "title": "找不到妈妈时，可以怎么做？",
+    "moduleId": "listen",
+    "skillId": "social_comprehension",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "找不到妈妈时，可以怎么做？",
+      "audioKey": "listen.L028.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "留在安全的地方并找老师帮忙",
+        "imageKey": "listen.L028.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "跟陌生人走",
+        "imageKey": "listen.L028.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "自己乱跑",
+        "imageKey": "listen.L028.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L029",
+    "title": "朋友摔倒了，可以先说什么？",
+    "moduleId": "listen",
+    "skillId": "social_comprehension",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "朋友摔倒了，可以先说什么？",
+      "audioKey": "listen.L029.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "你还好吗？我去叫老师",
+        "imageKey": "listen.L029.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "哈哈",
+        "imageKey": "listen.L029.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "不理他",
+        "imageKey": "listen.L029.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L030",
+    "title": "别人正在玩玩具，你也想玩，可以怎么说？",
+    "moduleId": "listen",
+    "skillId": "social_comprehension",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_select",
+    "objective": "听懂任务并选择符合情境的图片",
+    "prompt": {
+      "text": "别人正在玩玩具，你也想玩，可以怎么说？",
+      "audioKey": "listen.L030.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听任务，注意关键词。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看图片里的物品和动作。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长示范选择，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语或动作",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "options": [
+      {
+        "id": "option1",
+        "label": "我可以等你玩好再玩吗？",
+        "imageKey": "listen.L030.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "抢过来",
+        "imageKey": "listen.L030.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "大声喊",
+        "imageKey": "listen.L030.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  }
+]

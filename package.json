@@ -15,7 +15,10 @@
     "test:unit": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "validate:content": "node --experimental-strip-types scripts/validate-content.ts",
+    "validate:assets": "node --experimental-strip-types scripts/validate-assets.ts",
+    "build:question-index": "node --experimental-strip-types scripts/build-question-index.ts"
   },
   "dependencies": {
     "@dnd-kit/core": "6.3.1",
