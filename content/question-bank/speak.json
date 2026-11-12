@@ -848,9 +848,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
-    "sceneImageKey": "speak.S015.scene.v1",
+    "sceneImageKey": "speak.S015.scene.v2",
     "followUpQuestions": [
       {
         "text": "这个游戏哪里有趣？",

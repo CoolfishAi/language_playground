@@ -2352,6 +2352,14 @@
       "height": 360,
       "version": 3,
       "status": "draft"
+    },
+    "speak.S015.scene.v2": {
+      "src": "/assets/images/s015-scene-draft-v2.svg",
+      "alt": "小朋友身旁有积木、球和拼图。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

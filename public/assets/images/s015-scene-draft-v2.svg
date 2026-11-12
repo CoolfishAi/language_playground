@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">不同的游戏用品</title>
+  <desc id="desc">小朋友身旁有积木、球和拼图。</desc>
+  <rect width="480" height="360" rx="28" fill="#fff9f1"/>
+  <ellipse cx="240" cy="310" rx="190" ry="25" fill="#e6f5ec"/>
+  <g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="5" transform="translate(0 -28)">
+      <circle cx="240" cy="98" r="34" fill="#f3c8a7"/>
+      <path d="M207 91 Q207 58 240 62 Q273 58 273 91 Q255 80 240 82 Q223 79 207 91Z" fill="#68585a"/>
+      <circle cx="230" cy="98" r="3" fill="#665b59" stroke="none"/><circle cx="250" cy="98" r="3" fill="#665b59" stroke="none"/><path d="M231 111 Q240 118 249 111" fill="none" stroke-width="3"/>
+      <path d="M211 143 Q240 128 269 143 L278 208 H202Z" fill="#f3b9a1"/>
+      <path d="M211 155 L185 178 M269 155 L295 178 M223 208 L214 235 M257 208 L266 235" fill="none" stroke-width="8"/>
+    </g>
+    <g id="blocks" stroke-width="4">
+      <rect x="37" y="240" width="41" height="41" fill="#8cccf2"/><rect x="80" y="240" width="41" height="41" fill="#ffd17a"/><rect x="59" y="198" width="41" height="41" fill="#b7d7ad"/>
+    </g>
+    <g id="ball" stroke-width="4">
+      <circle cx="239" cy="253" r="38" fill="#e98580"/><path d="M206 239 Q239 253 272 239 M239 215 Q224 253 239 291" fill="none" stroke="#fff9f1"/>
+    </g>
+    <g id="puzzle" stroke-width="4">
+      <path d="M349 208 H379 Q378 196 389 196 Q400 196 399 208 H429 V240 H419 Q410 240 410 249 Q410 258 419 258 H429 V287 H349 V257 Q361 258 361 248 Q361 238 349 239Z" fill="#b7d7ad"/>
+      <path d="M389 208 V222 Q380 219 380 229 Q380 239 389 237 V249" fill="none"/>
+    </g>
+  </g>
+</svg>

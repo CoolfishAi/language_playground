@@ -86,6 +86,9 @@ test('S016 雨天室内活动支持提示与家长确认', async ({page}) => {
 test('S015 喜好提问支持分层提示与家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S015'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s015-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/尊重没有最喜欢/)).toBeVisible();
  await page.getByRole('button',{name:'提示',exact:true}).click();
  await expect(page.getByText('想想你玩过什么，哪个让你开心？')).toBeVisible();

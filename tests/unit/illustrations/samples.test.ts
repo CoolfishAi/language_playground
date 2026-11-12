@@ -9,6 +9,19 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S015 activity-options draft while retaining the original scene', () => {
+    const q = validateBank(speak).find(item => item.id === 'S015');
+    if (!q || q.type !== 'question_answer') throw new Error('Missing S015');
+    expect(q.version).toBe(3);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S015.scene.v2');
+    expect(q.parentGuide.instruction).toContain('不限定积木');
+    const entry = manifest.images['speak.S015.scene.v2' as keyof typeof manifest.images];
+    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    expect(svg).toEqual(readFileSync('content/course-production/S015/scene-activities-draft.svg', 'utf8'));
+    for (const id of ['blocks', 'ball', 'puzzle']) expect(svg).toContain(`id="${id}"`);
+    expect(Object.keys(manifest.images)).toContain('speak.S015.scene.v1');
+  });
   it('uses the S011 drinking candidate while preserving the prior scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S011');
     if (!q || q.type !== 'sentence_expansion') throw new Error('Missing S011');

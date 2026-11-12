@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "游戏话题画面草稿更新前的待审核快照",
+  "entries": [
+    {
+      "id": "S015",
+      "version": 2,
+      "questionHash": "f0bc3584280215e7d6abbd0583ab0a9c1cbd101ce00f448cf8d34d53a81b1165",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S015.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S015.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S015.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S015.scene.v1",
+          "version": 1,
+          "metadataHash": "177f1c075ed3a03476087e6c55dc7617f06e05f01dcce88d2519e4b45e87ad1a",
+          "fileHash": "0563fa4cbc426d3c3c879424986cd4d2fa0fc3fb76a19ea1de04b9b61d8dfe1b"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

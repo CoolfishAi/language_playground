@@ -103,7 +103,7 @@ describe('guidance delivery', () => {
   });
   it('keeps S015 preferences open and distinguishes hints from examples', () => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === 'S015'));
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.hints.map(h => h.type)).toEqual(['text', 'text', 'example']);
     expect(q.parentGuide.instruction).toContain('没有最喜欢');
