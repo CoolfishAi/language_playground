@@ -27,6 +27,8 @@
 | 09 | [CODEX_TASKS.md](CODEX_TASKS.md) | 可按阶段执行的开发提示词 |
 | 10 | [README.md](README.md) | 当前状态、文档入口和使用说明 |
 
+音频专项制作见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)：包含当前全量语音正文、逐条生成提示词、建议文件名、试听顺序，以及未决定配音的提示和泛化候选。
+
 ## MVP 范围
 
 - 儿童首页、听一听、说一说、讲故事与结果页。
