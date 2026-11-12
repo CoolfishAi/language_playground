@@ -59,7 +59,7 @@ describe('draft illustration samples', () => {
   it('uses the S004 kitchen candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S004');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S004');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S004.scene.v2');
     const entry = manifest.images['speak.S004.scene.v2' as keyof typeof manifest.images];
@@ -70,7 +70,7 @@ describe('draft illustration samples', () => {
   it('uses the S005 dog-and-ball candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S005');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S005');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S005.scene.v2');
     const entry = manifest.images['speak.S005.scene.v2' as keyof typeof manifest.images];
@@ -81,7 +81,7 @@ describe('draft illustration samples', () => {
   it('uses the S003 handwashing candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S003');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S003');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S003.scene.v2');
     const entry = manifest.images['speak.S003.scene.v2' as keyof typeof manifest.images];
@@ -92,7 +92,7 @@ describe('draft illustration samples', () => {
   it('uses the S002 skipping-rope candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S002');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S002');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S002.scene.v2');
     const entry = manifest.images['speak.S002.scene.v2' as keyof typeof manifest.images];

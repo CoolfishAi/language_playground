@@ -64,7 +64,7 @@
     "difficulty": 1,
     "mode": "teaching",
     "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "看图表达小女孩跳绳的动作。",
     "prompt": {
       "text": "小女孩在做什么？",
       "audioKey": "speak.S002.prompt.v1"
@@ -73,32 +73,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：小女孩在做什么？"
+        "text": "看看她手里拿着什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小女孩在哪里跳绳？"
+        "text": "她拿着绳子，正在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：她在公园跳绳"
+        "text": "家长按需示范：“小女孩在跳绳。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，不要求逐字复述。地点与想象中的伙伴可选，不要求说出公园或固定伙伴。重听不自动算提示，记录实际线索与示范。",
       "exampleAnswers": [
-        "她在公园跳绳"
+        "跳绳",
+        "她在跳绳"
       ],
       "observationPoints": [
-        "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "看图表达小女孩跳绳的动作。",
+        "追问按意愿进行；记录额外帮助，不按速度或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S002.scene.v2",
     "followUpQuestions": [
@@ -121,7 +121,7 @@
     "difficulty": 1,
     "mode": "teaching",
     "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "看图表达小朋友洗手的动作。",
     "prompt": {
       "text": "图片里的小朋友在做什么？",
       "audioKey": "speak.S003.prompt.v1"
@@ -130,32 +130,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：图片里的小朋友在做什么？"
+        "text": "看看小朋友的手在做什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小朋友用什么洗手？"
+        "text": "手在水下面做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：他正在洗手"
+        "text": "家长按需示范：“小朋友正在洗手。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，不要求逐字复述。用什么洗手及洗手后的问题可选，不要求猜测画面未明确的用品。重听不自动算提示，记录实际线索与示范。",
       "exampleAnswers": [
-        "他正在洗手"
+        "洗手",
+        "他在洗手"
       ],
       "observationPoints": [
-        "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "看图表达小朋友洗手的动作。",
+        "追问按意愿进行；记录额外帮助，不按速度或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S003.scene.v2",
     "followUpQuestions": [
@@ -178,7 +178,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "看图表达人物所在地点与动作。",
     "prompt": {
       "text": "妈妈在哪里？她在做什么？",
       "audioKey": "speak.S004.prompt.v1"
@@ -187,32 +187,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：妈妈在哪里？她在做什么？"
+        "text": "看看这是家里的什么地方，或看看她在做什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：妈妈在厨房做什么？"
+        "text": "这儿有锅和灶台，她在这里做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：妈妈在厨房做饭"
+        "text": "家长按需示范：“妈妈在厨房做饭。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，不要求逐字复述。具体菜品是可选想象，画面不能确定菜名。重听不自动算提示，记录实际线索与示范。",
       "exampleAnswers": [
-        "妈妈在厨房做饭"
+        "她在厨房做饭",
+        "厨房里，妈妈在煮东西"
       ],
       "observationPoints": [
-        "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "看图表达人物所在地点与动作。",
+        "追问按意愿进行；记录额外帮助，不按速度或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S004.scene.v2",
     "followUpQuestions": [
@@ -235,7 +235,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "picture_description",
-    "objective": "描述图片中的人物、动作或细节",
+    "objective": "看图表达小狗朝球奔跑的动作。",
     "prompt": {
       "text": "小狗在做什么？",
       "audioKey": "speak.S005.prompt.v1"
@@ -244,32 +244,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：小狗在做什么？"
+        "text": "看看小狗和球。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小狗在哪里追球？"
+        "text": "球在前面，小狗朝球跑，它在做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小狗在追球"
+        "text": "家长按需示范：“小狗在追球。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，不要求逐字复述。地点与后续想象可选，不把猜测当成画面事实。重听不自动算提示，记录实际线索与示范。",
       "exampleAnswers": [
-        "小狗在追球"
+        "小狗在追球",
+        "狗狗追着球跑"
       ],
       "observationPoints": [
-        "是否围绕“描述图片中的人物、动作或细节”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "看图表达小狗朝球奔跑的动作。",
+        "追问按意愿进行；记录额外帮助，不按速度或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "sceneImageKey": "speak.S005.scene.v2",
     "followUpQuestions": [

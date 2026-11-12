@@ -7,6 +7,15 @@ const bank = ['listen', 'speak', 'story'].flatMap(name => read(`content/question
 const revisions = read('content/task-delivery/07-guidance/revisions.json');
 
 describe('guidance delivery', () => {
+  it.each([['S002', '跳绳'], ['S003', '洗手'], ['S004', '厨房'], ['S005', '追球']])('uses scene-specific open guidance for %s', (id, example) => {
+    const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
+    expect(q.type).toBe('picture_description');
+    expect(q.version).toBe(3);
+    expect(q.status).toBe('draft');
+    expect(q.hints[2].text).toContain(example);
+    expect(q.parentGuide.instruction).toContain('不要求逐字');
+    expect(q.parentGuide.instruction).toContain('可选');
+  });
   it.each([['L008', '睡觉'], ['L011', '红色'], ['L014', '椅子下面']])('uses task-specific draft guidance for %s', (id, answer) => {
     const q = exerciseSchema.parse(bank.find((item: {id:string}) => item.id === id));
     if (q.type !== 'picture_select') throw new Error(`Expected picture selection: ${id}`);
