@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "雨天室内活动课程草稿整合前的待审核快照",
+  "entries": [
+    {
+      "id": "S016",
+      "version": 1,
+      "questionHash": "3dd64142def553e7e30f7c00064387966b07ce2f5e5d18406080243939c819b0",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S016.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S016.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S016.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S016.scene.v1",
+          "version": 1,
+          "metadataHash": "b652d28e513f45b8a4aed47842e85d9f543a58bcf1d958001a1363aed44d6702",
+          "fileHash": "edcfca6fc925586e78958cf83648b9247a02d374e6a20617ab06fee1838ea447"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

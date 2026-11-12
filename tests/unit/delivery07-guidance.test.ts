@@ -30,7 +30,7 @@ describe('guidance delivery', () => {
       expect(r.changes.hints.map((h: {type: string}) => h.type)).toEqual(['text', 'text', 'example']);
       expect(r.changes.hints.every((h: {audioKey?: string}) => !h.audioKey)).toBe(true);
     }
-    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'L019', 'L020', 'L021', 'L022', 'L023', 'L024', 'L025', 'L026', 'L027', 'S001', 'S002', 'S003', 'S004', 'S005', 'S006', 'S007', 'S008', 'S010', 'S013', 'S014', 'S015', 'S018', 'S019', 'S020', 'S021', 'S022', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
+    expect(stale.sort()).toEqual(['L001', 'L007', 'L009', 'L010', 'L012', 'L013', 'L015', 'L016', 'L017', 'L019', 'L020', 'L021', 'L022', 'L023', 'L024', 'L025', 'L026', 'L027', 'S001', 'S002', 'S003', 'S004', 'S005', 'S006', 'S007', 'S008', 'S010', 'S013', 'S014', 'S015', 'S016', 'S018', 'S019', 'S020', 'S021', 'S022', 'S023', 'S024', 'ST001', 'ST002', 'ST003', 'ST004', 'ST005', 'ST006', 'ST007', 'ST008', 'ST009', 'ST010', 'ST011', 'ST012']);
   });
   it('keeps joining and negotiation open across both child turns', () => {
     for (const id of ['S019','S022']) {

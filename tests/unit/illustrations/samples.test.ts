@@ -9,6 +9,19 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S016 rainy-day scene and open-ended guidance', () => {
+    const q = validateBank(speak).find(item => item.id === 'S016');
+    if (!q || q.type !== 'question_answer') throw new Error('Missing S016');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S016.scene.v2');
+    expect(q.parentGuide.instruction).toContain('不限于图中');
+    expect(q.parentGuide.instruction).toContain('独自玩');
+    const entry = manifest.images['speak.S016.scene.v2' as keyof typeof manifest.images];
+    expect(entry.status).toBe('draft');
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S016/scene-candidate.svg'));
+    expect(Object.keys(manifest.images)).toContain('speak.S016.scene.v1');
+  });
   it('uses the S014 shared-play scene and keeps the original image', () => {
     const q = validateBank(speak).find(item => item.id === 'S014');
     if (!q || q.type !== 'question_answer') throw new Error('Missing S014');

@@ -870,7 +870,7 @@
     "difficulty": 4,
     "mode": "teaching",
     "type": "question_answer",
-    "objective": "假设表达",
+    "objective": "在假设不能外出时，表达一个室内活动的想法。",
     "prompt": {
       "text": "如果下雨不能出去玩，你还可以玩什么？",
       "audioKey": "speak.S016.prompt.v1"
@@ -879,34 +879,35 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：如果下雨不能出去玩，你还可以玩什么？"
+        "text": "想一想，在屋里你喜欢玩什么？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：在家玩时需要准备什么？"
+        "text": "你可以用什么东西玩？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我可以在家搭积木"
+        "text": "家长按需示范：“我可以在家搭积木。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的想法，活动不限于图中；独自玩也可以。追问按意愿选用，不要求逐字复述；重听不自动算提示，记录实际线索与示范。",
       "exampleAnswers": [
-        "我可以在家搭积木"
+        "我可以在家搭积木",
+        "我想画画",
+        "我可以自己看绘本"
       ],
       "observationPoints": [
-        "是否围绕“假设表达”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否表达适合室内情境的活动；不要求固定句式",
+        "追问可选；记录额外提示或示范，不按速度判断"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S016.scene.v1",
+    "sceneImageKey": "speak.S016.scene.v2",
     "followUpQuestions": [
       {
         "text": "在家玩时需要准备什么？",

@@ -1,6 +1,20 @@
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { mkdirSync } from 'node:fs';
+test('S016 雨天室内活动支持提示与家长确认', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['S016'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s016-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByText('想一想，在屋里你喜欢玩什么？')).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/s016-real-320.png',fullPage:true});
+ await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 test('S015 喜好提问支持分层提示与家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S015'],true); await page.goto('/child/exercise/speak');

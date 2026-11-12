@@ -2296,6 +2296,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S016.scene.v2": {
+      "src": "/assets/images/s016-scene-draft-v2.svg",
+      "alt": "小朋友在屋里，窗外下着雨，旁边有积木和画纸。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
