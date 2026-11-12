@@ -9,6 +9,18 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('shows current listening and speaking image references in the review index', () => {
+    const html = readFileSync('content/course-production/listen-speak-review.html', 'utf8');
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    for (const q of validateBank([...listen, ...speak])) {
+      const section = doc.getElementById(q.id);
+      expect(section, q.id).not.toBeNull();
+      const keys = [...new Set(collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key))];
+      const expected = keys.map(key => `../../public${manifest.images[key as keyof typeof manifest.images].src}`);
+      const current = [...section!.querySelectorAll('.grid:first-of-type img')].map(img => img.getAttribute('src'));
+      expect(current, q.id).toEqual(expected);
+    }
+  });
   it('keeps each story review image aligned with the current question-bank asset', () => {
     const source = (id: string, index: number): string => {
       if (id === 'ST011') return `public/assets/images/ST011-proposal/card${index}.svg`;
