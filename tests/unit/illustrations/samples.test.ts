@@ -9,6 +9,19 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('keeps each story review image aligned with the current question-bank asset', () => {
+    const source = (id: string, index: number): string => {
+      if (id === 'ST011') return `public/assets/images/ST011-proposal/card${index}.svg`;
+      if (id === 'ST012') return `content/course-production/ST012/st012-${['morning', 'day', 'evening'][index - 1]}.svg`;
+      return `content/course-production/${id}/card${index}.svg`;
+    };
+    for (const q of validateBank(story).filter(item => item.type === 'picture_order')) {
+      q.cards.forEach((card, index) => {
+        const asset = manifest.images[card.imageKey as keyof typeof manifest.images];
+        expect(readFileSync(source(q.id, index + 1)), `${q.id} card ${index + 1}`).toEqual(readFileSync(resolve('public', `.${asset.src}`)));
+      });
+    }
+  });
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
     expect(new Set(keys).size).toBe(178);

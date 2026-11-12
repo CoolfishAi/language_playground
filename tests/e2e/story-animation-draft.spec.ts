@@ -16,6 +16,28 @@ const feelingsAnimation=pathToFileURL(resolve('content/course-production/ST010/c
 const packingAnimation=pathToFileURL(resolve('content/course-production/ST011/card4-animated.svg')).href;
 const sharingDayAnimation=pathToFileURL(resolve('content/course-production/ST012/st012-evening-animated.svg')).href;
 const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
+for (const [course, original, animated] of [
+ ['ST001', 'ST001/card2.svg', 'ST001/card2-animated.svg'],
+ ['ST002', 'ST002/card4.svg', 'ST002/card4-animated.svg'],
+ ['ST003', 'ST003/card2.svg', 'ST003/card2-animated.svg'],
+ ['ST004', 'ST004/card3.svg', 'ST004/card3-animated.svg'],
+ ['ST005', 'ST005/card4.svg', 'ST005/card4-animated.svg'],
+ ['ST006', 'ST006/card1.svg', 'ST006/card1-animated.svg'],
+ ['ST007', 'ST007/card3.svg', 'ST007/card3-animated.svg'],
+ ['ST008', 'ST008/card3.svg', 'ST008/card3-animated.svg'],
+ ['ST009', 'ST009/card4.svg', 'ST009/card4-animated.svg'],
+ ['ST010', 'ST010/card4.svg', 'ST010/card4-animated.svg'],
+ ['ST011', '../../public/assets/images/ST011-proposal/card4.svg', 'ST011/card4-animated.svg'],
+ ['ST012', 'ST012/st012-evening.svg', 'ST012/st012-evening-animated.svg'],
+] as const) {
+ test(`${course} 减少动态效果时与静态分镜一致`, async ({page}) => {
+  await page.setViewportSize({width:480,height:360}); await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto(pathToFileURL(resolve('content/course-production',original)).href);
+  const staticFrame=await page.screenshot();
+  await page.goto(pathToFileURL(resolve('content/course-production',animated)).href);
+  expect((await page.screenshot()).equals(staticFrame)).toBe(true);
+ });
+}
 for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
   await page.goto(url);
