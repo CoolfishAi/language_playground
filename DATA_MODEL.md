@@ -1,6 +1,6 @@
 # DATA_MODEL — 数据契约与本地存储
 
-> 来源：引用聊天中的模块、题型、Zod 草案和六张业务表；本文补充明确的数据契约、恢复与事务要求。这里定义待实现的模型，当前仓库没有运行时代码。
+> 来源：引用聊天中的模块、题型、Zod 草案和六张业务表；本文补充明确的数据契约、恢复与事务要求。题库 Schema 与统一训练引擎已实现；本文件同时约束现有运行时与后续数据层接入。
 
 ## 1. 基础约定
 
@@ -125,7 +125,7 @@
 
 ## 6. 训练引擎与结果
 
-基本流转：`loading → presenting → answering → reviewing → completed`。提示由 answering 进入 hinting，再回 answering；未完成重试从 reviewing 返回 answering；下一题回 loading。completed 表示整个场次结束，不能在每题奖励后误结束场次。
+基本流转：`loading → presenting → answering → reviewing → completed`。提示由 answering 进入 hinting，再回 answering；未完成重试从 reviewing 返回 answering。题目已预载时，下一题原子切换到 presenting；实际异步载入由共用加载流程展示 loading。completed 表示整个场次结束，不能在每题奖励后误结束场次。
 
 播放、加载错误和保存请求是独立状态，不扩展成三套训练引擎。跳过生成 `not_completed` 记录，不奖励。人工确认不能晚到后修改其他题目。
 
@@ -133,15 +133,21 @@
 
 | 字段 | 用途 |
 |---|---|
-| schemaVersion / sessionId / childId | 校验和关联 |
+| version / revision / sessionId / childId | 快照格式、单调操作版本与场次关联 |
 | moduleId / difficulty / mode | 训练上下文 |
-| questionRefs | 有序 `{ exerciseId, version }[]` |
-| currentIndex / attemptId / phase | 当前题与阶段 |
-| selectedOptionId / cardOrder / dialogueTurn | 可恢复的交互 |
-| hintCount / replayCount / hasModeled / retryCount | 帮助与重试统计 |
+| refs | 有序 `{ id, version }[]`，对应题目 ID 和内容版本 |
+| index / attempt.id / phase | 当前题、稳定作答实例与阶段 |
+| attempt.selectedOptionId / optionOrder / cardOrder / dialogueTurn | 可恢复的选择、显示顺序及对话进度 |
+| attempt.hintCount / replayCount / modelCount / retryCount | 帮助、示范与重试统计 |
 | startedAt / activeDurationMs / updatedAt | 时间与保存时间 |
 
 快照不保存 Audio/DOM/动画实例。恢复时重新校验题目版本和资源；回到可交互阶段，不自动出声或再次发奖。旧题目版本不能静默用新版替换；无法继续时保留历史记录并提供重新开始路径。
+
+新场次的 attempt.id 按 sessionId 与位置稳定派生，恢复保留既有 ID；同场次多标签页进入相同位置不会生成第二个作答实例。revision 在持久语义变化时递增，恢复后延续；saving/saveError 和纯读取不增加操作版本。
+
+引擎通过 `TrainingRepository.finalizeAttempt(TrainingSettlement)` 获取首次规范结算结果，返回的 attempt、stars、checkpoint 是奖励与完成方式的依据。同 ID 的合法首次结果可覆盖当前未提交的不同选择，本地 revision 保持不下降；旧场次或不同题目身份的迟到结果不能更新当前状态。
+
+`createTrainingStore` 提供单一 Zustand 状态订阅与 engine，销毁时解除订阅并停止音频。`showExample()` 记录文字示范，`model()` 处理用户触发的音频示范；二者均保留已使用帮助。`pauseTiming()/resumeTiming()` 用于页面隐藏/恢复，只累计活动时长，UTC 时间戳仍使用真实时钟，不自动播放语音。
 
 结果由家长确认或客观操作产生，提示后为 prompted，示范后为 modeled；后续再次答对不改回 independent。仅重听默认只计重播次数，不等于示范。已发生错误重试的客观题不能记 independent，至少记 prompted。开放式表达以家长确认结合已使用帮助为准，不低报支持程度。
 
