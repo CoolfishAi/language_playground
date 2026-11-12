@@ -35,7 +35,7 @@
 | 补充问题 | speak.S001.followup1.v1 |
 | 固定对话 | speak.S020.turn1.v1 |
 | 故事示范 | story.ST002.model.v1 |
-| 公共鼓励 | common.encourage1.v1 |
+| 公共鼓励 | common.encourage.v1 |
 
 键和值的大小写必须一致。同一文案可复用已审核的公共资源；不同语气、含义或题目版本不能误共用。manifest 的 status=published 只在生成、音质抽查与资源校验通过后设置。
 
@@ -129,3 +129,16 @@ SpeechSynthesis 必须显式启用为开发模式并通过能力检测；生产�
 公共语音文案登记在 `content/common-audio.json`；当前鼓励语的键为 `common.encourage.v1`，文本为“太棒啦！”。它属于内容制作需求，不表示音频已经生成或审核。`tts:generate --dry-run` 会和题目语音一起列出该任务。
 
 发布包有已发布题目时，构建要求 manifest 中同键音频为 `published`、文案与目录一致且资源文件通过现有文件校验；否则构建失败。没有已发布题目时，空包不需要鼓励语音。自动文件检查不代替完整解码、人工听检和内容审核；真实厂商与统一音色确认前不生成或发布素材。
+
+## 10. 待确认的试听候选
+
+以下为 2026-11-12 查询官方目录所得的初选入口，尚未实际听检或选为项目统一音色：
+
+| 服务 | 普通话女声候选 | 官方资料与试听入口 |
+|---|---|---|
+| Azure Speech | `zh-CN-XiaoxiaoNeural`，可在试音时比较默认与 gentle 风格 | [语言与音色目录](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts)、[Voice Gallery](https://speech.microsoft.com/portal?projecttype=voicegallery) |
+| 阿里云百炼 CosyVoice | `longyingtao_v3`（龙应桃），官方描述方向为温柔淡定的女声 | [系统音色目录与试听](https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-voice-list) |
+
+试听后确认服务商、所用模型/地域及 voiceId，再通过本机私有环境变量配置对应凭据，接入该厂商适配器。阿里云候选须核对所在模型和地域的音色支持；Azure 同样按实际资源地域核对可用性。这里没有承诺账号、费用或地域可用性。
+
+正式批量制作前先生成第 2 节的六段项目试音（L001、L019、S001、S020、ST002 与公共鼓励），核对慢速普通话、停顿和长故事的清晰度后再确定统一音色。当前未使用任何真实凭据，也未调用真实 TTS 生成。

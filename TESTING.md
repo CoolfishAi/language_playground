@@ -4,7 +4,7 @@
 
 ## 当前验收结果（2026-11-12）
 
-**完整 MVP 验收尚未通过。** 产品源码为 `dc2c8d8`，后续 `1f39117` 仅补强测试；生产构建 BUILD_ID 为 `g8m_YeJo9ELEUpAWMOdxq`。测试主机为 Windows 10 专业版 10.0.19045，浏览器为 Chromium 158.0.8127.18、Firefox 159.0、Windows Playwright WebKit 27.2。
+**完整 MVP 验收尚未通过。** 产品逻辑沿用 `dc2c8d8`；后续为测试工具及文档更新。Windows 前轮构建 BUILD_ID 为 `g8m_YeJo9ELEUpAWMOdxq`，新增 Linux 复验构建为 `Z8RDNTXUNoZtX7sR7T6HC`。测试主机为 Windows 10 专业版 10.0.19045；Linux 浏览器位于官方 Ubuntu 24.04.5 容器。浏览器为 Chromium 158.0.8127.18、Firefox 159.0、Playwright WebKit 27.2，平台结果分别记录。
 
 | 检查 | 实际结果 |
 |---|---|
@@ -17,7 +17,12 @@
 | Chromium E2E | 通过：36/36 |
 | Firefox E2E | 通过：36/36 |
 | Windows Playwright WebKit E2E | 失败：34/36；题目音频与鼓励音频的原生 `playing` 两例失败 |
+| Linux Playwright WebKit 独立复验 | 通过：36/36，0 失败、0 重试后通过、0 跳过；含两项原生音频与六表导出 |
 | 真实手机、iPad、Safari/iOS 音质及触摸 | 未运行 |
+
+新增受版控入口 `pnpm test:e2e:webkit:remote`（`da19b35`）已完整执行 36 项，退出码 0；自动启动/关闭生产服务。JSON 报告 `output/qa/linux-webkit/runner-report.json` 的 expected=36、unexpected=0、flaky=0、skipped=0，终端记录为 `committed-entry.log`。容器采用 `mcr.microsoft.com/playwright:v1.65.0-noble`，镜像摘要 `sha256:9beb546099e11f52d62e505537914870e01a67e0e6b00ae41da4775324e73dbe`；服务/客户端均为 1.65.0，实际浏览器身份为 `webkit` / `27.2`。容器只映射本机 3900，采用官方 `exposeNetwork: '<loopback>'`，未挂载凭据。Linux/Windows 截图分开归档，Windows 失败证据保留；该 36 项属于追加的 Linux 运行。
+
+导出测试通过 `saveAs` 保存后读取 JSON，保留六表非空、逐项相等及所走流程无外部请求断言；本轮 Chromium、Firefox 定向各 1/1 通过。一次 Firefox 补测在前一测试服务自动退出后连接被拒绝，改用自动管理服务的入口后通过；这是验收服务时序，未修改产品。全量 lint 和 typecheck 通过。本轮未改产品逻辑、题目状态或正式语音；正式音质与 Safari 真机仍未验证。
 
 完整矩阵重新执行结果为 **106 通过、2 失败，退出码 1**。本轮 T06 实际命令是预先启动生产服务后运行 `pnpm exec playwright test --config output/qa/playwright.config.ts`，本地地址已设置 NO_PROXY；该临时配置为三引擎、单 worker、严格错误检查。协调聊天已从执行会话读取终端结果，摘录保存在 `output/qa/final-e2e-console.log`。失败 trace 和 error-context 位于 `test-results` 根目录的 child-audio 与 qa-encouragement WebKit 子目录；`.last-run.json` 只证明失败 ID，不充当完整计数报告。受版控复现入口为 `pnpm test:e2e:compat`，它另用 `test-results/compat` 并自动管理生产服务；该配置通过发现、lint 和类型检查，本轮 108 项使用的是前述临时配置。
 
@@ -46,6 +51,7 @@
 | `pnpm test` | 单次执行全部 unit + integration |
 | `pnpm test:e2e` | Playwright E2E |
 | `pnpm test:e2e:compat` | 三引擎串行 E2E 与独立产物目录 |
+| `pnpm test:e2e:webkit:remote` | 官方 Linux 容器远程 WebKit，自动管理本机生产服务 |
 | `pnpm tts:generate --dry-run` | 题目和公共音频任务清单，不调用厂商 |
 | `pnpm validate:content` | 全库 Schema、ID、引用与题型规则 |
 | `pnpm validate:assets` | published 资源存在与 manifest 完整性 |
