@@ -652,136 +652,6 @@
       "review": null
     },
     {
-      "id": "L025",
-      "version": 2,
-      "questionHash": "d303d5a3ba0024354ede55ab1cf1c8d8b88fff426b916e76ba49bb7eb0cc2d06",
-      "resources": [
-        {
-          "kind": "audio",
-          "key": "listen.L025.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "images",
-          "key": "listen.L025.option1.v2",
-          "version": 2,
-          "metadataHash": "b8ae904569f720f373cf09f38a4fe0292d07f3872ca06e2d01aef5ad5fb1e00c",
-          "fileHash": "ad34b1fe40e476c49bc3181edf784b55c50476e0a64c7b5b70239ae1201dbab0"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L025.option2.v2",
-          "version": 2,
-          "metadataHash": "f81cf474da4fc0a1262338dfbae20e98a54cea9cd6e9fe04a7ff9ea126b0a5e7",
-          "fileHash": "da137a105d2bba73681557e6e88082dfcc2f66d3cbb7d39105608d4572861dfe"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L025.option3.v2",
-          "version": 2,
-          "metadataHash": "d53fc9c27f29237892b829b6f6c09bb4acb628e5cc33c12526ec3f555c9fc14c",
-          "fileHash": "287ff0670ea880b71f869070194017fd48cf4be43275932cfd151cff36bac4df"
-        }
-      ],
-      "machineStructure": "passed",
-      "checks": {
-        "objective": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "image": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "hints": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "audio": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "parent": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "childUnderstanding": {
-          "status": "pending",
-          "evidence": ""
-        }
-      },
-      "changeReason": "",
-      "conclusion": "pending",
-      "review": null
-    },
-    {
-      "id": "L026",
-      "version": 2,
-      "questionHash": "7960e6f7541efcb73d32762b41c169acf98b7e5789a0c1034d5c4e0ae90ec0a4",
-      "resources": [
-        {
-          "kind": "audio",
-          "key": "listen.L026.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "images",
-          "key": "listen.L026.option1.v1",
-          "version": 1,
-          "metadataHash": "2aaff460c614affdb7985ad646139577fbb07474d4235b3c91cd9548b0a214b1",
-          "fileHash": "836e74999168eef0f1102591c9aa242931e8285bed93d12fbb52a60ec4140448"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L026.option2.v1",
-          "version": 1,
-          "metadataHash": "f35acc04f31e91c8794c04f75bdbe3ad566b5004dc8bd9573077f08089816374",
-          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L026.swimming.v2",
-          "version": 2,
-          "metadataHash": "6f34be7b726f0be38254b1293521c5e63774a230220a1660aa36480c23eb8309",
-          "fileHash": "eacdf7871d07d79746159dc590da9abea53da4e707b43e5b603f63a034e357e6"
-        }
-      ],
-      "machineStructure": "passed",
-      "checks": {
-        "objective": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "image": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "hints": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "audio": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "parent": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "childUnderstanding": {
-          "status": "pending",
-          "evidence": ""
-        }
-      },
-      "changeReason": "",
-      "conclusion": "pending",
-      "review": null
-    },
-    {
       "id": "L028",
       "version": 1,
       "questionHash": "bf79777374dc47503eb2f54f0a350f0407453a20eee30264b30909f14b8084b0",
@@ -3028,71 +2898,6 @@
       "review": null
     },
     {
-      "id": "L027",
-      "version": 2,
-      "questionHash": "bafcf807c89504453f5f27b3d52667f23ab2d42e9d60f12837f2ab68e8e83bde",
-      "resources": [
-        {
-          "kind": "audio",
-          "key": "listen.L027.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
-        },
-        {
-          "kind": "images",
-          "key": "listen.L027.option1.v2",
-          "version": 2,
-          "metadataHash": "34828fe2a7a01b1c96b68be99fe579531cfd08bcbc69d3f034c115758a16dc6e",
-          "fileHash": "e10f74de3f1ef9d97a2006c5359beffbb57344b2b6ed76960842c1abfaae6b30"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L027.option2.v2",
-          "version": 2,
-          "metadataHash": "4aee6063a1001a0b55d1d4487517eb736685e6f19cdf3f05377ac7e80ecfc3bf",
-          "fileHash": "7bae1253a858a44012a5d3445e8f4c848f6440b3d0e0b2377910499ec96e5be1"
-        },
-        {
-          "kind": "images",
-          "key": "listen.L027.option3.v2",
-          "version": 2,
-          "metadataHash": "5e0cbbb4003be97f820027203f439f22f5a1ab52b4d70348a291181aa2e4d250",
-          "fileHash": "889761ba05fe3a9a2c710f53b9d67945811221f0ed8ed1c8ca3f29e4af3fe34c"
-        }
-      ],
-      "machineStructure": "passed",
-      "checks": {
-        "objective": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "image": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "hints": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "audio": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "parent": {
-          "status": "pending",
-          "evidence": ""
-        },
-        "childUnderstanding": {
-          "status": "pending",
-          "evidence": ""
-        }
-      },
-      "changeReason": "",
-      "conclusion": "pending",
-      "review": null
-    },
-    {
       "id": "S014",
       "version": 2,
       "questionHash": "d0b3fb00d3af4f6ad21adbd275badb3d012c5879bdeeeb313ed8b394136be055",
@@ -4675,6 +4480,201 @@
           "version": 2,
           "metadataHash": "d98aed5e8192aa29140e601c5dc6ad557e49495e5192062623511a15ec7a37a5",
           "fileHash": "8a55ad51da571c5791866e2a3866d0b11198bdaefb982eab6d029bf21d3c390f"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L025",
+      "version": 3,
+      "questionHash": "29fd840818032837e4aaba9f96b4f0de6c8a49a623a7669e2efb9d23acb787a2",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L025.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option1.v2",
+          "version": 2,
+          "metadataHash": "b8ae904569f720f373cf09f38a4fe0292d07f3872ca06e2d01aef5ad5fb1e00c",
+          "fileHash": "ad34b1fe40e476c49bc3181edf784b55c50476e0a64c7b5b70239ae1201dbab0"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option2.v2",
+          "version": 2,
+          "metadataHash": "f81cf474da4fc0a1262338dfbae20e98a54cea9cd6e9fe04a7ff9ea126b0a5e7",
+          "fileHash": "da137a105d2bba73681557e6e88082dfcc2f66d3cbb7d39105608d4572861dfe"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L025.option3.v2",
+          "version": 2,
+          "metadataHash": "d53fc9c27f29237892b829b6f6c09bb4acb628e5cc33c12526ec3f555c9fc14c",
+          "fileHash": "287ff0670ea880b71f869070194017fd48cf4be43275932cfd151cff36bac4df"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L026",
+      "version": 3,
+      "questionHash": "70dba68827d5dbd299f51d38ae0f100a641c6ae577a75478cf947c83ad3a6426",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L026.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.option1.v1",
+          "version": 1,
+          "metadataHash": "2aaff460c614affdb7985ad646139577fbb07474d4235b3c91cd9548b0a214b1",
+          "fileHash": "836e74999168eef0f1102591c9aa242931e8285bed93d12fbb52a60ec4140448"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.option2.v1",
+          "version": 1,
+          "metadataHash": "f35acc04f31e91c8794c04f75bdbe3ad566b5004dc8bd9573077f08089816374",
+          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L026.swimming.v2",
+          "version": 2,
+          "metadataHash": "6f34be7b726f0be38254b1293521c5e63774a230220a1660aa36480c23eb8309",
+          "fileHash": "eacdf7871d07d79746159dc590da9abea53da4e707b43e5b603f63a034e357e6"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "L027",
+      "version": 3,
+      "questionHash": "3db1e64417b44b0e9896b3c63f505cf2bea5fe4314c2ab122244ae8ec7b5b4f3",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L027.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L027.option1.v2",
+          "version": 2,
+          "metadataHash": "34828fe2a7a01b1c96b68be99fe579531cfd08bcbc69d3f034c115758a16dc6e",
+          "fileHash": "e10f74de3f1ef9d97a2006c5359beffbb57344b2b6ed76960842c1abfaae6b30"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L027.option2.v2",
+          "version": 2,
+          "metadataHash": "4aee6063a1001a0b55d1d4487517eb736685e6f19cdf3f05377ac7e80ecfc3bf",
+          "fileHash": "7bae1253a858a44012a5d3445e8f4c848f6440b3d0e0b2377910499ec96e5be1"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L027.option3.v2",
+          "version": 2,
+          "metadataHash": "5e0cbbb4003be97f820027203f439f22f5a1ab52b4d70348a291181aa2e4d250",
+          "fileHash": "889761ba05fe3a9a2c710f53b9d67945811221f0ed8ed1c8ca3f29e4af3fe34c"
         }
       ],
       "machineStructure": "passed",

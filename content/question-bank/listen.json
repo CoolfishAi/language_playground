@@ -1656,7 +1656,7 @@
     "skillId": "cause_effect",
     "difficulty": 4,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "联系下雨和挡雨，在给定图片中选择相关画面。",
     "prompt": {
       "text": "外面下雨了，小朋友为什么拿伞？",
       "audioKey": "listen.L025.prompt.v1"
@@ -1665,29 +1665,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "再听一听，外面是什么天气？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看哪张图里，小朋友用伞挡住了雨？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指图示范：“下雨了，伞挡雨，衣服就不容易淋湿。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中伞也可遮阳，下雨时也可能有太阳或很热；接纳其他合理解释，画面和答案仍需审核。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "观察孩子如何理解情境和图片，不要求复述或真实操作",
+        "记录实际帮助，不按速度判断；多解及图意需人工复核"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "picture_select",
     "options": [
@@ -1718,7 +1718,7 @@
     "skillId": "cause_effect",
     "difficulty": 4,
     "mode": "teaching",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "联系小猫饥饿与吃东西，在给定图片中选择相关画面。",
     "prompt": {
       "text": "小猫饿了，它可能会做什么？",
       "audioKey": "listen.L026.prompt.v1"
@@ -1727,29 +1727,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "听一听，小猫怎么了？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "看看每张图，小猫在做什么？哪一张和肚子饿有关系？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指图示范：“小猫饿了，可以吃猫粮。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中猫饿时也可能做其他事；接纳合理解释，图片和答案仍需审核。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "观察孩子如何理解情境和图片，不要求复述或真实操作",
+        "记录实际帮助，不按速度判断；多解及图意需人工复核"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "picture_select",
     "options": [
@@ -1781,7 +1781,7 @@
     "difficulty": 4,
     "mode": "teaching",
     "type": "picture_select",
-    "objective": "听懂任务并选择符合情境的图片",
+    "objective": "在少量水洒在桌面的预设情境中选择处理水迹的动作。",
     "prompt": {
       "text": "杯子里的水洒出来了，先做什么？",
       "audioKey": "listen.L027.prompt.v1"
@@ -1790,29 +1790,29 @@
       {
         "level": 1,
         "type": "text",
-        "text": "再听一听任务，注意关键词。"
+        "text": "看看桌上发生了什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "看看图片里的物品和动作。"
+        "text": "哪张图里，小朋友正在处理桌上的水？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长示范选择，再邀请孩子试一试。"
+        "text": "家长按需指图示范：“这张图里，小朋友拿抹布擦水。”再邀请孩子自己选择。"
       }
     ],
     "parentGuide": {
-      "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+      "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中告诉大人或先扶稳杯子也可能合理；热水、电器、碎玻璃或地面湿滑时由大人处理。",
       "exampleAnswers": [],
       "observationPoints": [
-        "是否理解任务中的词语或动作",
-        "是否需要重听或提示"
+        "观察孩子如何理解情境和图片，不要求复述或真实操作",
+        "记录实际帮助，不按速度判断；多解及图意需人工复核"
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "options": [
       {

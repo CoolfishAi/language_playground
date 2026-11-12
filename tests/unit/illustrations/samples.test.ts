@@ -103,7 +103,7 @@ describe('draft illustration samples', () => {
   it('uses the L027 spill-action candidates while preserving earlier drafts', () => {
     const q = validateBank(listen).find(item => item.id === 'L027');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L027');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.L027.option${i}.v2`));
@@ -117,7 +117,7 @@ describe('draft illustration samples', () => {
   it('uses the three L025 weather candidates without discarding previous resources', () => {
     const q = validateBank(listen).find(item => item.id === 'L025');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L025');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options.map(option => option.imageKey)).toEqual([1,2,3].map(i=>`listen.L025.option${i}.v2`));
@@ -131,7 +131,7 @@ describe('draft illustration samples', () => {
   it('uses the L026 swimming candidate while retaining the old illustration', () => {
     const q = validateBank(listen).find(item => item.id === 'L026');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L026');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options[2].imageKey).toBe('listen.L026.swimming.v2');
