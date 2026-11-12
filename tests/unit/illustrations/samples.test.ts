@@ -42,4 +42,17 @@ describe('draft illustration samples', () => {
       expect(Object.keys(manifest.images)).toContain(`story.ST002.card${i}.v2`);
     }
   });
+  it('references versioned draft images for every story without discarding v1', () => {
+    for (const question of validateBank(story)) {
+      expect(question.version, question.id).toBe(2);
+      expect(question.status, question.id).toBe('draft');
+      if (!('cards' in question)) throw new Error(`${question.id} is missing cards`);
+      question.cards.forEach((card, index) => {
+        const base = `story.${question.id}.card${index + 1}`;
+        expect(card.imageKey).toBe(`${base}.v2`);
+        expect(Object.keys(manifest.images)).toContain(`${base}.v1`);
+        expect(Object.keys(manifest.images)).toContain(`${base}.v2`);
+      });
+    }
+  });
 });

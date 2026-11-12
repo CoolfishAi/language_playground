@@ -26,6 +26,6 @@ for q in questions:
  if q['id'] not in scenes: continue
  for i,(card,body) in enumerate(zip(q['cards'],scenes[q['id']]),1):
   name=f'{q["id"].lower()}-{i}.svg'; (root/name).write_text(wrap(body),encoding='utf-8')
-  manifest['images'][card['imageKey']]={'src':'/assets/images/'+name,'alt':card['description'],'width':480,'height':360,'version':1,'status':'draft'}
+  manifest['images'][f'story.{q["id"]}.card{i}.v1']={'src':'/assets/images/'+name,'alt':card['description'],'width':480,'height':360,'version':1,'status':'draft'}
 path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Registered fifteen social-story frames')

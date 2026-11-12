@@ -541,7 +541,7 @@
   },
   {
     "id": "ST001",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 2,
@@ -561,7 +561,7 @@
   },
   {
     "id": "ST003",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 2,
@@ -571,7 +571,7 @@
   },
   {
     "id": "ST004",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 2,
@@ -581,7 +581,7 @@
   },
   {
     "id": "ST005",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,
@@ -591,7 +591,7 @@
   },
   {
     "id": "ST006",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,
@@ -601,7 +601,7 @@
   },
   {
     "id": "ST007",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,
@@ -611,7 +611,7 @@
   },
   {
     "id": "ST008",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,
@@ -621,7 +621,7 @@
   },
   {
     "id": "ST009",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 4,
@@ -631,7 +631,7 @@
   },
   {
     "id": "ST010",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 4,
@@ -641,7 +641,7 @@
   },
   {
     "id": "ST011",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 3,
@@ -651,7 +651,7 @@
   },
   {
     "id": "ST012",
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "moduleId": "story",
     "difficulty": 4,

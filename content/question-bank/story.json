@@ -41,27 +41,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST001.card1.v1",
+        "imageKey": "story.ST001.card1.v2",
         "description": "打开水龙头"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST001.card2.v1",
+        "imageKey": "story.ST001.card2.v2",
         "description": "打湿双手"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST001.card3.v1",
+        "imageKey": "story.ST001.card3.v2",
         "description": "涂洗手液搓手"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST001.card4.v1",
+        "imageKey": "story.ST001.card4.v2",
         "description": "冲洗、关水、擦干"
       }
     ],
@@ -205,22 +205,22 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST003.card1.v1",
+        "imageKey": "story.ST003.card1.v2",
         "description": "准备鞋子"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST003.card2.v1",
+        "imageKey": "story.ST003.card2.v2",
         "description": "穿好鞋子"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST003.card3.v1",
+        "imageKey": "story.ST003.card3.v2",
         "description": "和家长一起出门"
       }
     ],
@@ -281,27 +281,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST004.card1.v1",
+        "imageKey": "story.ST004.card1.v2",
         "description": "准备纸笔"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST004.card2.v1",
+        "imageKey": "story.ST004.card2.v2",
         "description": "画出小花"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST004.card3.v1",
+        "imageKey": "story.ST004.card3.v2",
         "description": "涂上颜色"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST004.card4.v1",
+        "imageKey": "story.ST004.card4.v2",
         "description": "展示画作"
       }
     ],
@@ -363,27 +363,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST005.card1.v1",
+        "imageKey": "story.ST005.card1.v2",
         "description": "洗手"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST005.card2.v1",
+        "imageKey": "story.ST005.card2.v2",
         "description": "把点心放盘中"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST005.card3.v1",
+        "imageKey": "story.ST005.card3.v2",
         "description": "坐好吃点心"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST005.card4.v1",
+        "imageKey": "story.ST005.card4.v2",
         "description": "整理桌面"
       }
     ],
@@ -445,27 +445,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST006.card1.v1",
+        "imageKey": "story.ST006.card1.v2",
         "description": "看见外面下雨"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST006.card2.v1",
+        "imageKey": "story.ST006.card2.v2",
         "description": "拿好雨伞"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST006.card3.v1",
+        "imageKey": "story.ST006.card3.v2",
         "description": "和家长撑伞出门"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST006.card4.v1",
+        "imageKey": "story.ST006.card4.v2",
         "description": "到达后收伞"
       }
     ],
@@ -527,27 +527,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST007.card1.v1",
+        "imageKey": "story.ST007.card1.v2",
         "description": "发现球不见了"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST007.card2.v1",
+        "imageKey": "story.ST007.card2.v2",
         "description": "和家长一起寻找"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST007.card3.v1",
+        "imageKey": "story.ST007.card3.v2",
         "description": "在椅子下发现球"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST007.card4.v1",
+        "imageKey": "story.ST007.card4.v2",
         "description": "把球收好"
       }
     ],
@@ -609,27 +609,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST008.card1.v1",
+        "imageKey": "story.ST008.card1.v2",
         "description": "一起商量"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST008.card2.v1",
+        "imageKey": "story.ST008.card2.v2",
         "description": "分工搭建"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST008.card3.v1",
+        "imageKey": "story.ST008.card3.v2",
         "description": "共同调整"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST008.card4.v1",
+        "imageKey": "story.ST008.card4.v2",
         "description": "欣赏城堡"
       }
     ],
@@ -684,27 +684,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST009.card1.v1",
+        "imageKey": "story.ST009.card1.v2",
         "description": "两人都想玩"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST009.card2.v1",
+        "imageKey": "story.ST009.card2.v2",
         "description": "提出轮流建议"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST009.card3.v1",
+        "imageKey": "story.ST009.card3.v2",
         "description": "一人玩另一人等待"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST009.card4.v1",
+        "imageKey": "story.ST009.card4.v2",
         "description": "交换玩具"
       }
     ],
@@ -759,27 +759,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST010.card1.v1",
+        "imageKey": "story.ST010.card1.v2",
         "description": "注意到朋友低落"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST010.card2.v1",
+        "imageKey": "story.ST010.card2.v2",
         "description": "询问并听他说"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST010.card3.v1",
+        "imageKey": "story.ST010.card3.v2",
         "description": "提供陪伴"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST010.card4.v1",
+        "imageKey": "story.ST010.card4.v2",
         "description": "朋友表达感受"
       }
     ],
@@ -834,27 +834,27 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST011.card1.v1",
+        "imageKey": "story.ST011.card1.v2",
         "description": "看今天需要的物品"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST011.card2.v1",
+        "imageKey": "story.ST011.card2.v2",
         "description": "整理书本"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST011.card3.v1",
+        "imageKey": "story.ST011.card3.v2",
         "description": "放好水杯"
       },
       {
         "id": "card4",
-        "imageKey": "story.ST011.card4.v1",
+        "imageKey": "story.ST011.card4.v2",
         "description": "检查并关好书包"
       }
     ],
@@ -909,22 +909,22 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "cards": [
       {
         "id": "card1",
-        "imageKey": "story.ST012.card1.v1",
+        "imageKey": "story.ST012.card1.v2",
         "description": "早上和家长出门"
       },
       {
         "id": "card2",
-        "imageKey": "story.ST012.card2.v1",
+        "imageKey": "story.ST012.card2.v2",
         "description": "白天和朋友游戏"
       },
       {
         "id": "card3",
-        "imageKey": "story.ST012.card3.v1",
+        "imageKey": "story.ST012.card3.v2",
         "description": "晚上回家分享"
       }
     ],
