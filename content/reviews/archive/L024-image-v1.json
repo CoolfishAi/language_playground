@@ -1,0 +1,92 @@
+{
+  "formatVersion": 1,
+  "reason": "小猫倒水候选图片整合前的待审核记录快照",
+  "entries": [
+    {
+      "id": "L024",
+      "version": 1,
+      "questionHash": "2669da0e87efeb76f4a086bb5cbe8f27cf3e5bb3e080c399850bc9fa7ce8eff1",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L024.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option1.frame1.v1",
+          "version": 1,
+          "metadataHash": "483a63b508d062a0e8081a0ffdfa2dbff77679ddf998cf3a84583abceded342d",
+          "fileHash": "52f9bf5dc230e179cf5288b49aa37b258db5d4ef036121b173a5404e2606af4b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option1.frame2.v1",
+          "version": 1,
+          "metadataHash": "a74b9b832289c9e7b214835ba1665bbbad9d6e80abd11689b5dbfb5e2c51ea75",
+          "fileHash": "61df695a6561df3d82cad00bcfb2c8a69c26842df76494ddae2aa33258fdb34b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option2.frame1.v1",
+          "version": 1,
+          "metadataHash": "a74b9b832289c9e7b214835ba1665bbbad9d6e80abd11689b5dbfb5e2c51ea75",
+          "fileHash": "61df695a6561df3d82cad00bcfb2c8a69c26842df76494ddae2aa33258fdb34b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option2.frame2.v1",
+          "version": 1,
+          "metadataHash": "483a63b508d062a0e8081a0ffdfa2dbff77679ddf998cf3a84583abceded342d",
+          "fileHash": "52f9bf5dc230e179cf5288b49aa37b258db5d4ef036121b173a5404e2606af4b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option3.frame1.v1",
+          "version": 1,
+          "metadataHash": "483a63b508d062a0e8081a0ffdfa2dbff77679ddf998cf3a84583abceded342d",
+          "fileHash": "52f9bf5dc230e179cf5288b49aa37b258db5d4ef036121b173a5404e2606af4b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.L024.option3.frame2.v1",
+          "version": 1,
+          "metadataHash": "5706992ea0a32b720482d695490791a337102dd80d1a72cdd27ececc0b5e0f06",
+          "fileHash": "3e4e9a7a53cfebbd36cb6a5f656406a8ce1f9c55a203cde15347af915dfd0590"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

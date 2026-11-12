@@ -22,6 +22,22 @@ test('连续图片选择支持提示后完成', async ({page}) => {
  await page.getByRole('button',{name:'第1张：拿苹果；第2张：把苹果放进盘子'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
+test('L024 展示三组倒水草稿并可选择对应顺序', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['L024'],true); await page.goto('/child/exercise/listen');
+ const correct=page.getByRole('button',{name:'第1张：给小猫倒水；第2张：把水碗放在地上'});
+ const reverse=page.getByRole('button',{name:'第1张：把水碗放在地上；第2张：给小猫倒水'});
+ const holding=page.getByRole('button',{name:'第1张：给小猫倒水；第2张：拿着水碗'});
+ for (const button of [correct,reverse,holding]) {
+  await expect(button.locator('img')).toHaveCount(2);
+  for (const image of await button.locator('img').all()) await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ }
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/l024-real-320.png',fullPage:true});
+ await correct.click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const width of [320, 375]) test(`大小比较在 ${width}px 并排展示`, async ({page}) => {
  await page.setViewportSize({width,height:812});
  await installChildFixtures(page,['L012'],true); await page.goto('/child/exercise/listen');

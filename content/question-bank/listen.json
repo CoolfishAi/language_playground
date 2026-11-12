@@ -1567,7 +1567,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
@@ -1599,19 +1598,20 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
         "label": "倒水后放碗",
         "frames": [
           {
-            "imageKey": "listen.L024.option1.frame1.v1",
+            "imageKey": "listen.L024.pour.v2",
             "description": "给小猫倒水"
           },
           {
-            "imageKey": "listen.L024.option1.frame2.v1",
+            "imageKey": "listen.L024.ground.v2",
             "description": "把水碗放在地上"
           }
         ]
@@ -1621,11 +1621,11 @@
         "label": "先放碗",
         "frames": [
           {
-            "imageKey": "listen.L024.option2.frame1.v1",
+            "imageKey": "listen.L024.ground.v2",
             "description": "把水碗放在地上"
           },
           {
-            "imageKey": "listen.L024.option2.frame2.v1",
+            "imageKey": "listen.L024.pour.v2",
             "description": "给小猫倒水"
           }
         ]
@@ -1635,11 +1635,11 @@
         "label": "只倒水",
         "frames": [
           {
-            "imageKey": "listen.L024.option3.frame1.v1",
+            "imageKey": "listen.L024.pour.v2",
             "description": "给小猫倒水"
           },
           {
-            "imageKey": "listen.L024.option3.frame2.v1",
+            "imageKey": "listen.L024.hold.v2",
             "description": "拿着水碗"
           }
         ]

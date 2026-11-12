@@ -2040,6 +2040,30 @@
       "height": 360,
       "version": 3,
       "status": "draft"
+    },
+    "listen.L024.pour.v2": {
+      "src": "/assets/images/l024-pour-draft-v2.svg",
+      "alt": "小朋友向小猫的碗倒水",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L024.ground.v2": {
+      "src": "/assets/images/l024-ground-draft-v2.svg",
+      "alt": "小朋友把水碗放在地上",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L024.hold.v2": {
+      "src": "/assets/images/l024-hold-draft-v2.svg",
+      "alt": "小朋友端着水碗",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
