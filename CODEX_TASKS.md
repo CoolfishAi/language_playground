@@ -259,9 +259,9 @@
 ### R02/R03：试听与语音接入
 
 ```text
-用户当前决定为“先试听候选，暂不选定”。先依据 TTS_GUIDE 准备试听文本和已有官方入口，不擅自定音色。
-R03 只在服务商/模型/地域/voiceId 获明确决定且本机私有凭据就绪后实施。
-复用 TtsProvider、generateBatch、FileBatchStore、validateMp3，先写适配器失败与重试测试，再接真实请求。
+用户当前决定为先用 Azure F0，试音 voiceId=zh-CN-Xiaoxiao:DragonHDFlashLatestNeural；保留此精确标识，不擅自改为普通晓晓或 S0。
+Azure REST 适配器与六段清单已接入。真实生成只在本机私有凭据与实际 F0 资源地域配置就绪后执行。
+复用 TtsProvider、generateBatch、FileBatchStore、validateMp3；先用 --dry-run --sample 核对清单，再用 --sample 生成真实 MP3。
 先做六类项目试音，取得统一参数确认后才进入批量；密钥不进入聊天、公开环境、日志或提交。
 报告真实生成与 dry-run 的区别，未确认或未执行的项目如实保留。
 ```

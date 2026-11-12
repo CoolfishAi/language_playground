@@ -8,7 +8,7 @@
 
 2026-11-12：工程、统一引擎、儿童端三模块、播放器、IndexedDB 与家长后台已接入，自动化证据见 TESTING.md。66 组 JSON 与 157 个简化 SVG 均为草稿，正式发布集为 0，音频 manifest 为空；人工内容审核、统一语音与真机验收尚未完成。
 
-文档已补充 12 个家庭陪伴案例、SCN 使用场景、REQ 验收追踪和 R01～R07 后续任务。可从 [题型案例](QUESTION_BANK.md#10-家庭陪伴案例补充) → [PRD 需求](PRD.md#十七可追踪需求与完成规则补充) → [后续计划](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划) 阅读；这些补充没有改变运行时 66 组题目或发布状态。语音继续遵循用户“先试听候选，暂不选定”的决定。
+文档已补充 12 个家庭陪伴案例、SCN 使用场景、REQ 验收追踪和 R01～R07 后续任务。可从 [题型案例](QUESTION_BANK.md#10-家庭陪伴案例补充) → [PRD 需求](PRD.md#十七可追踪需求与完成规则补充) → [后续计划](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划) 阅读；这些补充没有改变运行时 66 组题目或发布状态。2026-11-13 用户选择先用 Azure F0，并指定晓晓 Dragon HD Flash 试音，接入与本机配置见 [TTS_GUIDE.md 第十一节](TTS_GUIDE.md#11-azure-f0-接入与试音操作)。
 
 ## 文档导航
 
@@ -93,9 +93,9 @@ E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有�
 
 最低系统及浏览器版本尚待确认；Next.js 当前基线为 Chrome/Edge 111、Firefox 111、Safari 16.4，不能代替目标设备实测。
 
-真实 TTS 生成需已确认的服务商、音色与私有环境凭据；开发、测试和浏览页面不应隐式产生 TTS 请求。统一音色未确认前先做适配器与测试替身。
+真实 TTS 生成采用 Azure REST 制作端适配器、用户指定的 `zh-CN-Xiaoxiao:DragonHDFlashLatestNeural` 及本机私有凭据；开发、测试和浏览页面不隐式产生 TTS 请求。实际 F0 资源与音色支持仍需小样验证，不自动切换付费档或普通晓晓。
 
-语音任务清单可用 `pnpm tts:generate --dry-run` 查看；未配置已确认的厂商适配器和音色时，真实生成入口会明确失败。TTS 媒体校验测试需要 ffmpeg 与 ffprobe 在 PATH 中，浏览器应用运行无需这两个工具。不要把测试用音频或开发备用朗读当作正式语音。
+语音全库任务清单用 `pnpm tts:generate --dry-run` 查看，六段试音清单用 `pnpm tts:generate --dry-run --sample` 查看；二者均不调用 Azure。真实生成前在忽略的 `.env.local` 配置 `TTS_API_KEY` 和实际 `AZURE_SPEECH_REGION`，运行 `pnpm tts:generate --sample`，默认只生成六段；样本与统一参数确认后才用 `--all` 全库生成。缺失/undefined 配置明确失败。TTS 媒体校验需要 ffmpeg 与 ffprobe 在 PATH 中，浏览器播放无需安装它们。生成结果保持 draft，测试音或开发备用朗读不算正式素材。
 
 ## 文档来源与补充范围
 

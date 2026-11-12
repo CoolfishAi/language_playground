@@ -1,12 +1,12 @@
 # TTS_GUIDE — AI 预生成语音规范
 
-> 来源：引用聊天确定的“内容制作阶段 AI TTS → MP3 → Web 播放”方案。本文补充批量生成、资源清单、错误处理和质量验收。播放器与厂商无关制作工具已实现；尚未选定厂商、统一音色或生成正式题目语音，测试音频不作为正式素材。
+> 来源：引用聊天确定的“内容制作阶段 AI TTS → MP3 → Web 播放”方案。播放器、制作工具与 Azure REST 适配已实现。2026-11-13 用户决定先用 Azure F0，指定晓晓 Dragon HD Flash 作为试音音色；实际资源可用性、项目试音与正式音质尚待验证，测试音频不作为正式素材。
 
 ## 1. 版本边界
 
 首版使用 AI 预生成普通话音频。儿童运行时只读取 manifest 并播放静态文件，不调用 TTS 服务。浏览器 SpeechSynthesis 仅为开发备用，不保证生产质量，不替代缺失的正式音频。
 
-当前没有已确认的厂商、voiceId 或音色样本。选择服务前先提供少量试音，音色确认后全库统一；不得擅自换音色。本文不包含厂商价格、现行 API 参数或兼容性承诺，接入时查阅所选厂商官方文档。
+当前使用 Azure、voiceId=`zh-CN-Xiaoxiao:DragonHDFlashLatestNeural` 准备小批试音；这是用户给出的精确标识，不替换为 `zh-CN-XiaoxiaoNeural`。先检查实际 F0 资源可用性并听取项目样本，再确定全库统一参数；不得擅自切换音色或付费档。接入参数和官方依据见第十一节。
 
 ## 2. 音色与文案
 
@@ -118,7 +118,7 @@ SpeechSynthesis 必须显式启用为开发模式并通过能力检测；生产�
 
 相关测试至少覆盖正常播放、暂停、重播、键缺失、404、拒播、解码错误、超时、重复点击、切题迟到事件与清理。单测模拟 Audio API；E2E 验证 UI 与事件；人工验证真实素材、iOS/Android 设备及音色，详见 [TESTING.md](TESTING.md)。
 
-`pnpm tts:generate --dry-run` 已可运行，会列出缺失、文案变化和已有待核验的任务，不调用服务商。未确认 Provider 与统一音色时，`pnpm tts:generate` 明确失败，不静默生成占位语音。
+`pnpm tts:generate --dry-run` 列出全库缺失、文案变化和已有待核验的任务，不调用服务商。真实生成已接 Azure，默认只生成六段试音；凭据或地域缺失、值为 `undefined`/`null` 时明确失败，不静默生成占位语音。
 
 厂商适配接入后，使用 `generateBatch`、`FileBatchStore` 与 `validateMp3` 完成生成、参数/文件哈希复用、原子写入和恢复。重试次数为 0～10 的安全整数，默认 2；超时为 1～2³¹−1 毫秒，默认 30000。非法配置在外部调用前拒绝。完整元数据校验通过才写 manifest，新资源仍为 draft，人工审核后才能发布。
 
@@ -130,15 +130,83 @@ SpeechSynthesis 必须显式启用为开发模式并通过能力检测；生产�
 
 发布包有已发布题目时，构建要求 manifest 中同键音频为 `published`、文案与目录一致且资源文件通过现有文件校验；否则构建失败。没有已发布题目时，空包不需要鼓励语音。自动文件检查不代替完整解码、人工听检和内容审核；真实厂商与统一音色确认前不生成或发布素材。
 
-## 10. 待确认的试听候选
+## 10. 原试听候选与当前选择
 
-以下为 2026-11-12 查询官方目录所得的初选入口，尚未实际听检或选为项目统一音色：
+以下为 2026-11-12 查询官方目录所得的初选入口，作为历史比较保留。2026-11-13 用户选择先用 Azure F0，并提供第十一节的 Dragon HD Flash 音色代码；表中的普通晓晓与阿里云候选不自动启用：
 
 | 服务 | 普通话女声候选 | 官方资料与试听入口 |
 |---|---|---|
 | Azure Speech | `zh-CN-XiaoxiaoNeural`，可在试音时比较默认与 gentle 风格 | [语言与音色目录](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/language-support?tabs=tts)、[Voice Gallery](https://speech.microsoft.com/portal?projecttype=voicegallery) |
 | 阿里云百炼 CosyVoice | `longyingtao_v3`（龙应桃），官方描述方向为温柔淡定的女声 | [系统音色目录与试听](https://www.alibabacloud.com/help/zh/model-studio/cosyvoice-voice-list) |
 
-试听后确认服务商、所用模型/地域及 voiceId，再通过本机私有环境变量配置对应凭据，接入该厂商适配器。阿里云候选须核对所在模型和地域的音色支持；Azure 同样按实际资源地域核对可用性。这里没有承诺账号、费用或地域可用性。
+阿里云候选如后续重新选择，须核对模型与地域支持；当前不实现或调用该候选。Azure 按实际资源地域核对可用性，官方目录有该音色不表示每个账号、SKU 与地域均已通过验证。
 
-正式批量制作前先生成第 2 节的六段项目试音（L001、L019、S001、S020、ST002 与公共鼓励），核对慢速普通话、停顿和长故事的清晰度后再确定统一音色。当前未使用任何真实凭据，也未调用真实 TTS 生成。
+正式批量制作前先生成第 2 节的六段项目试音，核对普通话、停顿和长故事的清晰度后再确认统一参数。接入完成时仍未使用真实凭据或调用真实 TTS 生成；是否已生成以实际资源与生成报告为准。
+
+## 11. Azure F0 接入与试音操作
+
+### 11.1 已确定的接入方式
+
+- 服务：Azure Speech，使用用户自行创建的 **Free F0** 资源；指定音色 `zh-CN-Xiaoxiao:DragonHDFlashLatestNeural`。
+- 制作端使用 Node 原生 fetch 调用官方 REST 合成接口，复用现有批处理、哈希缓存、MP3 完整解码与草稿 manifest 写入；不增加 Python SDK 或浏览器依赖。
+- 用户示例默认向扬声器播放；本项目明确请求 `audio-24khz-96kbitrate-mono-mp3` 并保存文件，网页通过 audioKey 播放。
+- 此次 Dragon 接入 speed=1，不发送未确认支持的 prosody 语速参数，不声称已应用原先建议的 0.9 倍。需要改变语速时先核对该音色支持与试听效果；不能静默换普通晓晓。
+
+官方依据：[REST 合成与 MP3 输出](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-text-to-speech)、[HD Flash 音色与地域](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/high-definition-voices#dragon-hd-flash-voices)、[F0 配额](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits#real-time-text-to-speech)、[计费页](https://azure.microsoft.com/en-us/pricing/details/speech/)。查阅日期为 2026-11-13。
+
+计费页把 Neural / Neural HD Flash 列在同一按量计费项，F0 表写 Neural 每月 50 万字符，未单独写该精确 voiceId 的 F0 支持。只有用实际 F0 资源成功合成，才能记录本账号/地域可用；不能将免费额度直接当作对所有 HD 音色的保证。资源 SKU 必须在 Azure 门户确认为 F0，API Key 本身不能让此工具验证或切换计费档，工具不会创建或升级资源。额度用尽时停止，不自动改用 S0。
+
+### 11.2 本机私有配置
+
+在项目根目录新建 `.env.local`；已存在则只编辑需要的项，不覆盖已有密钥。以下真实密钥和地域在本机填写，不发送到聊天：
+
+```dotenv
+TTS_PROVIDER=azure
+TTS_VOICE_ID=zh-CN-Xiaoxiao:DragonHDFlashLatestNeural
+TTS_API_KEY=
+AZURE_SPEECH_REGION=
+TTS_SPEED=1
+```
+
+`TTS_API_KEY` 为 Speech 资源密钥，`AZURE_SPEECH_REGION` 为该资源的实际地域标识（例如只有资源确实位于 East US 时才填 `eastus`）。HD Flash 文档列有 eastus、westeurope、southeastasia 与 chinanorth3；仍需核对实际账号可用性，不把更改地域字符串当作迁移资源。
+
+工具真实生成时读取 `.env.local`，已有进程环境变量优先；dry-run 不加载私有配置、不发网络请求。普通 Azure 走 `tts.speech.microsoft.com`，中国地域 chinaeast2/chinanorth2/chinanorth3 走 `tts.speech.azure.cn`，依据[官方主权云说明](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/sovereign-clouds)。不同云的账号、SKU 和免费政策需在所属门户核对，不能混用凭据。
+
+### 11.3 从试音到批量
+
+先确认 Node、pnpm、ffmpeg 与 ffprobe 可用，从项目根目录执行：
+
+```sh
+pnpm tts:generate --dry-run --sample
+pnpm tts:generate --sample
+```
+
+六段精确选取以下键，文本来自题库与公共语句，不另写临时示范文本：
+
+| 用途 | audioKey |
+|---|---|
+| 熟悉词汇 | listen.L001.prompt.v1 |
+| 两步长指令 | listen.L019.prompt.v1 |
+| 看图表达 | speak.S001.prompt.v1 |
+| 对话成人回应 | speak.S020.turn3.v1 |
+| 完整故事 | story.ST002.model.v1 |
+| 公共鼓励 | common.encourage.v1 |
+
+不带参数的 `pnpm tts:generate` 同样只生成六段试音。输出参数摘要与逐键 generated / reused / failed 结果，不输出密钥。生成的真实路径以 `content/manifest.json` 的 src 为准，内容哈希命名文件保存至 `public/assets/audio/zh-CN`，资源仍为 draft，不自动发布题目。
+
+实际听检与统一参数确认后，才执行显式全库命令：
+
+```sh
+pnpm tts:generate --dry-run
+pnpm tts:generate --all
+```
+
+当前全库 dry-run 基线为 139 项（138 题目语音 + 1 公共鼓励），随文案变动重算。完整参数与文件哈希一致的成功项可复用，失败后重跑相同命令仅补缺失/变更项；不能用修改文件名绕过审核。
+
+### 11.4 失败处理与验收边界
+
+请求串行、发起间隔至少 3100ms，覆盖 F0 每 60 秒最多 20 次的频率限制；其他应用同时调用同一资源仍可能限流。单次请求 20 秒后中止，429/服务端/网络错误按既有有限重试策略处理，鉴权或参数错误不重试。任何任务最终失败即停止本轮，避免对全库反复尝试；已成功草稿保留。缺少 ffmpeg/ffprobe 在外部调用前发现，不先消耗额度。
+
+HTTP 错误正文、响应头、原始网络异常和密钥不写日志；重定向被拒绝，防止带密钥转向其他地址。MIME、非空检查、ffprobe 与完整解码都通过后才原子写入；生成成功不等于人工听检通过，更不等于正式内容已发布。
+
+2026-11-13 实际检查：本机尚无有效密钥与地域，CLI 已正确拒绝生成；Speech Studio 当前登录页面提示尚未注册 Azure，暂没有 F0 Speech 资源可读取。先完成注册或切换已有订阅，再获取资源配置；不能把 Voice Gallery 登录或官网可试听当作已有 API 资源。代码验证结果见 [TESTING.md](TESTING.md)。
