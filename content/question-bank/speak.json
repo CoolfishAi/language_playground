@@ -581,7 +581,7 @@
     "difficulty": 2,
     "mode": "teaching",
     "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "在小猫喝水的基础句中补充与水碗有关的位置。",
     "prompt": {
       "text": "小猫在哪里喝水？",
       "audioKey": "speak.S011.prompt.v1"
@@ -590,32 +590,33 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：小猫在哪里喝水？"
+        "text": "想一想，小猫喝水的地方。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：小猫在哪里喝水？"
+        "text": "看看小猫和水碗，它在哪里喝水？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：小猫在碗边喝水"
+        "text": "家长按需示范：“小猫在碗边喝水。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的表达，接受合理的位置说法，不要求逐字复述。喝完后的想象追问可选；重听不自动算提示，记录额外线索与示范。",
       "exampleAnswers": [
-        "小猫在碗边喝水"
+        "小猫在碗边喝水",
+        "水碗旁边",
+        "小猫从碗里喝水"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否表达小猫与水碗有关的位置，结合语境理解",
+        "区分画面与想象；记录实际提示和示范，不按速度判断"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S011.scene.v1",
     "followUpQuestions": [
