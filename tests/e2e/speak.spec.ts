@@ -1,6 +1,21 @@
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { mkdirSync } from 'node:fs';
+test('S012 找球草稿支持开放原因和家长确认', async ({page}) => {
+ await page.setViewportSize({width:320,height:812});
+ await installChildFixtures(page,['S012'],true); await page.goto('/child/exercise/speak');
+ const image=page.locator('img[src*="s012-scene-draft-v2"]');
+ await expect(image).toBeVisible();
+ await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+ await expect(page.getByText(/其他合理原因/)).toBeVisible();
+ await page.getByRole('button',{name:'提示',exact:true}).click();
+ await expect(page.getByText('看看他想找什么。')).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ mkdirSync('output/playwright',{recursive:true});
+ await page.screenshot({path:'output/playwright/s012-real-320.png',fullPage:true});
+ await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+});
 for (const [id,hint] of [['S002','看看她手里拿着什么。'],['S003','看看小朋友的手在做什么。'],['S004','看看这是家里的什么地方'],['S005','看看小狗和球。']] as const) test(`${id} 看图表达草稿显示分层提示`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,[id],true); await page.goto('/child/exercise/speak');

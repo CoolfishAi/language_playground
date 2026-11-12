@@ -640,7 +640,7 @@
     "difficulty": 4,
     "mode": "teaching",
     "type": "sentence_expansion",
-    "objective": "在基础句上补充信息",
+    "objective": "结合找球情境，用自己的话表达可能的原因。",
     "prompt": {
       "text": "他为什么在找球？",
       "audioKey": "speak.S012.prompt.v1"
@@ -649,34 +649,34 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：他为什么在找球？"
+        "text": "看看他想找什么。"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：他为什么在找球？"
+        "text": "如果球暂时找不到，他会做什么？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：因为球不见了，所以他在找球"
+        "text": "家长按需示范：“可能球找不到了，他在找球。”再邀请孩子用自己的话说。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先听孩子自己的想法，不要求逐字复述或固定连接词。找不到是可能的解释，也接纳其他合理原因；延伸寻找地点可选，不把推测当作事实。记录实际提示与示范。",
       "exampleAnswers": [
-        "因为球不见了，所以他在找球"
+        "可能球找不到了，他在找球",
+        "他不知道球在哪里"
       ],
       "observationPoints": [
-        "是否围绕“在基础句上补充信息”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否表达与找球相关的可能原因，接纳不同说法",
+        "延伸地点可选；记录实际帮助，不按速度或句长判断"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S012.scene.v1",
+    "sceneImageKey": "speak.S012.scene.v2",
     "followUpQuestions": [
       {
         "text": "他为什么在找球？",

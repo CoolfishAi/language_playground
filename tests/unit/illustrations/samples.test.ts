@@ -9,6 +9,20 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S012 search scene without placing the ball under the table', () => {
+    const q = validateBank(speak).find(item => item.id === 'S012');
+    if (!q || q.type !== 'sentence_expansion') throw new Error('Missing S012');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S012.scene.v2');
+    const entry = manifest.images['speak.S012.scene.v2' as keyof typeof manifest.images];
+    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    expect(svg).toEqual(readFileSync('content/course-production/S012/scene-search-draft.svg', 'utf8'));
+    expect(svg).toContain('id="thought-ball"');
+    expect(svg).toContain('id="empty-under-table"');
+    expect(Object.keys(manifest.images)).toContain('speak.S012.scene.v1');
+    expect(q.parentGuide.instruction).toContain('其他合理');
+  });
   it('uses the L008 eating candidate while retaining the prior image', () => {
     const q = validateBank(listen).find(item => item.id === 'L008');
     if (!q || q.type !== 'picture_select') throw new Error('Missing L008');

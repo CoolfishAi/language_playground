@@ -2320,6 +2320,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S012.scene.v2": {
+      "src": "/assets/images/s012-scene-draft-v2.svg",
+      "alt": "小朋友弯腰看向桌子下面，头顶的气泡里有一个球。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">小朋友查看桌子下面</title>
+  <desc id="desc">小朋友弯腰看向桌子下面，头顶的想象气泡里有一个球。</desc>
+  <rect width="480" height="360" rx="28" fill="#fff9f1"/>
+  <path d="M0 277H480V332Q480 360 452 360H28Q0 360 0 332Z" fill="#e6f5ec"/>
+  <g stroke="#665b59" stroke-linecap="round" stroke-linejoin="round">
+    <g id="thought-ball" stroke-width="4">
+      <path d="M76 73 Q76 49 98 50 Q109 29 130 42 Q153 31 164 53 Q188 53 187 75 Q188 96 169 101 Q154 117 134 107 Q113 119 100 105 Q78 104 76 86Z" fill="#fff"/>
+      <circle cx="131" cy="75" r="21" fill="#e98580"/><path d="M120 57 Q131 75 120 93" fill="none" stroke="#fff9f1" stroke-width="3"/>
+      <circle cx="101" cy="124" r="7" fill="#fff"/><circle cx="91" cy="143" r="4" fill="#fff"/>
+    </g>
+    <g id="empty-under-table" stroke-width="5">
+      <path d="M234 187H425V205H234Z" fill="#d6ae8d"/>
+      <path d="M247 205V292H263V205M397 205V292H413V205" fill="#d6ae8d"/>
+      <path d="M278 287H382" fill="none" stroke="#b7d4bd" stroke-width="3"/>
+    </g>
+    <g stroke-width="5">
+      <path d="M83 254 Q86 230 111 225 L151 226 Q169 233 176 253 L159 266 H92Z" fill="#8cccf2"/>
+      <path d="M98 258 L75 288 H110 M143 257 L160 286 H190" fill="none" stroke-width="10"/>
+      <path d="M103 194 Q121 171 151 177 L191 202 L174 238 L137 222 L112 236 L84 220Z" fill="#f3b9a1"/>
+      <path d="M175 215 L209 238 L231 235 M106 221 L95 264 L122 276" fill="none" stroke="#f3c8a7" stroke-width="12"/>
+      <circle cx="198" cy="194" r="28" fill="#f3c8a7"/>
+      <path d="M171 185 Q171 155 198 163 Q222 158 226 185 Q210 178 198 177 Q183 176 171 185Z" fill="#68585a"/>
+      <circle cx="204" cy="196" r="2.8" fill="#665b59" stroke="none"/><path d="M205 210 Q211 213 216 209" fill="none" stroke-width="3"/>
+    </g>
+  </g>
+</svg>
