@@ -1509,7 +1509,7 @@
       ]
     },
     "rewardStars": 1,
-    "version": 2,
+    "version": 3,
     "status": "draft",
     "type": "sequence_select",
     "options": [
@@ -1522,7 +1522,7 @@
             "description": "洗手"
           },
           {
-            "imageKey": "listen.L023.option1.frame2.v1",
+            "imageKey": "story.ST005.card3.v2",
             "description": "吃点心"
           }
         ]
@@ -1532,7 +1532,7 @@
         "label": "先吃点心",
         "frames": [
           {
-            "imageKey": "listen.L023.option2.frame1.v1",
+            "imageKey": "story.ST005.card3.v2",
             "description": "吃点心"
           },
           {

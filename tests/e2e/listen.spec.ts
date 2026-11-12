@@ -112,6 +112,8 @@ test('L023 使用单幅擦手干扰图并保留洗手吃点心顺序', async ({p
   await expect(button.locator('img')).toHaveCount(2);
   for (const image of await button.locator('img').all()) await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  }
+ await expect(correct.locator('img').nth(1)).toHaveAttribute('src',/st005-draft-v2-3/);
+ await expect(reverse.locator('img').nth(0)).toHaveAttribute('src',/st005-draft-v2-3/);
  await expect(dry.locator('img').nth(1)).toHaveAttribute('src',/l023-dry-hands-draft-v2/);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});

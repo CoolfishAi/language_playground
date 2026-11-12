@@ -12,10 +12,12 @@ describe('draft illustration samples', () => {
   it('uses a single drying-hands draft for the last L023 distractor frame', () => {
     const q = validateBank(listen).find(item => item.id === 'L023');
     if (!q || q.type !== 'sequence_select') throw new Error('Missing L023');
-    expect(q.version).toBe(2);
+    expect(q.version).toBe(3);
     expect(q.status).toBe('draft');
     expect(q.acceptedOptionIds).toEqual(['option1']);
     expect(q.options[2].frames[1].imageKey).toBe('listen.L023.dry-hands.v2');
+    expect(q.options[0].frames[1].imageKey).toBe('story.ST005.card3.v2');
+    expect(q.options[1].frames[0].imageKey).toBe('story.ST005.card3.v2');
     const entry = manifest.images['listen.L023.dry-hands.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
     const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
@@ -141,7 +143,7 @@ describe('draft illustration samples', () => {
   });
   it('registers every referenced illustration as a local draft SVG', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
-    expect(new Set(keys).size).toBe(169);
+    expect(new Set(keys).size).toBe(167);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());
