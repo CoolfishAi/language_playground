@@ -22,7 +22,7 @@
   <h1 id="title">候选图片盲看</h1>
   <p>草稿，仅供陪伴下观察。先不解释图意，请孩子逐幅说说看到了什么；再按课程审阅稿进行听题和讨论。可结束或休息。</p>
   <nav aria-label="选择课程">
-    <a href="#L028">L028</a><a href="#L029">L029</a><a href="#L030">L030</a>
+    <a href="#L018">L018</a><a href="#L028">L028</a><a href="#L029">L029</a><a href="#L030">L030</a>
   </nav>
   <div id="pictures" class="grid"></div>
   <button id="shuffle" type="button">重新排列</button>
@@ -31,6 +31,7 @@
 </main>
 <script>
   const files = {
+    L018: [1, 2, 3].map(n => `L018/option${n}-blind.svg`),
     L028: [1, 2, 3].map(n => `L028/option${n}-candidate.svg`),
     L029: [1, 2, 3].map(n => `L029/option${n}-candidate.svg`),
     L030: [1, 2, 3].map(n => `L030/option${n}.svg`),

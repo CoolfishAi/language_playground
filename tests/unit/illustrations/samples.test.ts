@@ -9,6 +9,18 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('keeps L018 blind review copies free of identity labels', () => {
+    for (const n of [1, 2, 3]) {
+      const source = readFileSync(`content/course-production/L018/option${n}-blind.svg`, 'utf8').replace(/\r\n/g, '\n');
+      const svg = new DOMParser().parseFromString(source, 'image/svg+xml');
+      expect(svg.querySelector('parsererror')).toBeNull();
+      expect(svg.querySelector('text')).toBeNull();
+      expect(source).not.toMatch(/妈妈|爸爸/);
+      expect(svg.documentElement.getAttribute('viewBox')).toBe('0 0 480 360');
+      const original = readFileSync(`content/course-production/L018/option${n}-candidate.svg`, 'utf8').replace(/\r\n/g, '\n');
+      expect(source).toBe(original.replace(/ aria-label="[^"]*"/, '').replace(/<rect x="289" y="280"[^>]*\/><text x="322"[^>]*>[^<]*<\/text>/, ''));
+    }
+  });
   it('uses the S015 activity-options draft while retaining the original scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S015');
     if (!q || q.type !== 'question_answer') throw new Error('Missing S015');

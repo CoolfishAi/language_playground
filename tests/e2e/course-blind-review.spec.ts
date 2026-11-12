@@ -5,7 +5,7 @@ import { mkdirSync } from 'node:fs';
 
 const url = pathToFileURL(resolve('content/course-production/blind-review.html')).href;
 
-for (const id of ['L028', 'L029', 'L030']) test(`${id} 盲看页展示三幅候选图且不显示答案`, async ({page}) => {
+for (const id of ['L018', 'L028', 'L029', 'L030']) test(`${id} 盲看页展示三幅候选图且不显示答案`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await page.goto(`${url}#${id}`);
  await expect(page.getByRole('heading',{name:new RegExp(id)})).toBeVisible();
@@ -18,9 +18,9 @@ for (const id of ['L028', 'L029', 'L030']) test(`${id} 盲看页展示三幅候�
  expect(await images.evaluateAll(els=>new Set(els.map(el=>(el as HTMLImageElement).src)).size)).toBe(3);
  await expect(page.getByText(/正确答案|option1|唯一正确/)).toHaveCount(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- if (id === 'L029') {
+ if (id === 'L018' || id === 'L029') {
   mkdirSync('output/playwright',{recursive:true});
-  await page.screenshot({path:'output/playwright/l029-blind-review-320.png',fullPage:true});
+  await page.screenshot({path:`output/playwright/${id.toLowerCase()}-blind-review-320.png`,fullPage:true});
  }
  await page.getByRole('button',{name:'重新排列'}).focus();
  await page.keyboard.press('Enter');
