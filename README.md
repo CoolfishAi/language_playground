@@ -6,18 +6,20 @@
 
 ## 当前状态
 
-2026-11-12：工程基础、设计系统组件、题库 Schema、统一训练引擎和本地数据 Repository 已建立。设计组件通过 15 项单测及 8 项 Chromium 视口/键盘/动效检查，尚未真机验收。儿童与家长页面正在接入验收；66 组题目已转为完整 JSON 草稿，尚未审核发布，正式图片和音频尚未制作。
+2026-11-12：工程、统一引擎、儿童端三模块、播放器、IndexedDB 与家长后台已接入，自动化证据见 TESTING.md。66 组 JSON 与 157 个简化 SVG 均为草稿，正式发布集为 0，音频 manifest 为空；人工内容审核、统一语音与真机验收尚未完成。
+
+文档已补充 12 个家庭陪伴案例、SCN 使用场景、REQ 验收追踪和 R01～R07 后续任务。可从 [题型案例](QUESTION_BANK.md#10-家庭陪伴案例补充) → [PRD 需求](PRD.md#十七可追踪需求与完成规则补充) → [后续计划](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划) 阅读；这些补充没有改变运行时 66 组题目或发布状态。语音继续遵循用户“先试听候选，暂不选定”的决定。
 
 ## 文档导航
 
 | 顺序 | 文档 | 用途 |
 |---|---|---|
 | 01 | [AGENTS.md](AGENTS.md) | 项目开发规范、架构、隐私与交付要求，含 gitmoji 中文提交规范 |
-| 02 | [PRD.md](PRD.md) | 产品范围、路由、训练流程、家长功能与验收 |
+| 02 | [PRD.md](PRD.md) | 产品范围、路由、家庭使用场景、REQ 需求与异常验收 |
 | 03 | [DESIGN.md](DESIGN.md) | 颜色 Token、字体、组件、反馈、响应式与无障碍 |
-| 04 | [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) | 目录结构、T01～T10 依赖和分阶段验收 |
+| 04 | [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) | T01～T10 基线、R01～R07 剩余依赖、内容与发布门禁 |
 | 05 | [DATA_MODEL.md](DATA_MODEL.md) | 题库契约、manifest、引擎快照、Repository 与本地数据库 |
-| 06 | [QUESTION_BANK.md](QUESTION_BANK.md) | 听一听 30、说一说 24、讲故事 12，共 66 组草稿规格 |
+| 06 | [QUESTION_BANK.md](QUESTION_BANK.md) | 66 组草稿规格、12 个陪伴案例、泛化设计与审核模板 |
 | 07 | [TTS_GUIDE.md](TTS_GUIDE.md) | 预生成语音制作、音色确认、资源管理与播放规则 |
 | 08 | [TESTING.md](TESTING.md) | 单元、集成、E2E、设备、内容和发布验收 |
 | 09 | [CODEX_TASKS.md](CODEX_TASKS.md) | 可按阶段执行的开发提示词 |
