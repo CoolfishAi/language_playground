@@ -152,3 +152,5 @@ T08 家长端候选隔离检出全库 177 项、lint 和 typecheck 通过；家�
 T09 初轮三引擎独立检查：六档布局 18/18、跨标签一致性 6/6 通过。原有功能 E2E 63 项中 60 通过、3 失败；故事按钮排序测试补齐异步等待后三引擎各重复 5 次共 15/15 通过，对话测试的 trace 输出冲突消除后单独重跑 1/1 通过。Windows Playwright WebKit 原生音频播放仍失败：独立 MP3、PCM WAV 与产品播放器均返回 NotSupportedError，独立元素没有产生媒体请求；该项保留失败，其他检查通过不能替代它。官方说明[媒体编解码能力随操作系统变化](https://playwright.dev/docs/browsers#webkit)，当前探针证据指向本机 WebKit 媒体环境，Safari/iOS 真机仍未验证。
 
 可复现配置为 `playwright.compat.config.ts`，命令 `pnpm test:e2e:compat`；独占 3100 窗口、单 worker、独立 trace 目录。配置候选的 lint、typecheck 与 87 项用例发现通过，用例发现不等于执行。以上浏览器结果来自补鼓励语音前的生产构建，最终版本需要重新构建和验收。截图及探针在本地忽略目录 `output/qa`，不提交到生产资源中。
+
+鼓励语音接入与播放器生命周期清理候选：新增 11 项集成测试，隔离全库 190 项、lint 和 typecheck 通过；开发会话 production build 和 13 项 Chromium 定向 E2E 通过。覆盖成功保存的 canonical 独立完成后仅播放一次、保存失败重试、静音、后台/卸载迟到结果、恢复不自动发声、初始化失败清理，以及提示音错误/暂停能力保留。浏览器鼓励探针目前只证明完成后调用播放，不能单独证明目标资源、原生 playing 事件或正式音质，最终独立验收继续补强。
