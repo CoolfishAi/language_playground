@@ -813,7 +813,7 @@
     "difficulty": 4,
     "mode": "teaching",
     "type": "question_answer",
-    "objective": "表达喜好和原因",
+    "objective": "说出喜欢的游戏并表达相关理由，接受不同偏好和说法。",
     "prompt": {
       "text": "你最喜欢哪个游戏？为什么？",
       "audioKey": "speak.S015.prompt.v1"
@@ -822,32 +822,32 @@
       {
         "level": 1,
         "type": "text",
-        "text": "可以先回答：你最喜欢哪个游戏？为什么？"
+        "text": "想想你玩过什么，哪个让你开心？"
       },
       {
         "level": 2,
         "type": "text",
-        "text": "还可以想一想：这个游戏哪里有趣？"
+        "text": "玩这个游戏时，什么让你觉得有趣？"
       },
       {
         "level": 3,
         "type": "example",
-        "text": "家长可以示范：我最喜欢积木，因为很好玩"
+        "text": "家长按需示范：“我喜欢搭积木，因为可以搭房子。”再邀请孩子说自己的想法。"
       }
     ],
     "parentGuide": {
-      "instruction": "先听孩子自己的表达，必要时逐步引导；示例只是参考，不要求逐字相同。",
+      "instruction": "先倾听孩子喜欢的活动和理由，不限定积木、不要求逐字复述。尊重没有最喜欢、都喜欢或不想回答；邀请分享，不强迫选择。按需追问，记录实际额外帮助；完整示范后记示范。",
       "exampleAnswers": [
-        "我最喜欢积木，因为很好玩"
+        "我喜欢搭积木，因为可以搭房子",
+        "捉迷藏很好玩，找到朋友时很开心"
       ],
       "observationPoints": [
-        "是否围绕“表达喜好和原因”表达自己的想法",
-        "是否在追问时补充细节或回应对方",
-        "记录实际使用的提示与示范"
+        "是否表达喜欢的活动与相关理由；理由可以简单或主观",
+        "延伸邀请按意愿进行；记录实际使用的线索和示范"
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
     "sceneImageKey": "speak.S015.scene.v1",
     "followUpQuestions": [
