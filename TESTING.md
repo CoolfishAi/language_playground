@@ -2,15 +2,40 @@
 
 > 来源：现有 AGENTS.md 与引用聊天中的验收清单。分层用例、异常路径和报告模板为落地补充。T01 已建立应用与测试工具链；本文件的完整产品用例仍需各阶段逐项实施，不能把基础工程通过视为全部产品验收通过。
 
+## 当前验收结果（2026-11-12）
+
+**完整 MVP 验收尚未通过。** 产品源码为 `dc2c8d8`，后续 `1f39117` 仅补强测试；生产构建 BUILD_ID 为 `g8m_YeJo9ELEUpAWMOdxq`。测试主机为 Windows 10 专业版 10.0.19045，浏览器为 Chromium 158.0.8127.18、Firefox 159.0、Windows Playwright WebKit 27.2。
+
+| 检查 | 实际结果 |
+|---|---|
+| `pnpm test:unit` | 通过：28 文件、120 项 |
+| `pnpm test:integration` | 通过：12 文件、77 项 |
+| `pnpm lint` / `pnpm typecheck` | 通过，包含最终 QA 用例 |
+| production build | 通过，正式发布包 0 题 |
+| 内容 / 资源校验、索引与发布包导出 | 通过：66 组草稿；178 图片引用对应 157 个真实草稿 SVG；0 个正式发布题目 |
+| TTS dry-run | 通过：139 项任务；未调用真实厂商 |
+| Chromium E2E | 通过：36/36 |
+| Firefox E2E | 通过：36/36 |
+| Windows Playwright WebKit E2E | 失败：34/36；题目音频与鼓励音频的原生 `playing` 两例失败 |
+| 真实手机、iPad、Safari/iOS 音质及触摸 | 未运行 |
+
+完整矩阵重新执行结果为 **106 通过、2 失败，退出码 1**。本轮 T06 实际命令是预先启动生产服务后运行 `pnpm exec playwright test --config output/qa/playwright.config.ts`，本地地址已设置 NO_PROXY；该临时配置为三引擎、单 worker、严格错误检查。协调聊天已从执行会话读取终端结果，摘录保存在 `output/qa/final-e2e-console.log`。失败 trace 和 error-context 位于 `test-results` 根目录的 child-audio 与 qa-encouragement WebKit 子目录；`.last-run.json` 只证明失败 ID，不充当完整计数报告。受版控复现入口为 `pnpm test:e2e:compat`，它另用 `test-results/compat` 并自动管理生产服务；该配置通过发现、lint 和类型检查，本轮 108 项使用的是前述临时配置。
+
+新增浏览器证据覆盖键盘按钮排序与焦点、系统和家长减少动画设置、三引擎六档非空家长布局、六表导出逐项比对，以及所走流程无外部网络请求。Chromium/Firefox 的独立鼓励音频 URL 已触发真实 `playing`，事件发生时 canonical 独立结果与一颗星已落库，刷新和静音不触发该音频。上述使用隔离夹具与合成测试音，不证明正式儿童内容或正式音质合格。
+
+**快速硬导航仍有未解决的诊断现象。** WebKit 的同源 RSC 预取在 document replacement 附近出现取消与 access-control pageerror；route 开关两侧均可复现。真实 Link 点击各 5 次、网络闲置后刷新各 5 次均无错误，目标页面均可用，但不能由此宣称快速刷新或真实 Safari 已通过。功能测试改用实际链接，家长持久化测试保留 4 次刷新并在前面有界等待网络闲置；没有修改产品预取/安全头或过滤错误。原始对照保存在 `output/qa/rsc-diagnostic.json`、`rsc-settled-reload.json`。现象与[上游导航/预取报告](https://github.com/microsoft/playwright/issues/42823)、[文档替换错误分类报告](https://github.com/microsoft/playwright/issues/43120)相近，这是对照推断，不能当成已修复的结论。
+
+发布前仍需确认 TTS 厂商与统一音色、接入真实生成适配器、制作并审核语音和题库，以及在目标设备复核媒体与交互。全部题目及插画保持 draft，不能以空发布集的资源校验通过代替正式素材验收。
+
 ## 1. 阶段门禁
 
 必须遵循 SDD + TDD：先把需求写成可观察行为与验收条件，写相关失败测试，再实现并验证。文档变更做结构与一致性检查；应用代码变更运行相关自动化检查。
 
 最终 MVP 验收必须执行 lint、typecheck、unit tests、integration tests、Playwright E2E、production build，以及内容与资源校验。任何跳过、失败或真机未测都必须明确列出，不能把构建成功当作功能已完成。
 
-## 2. 脚本约定（工程建立后实现）
+## 2. 脚本约定
 
-T01 已建立基础脚本，T03 已补齐内容校验、资源校验和索引生成入口。T04 继续补充语音脚本；脚本入口和 README 保持同步，不能将尚未落地的命令视为已执行。
+基础、内容、语音 dry-run 和兼容性脚本已落地；脚本入口和 README 保持同步。实际执行结果与边界以当前验收表为准，不能将用例发现视为运行通过。
 
 | 命令 | 目的 |
 |---|---|
@@ -20,6 +45,8 @@ T01 已建立基础脚本，T03 已补齐内容校验、资源校验和索引生
 | `pnpm test:integration` | Repository、持久化与训练组合流程 |
 | `pnpm test` | 单次执行全部 unit + integration |
 | `pnpm test:e2e` | Playwright E2E |
+| `pnpm test:e2e:compat` | 三引擎串行 E2E 与独立产物目录 |
+| `pnpm tts:generate --dry-run` | 题目和公共音频任务清单，不调用厂商 |
 | `pnpm validate:content` | 全库 Schema、ID、引用与题型规则 |
 | `pnpm validate:assets` | published 资源存在与 manifest 完整性 |
 | `pnpm build:published` | 生成仅含发布题目及其引用资源的浏览器静态 bundle |
