@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+<title id="title">小朋友坐在桌边，手拿苹果在嘴边。</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="311" rx="186" ry="20" fill="#e8f4e9"/>
+<!-- chair behind child -->
+<path d="M88 167v83h89M99 250v46M166 250v46" fill="none" stroke="#b98c69" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- table: adjacent to child, clear tabletop and legs -->
+<path d="M218 211h194v19H218z" fill="#d7a77e" stroke="#765d50" stroke-width="5" stroke-linejoin="round"/>
+<path d="M239 230v65M390 230v65" stroke="#a97b5d" stroke-width="12" stroke-linecap="round"/>
+<!-- child -->
+<circle cx="149" cy="119" r="35" fill="#f4c9a6" stroke="#665b59" stroke-width="4"/>
+<path d="M115 114q1-38 33-37 31-1 36 37-13-6-19-16-15 14-50 16z" fill="#68585a"/>
+<circle cx="159" cy="120" r="3" fill="#665b59"/>
+<path d="M162 136q7 4 12-1" fill="none" stroke="#995e59" stroke-width="3" stroke-linecap="round"/>
+<path d="M121 160q27-16 53 0l10 56h-70z" fill="#f2ae9c" stroke="#665b59" stroke-width="4" stroke-linejoin="round"/>
+<path d="M130 216h49l23 25h-40l-2 48M160 241h33l14 48" fill="none" stroke="#665b59" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- apple beside mouth, with bite mark -->
+<path d="M190 120c-8-12-24-5-24 8 0 15 10 23 20 21 10 2 20-6 20-21 0-4-1-7-3-9-3 5-9 5-10 1z" fill="#e87970" stroke="#8e514d" stroke-width="3" stroke-linejoin="round"/>
+<path d="M187 114q1-9 7-12" fill="none" stroke="#795b48" stroke-width="3" stroke-linecap="round"/>
+<path d="M190 108q7-8 13-4-3 7-13 7" fill="#8fb77c" stroke="#698c61" stroke-width="2"/>
+<!-- hand holding apple -->
+<path d="M168 176q33-2 34-34" fill="none" stroke="#665b59" stroke-width="15" stroke-linecap="round"/>
+<path d="M168 176q33-2 34-34" fill="none" stroke="#f4c9a6" stroke-width="10" stroke-linecap="round"/>
+</svg>

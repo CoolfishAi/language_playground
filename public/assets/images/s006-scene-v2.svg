@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+<title id="title">两个小朋友一起搭积木</title>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="310" rx="202" ry="28" fill="#e6f5ec"/>
+<!-- 两个孩子围着同一座积木塔，各自手持或放置一块积木 -->
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M65 283 Q76 255 116 250 L151 277 L137 304 H81 Z" fill="#8db8d0"/>
+<path d="M415 283 Q404 255 364 250 L329 277 L343 304 H399 Z" fill="#b4a5d4"/>
+<path d="M76 168 Q106 146 138 169 L150 247 Q119 261 75 247 Z" fill="#f2ae91"/>
+<path d="M404 168 Q374 146 342 169 L330 247 Q361 261 405 247 Z" fill="#e8bb73"/>
+<circle cx="107" cy="123" r="39" fill="#f3c8a7"/>
+<path d="M68 116 Q69 76 104 82 Q142 76 146 116 Q128 100 111 104 Q88 98 68 116 Z" fill="#68585a"/>
+<circle cx="96" cy="125" r="2.5" fill="#665b59"/><circle cx="119" cy="125" r="2.5" fill="#665b59"/><path d="M99 138 Q108 145 117 138" fill="none"/>
+<circle cx="373" cy="123" r="39" fill="#eebd98"/>
+<path d="M334 116 Q335 76 370 82 Q408 76 412 116 Q394 100 377 104 Q354 98 334 116 Z" fill="#4e4548"/>
+<circle cx="361" cy="125" r="2.5" fill="#665b59"/><circle cx="384" cy="125" r="2.5" fill="#665b59"/><path d="M363 138 Q372 145 381 138" fill="none"/>
+<!-- 共享的塔：积木边缘相接 -->
+<rect x="180" y="264" width="60" height="42" fill="#8cccf2"/><rect x="240" y="264" width="60" height="42" fill="#ffd17a"/>
+<rect x="196" y="222" width="60" height="42" fill="#b7d7ad"/><rect x="256" y="222" width="44" height="42" fill="#c4add9"/>
+<rect x="211" y="180" width="60" height="42" fill="#e98580"/>
+<!-- 左侧孩子伸手扶住积木；右侧孩子把一块积木放向塔顶 -->
+<path d="M133 183 Q157 193 190 231" fill="none" stroke="#f3c8a7" stroke-width="17"/><circle cx="190" cy="232" r="8" fill="#f3c8a7"/>
+<path d="M346 182 Q327 169 301 162" fill="none" stroke="#eebd98" stroke-width="17"/><circle cx="298" cy="161" r="8" fill="#eebd98"/>
+<rect x="249" y="139" width="43" height="37" fill="#8cccf2" transform="rotate(-8 270 157)"/>
+</g>
+</svg>

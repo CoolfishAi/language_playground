@@ -326,9 +326,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S006.scene.v1",
+    "sceneImageKey": "speak.S006.scene.v2",
     "followUpQuestions": [
       {
         "text": "小朋友们在搭什么？",
@@ -383,9 +383,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S007.scene.v1",
+    "sceneImageKey": "speak.S007.scene.v2",
     "followUpQuestions": [
       {
         "text": "小朋友在哪里吃苹果？",
@@ -441,9 +441,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S008.scene.v1",
+    "sceneImageKey": "speak.S008.scene.v2",
     "followUpQuestions": [
       {
         "text": "小狗在哪里跑？",
@@ -557,9 +557,9 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
-    "sceneImageKey": "speak.S010.scene.v1",
+    "sceneImageKey": "speak.S010.scene.v2",
     "followUpQuestions": [
       {
         "text": "小朋友和谁一起搭积木？",

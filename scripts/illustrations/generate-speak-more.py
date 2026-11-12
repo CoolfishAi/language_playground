@@ -25,6 +25,6 @@ scenes={
 for q in questions:
  if q['id'] not in scenes: continue
  name=q['id'].lower()+'-scene.svg'; (root/name).write_text(wrap(scenes[q['id']]),encoding='utf-8')
- manifest['images'][q['sceneImageKey']]={'src':'/assets/images/'+name,'alt':q['title'],'width':480,'height':360,'version':1,'status':'draft'}
+ manifest['images'][f'speak.{q["id"]}.scene.v1']={'src':'/assets/images/'+name,'alt':q['title'],'width':480,'height':360,'version':1,'status':'draft'}
 path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Registered six speaking scenes')

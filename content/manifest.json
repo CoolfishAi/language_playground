@@ -1984,6 +1984,38 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S006.scene.v2": {
+      "src": "/assets/images/s006-scene-v2.svg",
+      "alt": "两个小朋友在一起搭积木",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "speak.S007.scene.v2": {
+      "src": "/assets/images/s007-scene-v2.svg",
+      "alt": "小朋友坐在桌边，手拿苹果靠近嘴边",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "speak.S008.scene.v2": {
+      "src": "/assets/images/s008-scene-v2.svg",
+      "alt": "一只小狗在草地上跑，旁边有一棵树",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "speak.S010.scene.v2": {
+      "src": "/assets/images/s010-scene-v2.svg",
+      "alt": "两个小朋友一起搭积木城堡",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

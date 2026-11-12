@@ -51,6 +51,15 @@ describe('draft illustration samples', () => {
     expect(exercise.options.map(option => option.imageKey)).toEqual([1, 2, 3].map(i => `listen.${id}.option${i}.v2`));
     for (const i of [1, 2, 3]) expect(Object.keys(manifest.images)).toContain(`listen.${id}.option${i}.v1`);
   });
+  it.each(['S006', 'S007', 'S008', 'S010'])('keeps both versions of %s scene', id => {
+    const exercise = validateBank(speak).find(q => q.id === id);
+    expect(exercise?.version).toBe(2);
+    expect(exercise?.status).toBe('draft');
+    if (!exercise || !('sceneImageKey' in exercise)) throw new Error(`Missing scene for ${id}`);
+    expect(exercise.sceneImageKey).toBe(`speak.${id}.scene.v2`);
+    expect(Object.keys(manifest.images)).toContain(`speak.${id}.scene.v1`);
+    expect(Object.keys(manifest.images)).toContain(`speak.${id}.scene.v2`);
+  });
   it('references versioned draft images for every story without discarding v1', () => {
     for (const question of validateBank(story)) {
       expect(question.version, question.id).toBe(2);
