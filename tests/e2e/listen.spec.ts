@@ -3,6 +3,8 @@ import { installChildFixtures } from '../fixtures/child/bundle';
 test('听一听重试、刷新恢复和奖励只保存一次', async ({page}) => {
  await installChildFixtures(page); await page.goto('/child/module/listen');
  await page.getByRole('button',{name:'开始新游戏 →'}).click();
+ await expect(page.getByText('小猫',{exact:true})).toHaveCount(0);
+ await expect(page.getByRole('button',{name:'小猫',exact:true})).toBeVisible();
  await page.getByRole('button',{name:'小狗'}).click(); await page.getByRole('button',{name:'再试一次'}).click();
  await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled(); await page.reload();
  await page.getByRole('button',{name:'小猫'}).click(); await page.getByRole('button',{name:'完成'}).click();

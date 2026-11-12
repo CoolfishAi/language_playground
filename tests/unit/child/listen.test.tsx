@@ -10,6 +10,7 @@ it('按保存的顺序展示图片选择并提交选项', () => {
  render(<ListenChoices question={q} order={['option2','option1','option3']} images={Object.fromEntries(q.options.map(o => [o.imageKey, '/test.svg']))} onSelect={select} />);
  const buttons = screen.getAllByRole('button');
  expect(buttons[0]).toHaveAccessibleName('小狗');
+ expect(screen.queryByText('小猫')).not.toBeInTheDocument();
  fireEvent.click(screen.getByRole('button', {name:'小猫'}));
  expect(select).toHaveBeenCalledWith('option1');
 });
