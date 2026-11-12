@@ -1,0 +1,71 @@
+{
+  "formatVersion": 1,
+  "reason": "共同玩耍课程草稿整合前的待审核快照",
+  "entries": [
+    {
+      "id": "S014",
+      "version": 1,
+      "questionHash": "6becedc5074595c3a167d430c0dc3fdaab9414cfc8d4a3dd615e9fb2a00ec5b0",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S014.followup1.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S014.followup2.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S014.prompt.v1",
+          "version": null,
+          "metadataHash": null,
+          "fileHash": null
+        },
+        {
+          "kind": "images",
+          "key": "speak.S014.scene.v1",
+          "version": 1,
+          "metadataHash": "5d3b7ad4c16ebb0ce431795ed890e553652c417a32572b94b53d7597486cc599",
+          "fileHash": "73c7ece5fde1192bbea2615b8acb7f362c6873756a45a6b364414f847b9f8f63"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    }
+  ]
+}

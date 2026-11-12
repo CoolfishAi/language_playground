@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+<title id="title">两个小朋友一起玩球</title><desc id="desc">两个小朋友面对面坐着，中间有一个球。</desc>
+<rect width="480" height="360" rx="28" fill="#fff9f1"/>
+<ellipse cx="240" cy="310" rx="196" ry="26" fill="#e6f5ec"/>
+<g stroke="#665b59" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<!-- left child -->
+<circle cx="135" cy="115" r="39" fill="#f3c8a7"/><path d="M98 108 Q97 69 135 74 Q172 68 173 108 Q150 90 132 96 Q112 91 98 108Z" fill="#68585a"/>
+<circle cx="124" cy="117" r="2.8" fill="#665b59" stroke="none"/><circle cx="147" cy="117" r="2.8" fill="#665b59" stroke="none"/><path d="M126 132 Q136 140 146 132" fill="none"/>
+<path d="M102 164 Q135 145 168 164 L180 232 H91Z" fill="#f3b9a1"/><path d="M106 177 L78 206 M164 177 L201 204 M104 232 L78 271 M162 232 L197 267" fill="none" stroke-width="9"/>
+<!-- right child -->
+<circle cx="345" cy="115" r="39" fill="#dba57f"/><path d="M307 108 Q310 70 345 74 Q381 71 383 108 Q363 91 344 96 Q322 89 307 108Z" fill="#423d48"/>
+<circle cx="334" cy="117" r="2.8" fill="#665b59" stroke="none"/><circle cx="357" cy="117" r="2.8" fill="#665b59" stroke="none"/><path d="M336 132 Q346 140 356 132" fill="none"/>
+<path d="M312 164 Q345 145 378 164 L389 232 H300Z" fill="#a9d8e8"/><path d="M316 177 L279 204 M374 177 L402 206 M318 232 L283 267 M376 232 L402 271" fill="none" stroke-width="9"/>
+<circle cx="240" cy="240" r="33" fill="#f5d783"/><path d="M210 228 Q240 240 270 228 M240 207 Q229 240 240 273" fill="none" stroke="#df987b" stroke-width="4"/>
+</g></svg>

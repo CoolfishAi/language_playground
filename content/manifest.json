@@ -2288,6 +2288,14 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "speak.S014.scene.v2": {
+      "src": "/assets/images/s014-scene-draft-v2.svg",
+      "alt": "两个小朋友坐在球的两旁。",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},

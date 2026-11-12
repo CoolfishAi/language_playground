@@ -9,6 +9,18 @@ import { validateBank } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
 describe('draft illustration samples', () => {
+  it('uses the S014 shared-play scene and keeps the original image', () => {
+    const q = validateBank(speak).find(item => item.id === 'S014');
+    if (!q || q.type !== 'question_answer') throw new Error('Missing S014');
+    expect(q.version).toBe(2);
+    expect(q.status).toBe('draft');
+    expect(q.sceneImageKey).toBe('speak.S014.scene.v2');
+    expect(q.hints[1].text).toContain('其他人');
+    expect(q.parentGuide.instruction).toContain('自己玩');
+    const entry = manifest.images['speak.S014.scene.v2' as keyof typeof manifest.images];
+    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S014/candidate-scene.svg'));
+    expect(Object.keys(manifest.images)).toContain('speak.S014.scene.v1');
+  });
   it('uses the S004 kitchen candidate and retains the previous scene', () => {
     const q = validateBank(speak).find(item => item.id === 'S004');
     if (!q || q.type !== 'picture_description') throw new Error('Missing S004');
