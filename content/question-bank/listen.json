@@ -1122,7 +1122,6 @@
     "skillId": "two_step_sequence",
     "difficulty": 3,
     "mode": "teaching",
-    "type": "sequence_select",
     "objective": "听懂任务并选择符合情境的图片顺序",
     "prompt": {
       "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
@@ -1154,19 +1153,20 @@
       ]
     },
     "rewardStars": 1,
-    "version": 1,
+    "version": 2,
     "status": "draft",
+    "type": "sequence_select",
     "options": [
       {
         "id": "option1",
         "label": "正确顺序",
         "frames": [
           {
-            "imageKey": "listen.L019.option1.frame1.v1",
+            "imageKey": "listen.L019.take-table.v2",
             "description": "拿苹果"
           },
           {
-            "imageKey": "listen.L019.option1.frame2.v1",
+            "imageKey": "listen.L019.place-plate.v2",
             "description": "把苹果放进盘子"
           }
         ]
@@ -1176,11 +1176,11 @@
         "label": "先放盘子再拿苹果",
         "frames": [
           {
-            "imageKey": "listen.L019.option2.frame1.v1",
+            "imageKey": "listen.L019.place-plate.v2",
             "description": "把苹果放进盘子"
           },
           {
-            "imageKey": "listen.L019.option2.frame2.v1",
+            "imageKey": "listen.L019.take-plate.v2",
             "description": "拿苹果"
           }
         ]
@@ -1190,11 +1190,11 @@
         "label": "只拿苹果",
         "frames": [
           {
-            "imageKey": "listen.L019.option3.frame1.v1",
+            "imageKey": "listen.L019.take-table.v2",
             "description": "拿苹果"
           },
           {
-            "imageKey": "listen.L019.option3.frame2.v1",
+            "imageKey": "listen.L019.hold.v2",
             "description": "拿着苹果"
           }
         ]

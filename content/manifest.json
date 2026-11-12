@@ -2160,6 +2160,38 @@
       "height": 360,
       "version": 2,
       "status": "draft"
+    },
+    "listen.L019.take-table.v2": {
+      "src": "/assets/images/l019-take-table-draft-v2.svg",
+      "alt": "手拿起桌上的苹果",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L019.place-plate.v2": {
+      "src": "/assets/images/l019-place-plate-draft-v2.svg",
+      "alt": "手将苹果放到盘中",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L019.take-plate.v2": {
+      "src": "/assets/images/l019-take-plate-draft-v2.svg",
+      "alt": "手从盘上拿起苹果",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
+    },
+    "listen.L019.hold.v2": {
+      "src": "/assets/images/l019-hold-draft-v2.svg",
+      "alt": "手拿着苹果，盘子在旁边",
+      "width": 480,
+      "height": 360,
+      "version": 2,
+      "status": "draft"
     }
   },
   "audio": {},
