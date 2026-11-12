@@ -38,7 +38,7 @@ for (const [course, original, animated] of [
   expect((await page.screenshot()).equals(staticFrame)).toBe(true);
  });
 }
-for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`]] as const) {
+for (const [name, url] of [['种花动画', preview], ['穿鞋分镜', `${generalPreview}#ST003`], ['独立复述分镜', `${generalPreview}#STR001`]] as const) {
  test(`${name}键盘翻到首尾时保留可用焦点`, async ({page}) => {
   await page.goto(url);
   const next=page.getByRole('button',{name:'下一幅'});
@@ -160,4 +160,20 @@ test('独立复述课程在审阅页显示固定三幅图片', async ({page}) =>
  await expect(course.locator('img')).toHaveCount(3);
  for (const image of await course.locator('img').all()) await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(course.getByRole('link',{name:'查看课程审阅稿'})).toHaveAttribute('href','STR001/README.md');
+ await expect(course.getByRole('link',{name:'播放分镜动画样片'})).toHaveAttribute('href','story-preview.html#STR001');
+});
+test('独立复述样片手动按固定顺序展示三幅图', async ({page}) => {
+ await page.setViewportSize({width:320,height:700});
+ await page.emulateMedia({reducedMotion:'reduce'});
+ await page.goto(`${generalPreview}#STR001`);
+ await expect(page.getByRole('heading',{name:'讲讲小朋友的一天'})).toBeVisible();
+ for (const [i, caption] of ['早上和家长出门','白天和朋友游戏','晚上回家分享'].entries()) {
+  await expect(page.locator('#caption')).toHaveText(caption);
+  await expect(page.locator('#progress')).toHaveText(`第 ${i + 1} 幅，共 3 幅`);
+  await expect.poll(()=>page.locator('#scene').evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  if (i < 2) await page.getByRole('button',{name:'下一幅'}).click();
+ }
+ await expect(page.getByRole('button',{name:'下一幅'})).toBeDisabled();
+ await expect(page.locator('audio')).toHaveCount(0);
 });
