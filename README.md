@@ -31,6 +31,8 @@
 
 草稿演示入口为 `/demo`，可用 L001、L009、S001、S002、ST001、ST003 六题体验三模块完整训练流程（新增公园动作与穿鞋出门），暂由家长朗读，演示记录单独存储。人物默认是 6 岁女孩，角色设定与组件用法见 [CHARACTERS.md](CHARACTERS.md)，可视化 UI 库为 `/demo/library`。运行与验收说明见 [DEMO.md](DEMO.md)。
 
+动物角色分区为 `/demo/library#animals`，包含小猫、小狗、小兔和小猫睡觉场景，可通过统一 `CharacterIllustration` 组件复用。
+
 ## MVP 范围
 
 - 儿童首页、听一听、说一说、讲故事与结果页。

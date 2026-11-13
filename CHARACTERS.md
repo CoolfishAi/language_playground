@@ -117,3 +117,25 @@ Use case: illustration-story. Create a canonical reusable character reference il
 穿鞋场景允许为动作需要脱鞋：第一张为袜子加地面一双鞋，第二张为双脚穿好同一双鞋，第三张穿鞋与成人牵手向门外走。保持薄荷墙、蜜桃地面、左侧木凳与右侧木门的大方向一致；不增加多余鞋子。最后一张人物朝外、背向室内，避免“进屋”和“出门”混淆。家居小装饰不是排序判断条件。
 
 公园动作三图使用同一女孩；教学差异来自跳绳、阅读和画画，不能依赖服装颜色辨认答案。配套案例见 [content/demo/THEMES.md](content/demo/THEMES.md)。
+
+## 8. 动物角色 UI 库
+
+`/demo/library#animals` 提供动物分区，顶部“动物角色”链接支持键盘进入。复用训练中已有的 4 张 GPT-image 漫画，不重复生成或复制文件；实际生成提示词、SVG 来源与 SHA-256 继续保留于 [content/demo/illustrations.json](content/demo/illustrations.json)。
+
+| characterId | 角色与固定特征 | pose | 原图与用途 |
+|---|---|---|---|
+| animal-cat | 橘色虎斑、奶油色口鼻与胸口、三角耳、细胡须 | portrait | `l001-cat-gpt-v1.png`，L001 动物辨认 |
+| animal-cat | 同款橘色虎斑猫、闭眼蜷卧、浅蓝沙发 | sleeping | `s001-sleeping-cat-gpt-v1.png`，S001 看图表达 |
+| animal-dog | 金棕色毛发、下垂耳、奶油色口鼻、翘起的尾巴 | portrait | `l001-dog-gpt-v1.png`，L001 动物辨认 |
+| animal-rabbit | 奶油白毛色、长竖耳、粉色内耳、小鼻子 | portrait | `l001-rabbit-gpt-v1.png`，L001 动物辨认 |
+
+```tsx
+<CharacterIllustration characterId="animal-cat" />
+<CharacterIllustration characterId="animal-cat" pose="sleeping" />
+<CharacterIllustration characterId="animal-dog" />
+<CharacterIllustration characterId="animal-rabbit" decorative />
+```
+
+所有动物图均为 1448×1086，完整保持 4:3 比例。教学图片使用描述动物与动作的 alt，纯装饰位置显式传 `decorative`。默认不传 `characterId` 时仍展示女孩；TypeScript 限制动物可用姿态，不能给小狗传入小猫的 sleeping 姿态。
+
+课程动物小兔与吉祥物“小兔芽芽”分别维护，当前动物图不冒充已确认的吉祥物标准形象。动物 UI 库、题库与素材继续按草稿演示管理，正式审核与配音仍按原计划。
