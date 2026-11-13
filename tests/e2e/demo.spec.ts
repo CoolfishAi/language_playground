@@ -101,7 +101,7 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
  await page.goto('/demo/library');
  await expect(page.getByRole('heading', { name: '人物与插画 UI 库' })).toBeVisible();
  const images = page.getByRole('img');
- await expect(images).toHaveCount(12);
+ await expect(images).toHaveCount(16);
  for (const image of await images.all()) {
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate(element => element instanceof HTMLImageElement && element.complete && element.naturalWidth > 0)).toBe(true);
@@ -115,6 +115,30 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
  await page.screenshot({ path: 'output/qa/demo/story-tablet.png', fullPage: true });
 });
+
+for (const width of [375, 768]) {
+ test(`动物角色库在 ${width}px 可通过键盘进入且四幅漫画完整加载`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 1024 });
+  await page.goto('/demo/library');
+  const link = page.getByRole('link', { name: '动物角色', exact: true });
+  await link.focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/demo\/library#animals$/);
+  const animals = page.getByRole('region', { name: '动物角色', exact: true });
+  await expect(animals.getByRole('img')).toHaveCount(4);
+  for (const name of ['小猫', '小狗', '小兔', '小猫 · 睡觉']) await expect(animals.getByRole('heading', { name, exact: true })).toBeVisible();
+  for (const picture of await animals.getByRole('img').all()) {
+   await picture.scrollIntoViewIfNeeded();
+   await picture.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
+   const dimensions = await picture.evaluate(element => ({ width: element.getBoundingClientRect().width, height: element.getBoundingClientRect().height }));
+   expect(dimensions.width / dimensions.height).toBeCloseTo(4 / 3, 1);
+   expect(decodeURIComponent(await picture.getAttribute('src') ?? '')).toContain('/assets/demo/');
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  mkdirSync('output/qa/demo', { recursive: true });
+  await animals.screenshot({ path: `output/qa/demo/animals-${width}.png` });
+ });
+}
 
 test('正式入口仍拒绝草稿，演示包不包含伪造语音或审核', async ({ page }) => {
  const normal = await page.request.get('/content/published.json');

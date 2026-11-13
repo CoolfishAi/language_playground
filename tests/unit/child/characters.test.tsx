@@ -2,6 +2,24 @@ import { afterEach, expect, it } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
 import { CharacterIllustration, characterCatalog } from '@/components/characters';
 afterEach(cleanup);
+it.each([
+ ['animal-cat', '小猫', 'l001-cat-gpt-v1.png'],
+ ['animal-dog', '小狗', 'l001-dog-gpt-v1.png'],
+ ['animal-rabbit', '小兔', 'l001-rabbit-gpt-v1.png'],
+] as const)('reuses the existing generated portrait for %s', (characterId, name, filename) => {
+ render(<CharacterIllustration characterId={characterId} />);
+ expect(decodeURIComponent(screen.getByRole('img', { name: new RegExp(name) }).getAttribute('src') ?? '')).toContain(`/assets/demo/${filename}`);
+ expect(characterCatalog.defaultChild).toBe('child-girl');
+});
+it('supports the cat sleeping scene and decorative animal illustrations', () => {
+ const { rerender } = render(<CharacterIllustration characterId="animal-cat" pose="sleeping" />);
+ const image = screen.getByRole('img', { name: '橘色小猫蜷在浅蓝色沙发上睡觉' });
+ expect(decodeURIComponent(image.getAttribute('src') ?? '')).toContain('/assets/demo/s001-sleeping-cat-gpt-v1.png');
+ expect(image).toHaveAttribute('width', '1448');
+ expect(image).toHaveAttribute('height', '1086');
+ rerender(<CharacterIllustration characterId="animal-rabbit" decorative />);
+ expect(screen.queryByRole('img')).not.toBeInTheDocument();
+});
 it('supports an adult companion without changing the default girl', () => {
  const { rerender } = render(<CharacterIllustration characterId="parent-mother" />);
  expect(characterCatalog.characters['parent-mother'].ageGroup).toBe('adult');

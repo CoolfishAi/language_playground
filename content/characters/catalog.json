@@ -100,6 +100,63 @@
           "height": 1086
         }
       }
+    },
+    "animal-cat": {
+      "name": "小猫",
+      "species": "cat",
+      "traits": [
+        "橘色虎斑毛色与奶油色口鼻、胸口",
+        "三角耳朵、细胡须和卷起的尾巴",
+        "温和棕色眼睛，保持自然动物姿态"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/demo/l001-cat-gpt-v1.png",
+          "alt": "橘色虎斑小猫正面坐着",
+          "width": 1448,
+          "height": 1086
+        },
+        "sleeping": {
+          "src": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
+          "alt": "橘色小猫蜷在浅蓝色沙发上睡觉",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "animal-dog": {
+      "name": "小狗",
+      "species": "dog",
+      "traits": [
+        "金棕色毛发与奶油色口鼻",
+        "柔软的下垂耳朵和圆润口鼻",
+        "棕色眼睛，尾巴轻轻翘起"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/demo/l001-dog-gpt-v1.png",
+          "alt": "金棕色垂耳小狗正面坐着",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "animal-rabbit": {
+      "name": "小兔",
+      "species": "rabbit",
+      "traits": [
+        "奶油白色毛发",
+        "两只竖起的长耳朵与粉色内耳",
+        "小鼻子、圆润脸颊与温和棕色眼睛"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/demo/l001-rabbit-gpt-v1.png",
+          "alt": "奶油白色长耳小兔正面坐着",
+          "width": 1448,
+          "height": 1086
+        }
+      }
     }
   }
 }
