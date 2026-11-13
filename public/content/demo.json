@@ -5888,7 +5888,7 @@
         "height": 1086
       },
       "story.ST011.card2.v2": {
-        "src": "/assets/demo/st011-draft-v2-2-comic-v1.jpg",
+        "src": "/assets/demo/st011-draft-v2-2-comic-v2.jpg",
         "version": 2,
         "status": "draft",
         "alt": "整理书本",
@@ -5896,7 +5896,7 @@
         "height": 1086
       },
       "story.ST011.card3.v2": {
-        "src": "/assets/demo/st011-draft-v2-3-comic-v1.jpg",
+        "src": "/assets/demo/st011-draft-v2-3-comic-v2.jpg",
         "version": 2,
         "status": "draft",
         "alt": "放好水杯",
@@ -5904,7 +5904,7 @@
         "height": 1086
       },
       "story.ST011.card4.v2": {
-        "src": "/assets/demo/st011-draft-v2-4-comic-v1.jpg",
+        "src": "/assets/demo/st011-draft-v2-4-comic-v2.jpg",
         "version": 2,
         "status": "draft",
         "alt": "检查并关好书包",

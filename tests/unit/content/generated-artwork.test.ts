@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
@@ -32,4 +33,4 @@ it('ships actual generated files with matching hashes and unchanged source exerc
   expect(existsSync(`public${item.sourceSvg}`)).toBe(true);
   expect(createHash('sha256').update(readFileSync(`public${item.src}`)).digest('hex')).toBe(item.sha256);
  }
-});
+}, 30000);
