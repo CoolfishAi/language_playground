@@ -139,3 +139,37 @@ Use case: illustration-story. Create a canonical reusable character reference il
 所有动物图均为 1448×1086，完整保持 4:3 比例。教学图片使用描述动物与动作的 alt，纯装饰位置显式传 `decorative`。默认不传 `characterId` 时仍展示女孩；TypeScript 限制动物可用姿态，不能给小狗传入小猫的 sleeping 姿态。
 
 课程动物小兔与吉祥物“小兔芽芽”分别维护，当前动物图不冒充已确认的吉祥物标准形象。动物 UI 库、题库与素材继续按草稿演示管理，正式审核与配音仍按原计划。
+
+## 9. 家庭成员与幼儿园角色
+
+家庭入口 `/demo/library#family`，幼儿园入口 `/demo/library#kindergarten`。角色事实按用户提供的信息记录；发型、衣着与表情属于可修改的漫画外观草稿，不代表真实人物肖像或已确认外貌。默认主角仍为 6 岁女孩，原有妈妈形象继续复用。
+
+| characterId | 用户已提供的信息 | 尚未提供的信息 |
+|---|---|---|
+| family-sister | 姐姐，10 岁，小学五年级 | 姓名、性格与实际外貌 |
+| family-father | 爸爸，38 岁，程序员 | 姓名、性格与实际外貌 |
+| family-grandmother | 外婆，50 多岁，情商高，为人亲切 | 精确年龄、姓名与实际外貌 |
+| family-brother | 哥哥，平时她叫他“尼尼”，小学一年级 | 年龄、正式姓名、性格与实际外貌 |
+| family-grandfather | 外公，平时话不多，对孩子们很好 | 年龄、姓名、职业与实际外貌 |
+| kindergarten-friend-a | 幼儿园同伴占位 A | 姓名、年龄、班级、性别、性格与实际外貌 |
+| kindergarten-friend-b | 幼儿园同伴占位 B | 姓名、年龄、班级、性别、性格与实际外貌 |
+| kindergarten-teacher | 幼儿园老师占位 | 姓名、年龄、班级、性别、性格与实际外貌 |
+
+姐姐的“10 岁、五年级”按原信息保留，不自行按常见入学年龄改写年级。尼尼是日常称呼，不推断正式姓名或年龄；外婆保留“50 多岁”的范围，不虚填精确年龄。幼儿园暂用两位女孩同伴和一位成年女性教师的可替换造型，性别和身份细节均未确认；A/B 只是素材编号，不是姓名。后续资料补充后更新原 ID，避免因改名重复建立人物。
+
+角色清单的 `facts` 保存已提供信息，`visualNotes` 保存外观设计，`detailsStatus` 为 `partial` 或 `pending`。幼儿园角色当前 `facts` 为空，UI 明示资料待补充；不为真实人物添加未经提供的性格、经历、兴趣或口头禅。
+
+创作时保持外婆亲切、愿意倾听的表达，外公可以用温和行动体现关心；不把“话少”画成冷漠或严厉。爸爸的程序员职业可以通过电脑道具表达，不要求每次出现都在工作。姐姐与尼尼始终保持儿童比例，不成人化。这些是故事创作原则，不新增现实人物事实。
+
+```tsx
+<CharacterIllustration characterId="family-sister" />
+<CharacterIllustration characterId="family-father" />
+<CharacterIllustration characterId="family-grandmother" />
+<CharacterIllustration characterId="family-brother" />
+<CharacterIllustration characterId="family-grandfather" />
+<CharacterIllustration characterId="kindergarten-friend-a" />
+<CharacterIllustration characterId="kindergarten-friend-b" />
+<CharacterIllustration characterId="kindergarten-teacher" />
+```
+
+八张标准图保存为 `public/assets/characters/<characterId>-v1.png`，由内置 image_gen 生成，以默认女孩和妈妈作为画风参考；精确模型版本未返回。实际完整提示词、参考图、尺寸与哈希保存在 [content/characters/provenance.json](content/characters/provenance.json) 的 `supportingCharacters` 中。当前均为草稿，未新增训练题或正式审核记录。
