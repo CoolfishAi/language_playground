@@ -244,7 +244,7 @@ test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原�
  for (const id of ['L009','S002','ST003']) await expect(page.getByText(`题目 ${id}`, { exact: true })).toBeVisible();
 });
 
-test('连续演示保留两题流程，下一题刷新后仍可完成', async ({ page }) => {
+test('连续演示保留完整级别流程，下一题刷新后仍可完成', async ({ page }) => {
  const firstQuestion = speak.find(question => question.id === 'S001');
  if (!firstQuestion) throw new Error('Missing first speak theme');
  await page.goto('/demo/child/module/speak');
@@ -257,12 +257,19 @@ test('连续演示保留两题流程，下一题刷新后仍可完成', async ({
  await page.reload();
  await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
  await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await page.getByRole('button', { name: '下一题' }).click();
+ const thirdQuestion = speak.find(question => question.id === 'S003');
+ if (!thirdQuestion) throw new Error('Missing third speak theme');
+ await expect(page.getByRole('heading', { name: thirdQuestion.prompt.text })).toBeVisible();
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
  await settleAndReturn(page);
- await expect(page.getByText(/今天完成 1 次.*2 颗星星/)).toBeVisible();
+ await expect(page.getByText(/今天完成 1 次.*3 颗星星/)).toBeVisible();
 });
 
 
 test('逐题加载当前漫画批次，所有图片真实解码且不回退 SVG', async ({ page }) => {
+ test.setTimeout(180000);
  const response = await page.request.get('/content/demo.json');
  const bundle = await response.json();
  expect(bundle.questions.map((q: { id: string }) => q.id)).toEqual(demoSelection.exerciseIds);

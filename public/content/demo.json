@@ -1281,6 +1281,1415 @@
       "type": "picture_description"
     },
     {
+      "id": "S003",
+      "title": "小朋友在洗手",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "看图表达小朋友洗手的动作。",
+      "prompt": {
+        "text": "图片里的小朋友在做什么？",
+        "audioKey": "speak.S003.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看小朋友的手在做什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "手在水下面做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小朋友正在洗手。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，不要求逐字复述。用什么洗手及洗手后的问题可选，不要求猜测画面未明确的用品。重听不自动算提示，记录实际线索与示范。",
+        "exampleAnswers": [
+          "洗手",
+          "他在洗手"
+        ],
+        "observationPoints": [
+          "看图表达小朋友洗手的动作。",
+          "追问按意愿进行；记录额外帮助，不按速度或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S003.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小朋友用什么洗手？",
+          "audioKey": "speak.S003.followup1.v1"
+        },
+        {
+          "text": "洗手后还要做什么？",
+          "audioKey": "speak.S003.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
+    },
+    {
+      "id": "S004",
+      "title": "妈妈在厨房做饭",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "看图表达人物所在地点与动作。",
+      "prompt": {
+        "text": "妈妈在哪里？她在做什么？",
+        "audioKey": "speak.S004.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看这是家里的什么地方，或看看她在做什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "这儿有锅和灶台，她在这里做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“妈妈在厨房做饭。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，不要求逐字复述。具体菜品是可选想象，画面不能确定菜名。重听不自动算提示，记录实际线索与示范。",
+        "exampleAnswers": [
+          "她在厨房做饭",
+          "厨房里，妈妈在煮东西"
+        ],
+        "observationPoints": [
+          "看图表达人物所在地点与动作。",
+          "追问按意愿进行；记录额外帮助，不按速度或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S004.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "妈妈在厨房做什么？",
+          "audioKey": "speak.S004.followup1.v1"
+        },
+        {
+          "text": "你觉得她可能在做什么饭？",
+          "audioKey": "speak.S004.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
+    },
+    {
+      "id": "S005",
+      "title": "小狗在草地上追球",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "看图表达小狗朝球奔跑的动作。",
+      "prompt": {
+        "text": "小狗在做什么？",
+        "audioKey": "speak.S005.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看小狗和球。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "球在前面，小狗朝球跑，它在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小狗在追球。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，不要求逐字复述。地点与后续想象可选，不把猜测当成画面事实。重听不自动算提示，记录实际线索与示范。",
+        "exampleAnswers": [
+          "小狗在追球",
+          "狗狗追着球跑"
+        ],
+        "observationPoints": [
+          "看图表达小狗朝球奔跑的动作。",
+          "追问按意愿进行；记录额外帮助，不按速度或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S005.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小狗在哪里追球？",
+          "audioKey": "speak.S005.followup1.v1"
+        },
+        {
+          "text": "小狗追到球后可能做什么？",
+          "audioKey": "speak.S005.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
+    },
+    {
+      "id": "S006",
+      "title": "两个小朋友搭积木",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "说说两人在做什么。",
+      "prompt": {
+        "text": "他们在一起做什么？",
+        "audioKey": "speak.S006.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看这两个小朋友的手。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "他们在一起玩什么？用积木做什么呢？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他们在一起搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子自由表达，任务自带追问是可选拓展，不强制回答；额外线索和完整示范按实际使用记录。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他们在搭积木",
+          "两个小朋友一起搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：说说两人在做什么",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S006.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小朋友们在搭什么？",
+          "audioKey": "speak.S006.followup1.v1"
+        },
+        {
+          "text": "他们可以怎样一起搭？",
+          "audioKey": "speak.S006.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
+    },
+    {
+      "id": "S007",
+      "title": "小朋友吃苹果",
+      "moduleId": "speak",
+      "skillId": "sentence_expansion",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "在原句中补充吃东西的地方。",
+      "prompt": {
+        "text": "在哪里吃？",
+        "audioKey": "speak.S007.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充吃东西的地方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看桌子与小朋友的位置"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他在桌边吃苹果。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他在桌边吃苹果",
+          "小朋友在桌子旁吃苹果"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充吃东西的地方",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S007.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小朋友在哪里吃苹果？",
+          "audioKey": "speak.S007.followup1.v1"
+        },
+        {
+          "text": "他还可以和谁一起吃？",
+          "audioKey": "speak.S007.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "小朋友吃苹果"
+    },
+    {
+      "id": "S008",
+      "title": "小狗跑",
+      "moduleId": "speak",
+      "skillId": "sentence_expansion",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "在原句中补充跑步的地方。",
+      "prompt": {
+        "text": "小狗在哪里跑？",
+        "audioKey": "speak.S008.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看小狗脚下是什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "指一指小狗脚下的地方，小狗在这里做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小狗在草地上跑。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子自由表达，任务自带追问是可选拓展，不强制回答；额外线索和完整示范按实际使用记录。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "小狗在草地上跑",
+          "它在草地上跑"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充跑步的地方",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S008.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小狗在哪里跑？",
+          "audioKey": "speak.S008.followup1.v1"
+        },
+        {
+          "text": "小狗为什么可能跑起来？",
+          "audioKey": "speak.S008.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "小狗跑"
+    },
+    {
+      "id": "S009",
+      "title": "小女孩画画",
+      "moduleId": "speak",
+      "skillId": "sentence_expansion",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "在画画的基础句中补充画的对象。",
+      "prompt": {
+        "text": "她画了什么？",
+        "audioKey": "speak.S009.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看纸上画的是什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看纸上的花，把它加到“小女孩画画”里试试。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小女孩画了一朵花。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，不要求颜色、固定句式或逐字复述。想象追问按意愿进行；区分画面与想象，记录额外提示和示范。",
+        "exampleAnswers": [
+          "她画了一朵花",
+          "小女孩画花"
+        ],
+        "observationPoints": [
+          "是否表达画的对象，不按字数或速度判断",
+          "想象追问可选；记录实际额外线索与示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S009.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小女孩画了什么？",
+          "audioKey": "speak.S009.followup1.v1"
+        },
+        {
+          "text": "她还可以给画加些什么？",
+          "audioKey": "speak.S009.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "小女孩画画"
+    },
+    {
+      "id": "S010",
+      "title": "小朋友搭积木",
+      "moduleId": "speak",
+      "skillId": "sentence_expansion",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "在原句中补充一起搭的人。",
+      "prompt": {
+        "text": "和谁一起搭？",
+        "audioKey": "speak.S010.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "在原句中补充一起搭的人"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看还有谁在搭"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“他们两个一起搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "他们两个一起搭积木",
+          "她和另一个小朋友一起搭"
+        ],
+        "observationPoints": [
+          "基础目标：在原句中补充一起搭的人",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S010.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小朋友和谁一起搭积木？",
+          "audioKey": "speak.S010.followup1.v1"
+        },
+        {
+          "text": "他们搭出来的东西是什么样的？",
+          "audioKey": "speak.S010.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "小朋友搭积木"
+    },
+    {
+      "id": "S011",
+      "title": "小猫喝水",
+      "moduleId": "speak",
+      "skillId": "sentence_expansion",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "在小猫喝水的基础句中补充与水碗有关的位置。",
+      "prompt": {
+        "text": "小猫在哪里喝水？",
+        "audioKey": "speak.S011.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想一想，小猫喝水的地方。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小猫和水碗，它在哪里喝水？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小猫在碗边喝水。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，接受合理的位置说法，不要求逐字复述。喝完后的想象追问可选；重听不自动算提示，记录额外线索与示范。",
+        "exampleAnswers": [
+          "小猫在碗边喝水",
+          "水碗旁边",
+          "小猫从碗里喝水"
+        ],
+        "observationPoints": [
+          "是否表达小猫与水碗有关的位置，结合语境理解",
+          "区分画面与想象；记录实际提示和示范，不按速度判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S011.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小猫在哪里喝水？",
+          "audioKey": "speak.S011.followup1.v1"
+        },
+        {
+          "text": "它喝完水可能做什么？",
+          "audioKey": "speak.S011.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "小猫喝水"
+    },
+    {
+      "id": "S012",
+      "title": "男孩找球",
+      "moduleId": "speak",
+      "skillId": "cause_expression",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "结合找球情境，用自己的话表达可能的原因。",
+      "prompt": {
+        "text": "他为什么在找球？",
+        "audioKey": "speak.S012.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看他想找什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "如果球暂时找不到，他会做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“可能球找不到了，他在找球。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的想法，不要求逐字复述或固定连接词。找不到是可能的解释，也接纳其他合理原因；延伸寻找地点可选，不把推测当作事实。记录实际提示与示范。",
+        "exampleAnswers": [
+          "可能球找不到了，他在找球",
+          "他不知道球在哪里"
+        ],
+        "observationPoints": [
+          "是否表达与找球相关的可能原因，接纳不同说法",
+          "延伸地点可选；记录实际帮助，不按速度或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S012.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "他为什么在找球？",
+          "audioKey": "speak.S012.followup1.v1"
+        },
+        {
+          "text": "他可以去哪里找？",
+          "audioKey": "speak.S012.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "sentence_expansion",
+      "baseSentence": "男孩找球"
+    },
+    {
+      "id": "S013",
+      "title": "你今天在幼儿园玩了什么？",
+      "moduleId": "speak",
+      "skillId": "experience_expression",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "用自己的话回应关于活动的问题。",
+      "prompt": {
+        "text": "你今天在幼儿园玩了什么？",
+        "audioKey": "speak.S013.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想一想，今天有没有玩过什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "是在外面玩，还是在屋里玩？也可以说别的。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范一种说法，例如：“我玩了滑梯。”你也可以说自己的想法。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的回答；没玩、忘了或今天没去幼儿园都可如实说。追问是可选拓展，不要求透露姓名；若孩子愿意改说其他时间或想象的活动，说明是变通或想象，不冒充当天经历。不愿继续可跳过。示例仅供参考，不要求逐字复述。",
+        "exampleAnswers": [
+          "我玩了滑梯",
+          "我搭了积木",
+          "今天没玩",
+          "我忘了"
+        ],
+        "observationPoints": [
+          "是否回应问题或表达自己暂时想不起来",
+          "按实际使用记录额外提示或示范，不按句长和速度判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S013.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "你是和谁一起玩的？",
+          "audioKey": "speak.S013.followup1.v1"
+        },
+        {
+          "text": "你喜欢这个游戏的什么地方？",
+          "audioKey": "speak.S013.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S014",
+      "title": "你和谁一起玩？",
+      "moduleId": "speak",
+      "skillId": "experience_expression",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "说说和谁一起玩，不必说真实姓名。",
+      "prompt": {
+        "text": "你和谁一起玩？",
+        "audioKey": "speak.S014.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想一想，你玩的时候旁边有谁？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "是家人、朋友，还是其他人？你也可以说别的人。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“比如，我和朋友一起玩。”再邀请孩子说自己的想法，不把示例当作孩子的经历。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先倾听孩子的表达，追问按意愿进行；不要求真实姓名或逐字复述。尊重孩子说自己玩、不记得或不想回答，不编造同伴。额外线索记提示，完整示范后记示范。",
+        "exampleAnswers": [
+          "我和朋友一起玩",
+          "我和家人一起玩"
+        ],
+        "observationPoints": [
+          "是否表达一起玩的人；不必透露真实姓名",
+          "记录实际提示和示范；延伸追问可选，不按速度判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S014.scene.v3",
+      "followUpQuestions": [
+        {
+          "text": "你们一起玩了什么？",
+          "audioKey": "speak.S014.followup1.v1"
+        },
+        {
+          "text": "你想问朋友什么？",
+          "audioKey": "speak.S014.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S015",
+      "title": "你最喜欢哪个游戏？为什么？",
+      "moduleId": "speak",
+      "skillId": "reason_and_repair",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "说出喜欢的游戏并表达相关理由，接受不同偏好和说法。",
+      "prompt": {
+        "text": "你最喜欢哪个游戏？为什么？",
+        "audioKey": "speak.S015.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想你玩过什么，哪个让你开心？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "玩这个游戏时，什么让你觉得有趣？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我喜欢搭积木，因为可以搭房子。”再邀请孩子说自己的想法。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先倾听孩子喜欢的活动和理由，不限定积木、不要求逐字复述。尊重没有最喜欢、都喜欢或不想回答；邀请分享，不强迫选择。按需追问，记录实际额外帮助；完整示范后记示范。",
+        "exampleAnswers": [
+          "我喜欢搭积木，因为可以搭房子",
+          "捉迷藏很好玩，找到朋友时很开心"
+        ],
+        "observationPoints": [
+          "是否表达喜欢的活动与相关理由；理由可以简单或主观",
+          "延伸邀请按意愿进行；记录实际使用的线索和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S015.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "这个游戏哪里有趣？",
+          "audioKey": "speak.S015.followup1.v1"
+        },
+        {
+          "text": "你想邀请谁一起玩？",
+          "audioKey": "speak.S015.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S016",
+      "title": "如果下雨不能出去玩，你还可以玩什么？",
+      "moduleId": "speak",
+      "skillId": "reason_and_repair",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "在假设不能外出时，表达一个室内活动的想法。",
+      "prompt": {
+        "text": "如果下雨不能出去玩，你还可以玩什么？",
+        "audioKey": "speak.S016.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想一想，在屋里你喜欢玩什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "你可以用什么东西玩？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以在家搭积木。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的想法，活动不限于图中；独自玩也可以。追问按意愿选用，不要求逐字复述；重听不自动算提示，记录实际线索与示范。",
+        "exampleAnswers": [
+          "我可以在家搭积木",
+          "我想画画",
+          "我可以自己看绘本"
+        ],
+        "observationPoints": [
+          "是否表达适合室内情境的活动；不要求固定句式",
+          "追问可选；记录额外提示或示范，不按速度判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S016.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "在家玩时需要准备什么？",
+          "audioKey": "speak.S016.followup1.v1"
+        },
+        {
+          "text": "你还可以邀请谁一起玩？",
+          "audioKey": "speak.S016.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S017",
+      "title": "朋友不开心，你可以说什么？",
+      "moduleId": "speak",
+      "skillId": "reason_and_repair",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "尝试用自己的话关心、询问或支持朋友。",
+      "prompt": {
+        "text": "朋友不开心，你可以说什么？",
+        "audioKey": "speak.S017.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看朋友的表情，想想你想对朋友说什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "你可以问问朋友，还是告诉朋友你愿意怎么陪伴？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你怎么了？我可以陪你。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先倾听孩子的表达，追问可选，不要求逐字复述。朋友想安静时尊重其意愿，不强迫拥抱或陪伴；记录实际提示和示范。",
+        "exampleAnswers": [
+          "你还好吗？",
+          "你想让我陪你吗？",
+          "你先安静一会儿。"
+        ],
+        "observationPoints": [
+          "是否尝试关心、询问或表达支持，不要求猜出原因",
+          "观察实际帮助；不按语速或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S017.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "你可以怎样问问朋友？",
+          "audioKey": "speak.S017.followup1.v1"
+        },
+        {
+          "text": "朋友想安静一会儿时可以怎么办？",
+          "audioKey": "speak.S017.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S018",
+      "title": "如果没听懂别人说的话，你可以怎么说？",
+      "moduleId": "speak",
+      "skillId": "reason_and_repair",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "想想怎样请对方帮助你听懂。",
+      "prompt": {
+        "text": "如果没听懂别人说的话，你可以怎么说？",
+        "audioKey": "speak.S018.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想想怎样请对方帮助你听懂"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想你希望对方再做什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“请再说一次。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。",
+        "exampleAnswers": [
+          "请再说一次",
+          "能说慢一点吗"
+        ],
+        "observationPoints": [
+          "基础目标：想想怎样请对方帮助你听懂",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S018.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "你还可以怎样请对方解释？",
+          "audioKey": "speak.S018.followup1.v1"
+        },
+        {
+          "text": "听明白以后你想怎么回应？",
+          "audioKey": "speak.S018.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "S019",
+      "title": "加入小朋友的游戏",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先提出加入，再回应对方。",
+      "prompt": {
+        "text": "我们来聊一聊：加入小朋友的游戏。",
+        "audioKey": "speak.S019.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "你想和他们一起做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "你可以问问他们能不能一起玩，也可以说其他玩法。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以和你们一起玩吗？”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子在两次儿童回合的表达，不代答；固定台词和追问按需使用，不要求逐字复述。按实际额外帮助记录提示或示范。孩子可提出其他玩法；如果不想加入或继续，尊重并结束，不假装孩子已经请求。",
+        "exampleAnswers": [
+          "我可以一起玩吗",
+          "我想和你们搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：先提出加入，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S019.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "你想加入他们玩什么？",
+          "audioKey": "speak.S019.followup1.v1"
+        },
+        {
+          "text": "他们回答后你可以说什么？",
+          "audioKey": "speak.S019.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我们正在一起玩。",
+          "audioKey": "speak.S019.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "主动加入",
+          "exampleAnswers": [
+            "我可以和你们一起玩吗？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "好呀，你想怎么玩？",
+          "audioKey": "speak.S019.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "S020",
+      "title": "想借别人的玩具",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先提出借用，再回应对方。",
+      "prompt": {
+        "text": "我们来聊一聊：想借别人的玩具。",
+        "audioKey": "speak.S020.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提出借用，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想怎样说出自己的想法"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我可以等你玩好再玩吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务自由表达，原任务自带追问不自动算额外帮助；按需提供额外线索，完整示范后记录示范。示例仅供参考，不要求逐字一致。 等待孩子完成两次回合；不代答，允许合理回应或休息。",
+        "exampleAnswers": [
+          "我可以等你玩好再玩吗",
+          "我先玩别的"
+        ],
+        "observationPoints": [
+          "基础目标：先提出借用，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S020.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "如果朋友还想玩一会儿，你可以怎么说？",
+          "audioKey": "speak.S020.followup1.v1"
+        },
+        {
+          "text": "你等待时还想做什么？",
+          "audioKey": "speak.S020.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我正在玩这辆小汽车。",
+          "audioKey": "speak.S020.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "礼貌请求",
+          "exampleAnswers": [
+            "我可以玩一下这个吗？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我还想玩一会儿，你愿意等一下吗？",
+          "audioKey": "speak.S020.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "S021",
+      "title": "等待玩具",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先表达轮流想法，再回应对方。",
+      "prompt": {
+        "text": "我们来聊一聊：等待玩具。",
+        "audioKey": "speak.S021.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先表达轮流想法，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想如何知道什么时候轮到自己"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你玩完告诉我好吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不强迫等待或实际分享，允许提出其他合理安排。",
+        "exampleAnswers": [
+          "你玩完告诉我好吗",
+          "好，我等一会儿"
+        ],
+        "observationPoints": [
+          "基础目标：先表达轮流想法，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S021.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "等朋友玩完后你想怎样轮流？",
+          "audioKey": "speak.S021.followup1.v1"
+        },
+        {
+          "text": "等待的时候可以做什么？",
+          "audioKey": "speak.S021.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我还在玩这个玩具。",
+          "audioKey": "speak.S021.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "等待与轮流",
+          "exampleAnswers": [
+            "你玩完可以告诉我吗？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我玩完后告诉你，好吗？",
+          "audioKey": "speak.S021.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "S022",
+      "title": "两人都想玩",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先提出商量，再回应对方。",
+      "prompt": {
+        "text": "我们来聊一聊：两人都想玩。",
+        "audioKey": "speak.S022.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "你想和朋友商量什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "你可以问问朋友的想法，也可以说说你的主意。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“我们可以轮流玩吗？”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子在两次儿童回合的表达，不代答；固定台词和追问按需使用，不要求逐字复述。按实际额外帮助记录提示或示范。允许一起玩、轮流或其他合理方案，不强迫等待或分享；只有选择轮流时才使用关于轮到朋友的追问。",
+        "exampleAnswers": [
+          "我们可以轮流玩",
+          "你先玩，我等一下"
+        ],
+        "observationPoints": [
+          "基础目标：先提出商量，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S022.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "你们还可以商量什么玩法？",
+          "audioKey": "speak.S022.followup1.v1"
+        },
+        {
+          "text": "轮到朋友时你可以做什么？",
+          "audioKey": "speak.S022.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我们都想玩这个玩具。",
+          "audioKey": "speak.S022.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "协商",
+          "exampleAnswers": [
+            "我们可以轮流玩吗？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我们可以怎么安排？",
+          "audioKey": "speak.S022.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "S023",
+      "title": "朋友摔倒",
+      "moduleId": "speak",
+      "skillId": "caring_expression",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先表达关心，再回应对方。",
+      "prompt": {
+        "text": "我们来聊一聊：朋友摔倒。",
+        "audioKey": "speak.S023.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先表达关心，再回应对方"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想可以向谁求助"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你还好吗。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不要求孩子处理伤情、扶起或移动朋友，可向大人求助。",
+        "exampleAnswers": [
+          "你还好吗",
+          "我们去找大人帮忙"
+        ],
+        "observationPoints": [
+          "基础目标：先表达关心，再回应对方；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S023.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "你可以怎样关心朋友？",
+          "audioKey": "speak.S023.followup1.v1"
+        },
+        {
+          "text": "需要帮助时可以找谁？",
+          "audioKey": "speak.S023.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "朋友摔倒了。",
+          "audioKey": "speak.S023.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "关心与求助",
+          "exampleAnswers": [
+            "你还好吗？我去叫老师"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "谢谢你关心，我们可以找大人帮忙。",
+          "audioKey": "speak.S023.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "S024",
+      "title": "和朋友聊天",
+      "moduleId": "speak",
+      "skillId": "active_question",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "先提一个游戏问题，再接对方的话。",
+      "prompt": {
+        "text": "我们来聊一聊：和朋友聊天。",
+        "audioKey": "speak.S024.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先提一个游戏问题，再接对方的话"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "想想你想知道对方的什么"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“你喜欢什么游戏。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "等待孩子在两次儿童回合各自表达，不代答；固定台词和可选追问不要求逐字复述。按实际额外帮助记录提示或示范，尊重孩子休息或跳过。不要求双方喜好相同，孩子可以表达不同喜好或提问。",
+        "exampleAnswers": [
+          "你喜欢什么游戏",
+          "我也喜欢搭积木"
+        ],
+        "observationPoints": [
+          "基础目标：先提一个游戏问题，再接对方的话；观察两次儿童回合",
+          "拓展追问按孩子意愿进行；记录实际额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "sceneImageKey": "speak.S024.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "朋友回答后你想说什么？",
+          "audioKey": "speak.S024.followup1.v1"
+        },
+        {
+          "text": "你还想问朋友什么？",
+          "audioKey": "speak.S024.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我们来聊聊今天的游戏。",
+          "audioKey": "speak.S024.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "主动提问",
+          "exampleAnswers": [
+            "你今天最喜欢玩什么？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我喜欢搭积木，你呢？",
+          "audioKey": "speak.S024.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方或提出自己的想法",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
       "id": "ST001",
       "title": "洗手",
       "moduleId": "story",
@@ -1886,6 +3295,182 @@
         "version": 2,
         "status": "draft",
         "alt": "草地和长椅旁，一个小女孩双手拿着跳绳，双脚离地。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S003.scene.v2": {
+        "src": "/assets/demo/s003-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友在水龙头下洗手。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S004.scene.v2": {
+        "src": "/assets/demo/s004-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "一位大人在厨房的锅旁拿着勺子。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S005.scene.v2": {
+        "src": "/assets/demo/s005-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小狗在草地上朝球跑。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S006.scene.v2": {
+        "src": "/assets/demo/s006-scene-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "两个小朋友在一起搭积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S007.scene.v2": {
+        "src": "/assets/demo/s007-scene-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友坐在桌边，手拿苹果靠近嘴边",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S008.scene.v2": {
+        "src": "/assets/demo/s008-scene-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "一只小狗在草地上跑，旁边有一棵树",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S009.scene.v2": {
+        "src": "/assets/demo/s009-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友手持蜡笔，纸上画着一朵花。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S010.scene.v2": {
+        "src": "/assets/demo/s010-scene-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "两个小朋友一起搭积木城堡",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S011.scene.v2": {
+        "src": "/assets/demo/s011-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小猫低头靠近蓝色水碗，舌头接触水面。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S012.scene.v2": {
+        "src": "/assets/demo/s012-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友弯腰看向桌子下面，头顶的气泡里有一个球。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S013.scene.v1": {
+        "src": "/assets/demo/s013-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "你今天在幼儿园玩了什么？",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S014.scene.v3": {
+        "src": "/assets/demo/s014-scene-draft-v3-comic-v1.jpg",
+        "version": 3,
+        "status": "draft",
+        "alt": "两个小朋友坐在球的两旁，手靠近球。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S015.scene.v2": {
+        "src": "/assets/demo/s015-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友身旁有积木、球和拼图。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S016.scene.v2": {
+        "src": "/assets/demo/s016-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友在屋里，窗外下着雨，旁边有积木和画纸。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S017.scene.v2": {
+        "src": "/assets/demo/s017-scene-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "两个孩子站在一起，一位皱着眉、嘴角向下，另一位站在旁边。",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S018.scene.v1": {
+        "src": "/assets/demo/s018-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "如果没听懂别人说的话，你可以怎么说？",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S019.scene.v1": {
+        "src": "/assets/demo/s019-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "加入小朋友的游戏",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S020.scene.v1": {
+        "src": "/assets/demo/s020-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "想借别人的玩具",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S021.scene.v1": {
+        "src": "/assets/demo/s021-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "等待玩具",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S022.scene.v1": {
+        "src": "/assets/demo/s022-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "两人都想玩",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S023.scene.v1": {
+        "src": "/assets/demo/s023-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "朋友摔倒",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S024.scene.v1": {
+        "src": "/assets/demo/s024-scene-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "和朋友聊天",
         "width": 1448,
         "height": 1086
       },

@@ -2797,8 +2797,19 @@
       ],
       "id": "s003-scene-draft-v2",
       "src": "/assets/demo/s003-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "57e93da192292a6ef61e52a78d2926aba5955514ba116b3dc4faf4e940020118",
+      "sha256": "e9fd03ac9d8166d5141849b306531d411bfd73d74c25947a2165c5efe000da3f",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友在水龙头下洗手。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小朋友在洗手; 看图表达小朋友洗手的动作。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s003-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s004-scene-draft-v2.svg",
@@ -2821,8 +2832,19 @@
       ],
       "id": "s004-scene-draft-v2",
       "src": "/assets/demo/s004-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "3c7925f2615ddf772cb0f3cc672e81780e7d1e9c123c5cbc1df36107d02971bd",
+      "sha256": "68b9a6f29000e44e036c484af34dddfb108f6ec4fe94bf8241606b8d53827dbb",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 一位大人在厨房的锅旁拿着勺子。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 妈妈在厨房做饭; 看图表达人物所在地点与动作。\nExactly ONE ADULT MOTHER in the kitchen, use her lilac blouse, cream trousers and low ponytail from reference. She stirs a pot with a wooden spoon. No child handling a hot stove. Keep mother visibly adult and preserve the kitchen cooking action.",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s004-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s005-scene-draft-v2.svg",
@@ -2845,8 +2867,19 @@
       ],
       "id": "s005-scene-draft-v2",
       "src": "/assets/demo/s005-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "adaf043f47a3590df41c0c328f0c0a65cc8eff5b2370370c7a3440c811cd164f",
+      "sha256": "da9749a5170eb53b003c52d37220871a5281f3e3dd639ee440ab7c6ea7679e96",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小狗在草地上朝球跑。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小狗在草地上追球; 看图表达小狗朝球奔跑的动作。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s005-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\demo\\l001-dog-gpt-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s006-scene-v2.svg",
@@ -2869,8 +2902,19 @@
       ],
       "id": "s006-scene-v2",
       "src": "/assets/demo/s006-scene-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "f29b6ac2a248e87afe5d01dacc3f86a3a0e4b28ea11e488132c80134ba18c5f6",
+      "sha256": "54507356c8134379af316750071965261840636c0e86346b5999327837b4ba8e",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 两个小朋友在一起搭积木\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 两个小朋友搭积木; 说说两人在做什么。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s006-scene-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s007-scene-v2.svg",
@@ -2893,8 +2937,19 @@
       ],
       "id": "s007-scene-v2",
       "src": "/assets/demo/s007-scene-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "a05b4f037f9f9c3e69c00690063f6f87dc50c05e17c5d598423e68498691e0fe",
+      "sha256": "c224932439c41c04522d54132a822db58ee84d5ef92201f751425325b6c730dc",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友坐在桌边，手拿苹果靠近嘴边\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小朋友吃苹果; 在原句中补充吃东西的地方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s007-scene-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s008-scene-v2.svg",
@@ -2917,8 +2972,19 @@
       ],
       "id": "s008-scene-v2",
       "src": "/assets/demo/s008-scene-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "fefc00e73996e5286d1d81e7769b6f572deb16303a8007d93e88036e54c7f58c",
+      "sha256": "9efb5a2e9031da6b6bfb6fa43bdf59f368818eb326c7bee59c8e60d959b7e1a7",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 一只小狗在草地上跑，旁边有一棵树\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小狗跑; 在原句中补充跑步的地方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s008-scene-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\demo\\l001-dog-gpt-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s009-scene-draft-v2.svg",
@@ -2941,8 +3007,19 @@
       ],
       "id": "s009-scene-draft-v2",
       "src": "/assets/demo/s009-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "ad2a062cf812432e84a2f0d358509fed1647dbf0855ef87dc74f254c1f5b652f",
+      "sha256": "1f68e47d326e43d517b10fe56d8651ae3b5caaa431752d3e6c67fdd9aa66ade7",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友手持蜡笔，纸上画着一朵花。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小女孩画画; 在画画的基础句中补充画的对象。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s009-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s010-scene-v2.svg",
@@ -2965,8 +3042,19 @@
       ],
       "id": "s010-scene-v2",
       "src": "/assets/demo/s010-scene-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "11ebe29d74bae89a74e1cb1f8ccaf4eee4828b7d0b64396541af4cac4eca0772",
+      "sha256": "d4448b9a07fd7c733e94d7f02c8e6e35bab0fdeeef44fe610ce381ccb8a96985",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 两个小朋友一起搭积木城堡\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小朋友搭积木; 在原句中补充一起搭的人。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s010-scene-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s011-scene-draft-v2.svg",
@@ -2989,8 +3077,19 @@
       ],
       "id": "s011-scene-draft-v2",
       "src": "/assets/demo/s011-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "0a1f0c7b31193f84b892c9e771dc43bb33038168a5296de828380f8b66b7774f",
+      "sha256": "8d8fae53c6eed45e4710da7e2ca63af2d5208906a72316a24e8b81b4bf259f15",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小猫低头靠近蓝色水碗，舌头接触水面。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 小猫喝水; 在小猫喝水的基础句中补充与水碗有关的位置。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s011-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\demo\\l001-cat-gpt-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s012-scene-draft-v2.svg",
@@ -3013,8 +3112,20 @@
       ],
       "id": "s012-scene-draft-v2",
       "src": "/assets/demo/s012-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "9e49009abc9c7f9f80e7ecbdaebb885226097d7de7e3883fbf054fbd6487bf49",
+      "sha256": "fc0cfd249e8f0aa6b72289cc12aa062de754d1299dfa794d2b3fb13dbaa739c2",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友弯腰看向桌子下面，头顶的气泡里有一个球。\nAdditional mandatory constraints: 本题明确是男孩，使用哥哥尼尼参考，不改成女孩，不改题目中的他。\nLesson context (do NOT render its whole story or text): 男孩找球; 结合找球情境，用自己的话表达可能的原因。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s012-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\family-brother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s013-scene.svg",
@@ -3037,8 +3148,19 @@
       ],
       "id": "s013-scene",
       "src": "/assets/demo/s013-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "83a368d1e23c0c6421f225ed528020fb633cb2a82a85aac00ea10de2f6bf1744",
+      "sha256": "b3c73ddb098a4677bc8e5fcbb12584a70bf7185e3f7ab22169aaa0c4dc9862c4",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 你今天在幼儿园玩了什么？\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 你今天在幼儿园玩了什么？; 用自己的话回应关于活动的问题。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s013-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s014-scene-draft-v3.svg",
@@ -3061,8 +3183,19 @@
       ],
       "id": "s014-scene-draft-v3",
       "src": "/assets/demo/s014-scene-draft-v3-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "6e47844b2e577cf699310b60bdcf51bc08c03545029baa4a939c4b0240d66c65",
+      "sha256": "0e8c3213a412d5ace55248a842637a9af472a5100694dfa369e8a662ab4f4184",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 两个小朋友坐在球的两旁，手靠近球。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 你和谁一起玩？; 说说和谁一起玩，不必说真实姓名。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s014-scene-draft-v3.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s015-scene-draft-v2.svg",
@@ -3085,8 +3218,19 @@
       ],
       "id": "s015-scene-draft-v2",
       "src": "/assets/demo/s015-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "74ac613344a07d085bd983dba8e5b5be2e4de5703fd491712989067e33886350",
+      "sha256": "107e1925379fbf4705daf7c34df392269095322f9fef824cfd33c35826327ebb",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友身旁有积木、球和拼图。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 你最喜欢哪个游戏？为什么？; 说出喜欢的游戏并表达相关理由，接受不同偏好和说法。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s015-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s016-scene-draft-v2.svg",
@@ -3109,8 +3253,19 @@
       ],
       "id": "s016-scene-draft-v2",
       "src": "/assets/demo/s016-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "8c28d9208f66c0bbf7b6fa27b1b33e5e8496a890422c7326c746433140c82749",
+      "sha256": "3e9dd3ca2f39243d1db0a7e0e99e49010bdabc92b170a6f5746c689f9a7ddadf",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小朋友在屋里，窗外下着雨，旁边有积木和画纸。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 如果下雨不能出去玩，你还可以玩什么？; 在假设不能外出时，表达一个室内活动的想法。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s016-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s017-scene-draft-v2.svg",
@@ -3133,8 +3288,19 @@
       ],
       "id": "s017-scene-draft-v2",
       "src": "/assets/demo/s017-scene-draft-v2-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "d5d69bc8d1b2e5c5c56371de2561fc18e654239063642e0aac4d2f159ec4d824",
+      "sha256": "2a6da94c8550a0d3475cb078318cc6d609a88194b1fae41cc55745a1cffe0dbc",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 两个孩子站在一起，一位皱着眉、嘴角向下，另一位站在旁边。\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 朋友不开心，你可以说什么？; 尝试用自己的话关心、询问或支持朋友。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s017-scene-draft-v2.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s018-scene.svg",
@@ -3157,8 +3323,19 @@
       ],
       "id": "s018-scene",
       "src": "/assets/demo/s018-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "0c10fa3cbaa4ec4a27fcf332088b0c2aa35f9b806e5a087311fe0d6b6ed80dbb",
+      "sha256": "870efb1ad0fb40f4a7822dd795754189bea13d089c5e4596027a2ec80f2be094",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 如果没听懂别人说的话，你可以怎么说？\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 如果没听懂别人说的话，你可以怎么说？; 想想怎样请对方帮助你听懂。\nExactly TWO children, default girl and bob-haired peer A. One listens with an attentive slightly puzzled expression and hand near ear, the peer speaks gently. No adult teacher, no text, question marks or symbols. A natural scene inviting conversational clarification.",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s018-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s019-scene.svg",
@@ -3181,8 +3358,20 @@
       ],
       "id": "s019-scene",
       "src": "/assets/demo/s019-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "69ec2d12df2d6b4fa8d730a5f6382c0f042860a2a6ca5db28c783a51a1d30236",
+      "sha256": "8df34a8b95a6db3752c49f91662adbb0fcead14835e8837359c8cf682994557c",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 加入小朋友的游戏\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 加入小朋友的游戏; 先提出加入，再回应对方。\nExactly THREE distinct children: default girl in mint/peach politely approaches two peers playing blocks. Peer A short bob/cream overalls, peer B HIGH pigtails/lavender pinafore. Preserve their canonical identities; do not duplicate the default girl. No written dialogue.",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s019-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-b-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s020-scene.svg",
@@ -3205,8 +3394,19 @@
       ],
       "id": "s020-scene",
       "src": "/assets/demo/s020-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "90d0cefa88b103e57e9cbfcab91ae3b9b8777962dd8ab63eb27ea4637afe3e41",
+      "sha256": "894fa3df7ad396f178bd2c537adc90ae935252ddccf0626ae965625e76782506",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 想借别人的玩具\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 想借别人的玩具; 先提出借用，再回应对方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s020-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s021-scene.svg",
@@ -3229,8 +3429,18 @@
       ],
       "id": "s021-scene",
       "src": "/assets/demo/s021-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "5974f8334d492857ce81696c0681d242e352e46e4ec616ae282eaf5d55e31c41",
+      "sha256": "201d2d0f8bab9a1c8c8f0e42927509d1edb875307fffa31cda4108b7ac8924e7",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 等待玩具\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 等待玩具; 先表达轮流想法，再回应对方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s021-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s022-scene.svg",
@@ -3253,8 +3463,19 @@
       ],
       "id": "s022-scene",
       "src": "/assets/demo/s022-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "cc04586024ebf527bcba5506c577bf4d83703132a6cbfcd11a5199c58d074a4c",
+      "sha256": "0492010f9cdeb7ba8a4d2d1d2400a644d016360e1c70b769f4205fb34007e736",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 两人都想玩\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 两人都想玩; 先提出商量，再回应对方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s022-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s023-scene.svg",
@@ -3277,8 +3498,19 @@
       ],
       "id": "s023-scene",
       "src": "/assets/demo/s023-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "935864551229c49a3214dcb7d66ba64b8f2f751d2653836a1e91a0cbe5f21537",
+      "sha256": "eed70e2b78eec937e0cae37699eeea1f3ba14d5eec08197a2f6eb30517527ba8",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 朋友摔倒\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 朋友摔倒; 先表达关心，再回应对方。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s023-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/s024-scene.svg",
@@ -3301,8 +3533,19 @@
       ],
       "id": "s024-scene",
       "src": "/assets/demo/s024-scene-comic-v1.jpg",
-      "status": "planned",
-      "batch": "speak"
+      "status": "visually-checked",
+      "batch": "speak",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "96a6a62a0fd07a6c8962a6193247a5977a4a76f29a34785a03477f184963d92d",
+      "sha256": "15d6e814ccea8df9f4f2e49cc0fcdbe4f44737380fa06267d963e7bfc247b3a3",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 和朋友聊天\nAdditional mandatory constraints: 原图可能是简笔场景。用真实人物手势与道具表达场景，不在图内写任务、对白、字母或问号。\nLesson context (do NOT render its whole story or text): 和朋友聊天; 先提一个游戏问题，再接对方的话。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\s024-scene.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\kindergarten-friend-a-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
     },
     {
       "sourceSvg": "/assets/images/st001-draft-v2-1.svg",
