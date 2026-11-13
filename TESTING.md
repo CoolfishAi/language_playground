@@ -215,3 +215,9 @@ T09 初轮三引擎独立检查：六档布局 18/18、跨标签一致性 6/6 �
 初次 lint 发现脚本局部变量名与 Next.js 规则冲突，改名后通过。初次定向 E2E 15 项中 2 项因单独复述页误将控件包为普通对象而失败，修正渲染表达式、重新 production build 后，完整 160 项全部通过。上述失败未被当作通过或隐藏。
 
 本轮仅 Windows Chromium 自动化和手机/iPad 视口模拟，未做人耳逐条听检、真实设备、其他浏览器或真实儿童试用。不能据此批准统一音色或发布内容。逐条听检表与来源证据见 [本批接收记录](content/audio-deliveries/2026-11-13/README.md)。
+
+## 2026-11-13 统一音色确认记录
+
+用户明确“采用这套音色”，新增 `voice-selection.json` 将确认范围绑定到已展示的六段样本和实际 SHA-256；141 条逐条听检、图文审核、设备/儿童试用仍待完成。新增 L001 / S001 / ST001 三题的验收步骤和七条音频试听链接，同步 PRD、语音指南和当前计划。原始交付文件、运行时代码、MP3、候选清单、正式 manifest 与题库均未修改。
+
+六段文件哈希与现有清单逐项一致；确认逐条听检 CSV 仍为 141 条待听检、正式 audio 清单仍为空。定向运行 `tests/unit/content/demo-bundle.test.ts`、`tests/unit/tts/demo-audio-delivery.test.ts`、`tests/unit/tts/core.test.ts`、`tests/integration/child/demo-flow.test.tsx`：4 文件 13 项通过；`pnpm lint` 与 `pnpm typecheck` 通过。此次只更新确认记录和文档，未重新执行 production build 或浏览器 E2E；前次完整语音接入结果见上节。

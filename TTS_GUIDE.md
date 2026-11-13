@@ -2,9 +2,9 @@
 
 ## 当前方案与边界
 
-2026-11-13 已收到 141 条 WAV，并校验、离线转成 141 条 MP3 接入全部 68 题 `/demo`，无需 API 或密钥。实际 WAV AIGC 来源为豆包，模型/音色 ID/数值语速未知；作为待听检候选接收，未将其标作 GPT 或正式音色。接收证据、文件头副本修复、6 段试听和逐条听检表见 [本批接收记录](content/audio-deliveries/2026-11-13/README.md)。正式 manifest 未改，发布题数仍为 0。
+2026-11-13 已收到 141 条 WAV，并校验、离线转成 141 条 MP3 接入全部 68 题 `/demo`，无需 API 或密钥。实际 WAV AIGC 来源为豆包，模型/音色 ID/数值语速未知；本批来源按豆包如实登记，不标作 GPT。用户现已明确“采用这套音色”，以已展示的六段样本为统一音色基准；逐条内容仍待听检。接收证据、文件头副本修复、6 段试听和逐条听检表见 [本批接收记录](content/audio-deliveries/2026-11-13/README.md)。正式 manifest 未改，发布题数仍为 0。
 
-当前先人工试听并决定是否采用这套候选，再审核三模块小批内容和目标设备。后续原计划使用 GPT 文件的制作流程保留供参考，不得用该计划覆盖本批真实来源。运行时不调用 TTS，不新增服务商 API。
+统一音色已确认，依据见 [音色确认记录](content/audio-deliveries/2026-11-13/voice-selection.json)。当前先完成 L001 / S001 / ST001 的逐字听检、图文审核和目标设备实测，按 [小批验收步骤](content/audio-deliveries/2026-11-13/SMALL_BATCH_REVIEW.md) 记录结果。后续补录以六段实物样本比对音色，服务商音色 ID 未知仍保持未知。后续原计划使用 GPT 文件的制作流程保留供参考，不得用该计划覆盖本批真实来源。运行时不调用 TTS，不新增服务商 API。
 
 历史记录：2026-11-13 曾计划 Azure F0 和 `zh-CN-Xiaoxiao:DragonHDFlashLatestNeural`，并实现 REST 适配器；该计划已由后续用户决定取消。[原指南存档](content/task-delivery/03-audio/HISTORICAL_AZURE_GUIDE.md)仅供追溯，不得执行。历史适配器保留但当前入口不调用；`pnpm tts:generate`、`--sample`、`--all` 的真实生成均已停用，会在读取私有配置前提示使用文件交付流程。`--dry-run` 继续只导出候选清单，不调用服务商。
 
