@@ -8,6 +8,7 @@ const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/ques
 const speak = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/speak.json', 'utf8')));
 async function decodePictures(page: Page): Promise<void> {
  mkdirSync('output/qa/demo', { recursive: true });
+ await expect(page.getByText('正在准备游戏…', { exact: true })).toHaveCount(0);
  for (const image of await page.locator('img').all()) {
   await image.scrollIntoViewIfNeeded();
   await image.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
@@ -103,7 +104,7 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
  await page.goto('/demo/library');
  await expect(page.getByRole('heading', { name: '人物与插画 UI 库' })).toBeVisible();
  const images = page.getByRole('img');
- await expect(images).toHaveCount(24);
+ await expect(images).toHaveCount(34);
  for (const image of await images.all()) {
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate(element => element instanceof HTMLImageElement && element.complete && element.naturalWidth > 0)).toBe(true);
@@ -119,6 +120,29 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
 });
 
 for (const width of [375, 768]) {
+ test(`家庭互动和全局插画在 ${width}px 完整展示且不裁切`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 1024 });
+  await page.goto('/demo/library');
+  for (const label of ['家庭互动场景', '全局 UI 插画']) {
+   await page.getByRole('link', { name: label, exact: true }).click();
+   const section = page.getByRole('region', { name: label, exact: true });
+   await expect(section.getByRole('img')).toHaveCount(5);
+   for (const picture of await section.getByRole('img').all()) {
+    await picture.scrollIntoViewIfNeeded();
+    await picture.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
+    const ratio = await picture.evaluate(element => element.clientWidth / element.clientHeight);
+    expect(ratio).toBeCloseTo(4 / 3, 1);
+   }
+   mkdirSync('output/qa/demo', { recursive: true });
+   await section.screenshot({ path: `output/qa/demo/${label === '家庭互动场景' ? 'scenes' : 'ui-art'}-${width}.png` });
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/demo/child');
+  await decodePictures(page);
+  await expect(page.getByRole('link', { name: /听一听/ })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.screenshot({ path: `output/qa/demo/welcome-${width}.png`, fullPage: true });
+ });
  test(`家庭与幼儿园角色在 ${width}px 保留已知信息并展示待补资料`, async ({ page }) => {
   await page.setViewportSize({ width, height: 1024 });
   await page.goto('/demo/library');
@@ -205,6 +229,7 @@ async function settleAndReturn(page: Page): Promise<void> {
 test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原级别', async ({ page }) => {
  await page.setViewportSize({ width: 375, height: 812 });
  await page.goto('/demo/library');
+ await page.getByText('查看全部 68 个主题', { exact: true }).click();
  await expect(page.locator('a[data-demo-exercise="L009"]')).toContainText('L2');
  await page.locator('a[data-demo-exercise="L009"]').click();
  await expect(page.getByRole('heading', { name: '找出正在跳绳的小女孩' })).toBeVisible();

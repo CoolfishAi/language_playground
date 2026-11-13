@@ -173,3 +173,11 @@ Use case: illustration-story. Create a canonical reusable character reference il
 ```
 
 八张标准图保存为 `public/assets/characters/<characterId>-v1.png`，由内置 image_gen 生成，以默认女孩和妈妈作为画风参考；精确模型版本未返回。实际完整提示词、参考图、尺寸与哈希保存在 [content/characters/provenance.json](content/characters/provenance.json) 的 `supportingCharacters` 中。当前均为草稿，未新增训练题或正式审核记录。
+
+## 10. 家庭互动与全局插画
+
+新增 5 张虚构活动示例：和姐姐共读、和尼尼搭积木、向爸爸描述图片、外婆倾听心情、和外公照顾植物。它们只用于看图聊天素材，不添加真实家庭经历、习惯或爱好，人物事实继续以第九节为准。入口为 `/demo/library#scenes`。
+
+新增小兔芽芽标准图、欢迎、空态、击掌庆祝及准备游戏 5 张 UI 插画。芽芽是头顶两片绿芽的白兔，和课程动物小兔分别维护。欢迎和庆祝采用默认女孩搭配芽芽；奖励数量仍由真实训练记录显示，不绘入图片。入口为 `/demo/library#ui-art`。
+
+共享组件为 `AppIllustration`，显式传入 `illustrationId`；用于装饰时传 `decorative`，不重复朗读。完整提示词、角色参考、文件路径和 SHA-256 保存于 `content/illustrations/library.json`，项目文件在 `public/assets/scenes/` 和 `public/assets/ui/`。这 10 张素材由内置 image_gen 生成并进行制作检查，继续保持 draft，尚未作为人工审批通过的正式素材发布。
