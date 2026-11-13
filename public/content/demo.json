@@ -375,6 +375,130 @@
       ]
     },
     {
+      "id": "L007",
+      "title": "找出正在刷牙的小朋友",
+      "moduleId": "listen",
+      "skillId": "action_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
+      "prompt": {
+        "text": "找出正在刷牙的小朋友",
+        "audioKey": "listen.L007.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小朋友在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里有牙刷"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“刷牙”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在刷牙的小朋友”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "刷牙",
+          "imageKey": "listen.L007.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "洗手",
+          "imageKey": "listen.L007.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "吃饭",
+          "imageKey": "listen.L007.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L008",
+      "title": "找出正在睡觉的小猫",
+      "moduleId": "listen",
+      "skillId": "action_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂睡觉动作并选择对应的小猫图片。",
+      "prompt": {
+        "text": "找出正在睡觉的小猫",
+        "audioKey": "listen.L008.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，要找小猫在做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小猫的眼睛和身体，它是在躺着休息、跑，还是吃东西？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这只小猫躺着闭着眼睛，在睡觉。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂睡觉动作并选择对应的小猫图片。",
+          "记录重听、额外线索和示范；观察画面是否易于辨认"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "睡觉",
+          "imageKey": "listen.L008.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "跑步",
+          "imageKey": "listen.L008.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "吃饭",
+          "imageKey": "listen.L008.eating.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
       "id": "L009",
       "title": "找出正在跳绳的小女孩",
       "moduleId": "listen",
@@ -434,6 +558,612 @@
       ],
       "acceptedOptionIds": [
         "option1"
+      ]
+    },
+    {
+      "id": "L010",
+      "title": "找出正在洗手的小朋友",
+      "moduleId": "listen",
+      "skillId": "action_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
+      "prompt": {
+        "text": "找出正在洗手的小朋友",
+        "audioKey": "listen.L010.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小朋友在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里双手在水边"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“洗手”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在洗手的小朋友”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "洗手",
+          "imageKey": "listen.L010.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "刷牙",
+          "imageKey": "listen.L010.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "洗脸",
+          "imageKey": "listen.L010.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L011",
+      "title": "请找到红色的球",
+      "moduleId": "listen",
+      "skillId": "attribute_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂红色并选择对应的球。",
+      "prompt": {
+        "text": "请找到红色的球",
+        "audioKey": "listen.L011.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，要找什么颜色的球？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每个球是什么颜色，再找一找红色。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是红色的球。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂红色并选择对应的球。",
+          "记录重听、额外线索和示范；观察画面是否易于辨认"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "红球",
+          "imageKey": "listen.L011.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "蓝球",
+          "imageKey": "listen.L011.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "黄球",
+          "imageKey": "listen.L011.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L012",
+      "title": "请找到最大的积木",
+      "moduleId": "listen",
+      "skillId": "attribute_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂最大并比较三块积木，选择最大的一块。",
+      "prompt": {
+        "text": "请找到最大的积木",
+        "audioKey": "listen.L012.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听，要找什么样的积木？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看这些积木，比较一下它们的大小。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着三张图示范：“这块比另外两块大，我们选它。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子自己比较和选择；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否比较三块积木的大小，不要求背出固定词语",
+          "记录实际帮助；积木在小屏上是否易辨仍需人工与儿童验证"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 4,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "大积木",
+          "imageKey": "listen.L012.option1.v3"
+        },
+        {
+          "id": "option2",
+          "label": "中积木",
+          "imageKey": "listen.L012.option2.v3"
+        },
+        {
+          "id": "option3",
+          "label": "小积木",
+          "imageKey": "listen.L012.option3.v3"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L013",
+      "title": "找出书在桌子上的图片",
+      "moduleId": "listen",
+      "skillId": "spatial_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
+      "prompt": {
+        "text": "找出书在桌子上的图片",
+        "audioKey": "listen.L013.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意书和桌子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看书与桌面的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“书在桌子上”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出书在桌子上的图片”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "桌上",
+          "imageKey": "listen.L013.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "桌下",
+          "imageKey": "listen.L013.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "书包里",
+          "imageKey": "listen.L013.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L014",
+      "title": "找出球在椅子下面的图片",
+      "moduleId": "listen",
+      "skillId": "spatial_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂球在椅子下面并选择对应图片。",
+      "prompt": {
+        "text": "找出球在椅子下面的图片",
+        "audioKey": "listen.L014.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，球在哪里？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每张图里的球和旁边的东西，球在哪里？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“球在椅子下面。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂球在椅子下面并选择对应图片。",
+          "记录重听、额外线索和示范；观察画面是否易于辨认"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "椅子下",
+          "imageKey": "listen.L014.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "桌子上",
+          "imageKey": "listen.L014.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "盒子里",
+          "imageKey": "listen.L014.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L015",
+      "title": "把红色的球放进盒子里",
+      "moduleId": "listen",
+      "skillId": "single_instruction",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
+      "prompt": {
+        "text": "请找出把红色的球放进盒子里的图片。",
+        "audioKey": "listen.L015.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意球的颜色和位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较球与盒子的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“红球在盒子里”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把红色的球放进盒子里”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "红球入盒",
+          "imageKey": "listen.L015.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "蓝球入盒",
+          "imageKey": "listen.L015.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "红球在盒上",
+          "imageKey": "listen.L015.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L016",
+      "title": "把小熊放在椅子上",
+      "moduleId": "listen",
+      "skillId": "single_instruction",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“把小熊放在椅子上”并选择对应图片",
+      "prompt": {
+        "text": "请找出把小熊放在椅子上的图片。",
+        "audioKey": "listen.L016.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小熊和椅子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较小熊与椅子的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“小熊在椅子上”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把小熊放在椅子上”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "熊在椅上",
+          "imageKey": "listen.L016.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "熊在椅下",
+          "imageKey": "listen.L016.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "熊在床上",
+          "imageKey": "listen.L016.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L017",
+      "title": "把书放在桌子上",
+      "moduleId": "listen",
+      "skillId": "single_instruction",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“把书放在桌子上”并选择对应图片",
+      "prompt": {
+        "text": "请找出把书放在桌子上的图片。",
+        "audioKey": "listen.L017.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意书和桌子的位置"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较书与桌面的关系"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“书在桌子上”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“把书放在桌子上”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "书在桌上",
+          "imageKey": "listen.L017.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "书在地上",
+          "imageKey": "listen.L017.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "书在包里",
+          "imageKey": "listen.L017.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L018",
+      "title": "请把杯子给妈妈",
+      "moduleId": "listen",
+      "skillId": "single_instruction",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂任务并选择符合情境的图片",
+      "prompt": {
+        "text": "请找出把杯子给妈妈的图片。",
+        "audioKey": "listen.L018.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听任务，注意关键词。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看图片里的物品和动作。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长示范选择，再邀请孩子试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子听音选择；需要时逐步提示。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解任务中的词语或动作",
+          "是否需要重听或提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "给妈妈杯子",
+          "imageKey": "listen.L018.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "给爸爸杯子",
+          "imageKey": "listen.L018.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "给妈妈球",
+          "imageKey": "listen.L018.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "LA001",
+      "title": "把红球放进盒子",
+      "moduleId": "listen",
+      "skillId": "single_instruction",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂指令并将红球实际放进盒子，由家长观察完成方式。",
+      "prompt": {
+        "text": "把红色的球放进盒子里。",
+        "audioKey": "listen.LA001.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，要拿什么颜色的球？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看盒子在哪里。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长拿起红球放进盒子示范，再邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "准备大小适宜的红球、蓝球和盒子，在旁看护。图片只作辅助；观察孩子实际操作后按帮助程度确认。家长代放、孩子点图或只说好了不算孩子独立完成；可以重试或暂未完成。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "孩子是否把红球放在盒子里面",
+          "是否需要颜色或位置提示，或完整动作示范",
+          "使用哪只手、先观察或调整位置不影响完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "variantOf": "L015",
+      "type": "instruction_parent_confirm",
+      "sceneImageKey": "listen.L015.option1.v2",
+      "steps": [
+        "把红色的球放进盒子里。"
       ]
     },
     {
@@ -855,6 +1585,54 @@
         "width": 1448,
         "height": 1086
       },
+      "listen.L007.option1.v2": {
+        "src": "/assets/demo/l007-action-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友把牙刷放在嘴边刷牙",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L007.option2.v2": {
+        "src": "/assets/demo/l007-action-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友在水龙头的水流下洗手",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L007.option3.v2": {
+        "src": "/assets/demo/l007-action-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友用勺子吃盘里的食物",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L008.option1.v1": {
+        "src": "/assets/demo/l008-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "睡觉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L008.option2.v1": {
+        "src": "/assets/demo/l008-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "跑步",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L008.eating.v2": {
+        "src": "/assets/demo/l008-eating-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小猫低头靠近食盆。",
+        "width": 1448,
+        "height": 1086
+      },
       "listen.L009.option1.v2": {
         "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
         "version": 2,
@@ -876,6 +1654,222 @@
         "version": 2,
         "status": "draft",
         "alt": "小女孩手拿画笔画画",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L010.option1.v2": {
+        "src": "/assets/demo/l010-action-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友在流动的水下搓双手",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L010.option2.v2": {
+        "src": "/assets/demo/l010-action-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友把牙刷放在嘴边刷牙",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L010.option3.v2": {
+        "src": "/assets/demo/l010-action-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友双手放在脸上洗脸",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L011.option1.v1": {
+        "src": "/assets/demo/l011-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "红球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L011.option2.v1": {
+        "src": "/assets/demo/l011-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "蓝球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L011.option3.v1": {
+        "src": "/assets/demo/l011-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "黄球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L012.option1.v3": {
+        "src": "/assets/demo/l012-draft-v3-1-comic-v1.jpg",
+        "version": 3,
+        "status": "draft",
+        "alt": "一块大积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L012.option2.v3": {
+        "src": "/assets/demo/l012-draft-v3-2-comic-v1.jpg",
+        "version": 3,
+        "status": "draft",
+        "alt": "一块中等大小的积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L012.option3.v3": {
+        "src": "/assets/demo/l012-draft-v3-3-comic-v1.jpg",
+        "version": 3,
+        "status": "draft",
+        "alt": "一块小积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L013.option1.v2": {
+        "src": "/assets/demo/l013-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书放在桌面上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L013.option2.v2": {
+        "src": "/assets/demo/l013-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书放在桌子下方",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L013.option3.v2": {
+        "src": "/assets/demo/l013-draft-v2-3-comic-v2.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书放在书包里面",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L014.option1.v1": {
+        "src": "/assets/demo/l014-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "椅子下",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L014.option2.v1": {
+        "src": "/assets/demo/l014-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "桌子上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L014.option3.v1": {
+        "src": "/assets/demo/l014-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "盒子里",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L015.option1.v2": {
+        "src": "/assets/demo/l015-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "红球在打开的盒子里",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L015.option2.v2": {
+        "src": "/assets/demo/l015-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "蓝球在打开的盒子里",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L015.option3.v2": {
+        "src": "/assets/demo/l015-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "红球在盒盖上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L016.option1.v2": {
+        "src": "/assets/demo/l016-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小熊坐在椅子上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L016.option2.v2": {
+        "src": "/assets/demo/l016-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小熊在椅子下面",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L016.option3.v2": {
+        "src": "/assets/demo/l016-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小熊坐在床上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L017.option1.v2": {
+        "src": "/assets/demo/l017-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书放在桌面上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L017.option2.v2": {
+        "src": "/assets/demo/l017-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书放在地上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L017.option3.v2": {
+        "src": "/assets/demo/l017-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书部分露在书包口",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L018.option1.v1": {
+        "src": "/assets/demo/l018-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "给妈妈杯子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L018.option2.v1": {
+        "src": "/assets/demo/l018-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "给爸爸杯子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L018.option3.v1": {
+        "src": "/assets/demo/l018-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "给妈妈球",
         "width": 1448,
         "height": 1086
       },
