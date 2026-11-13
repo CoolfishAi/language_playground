@@ -1,0 +1,11 @@
+import Link from 'next/link';
+import { CharacterIllustration, characterCatalog, type CharacterPose } from '@/components/characters';
+import { ResponsiveContainer } from '@/components/ui';
+const poses: Array<{ id: CharacterPose; title: string }> = [
+ { id: 'portrait', title: '默认人物' }, { id: 'wash-start', title: '打开水龙头' },
+ { id: 'wash-wet', title: '打湿双手' }, { id: 'wash-soap', title: '搓手起泡' }, { id: 'wash-finish', title: '冲洗、关水、擦干' },
+];
+export function CharacterLibrary(): React.JSX.Element {
+ const girl = characterCatalog.characters[characterCatalog.defaultChild];
+ return <main><ResponsiveContainer className="py-8"><nav className="flex flex-wrap gap-6 mb-8"><Link className="inline-flex min-h-12 items-center underline" href="/demo/child">返回演示首页</Link><Link className="inline-flex min-h-12 items-center underline" href="/demo/child/module/story">试试讲故事</Link></nav><h1 className="text-3xl font-bold">人物与插画 UI 库</h1><p className="my-4 text-lg">默认人物：6 岁女孩。后续儿童人物沿用同一份角色设定，保持发型、衣服和画风一致。</p><section aria-label="角色设定" className="rounded-3xl bg-white p-6 mb-8 shadow-sm"><h2 className="text-xl font-bold">{girl.name}</h2><ul className="list-disc pl-6 my-3">{girl.traits.map(trait => <li key={trait}>{trait}</li>)}</ul><p>温暖的漫画绘本风格，主体清楚、背景简洁。当前素材供草稿演示使用，仍待正式内容审核。</p></section><section aria-label="角色姿态" className="grid gap-6 sm:grid-cols-2">{poses.map(pose => <figure key={pose.id} className="rounded-3xl bg-white p-4 shadow-sm"><CharacterIllustration pose={pose.id} className="w-full h-auto rounded-2xl" /><figcaption className="p-3 text-lg font-bold">{pose.title}</figcaption></figure>)}</section><section className="my-8"><h2 className="text-xl font-bold mb-3">组件用法</h2><pre className="overflow-x-auto rounded-2xl bg-white p-4 text-sm"><code>{'<CharacterIllustration />\n<CharacterIllustration pose="wash-soap" />\n<CharacterIllustration decorative />'}</code></pre><p className="mt-3">人物规范与生成提示词见项目文档 CHARACTERS.md。默认参数展示女孩；装饰图不重复朗读。</p></section></ResponsiveContainer></main>;
+}
