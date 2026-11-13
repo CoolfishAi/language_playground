@@ -4,7 +4,7 @@
 
 运行 `pnpm dev`，或 `pnpm build` 后运行 `pnpm start`，在当前应用地址后添加 `/demo`。人物 UI 库为 `/demo/library`，家长记录入口为 `/demo/parent/gate`。
 
-首轮三道代表题现扩展为六道，演示完整流程，不将全量 68 道草稿冒充已完成漫画替换或已发布内容：
+现已接入全部 68 道草稿：听一听 31 题、说一说 24 题、讲故事 13 题。各模块保留原级别及完整训练流程，全部图片已换为漫画。以下是代表题：
 
 | 模块 | 题目 | 主要演示 |
 |---|---|---|
@@ -15,9 +15,9 @@
 | 讲故事 | ST001 洗手 | 随机排序、拖动及上下移动、独立复述、文字示范、家长确认、整组一次结算 |
 | 讲故事 | ST003 穿鞋出门（L2） | 三图排序、复述、成人陪伴外出 |
 
-三模块共 14 张基于 SVG 参考生成的 GPT-image 漫画图，另有默认女孩和妈妈各 1 张标准形象。生成工具为内置 image_gen，精确模型版本未返回，不能声称使用了某个具体版本。图像来源、实际提示词、尺寸与哈希记录在 `content/demo/illustrations.json` 及 `content/characters/provenance.json`。默认女孩设定和组件用法见 [CHARACTERS.md](CHARACTERS.md)。
+三模块 167 个图片 key 对应 159 张独立漫画，本轮新增 145 张。另有 5 张家庭互动场景和 5 张全局 UI 插画，UI 库共展示 34 幅角色、姿态和场景。使用内置 image_gen；精确模型版本未返回，不标称具体版本。题目图片的实际提示词、来源、尺寸和哈希见 `content/demo/illustrations.json` 与 `content/illustrations/production-plan.json`；家庭/UI 图见 `content/illustrations/library.json`。角色规范见 [CHARACTERS.md](CHARACTERS.md)。
 
-新增主题陪伴案例与图片语义要求见 [content/demo/THEMES.md](content/demo/THEMES.md)。模块页和人物库均提供带 L1/L2 标识的单题入口；它只预览该题，不改写家长难度。普通“开始新游戏”仍按家长配置选择同级题组，支持下一题和刷新恢复。
+新增主题陪伴案例与图片语义要求见 [content/demo/THEMES.md](content/demo/THEMES.md)。模块页和人物库均提供带原级别标识的单题入口；它只预览该题，不改写家长难度。普通“开始新游戏”仍按家长配置选择同级题组，支持下一题和刷新恢复。
 
 ## 配音待补时的交互
 
@@ -30,19 +30,19 @@
 
 演示复用原有训练引擎、Renderer、Repository、家长端和奖励逻辑，不另建重复业务实现。通过运行环境 Context 选择演示内容和路径：
 
-- 演示读取 `/content/demo.json`，包类型为 `draft-demo`，六题和图片保持 draft，无伪造 review，音频清单为空。
+- 演示读取 `/content/demo.json`，包类型为 `draft-demo`，68 题和图片保持 draft，无伪造 review，音频清单为空。
 - 正式入口继续读取 `/content/published.json`，正式 parser 不接受演示包；原题库、正式 manifest 和审核台账不因演示被改成 published。
 - 演示使用 IndexedDB `language-playground-demo`；正式记录保留在 `language-playground`，演示家长设置、观察、导出与清除只作用于演示库。
 - 演示导出文件名为 `language-playground-demo-backup.json`，家长防误触确认状态也与正式入口分别保存。
 - 本地数据仍不上传；家长入口只是防误触保护。
 
-`pnpm build:demo` 从 `content/demo/courses.json` 的六题配置和漫画清单重新导出演示包；`pnpm dev` 与 `pnpm build` 会同时准备正式包及演示包。缺少真实生成图片或图片引用不完整时导出失败，不退回 SVG 冒充新漫画。
+`pnpm build:demo` 从 `content/demo/courses.json` 的 68 题配置和漫画清单重新导出演示包；`pnpm dev` 与 `pnpm build` 会同时准备正式包及演示包。缺少真实生成图片或图片引用不完整时导出失败，不退回 SVG 冒充新漫画。
 
 ## 验收
 
 定向内容和集成测试覆盖草稿状态、缺图阻断、正式 parser 拒绝、数据隔离、帮助记录、刷新恢复和星星。浏览器测试 `tests/e2e/demo.spec.ts` 直接读取真实演示包和生成图，不拦截为发布夹具、不提供假音频，检查手机三模块闭环、家长历史、平板与人物 UI 库图片加载及正式入口边界。
 
-自动化和桌面视口模拟不能替代真实儿童理解、人工内容与审美审核、真实读屏器或手机/iPad 真机；正式配音、正式发布及后续全量图片替换仍为后续工作。
+自动化和桌面视口模拟不能替代真实儿童理解、人工内容与审美审核、真实读屏器或手机/iPad 真机；正式配音、人工内容审批、真机验收及正式发布仍为后续工作。
 
 ### 2026-11-13 首轮三题基线结果
 
@@ -80,3 +80,7 @@
 363 项单元与集成测试、lint、typecheck 通过；新增角色渲染、默认女孩保留、原始家庭信息及幼儿园空事实检查。8 张实际 PNG 的真实尺寸均为 1448×1086，SHA-256 已记录核对。
 
 Production build 与全量 Chromium E2E 154/154 通过；新增 375px / 768px 的家庭事实、幼儿园待补资料、键盘入口、图片解码、比例与布局检查。已查看截图 `output/qa/demo/family-768.png`、`kindergarten-768.png`，手机证据为对应的 `family-375.png`、`kindergarten-375.png`。真实儿童理解、真实设备与正式人物审核仍待后续。
+
+### 2026-11-13 全量漫画与 UI 结果
+
+全部 68 题已接入，新增 145 张题目漫画、5 张家庭互动和 5 张全局插画。人物库累计展示 34 幅图，主题列表可按需展开。全量 366 项单元/集成和 157 项 Chromium E2E 通过，lint/typecheck/build 通过；初次失败与复验、源文件/哈希及手机/平板证据详见 [制作验收记录](content/illustrations/README.md#本轮验收与后续边界)。仍未生成正式音频，未完成人工内容审批及真机验收。

@@ -29,7 +29,7 @@
 
 音频专项制作见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)：包含当前全量语音正文、逐条生成提示词、建议文件名、试听顺序，以及未决定配音的提示和泛化候选。
 
-草稿演示入口为 `/demo`，可用 L001、L009、S001、S002、ST001、ST003 六题体验三模块完整训练流程（新增公园动作与穿鞋出门），暂由家长朗读，演示记录单独存储。人物默认是 6 岁女孩，角色设定与组件用法见 [CHARACTERS.md](CHARACTERS.md)，可视化 UI 库为 `/demo/library`。运行与验收说明见 [DEMO.md](DEMO.md)。
+草稿演示入口为 `/demo`，现已覆盖全部 68 题（听一听 31、说一说 24、讲故事 13），167 个图片引用使用 159 张漫画。另补 5 张家庭互动场景与 5 张全局 UI 插画，默认儿童为 6 岁女孩，可在 `/demo/library` 查看。正式音频后补，暂由家长朗读，演示记录单独存储。角色设定见 [CHARACTERS.md](CHARACTERS.md)，制作提示词、来源与哈希见 [漫画台账](content/illustrations/README.md)，运行说明见 [DEMO.md](DEMO.md)。
 
 动物角色分区为 `/demo/library#animals`，包含小猫、小狗、小兔和小猫睡觉场景，可通过统一 `CharacterIllustration` 组件复用。
 
