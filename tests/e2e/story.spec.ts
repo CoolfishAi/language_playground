@@ -15,6 +15,7 @@ test('故事家长引导按需展开且不记录为儿童示范', async ({page})
  await page.getByRole('button',{name:'独立完成'}).click();
  await page.getByRole('button',{name:'独立完成'}).click();
  await page.getByRole('button',{name:'完成'}).click();
+ await expect(page.getByRole('status').filter({hasText:'你完成了这一题！'})).toBeVisible();
  const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
   const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
   open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };
