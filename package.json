@@ -24,6 +24,7 @@
     "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
     "build:demo": "node --experimental-strip-types scripts/build-demo-content.ts",
     "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
+    "audio:prepare-demo": "node --experimental-strip-types scripts/tts/prepare-demo-audio.ts",
     "test:e2e:compat": "playwright test --config playwright.compat.config.ts",
     "test:e2e:webkit:remote": "playwright test --config playwright.webkit-remote.config.ts"
   },

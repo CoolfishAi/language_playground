@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-13",
+  "sourceCount": 141,
+  "sourceBytes": 100535296,
+  "sourceDurationSeconds": 628.12,
+  "candidateCount": 141,
+  "candidateBytes": 7667366,
+  "sourceHashMatchCount": 141,
+  "streamingWavHeaderRepairedInCopyCount": 141,
+  "sourcePcmUnchanged": true,
+  "normalizedWavFullDecodeCount": 141,
+  "mp3FullDecodeCount": 141,
+  "candidateProvider": "doubao",
+  "providerEvidence": "Original WAV AIGC.ContentProducer; source hashes retained",
+  "model": null,
+  "voiceId": null,
+  "reviewStatus": "pending",
+  "formalPublishedCount": 0
+}

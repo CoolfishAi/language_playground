@@ -1,0 +1,1854 @@
+{
+  "version": 1,
+  "kind": "unreviewed-audio-candidates",
+  "provenance": {
+    "provider": "doubao",
+    "model": null,
+    "voiceId": null,
+    "speed": null,
+    "generatedDate": "2026-11-13",
+    "voiceDescription": "交付说明：温和青年女声；统一音色待人工试听确认",
+    "reviewStatus": "pending"
+  },
+  "encoding": {
+    "format": "mp3",
+    "sampleRate": 44100,
+    "channels": 1,
+    "bitRateKbps": 96
+  },
+  "items": [
+    {
+      "key": "common.encourage.v1",
+      "text": "太棒啦！",
+      "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+      "sha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "durationMs": 1280,
+      "source": {
+        "file": "/assets/audio/common/common.encourage.v1.wav",
+        "sha256": "d49f013227f27050e625f53c24a6911813ab554157c1e1e6e061f9df69687282",
+        "url": "https://aka.doubaocdn.com/s/x2CVUFXCGM",
+        "durationMs": 1280
+      }
+    },
+    {
+      "key": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "src": "/assets/demo-audio/listen.L001.prompt.v1-f9aa855e1fa9-v1.mp3",
+      "sha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1",
+      "durationMs": 2000,
+      "source": {
+        "file": "/assets/audio/listen/listen.L001.prompt.v1.wav",
+        "sha256": "f9aa855e1fa94f8e432866cab891018a4db866f70c8195ab4a73ee8ae49bbe1e",
+        "url": "https://aka.doubaocdn.com/s/p5ctKE7HBx",
+        "durationMs": 2000
+      }
+    },
+    {
+      "key": "listen.L002.prompt.v1",
+      "text": "请找到小狗",
+      "src": "/assets/demo-audio/listen.L002.prompt.v1-7e3ab628abea-v1.mp3",
+      "sha256": "2d555f5fc2212dcd5db52c6f6280f6ec0d5d8db5884896e97cb6e1a0329597ef",
+      "durationMs": 2200,
+      "source": {
+        "file": "/assets/audio/listen/listen.L002.prompt.v1.wav",
+        "sha256": "7e3ab628abea316b9cddd0f0d24144457df262fc93d2a11a5a18c32ddc0531ac",
+        "url": "https://aka.doubaocdn.com/s/4r2qeIq8lF",
+        "durationMs": 2200
+      }
+    },
+    {
+      "key": "listen.L003.prompt.v1",
+      "text": "请找到小兔",
+      "src": "/assets/demo-audio/listen.L003.prompt.v1-46acdb910432-v1.mp3",
+      "sha256": "ec222bb97e2d1b6a2dc9038c7d24d7ee88f4ba9a17ae5b3c07046155158fb3b2",
+      "durationMs": 2080,
+      "source": {
+        "file": "/assets/audio/listen/listen.L003.prompt.v1.wav",
+        "sha256": "46acdb910432d67fd71c80961c96e7776e7bcc724862fbdacf78a7bb6239a943",
+        "url": "https://aka.doubaocdn.com/s/uA8R2voaAd",
+        "durationMs": 2080
+      }
+    },
+    {
+      "key": "listen.L004.prompt.v1",
+      "text": "请找到苹果",
+      "src": "/assets/demo-audio/listen.L004.prompt.v1-b694bdc136ce-v1.mp3",
+      "sha256": "71fe5e8185df9f271ccfc1b6ccba4ceb5065bba2b7c5469e20e034cdcfc8b580",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/listen/listen.L004.prompt.v1.wav",
+        "sha256": "b694bdc136ce4216d6f509e89d56300584e8f469b4c23bac99b1c166060a6c77",
+        "url": "https://aka.doubaocdn.com/s/W2gsb5PAix",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "listen.L005.prompt.v1",
+      "text": "请找到香蕉",
+      "src": "/assets/demo-audio/listen.L005.prompt.v1-8337223208ad-v1.mp3",
+      "sha256": "89ab68714663dbf41130811fcab5b326071c5553315cd3729f071de14ba6ff33",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/listen/listen.L005.prompt.v1.wav",
+        "sha256": "8337223208addb2b6c95180a628eb36f4e3d1e561b460312a812532e55178b88",
+        "url": "https://aka.doubaocdn.com/s/zzdkexGDUq",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "listen.L006.prompt.v1",
+      "text": "请找到杯子",
+      "src": "/assets/demo-audio/listen.L006.prompt.v1-29dc6f7459c4-v1.mp3",
+      "sha256": "3f274cfa7621b473fe3e8a3d9214d28d6f480eb2e56caf71e54d161fddb33bb6",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/listen/listen.L006.prompt.v1.wav",
+        "sha256": "29dc6f7459c4018704f36da5bfd06c5d420490436e47a6bd640aa0423016213f",
+        "url": "https://aka.doubaocdn.com/s/JJIpR9t4yw",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "listen.L007.prompt.v1",
+      "text": "找出正在刷牙的小朋友",
+      "src": "/assets/demo-audio/listen.L007.prompt.v1-17ba7d5cf18f-v1.mp3",
+      "sha256": "f0dca7827ba79dadd13d94abe876695dca48ea7b55b564ddf7dbcad75caff3cd",
+      "durationMs": 2000,
+      "source": {
+        "file": "/assets/audio/listen/listen.L007.prompt.v1.wav",
+        "sha256": "17ba7d5cf18fba568f8a22997ae5f7906b5b84633bbe5332be35917a70149f05",
+        "url": "https://aka.doubaocdn.com/s/bUhx2Y7yU2",
+        "durationMs": 2000
+      }
+    },
+    {
+      "key": "listen.L008.prompt.v1",
+      "text": "找出正在睡觉的小猫",
+      "src": "/assets/demo-audio/listen.L008.prompt.v1-eabf9337ed5d-v1.mp3",
+      "sha256": "cc7e4909a65af73f44dcdaaf2c5663eeec8a23547a5b55d8cf46208bba624cf4",
+      "durationMs": 3700,
+      "source": {
+        "file": "/assets/audio/listen/listen.L008.prompt.v1.wav",
+        "sha256": "eabf9337ed5d99d6b9775800d7f2bd2e08201fe4d74cb450046fbff1850d0b37",
+        "url": "https://aka.doubaocdn.com/s/dAyhmNM5K1",
+        "durationMs": 3700
+      }
+    },
+    {
+      "key": "listen.L009.prompt.v1",
+      "text": "找出正在跳绳的小女孩",
+      "src": "/assets/demo-audio/listen.L009.prompt.v1-80b040b95778-v1.mp3",
+      "sha256": "cbf08d264959b75fb70e810e27920e83bf1b5b3a65209e446cd47a642ff8bcbf",
+      "durationMs": 2500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L009.prompt.v1.wav",
+        "sha256": "80b040b95778e5613912526b0ff879bbee2adae78965c33385f927ebc0fbcd38",
+        "url": "https://aka.doubaocdn.com/s/U6jbyFXVdi",
+        "durationMs": 2500
+      }
+    },
+    {
+      "key": "listen.L010.prompt.v1",
+      "text": "找出正在洗手的小朋友",
+      "src": "/assets/demo-audio/listen.L010.prompt.v1-73fa1de778d6-v1.mp3",
+      "sha256": "cb035818bd45f73ec58d1affc4af5a3f016d5974db531ccea867c8e98592d301",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L010.prompt.v1.wav",
+        "sha256": "73fa1de778d6ea0c6d6ccb30774705933ecf0a28f7795df59afa8a2294e81f21",
+        "url": "https://aka.doubaocdn.com/s/wx1AsWXohj",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "listen.L011.prompt.v1",
+      "text": "请找到红色的球",
+      "src": "/assets/demo-audio/listen.L011.prompt.v1-7b4af39b09fd-v1.mp3",
+      "sha256": "b7ab00c5a6871030acb16c094e30a6f68f4408da35854c1f7aa84f6aaa0c5c1b",
+      "durationMs": 2700,
+      "source": {
+        "file": "/assets/audio/listen/listen.L011.prompt.v1.wav",
+        "sha256": "7b4af39b09fd74c964928c8b7d928b84f59c0fb5db90428090e3e829222b9953",
+        "url": "https://aka.doubaocdn.com/s/uW6FOMMx4i",
+        "durationMs": 2700
+      }
+    },
+    {
+      "key": "listen.L012.prompt.v1",
+      "text": "请找到最大的积木",
+      "src": "/assets/demo-audio/listen.L012.prompt.v1-8893e352f6d7-v1.mp3",
+      "sha256": "8b564721d653f4a3fcb87551c2c947d103b7814c1c68dc708b1b40be83846664",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/listen/listen.L012.prompt.v1.wav",
+        "sha256": "8893e352f6d7fc0c2db26faec55618ee732a6a4b59a3d648daab2e3195cda560",
+        "url": "https://aka.doubaocdn.com/s/cwwJAVBJiX",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "listen.L013.prompt.v1",
+      "text": "找出书在桌子上的图片",
+      "src": "/assets/demo-audio/listen.L013.prompt.v1-e6e309ce3c17-v1.mp3",
+      "sha256": "8939c0c63564d0ed490f1d0a04c533bbe8cf037e73aef80068310d05d87537dc",
+      "durationMs": 3080,
+      "source": {
+        "file": "/assets/audio/listen/listen.L013.prompt.v1.wav",
+        "sha256": "e6e309ce3c172ddbdea6437b441194935caf40c2053f9d24fd114f0583127a6e",
+        "url": "https://aka.doubaocdn.com/s/7yrZQhrNrz",
+        "durationMs": 3080
+      }
+    },
+    {
+      "key": "listen.L014.prompt.v1",
+      "text": "找出球在椅子下面的图片",
+      "src": "/assets/demo-audio/listen.L014.prompt.v1-4c1506271a5d-v1.mp3",
+      "sha256": "8f504cb11f96ff0f7cd8334da0b11c0a6ac20c528c22eac3cec8822f1c52b2f9",
+      "durationMs": 3280,
+      "source": {
+        "file": "/assets/audio/listen/listen.L014.prompt.v1.wav",
+        "sha256": "4c1506271a5d1d0ca3d14a5671ca09415ea8a7dce7045fc2d0e8236dece7f2ba",
+        "url": "https://aka.doubaocdn.com/s/VzUah8bEIx",
+        "durationMs": 3280
+      }
+    },
+    {
+      "key": "listen.L015.prompt.v1",
+      "text": "请找出把红色的球放进盒子里的图片。",
+      "src": "/assets/demo-audio/listen.L015.prompt.v1-369d7a9826c7-v1.mp3",
+      "sha256": "617f53427b89d64a3d6a05d589610ed8cb601df6e91c2fbf83d4fa2d43b03aea",
+      "durationMs": 5580,
+      "source": {
+        "file": "/assets/audio/listen/listen.L015.prompt.v1.wav",
+        "sha256": "369d7a9826c74255d09ad25e232e7a75102ba87ee9e65fc968c38cb037ebfe14",
+        "url": "https://aka.doubaocdn.com/s/kxDC7zpI16",
+        "durationMs": 5580
+      }
+    },
+    {
+      "key": "listen.L016.prompt.v1",
+      "text": "请找出把小熊放在椅子上的图片。",
+      "src": "/assets/demo-audio/listen.L016.prompt.v1-8a913490ba17-v1.mp3",
+      "sha256": "c533d83c2ab075d55cf4ddb696d2c7eaa00cd34833cc71b367b4657f22fbacad",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L016.prompt.v1.wav",
+        "sha256": "8a913490ba1784eb7fa37f42e99a9ff9ca72bfa663125f19e5f85e7e2f287550",
+        "url": "https://aka.doubaocdn.com/s/kd7qdVFZtU",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "listen.L017.prompt.v1",
+      "text": "请找出把书放在桌子上的图片。",
+      "src": "/assets/demo-audio/listen.L017.prompt.v1-eb1cdc960179-v1.mp3",
+      "sha256": "a7c17d461727aab29cbeaaf26c42f644fd9e3d806ca7a78c7ca0c702275151bc",
+      "durationMs": 4080,
+      "source": {
+        "file": "/assets/audio/listen/listen.L017.prompt.v1.wav",
+        "sha256": "eb1cdc96017905c807efe66103750f6d62db6cb39aa3056236035c0559e1fef1",
+        "url": "https://aka.doubaocdn.com/s/sNUCLVAWUP",
+        "durationMs": 4080
+      }
+    },
+    {
+      "key": "listen.L018.prompt.v1",
+      "text": "请找出把杯子给妈妈的图片。",
+      "src": "/assets/demo-audio/listen.L018.prompt.v1-08712657fedd-v1.mp3",
+      "sha256": "e98ebd1f907013d3e689814292381570e650ddbcd3206e5d031ffeb55e4c6812",
+      "durationMs": 4800,
+      "source": {
+        "file": "/assets/audio/listen/listen.L018.prompt.v1.wav",
+        "sha256": "08712657feddebd379c1b9aef785a82316c4b1513dd14a29ad4180a027173f40",
+        "url": "https://aka.doubaocdn.com/s/PJWTcV3epD",
+        "durationMs": 4800
+      }
+    },
+    {
+      "key": "listen.L019.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+      "src": "/assets/demo-audio/listen.L019.prompt.v1-f4daa3712c04-v1.mp3",
+      "sha256": "7f7464c920218f3be446d8f13d9f73fe90b9603395d4737fec552688f1596a56",
+      "durationMs": 8800,
+      "source": {
+        "file": "/assets/audio/listen/listen.L019.prompt.v1.wav",
+        "sha256": "f4daa3712c04a1b008156fb00ccfcd5c59df1fb3a31925a1a02d9cda37d53644",
+        "url": "https://aka.doubaocdn.com/s/oAKGVxbVh6",
+        "durationMs": 8800
+      }
+    },
+    {
+      "key": "listen.L020.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+      "src": "/assets/demo-audio/listen.L020.prompt.v1-9e627de27426-v1.mp3",
+      "sha256": "0fb9dbd17fc9ba21c6cde5343a58744f0c54d9cf6d114b094a32c4ff1e9c88ff",
+      "durationMs": 9500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L020.prompt.v1.wav",
+        "sha256": "9e627de2742651b1cb4351483635c3e6c963a9c726906075c6c4d360edf81af0",
+        "url": "https://aka.doubaocdn.com/s/kTb9A7vZ2i",
+        "durationMs": 9500
+      }
+    },
+    {
+      "key": "listen.L021.prompt.v1",
+      "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+      "src": "/assets/demo-audio/listen.L021.prompt.v1-e3250f47b33b-v1.mp3",
+      "sha256": "64688f7f37f35008a005ddecabac706dbafa9a5b86bbc7374dfa85f9af6641bd",
+      "durationMs": 8600,
+      "source": {
+        "file": "/assets/audio/listen/listen.L021.prompt.v1.wav",
+        "sha256": "e3250f47b33b2b72e23a963cf98dde89e82ba1de629feb72c25bdfef341f6288",
+        "url": "https://aka.doubaocdn.com/s/Rnr4trVeaa",
+        "durationMs": 8600
+      }
+    },
+    {
+      "key": "listen.L022.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+      "src": "/assets/demo-audio/listen.L022.prompt.v1-a9959ee8e0df-v1.mp3",
+      "sha256": "1532b9b3477b4c73603ac10327118c8e6251b9eee351da78aa02abafc8183cc9",
+      "durationMs": 6080,
+      "source": {
+        "file": "/assets/audio/listen/listen.L022.prompt.v1.wav",
+        "sha256": "a9959ee8e0df614fabe658cbe817b87a59d6beb6e6692c3bac6f06ee82b80bf9",
+        "url": "https://aka.doubaocdn.com/s/HkwXV3j17M",
+        "durationMs": 6080
+      }
+    },
+    {
+      "key": "listen.L023.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+      "src": "/assets/demo-audio/listen.L023.prompt.v1-5aec255526a2-v1.mp3",
+      "sha256": "ec298c1eb38d307eab3dcb0b95a64ce3d2221191439b11bdf6e09b7292dddc8e",
+      "durationMs": 7000,
+      "source": {
+        "file": "/assets/audio/listen/listen.L023.prompt.v1.wav",
+        "sha256": "5aec255526a2df1b8ff285a5ec27e380360a4487e4555c842589e174cf6d13c4",
+        "url": "https://aka.doubaocdn.com/s/Wm1FMPSYVL",
+        "durationMs": 7000
+      }
+    },
+    {
+      "key": "listen.L024.prompt.v1",
+      "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+      "src": "/assets/demo-audio/listen.L024.prompt.v1-440b9396d443-v1.mp3",
+      "sha256": "93afa0f3f2e74d6441f239d0a43a4e4b2ec600c09217c9b48cf25ad0aa807fa0",
+      "durationMs": 10300,
+      "source": {
+        "file": "/assets/audio/listen/listen.L024.prompt.v1.wav",
+        "sha256": "440b9396d4432930c19196adbf490c8fd20bb586e882cfa18a48a99496da290e",
+        "url": "https://aka.doubaocdn.com/s/VOs5ZIuEfS",
+        "durationMs": 10300
+      }
+    },
+    {
+      "key": "listen.L025.prompt.v1",
+      "text": "外面下雨了，小朋友为什么拿伞？",
+      "src": "/assets/demo-audio/listen.L025.prompt.v1-425ab125915f-v1.mp3",
+      "sha256": "84d418035546c5a5f06054e1cd9ea2b7dbd1e1df00a804e96ba3d9b76d4fcc25",
+      "durationMs": 6500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L025.prompt.v1.wav",
+        "sha256": "425ab125915fa2a07cd720c477ff369e76eb1b89565d390c1fe256e16fca9869",
+        "url": "https://aka.doubaocdn.com/s/hihVWgEABi",
+        "durationMs": 6500
+      }
+    },
+    {
+      "key": "listen.L026.prompt.v1",
+      "text": "小猫饿了，它可能会做什么？",
+      "src": "/assets/demo-audio/listen.L026.prompt.v1-d1724c616394-v1.mp3",
+      "sha256": "69177997589f95538c98258fb5810e40dfdcc68d99c508188c92481e2a3faa04",
+      "durationMs": 5500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L026.prompt.v1.wav",
+        "sha256": "d1724c616394fdb058d250674d0e27aa357f8d834c4b5c17c7f84ef12d21e031",
+        "url": "https://aka.doubaocdn.com/s/HdAV2ctGI8",
+        "durationMs": 5500
+      }
+    },
+    {
+      "key": "listen.L027.prompt.v1",
+      "text": "杯子里的水洒出来了，先做什么？",
+      "src": "/assets/demo-audio/listen.L027.prompt.v1-24b35d2f8c17-v1.mp3",
+      "sha256": "f628ef1062e9e74730bc51adefa88e7167f0bb3bf05bb1a077117bc2fb2d62f6",
+      "durationMs": 5300,
+      "source": {
+        "file": "/assets/audio/listen/listen.L027.prompt.v1.wav",
+        "sha256": "24b35d2f8c17d93e39a60dd5d27f8100ad22337b6ba14ad8197bfa65b5bf0657",
+        "url": "https://aka.doubaocdn.com/s/oIdsqLNCKk",
+        "durationMs": 5300
+      }
+    },
+    {
+      "key": "listen.L028.prompt.v1",
+      "text": "找不到妈妈时，可以怎么做？",
+      "src": "/assets/demo-audio/listen.L028.prompt.v1-851494d53e6b-v1.mp3",
+      "sha256": "53e1871f1298e294484ba4359c6975a4e2bdd378c315eb904025040e8937f5f1",
+      "durationMs": 3900,
+      "source": {
+        "file": "/assets/audio/listen/listen.L028.prompt.v1.wav",
+        "sha256": "851494d53e6b964ec5f5816422b177b8d264e6d89bc877296d4df3ae0ec60962",
+        "url": "https://aka.doubaocdn.com/s/F7VAOLHw8W",
+        "durationMs": 3900
+      }
+    },
+    {
+      "key": "listen.L029.prompt.v1",
+      "text": "朋友摔倒了，可以先说什么？",
+      "src": "/assets/demo-audio/listen.L029.prompt.v1-e43a4efb878b-v1.mp3",
+      "sha256": "407e0347d1694d0c1e7674f9895489c095e2b5dc55081af3f4ca09469d9a9e31",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/listen/listen.L029.prompt.v1.wav",
+        "sha256": "e43a4efb878be6ab7dc102801733e0149c76ec71429f68bda02366d73874ab15",
+        "url": "https://aka.doubaocdn.com/s/Zj1qRA8Q3A",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "listen.L030.prompt.v1",
+      "text": "别人正在玩玩具，你也想玩，可以怎么说？",
+      "src": "/assets/demo-audio/listen.L030.prompt.v1-82d353bb6cf1-v1.mp3",
+      "sha256": "489c36bf780c360805fc94528e3d364a8ce5dbe88f723823686bec51530bbbb4",
+      "durationMs": 6080,
+      "source": {
+        "file": "/assets/audio/listen/listen.L030.prompt.v1.wav",
+        "sha256": "82d353bb6cf14e9d929b7036559925d899451f1182ef74f46edbe8f10973a27b",
+        "url": "https://aka.doubaocdn.com/s/1VDTGf7qeD",
+        "durationMs": 6080
+      }
+    },
+    {
+      "key": "listen.LA001.prompt.v1",
+      "text": "把红色的球放进盒子里。",
+      "src": "/assets/demo-audio/listen.LA001.prompt.v1-354eaf05abe8-v1.mp3",
+      "sha256": "72df7c6935ede695161754a28ed0745540a48fa2b60a732bb8e8217ad2be2091",
+      "durationMs": 3080,
+      "source": {
+        "file": "/assets/audio/listen/listen.LA001.prompt.v1.wav",
+        "sha256": "354eaf05abe8ced3837bef6899b9849094598b128a8af29a177f8c8f902b0958",
+        "url": "https://aka.doubaocdn.com/s/t8ND39iBg6",
+        "durationMs": 3080
+      }
+    },
+    {
+      "key": "speak.S001.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "src": "/assets/demo-audio/speak.S001.followup1.v1-2f668cb81818-v1.mp3",
+      "sha256": "b10f5c6e40739b1c0df8f3b2840aeb4f68837a0ea0e77a831a5073f16692277a",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S001.followup1.v1.wav",
+        "sha256": "2f668cb818182e1c67d143ef0f4ba14e87f9a2a6a44da908b72af9c43ae99316",
+        "url": "https://aka.doubaocdn.com/s/7FFTUQhXUn",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S001.followup2.v1",
+      "text": "小猫为什么可能想休息？",
+      "src": "/assets/demo-audio/speak.S001.followup2.v1-69c16b7949c6-v1.mp3",
+      "sha256": "09e7d009973ff6bb1cd138d4abce486b1b82d32a82023c3bb1f7d9dc0c564545",
+      "durationMs": 3280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S001.followup2.v1.wav",
+        "sha256": "69c16b7949c6b1239b70964e54c8bc5d18c8898a7ec5dd39449f3b954129a735",
+        "url": "https://aka.doubaocdn.com/s/auc4UNSYyM",
+        "durationMs": 3280
+      }
+    },
+    {
+      "key": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "src": "/assets/demo-audio/speak.S001.prompt.v1-bfc9eb228b8c-v1.mp3",
+      "sha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85",
+      "durationMs": 2000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S001.prompt.v1.wav",
+        "sha256": "bfc9eb228b8c05dd22fd7239bd2182345b00262fd3b79c4d396d1bbad078945d",
+        "url": "https://aka.doubaocdn.com/s/FXtJoyEwSP",
+        "durationMs": 2000
+      }
+    },
+    {
+      "key": "speak.S002.followup1.v1",
+      "text": "小女孩在哪里跳绳？",
+      "src": "/assets/demo-audio/speak.S002.followup1.v1-eb9d561d2c13-v1.mp3",
+      "sha256": "46e51a89e598674015b2fdbbbc0648e582f8b93a816bb9f43e8374dc93cf2c46",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S002.followup1.v1.wav",
+        "sha256": "eb9d561d2c1336d9e8f9a86e4dc3c31ee10ed77cb034fa2b688cec31f85864a9",
+        "url": "https://aka.doubaocdn.com/s/BogVQSRomD",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S002.followup2.v1",
+      "text": "她可能和谁一起玩？",
+      "src": "/assets/demo-audio/speak.S002.followup2.v1-279010bb3dd5-v1.mp3",
+      "sha256": "76a8a1c864782d758983eddc6fc4f0cc55219fd95ee6fa8bef9066e14b174d96",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S002.followup2.v1.wav",
+        "sha256": "279010bb3dd5f02f01fb64b532f5cfe44c1dc217ff96275efa30a72b1dc7a21c",
+        "url": "https://aka.doubaocdn.com/s/sFx7M3moDD",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S002.prompt.v1",
+      "text": "小女孩在做什么？",
+      "src": "/assets/demo-audio/speak.S002.prompt.v1-5ab6b4a97ba8-v1.mp3",
+      "sha256": "f1a60f2ffa26bae398cc86d09e6d6c88003e4fc7d1f8f25ff058c7d432ba9afa",
+      "durationMs": 2580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S002.prompt.v1.wav",
+        "sha256": "5ab6b4a97ba8374bb4dab605f8a202a8d4dd49b5a5c7ee1b83f3d716847fcee9",
+        "url": "https://aka.doubaocdn.com/s/cwX0Ae4aqx",
+        "durationMs": 2580
+      }
+    },
+    {
+      "key": "speak.S003.followup1.v1",
+      "text": "小朋友用什么洗手？",
+      "src": "/assets/demo-audio/speak.S003.followup1.v1-ca0311a0136a-v1.mp3",
+      "sha256": "5b2da4c1e2536b9ed6a09b40c059f7f815a541f37d1a09406764917fdc134437",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S003.followup1.v1.wav",
+        "sha256": "ca0311a0136aef0331163316a3ebc0898ef1af6cf594a673dd54489d5f9d8b4e",
+        "url": "https://aka.doubaocdn.com/s/ZsUnW3iRYR",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S003.followup2.v1",
+      "text": "洗手后还要做什么？",
+      "src": "/assets/demo-audio/speak.S003.followup2.v1-8fbb03a2c961-v1.mp3",
+      "sha256": "de3e3b5aea05bc5076ed7e980f1550356b774d72bd3d0d0fa17ce364264f6faa",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S003.followup2.v1.wav",
+        "sha256": "8fbb03a2c9614243f47850da936b31d0e6639370cb872b7ef0eadaa47d76f167",
+        "url": "https://aka.doubaocdn.com/s/BlUSpuAGF5",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S003.prompt.v1",
+      "text": "图片里的小朋友在做什么？",
+      "src": "/assets/demo-audio/speak.S003.prompt.v1-4d0f715431de-v1.mp3",
+      "sha256": "001540c62d47efa59bfa38354854a937fb61e0c90c35f648da55d14f98269b9b",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S003.prompt.v1.wav",
+        "sha256": "4d0f715431de3dc2f141a7b5556567e95fd1a49e79d25a1392fa45db17747c40",
+        "url": "https://aka.doubaocdn.com/s/ZqkEy2FC5f",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S004.followup1.v1",
+      "text": "妈妈在厨房做什么？",
+      "src": "/assets/demo-audio/speak.S004.followup1.v1-8d30c4606af5-v1.mp3",
+      "sha256": "9db1a9f7d0a61086982cd4d01b334f9c3429fc386e628a570dcf37756748d39b",
+      "durationMs": 3580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S004.followup1.v1.wav",
+        "sha256": "8d30c4606af50c689e904beba4c6cf6ec9b3de4b9ab3acef9d1528cec88adcc6",
+        "url": "https://aka.doubaocdn.com/s/UfyfRHXws0",
+        "durationMs": 3580
+      }
+    },
+    {
+      "key": "speak.S004.followup2.v1",
+      "text": "你觉得她可能在做什么饭？",
+      "src": "/assets/demo-audio/speak.S004.followup2.v1-816e3d1d4b70-v1.mp3",
+      "sha256": "3b99ead6be601dc3d76cf1c7ba8748aeaf048751ac92819fb45a62290b915803",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S004.followup2.v1.wav",
+        "sha256": "816e3d1d4b7023f1567dc11297eae29692ce507980acad93340aa9e16fcf03ee",
+        "url": "https://aka.doubaocdn.com/s/222zK32OZD",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S004.prompt.v1",
+      "text": "妈妈在哪里？她在做什么？",
+      "src": "/assets/demo-audio/speak.S004.prompt.v1-202f6d293ebe-v1.mp3",
+      "sha256": "cedc872d20e9f2518e7e60ed139b31036367fb7d0831eaca277914f718d3e1be",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S004.prompt.v1.wav",
+        "sha256": "202f6d293ebeb92c4561bb46eb38f55651eff429530886ecf6cdf57c0dbd145c",
+        "url": "https://aka.doubaocdn.com/s/uvHkXhAEug",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S005.followup1.v1",
+      "text": "小狗在哪里追球？",
+      "src": "/assets/demo-audio/speak.S005.followup1.v1-81e3989ca6ba-v1.mp3",
+      "sha256": "de9eb48006c2cfd2acf5df54d79301922fc0b7c78216d684e40f040f8dc245df",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S005.followup1.v1.wav",
+        "sha256": "81e3989ca6bae9690c16c4a6f9eab556effea577f72b2dff771c905288d5286b",
+        "url": "https://aka.doubaocdn.com/s/QZKjLGo4fB",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "speak.S005.followup2.v1",
+      "text": "小狗追到球后可能做什么？",
+      "src": "/assets/demo-audio/speak.S005.followup2.v1-f8b9e743d0cd-v1.mp3",
+      "sha256": "8faaa081ff800f6cb39e4db7594e8d3cea8e0a4bc4adccd680c4c46de5b3309d",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S005.followup2.v1.wav",
+        "sha256": "f8b9e743d0cde7d5dc464f72e386e009450e044b8105bb9f2302ce45d0374102",
+        "url": "https://aka.doubaocdn.com/s/UUOCLf4OIk",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S005.prompt.v1",
+      "text": "小狗在做什么？",
+      "src": "/assets/demo-audio/speak.S005.prompt.v1-74d2b27a020b-v1.mp3",
+      "sha256": "635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S005.prompt.v1.wav",
+        "sha256": "74d2b27a020b7c5d131268e636cd8090096c95efa0083aec91997df17b6cb3c8",
+        "url": "https://aka.doubaocdn.com/s/cF38BzOA0H",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "speak.S006.followup1.v1",
+      "text": "小朋友们在搭什么？",
+      "src": "/assets/demo-audio/speak.S006.followup1.v1-6b7e2431f1e8-v1.mp3",
+      "sha256": "65859da8c84ea2656dbff883abf46f1d3c9bd7e0a22df8b6fd6da0f8526640de",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S006.followup1.v1.wav",
+        "sha256": "6b7e2431f1e8be4c4a0488d75f08ca961697b4799a26a3812d5fec16393f23c9",
+        "url": "https://aka.doubaocdn.com/s/ftGpkjINdm",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S006.followup2.v1",
+      "text": "他们可以怎样一起搭？",
+      "src": "/assets/demo-audio/speak.S006.followup2.v1-cafb526ee23c-v1.mp3",
+      "sha256": "8afecef87a619dba574e958ed87bbaa0eda4d45f89c2ebe439c3f78158d06568",
+      "durationMs": 3400,
+      "source": {
+        "file": "/assets/audio/speak/speak.S006.followup2.v1.wav",
+        "sha256": "cafb526ee23c2d23b19c0fbb20c305710803938aae95de50ddfe8f321fe213be",
+        "url": "https://aka.doubaocdn.com/s/Szfl9MUTrD",
+        "durationMs": 3400
+      }
+    },
+    {
+      "key": "speak.S006.prompt.v1",
+      "text": "他们在一起做什么？",
+      "src": "/assets/demo-audio/speak.S006.prompt.v1-7e59b9e0e504-v1.mp3",
+      "sha256": "d5ea886a4ac2a96d86695927e3cd928b6a7326dbfa219f01a51fb822f84676e5",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S006.prompt.v1.wav",
+        "sha256": "7e59b9e0e5045857e5002f04e31f575393ce0ccb3da61ebf0161dfecbeddc687",
+        "url": "https://aka.doubaocdn.com/s/cQ0m63zdJP",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S007.followup1.v1",
+      "text": "小朋友在哪里吃苹果？",
+      "src": "/assets/demo-audio/speak.S007.followup1.v1-9fbfed08f93d-v1.mp3",
+      "sha256": "4bfe8f5205e0311ec6e424f2531d34892bc80eef6502e7e3fd778b950e1c3ecc",
+      "durationMs": 3280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S007.followup1.v1.wav",
+        "sha256": "9fbfed08f93da8a417c88226e2e502678241db42fa94e99e3c43b41938fb58a4",
+        "url": "https://aka.doubaocdn.com/s/8CUZ7bw7PQ",
+        "durationMs": 3280
+      }
+    },
+    {
+      "key": "speak.S007.followup2.v1",
+      "text": "他还可以和谁一起吃？",
+      "src": "/assets/demo-audio/speak.S007.followup2.v1-1c62a9c9267c-v1.mp3",
+      "sha256": "05fdd934640d6c586b30b694cf1ea939aba02b2b1627e44d99cd59215aef3f7c",
+      "durationMs": 3580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S007.followup2.v1.wav",
+        "sha256": "1c62a9c9267c61ccfaf2b02659d9167a986e1bcdc0ae5b2413fc5e57793c1377",
+        "url": "https://aka.doubaocdn.com/s/8GVS4yVUcg",
+        "durationMs": 3580
+      }
+    },
+    {
+      "key": "speak.S007.prompt.v1",
+      "text": "在哪里吃？",
+      "src": "/assets/demo-audio/speak.S007.prompt.v1-e4dcd8039620-v1.mp3",
+      "sha256": "f4a9fb9374907043efc31b2fdadc3d45726528446f58f00240a55e0680464ae4",
+      "durationMs": 2000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S007.prompt.v1.wav",
+        "sha256": "e4dcd8039620ca6dc777e6a40989c708de29e84196af6e5284376e4f25fddaa5",
+        "url": "https://aka.doubaocdn.com/s/9mN9zA77F5",
+        "durationMs": 2000
+      }
+    },
+    {
+      "key": "speak.S008.followup1.v1",
+      "text": "小狗在哪里跑？",
+      "src": "/assets/demo-audio/speak.S008.followup1.v1-ddc164217e48-v1.mp3",
+      "sha256": "499298862cd3ca8e196ba8a46803996b66f326407fa7d4206772af2d7aea7260",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S008.followup1.v1.wav",
+        "sha256": "ddc164217e4877f9a424b32b5e741ae3dcbcf2a96b2d722f264703b5d16bcca5",
+        "url": "https://aka.doubaocdn.com/s/8NvMiV8z6s",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "speak.S008.followup2.v1",
+      "text": "小狗为什么可能跑起来？",
+      "src": "/assets/demo-audio/speak.S008.followup2.v1-3dcd5d450b2f-v1.mp3",
+      "sha256": "51b0b2f01b2a953851c7de67656e33842d57a2b63ef47efa20899807f8ffefb3",
+      "durationMs": 4181,
+      "source": {
+        "file": "/assets/audio/speak/speak.S008.followup2.v1.wav",
+        "sha256": "3dcd5d450b2fd564e8c211e6579a9c9ab32752ca8add7b2f6515ab3429e93e25",
+        "url": "https://aka.doubaocdn.com/s/N9Tkw3cE1r",
+        "durationMs": 4180
+      }
+    },
+    {
+      "key": "speak.S008.prompt.v1",
+      "text": "小狗在哪里跑？",
+      "src": "/assets/demo-audio/speak.S008.prompt.v1-b06665a10b84-v1.mp3",
+      "sha256": "9c69ab614c9f7cbf09cb1dee98f10611c9ef086441879d3fb9b1b3270275ffb2",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S008.prompt.v1.wav",
+        "sha256": "b06665a10b84a4ed2f6519d206767adbfb8b3e8059c4730d4f59ff917fd7c879",
+        "url": "https://aka.doubaocdn.com/s/lAemVYnStK",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S009.followup1.v1",
+      "text": "小女孩画了什么？",
+      "src": "/assets/demo-audio/speak.S009.followup1.v1-ed0977646d77-v1.mp3",
+      "sha256": "353b499947e8eb9ba05a727fbec5f4f64a577d5d4fed71addaf3e88af39499c3",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S009.followup1.v1.wav",
+        "sha256": "ed0977646d770dc610030e214564ae066837181bb23609dd8765076d74d6fa6a",
+        "url": "https://aka.doubaocdn.com/s/CWDrmjuyzT",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S009.followup2.v1",
+      "text": "她还可以给画加些什么？",
+      "src": "/assets/demo-audio/speak.S009.followup2.v1-098812fd7b14-v1.mp3",
+      "sha256": "8dc5492521c4ae6bfa8307829f4ed685d7a4bc3bf17422832ebbfadd3805b0ac",
+      "durationMs": 4800,
+      "source": {
+        "file": "/assets/audio/speak/speak.S009.followup2.v1.wav",
+        "sha256": "098812fd7b14ac397e74cf81e0e7b91c67aafaea9ca210a786a3852a2eca1edd",
+        "url": "https://aka.doubaocdn.com/s/7KAFuVx6Uf",
+        "durationMs": 4800
+      }
+    },
+    {
+      "key": "speak.S009.prompt.v1",
+      "text": "她画了什么？",
+      "src": "/assets/demo-audio/speak.S009.prompt.v1-396d6a8bce3f-v1.mp3",
+      "sha256": "e61ce6c3e1a8afd8871c641554b438ef200d5df3d4ad06973248bc19c832fbf0",
+      "durationMs": 2000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S009.prompt.v1.wav",
+        "sha256": "396d6a8bce3f5bb967c4f5d96ebf99b79d3658005ffffdd11b6de0a3c0093d48",
+        "url": "https://aka.doubaocdn.com/s/fCVjrtj8ME",
+        "durationMs": 2000
+      }
+    },
+    {
+      "key": "speak.S010.followup1.v1",
+      "text": "小朋友和谁一起搭积木？",
+      "src": "/assets/demo-audio/speak.S010.followup1.v1-d661eeb03bc7-v1.mp3",
+      "sha256": "0005be950d848688385069c88e3a39b9bda69c1cc14a74313dd1132bd570a9c5",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S010.followup1.v1.wav",
+        "sha256": "d661eeb03bc740a5e2f34d7e823b49d64a07d791a37a734d04291fdeb8898d88",
+        "url": "https://aka.doubaocdn.com/s/j8plHLTyOW",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S010.followup2.v1",
+      "text": "他们搭出来的东西是什么样的？",
+      "src": "/assets/demo-audio/speak.S010.followup2.v1-dce4eec5527a-v1.mp3",
+      "sha256": "44b18e660ec2ec4873144d0d185716b1196b34496ef7ebdde5081b41e5d83dab",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S010.followup2.v1.wav",
+        "sha256": "dce4eec5527a58836c52e4ad3ec854f22cfb00ca6c2baabb774294c4dbb2f95d",
+        "url": "https://aka.doubaocdn.com/s/cVZjS74sUU",
+        "durationMs": 5000
+      }
+    },
+    {
+      "key": "speak.S010.prompt.v1",
+      "text": "和谁一起搭？",
+      "src": "/assets/demo-audio/speak.S010.prompt.v1-ea1f07731441-v1.mp3",
+      "sha256": "7c0ac3d2382e36cdf56b68744f5d482e7f181b5d29fb6cb67793b8a6115de32c",
+      "durationMs": 2080,
+      "source": {
+        "file": "/assets/audio/speak/speak.S010.prompt.v1.wav",
+        "sha256": "ea1f077314417bdad6d3c85c45652b2344a2ffd427c61d8ca6887b04ec6061e6",
+        "url": "https://aka.doubaocdn.com/s/1R7LXwkrHu",
+        "durationMs": 2080
+      }
+    },
+    {
+      "key": "speak.S011.followup1.v1",
+      "text": "小猫在哪里喝水？",
+      "src": "/assets/demo-audio/speak.S011.followup1.v1-5a8ce1957ca7-v1.mp3",
+      "sha256": "2f4f1c360de9ff43e5ab06cda8f81babc7265ebf9cf4ea9047990c9c20401cf2",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S011.followup1.v1.wav",
+        "sha256": "5a8ce1957ca772483bfd82c46d7f4fd1be43ae05d19feff4159c272ffe46ef36",
+        "url": "https://aka.doubaocdn.com/s/vtimDjl76u",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S011.followup2.v1",
+      "text": "它喝完水可能做什么？",
+      "src": "/assets/demo-audio/speak.S011.followup2.v1-d197925c3d16-v1.mp3",
+      "sha256": "19914095a789edeaf5514edc5d7068c2c55ca32ddb056238daa8e94eab6ba1c1",
+      "durationMs": 3080,
+      "source": {
+        "file": "/assets/audio/speak/speak.S011.followup2.v1.wav",
+        "sha256": "d197925c3d163a74cf93886f5e79e04d933cf5c66100f9c4cc641657bf2078b3",
+        "url": "https://aka.doubaocdn.com/s/DB4MGTPhcd",
+        "durationMs": 3080
+      }
+    },
+    {
+      "key": "speak.S011.prompt.v1",
+      "text": "小猫在哪里喝水？",
+      "src": "/assets/demo-audio/speak.S011.prompt.v1-08353c869384-v1.mp3",
+      "sha256": "b300b672a5b479c519aadb7c4b6b008b81d1fbc1244ced40ff3a3eb72c7743c9",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S011.prompt.v1.wav",
+        "sha256": "08353c869384c318d91dc6b22c52fed4ef5f5ce4428ef1307189e12e62c6ce8b",
+        "url": "https://aka.doubaocdn.com/s/jVNJ45ByMf",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S012.followup1.v1",
+      "text": "他为什么在找球？",
+      "src": "/assets/demo-audio/speak.S012.followup1.v1-491a73cae679-v1.mp3",
+      "sha256": "0f0ed392be6d91c20cfcd94be715bd8591415b48dca9f3b9cd20b497c17787e3",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S012.followup1.v1.wav",
+        "sha256": "491a73cae67940e4741c9170963688e4215813acb0e2aaad2fd5d8b8ff98dcbc",
+        "url": "https://aka.doubaocdn.com/s/VuskEKcTGJ",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S012.followup2.v1",
+      "text": "他可以去哪里找？",
+      "src": "/assets/demo-audio/speak.S012.followup2.v1-af4b0610609a-v1.mp3",
+      "sha256": "ce2bb0ddd7816b9b077af33544363aeb5e1b8ca1e86bbb03adb11ca0c28b03a8",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S012.followup2.v1.wav",
+        "sha256": "af4b0610609a632d8c898db9abaed1f41eee816a7a765d0bf06539d111873dc8",
+        "url": "https://aka.doubaocdn.com/s/GNMipJRomr",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S012.prompt.v1",
+      "text": "他为什么在找球？",
+      "src": "/assets/demo-audio/speak.S012.prompt.v1-1cd9532e811a-v1.mp3",
+      "sha256": "f8a2006add1005328180c898696c325987ef5479cc8c3b9526f241f5a59d44ff",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S012.prompt.v1.wav",
+        "sha256": "1cd9532e811a88fdb2c1ba7b195adf654edbea8a3032257dce25f38fe87cfec9",
+        "url": "https://aka.doubaocdn.com/s/LpHf5kiVOV",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "speak.S013.followup1.v1",
+      "text": "你是和谁一起玩的？",
+      "src": "/assets/demo-audio/speak.S013.followup1.v1-f8395d4320f0-v1.mp3",
+      "sha256": "0cd292f6c59835115588bea701439af1b68e7ad1dace5f9b4f29a19c77e9d8b7",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S013.followup1.v1.wav",
+        "sha256": "f8395d4320f0e207ac23506ea0f0e71634fe6c8ea89b89b60f52250e00531f2e",
+        "url": "https://aka.doubaocdn.com/s/SQv53RgpZM",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S013.followup2.v1",
+      "text": "你喜欢这个游戏的什么地方？",
+      "src": "/assets/demo-audio/speak.S013.followup2.v1-8305da2f724e-v1.mp3",
+      "sha256": "65b4a1513d5f8384ea649c0723be32256dc1ed3cfb60550349dd8c10ad2bc132",
+      "durationMs": 4580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S013.followup2.v1.wav",
+        "sha256": "8305da2f724e19c942ef861f64607555a440fd8df60edfd3faa8d36f41d323b3",
+        "url": "https://aka.doubaocdn.com/s/5cJnlw5pYm",
+        "durationMs": 4580
+      }
+    },
+    {
+      "key": "speak.S013.prompt.v1",
+      "text": "你今天在幼儿园玩了什么？",
+      "src": "/assets/demo-audio/speak.S013.prompt.v1-3059c05d9032-v1.mp3",
+      "sha256": "6c922d57ca670668ede2c0d6ae9827d642a7bda5697a53c62e7536a0f2602d43",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S013.prompt.v1.wav",
+        "sha256": "3059c05d90329f314a2f990c642ba6072d597a3000d02fc2c3f0bd46fe233553",
+        "url": "https://aka.doubaocdn.com/s/XGmrmSVBgE",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S014.followup1.v1",
+      "text": "你们一起玩了什么？",
+      "src": "/assets/demo-audio/speak.S014.followup1.v1-d45a310a1122-v1.mp3",
+      "sha256": "b323b32c252c1662699c1321b19ab3598ab5cf7ddac00d534d84244437a58bcc",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S014.followup1.v1.wav",
+        "sha256": "d45a310a1122f9bc3a790f53840b53c4d7abb4cbe3e9db72ee4af651c9445583",
+        "url": "https://aka.doubaocdn.com/s/XLzhjvz196",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S014.followup2.v1",
+      "text": "你想问朋友什么？",
+      "src": "/assets/demo-audio/speak.S014.followup2.v1-8a31dc6de53a-v1.mp3",
+      "sha256": "dfbd1c3597951a14136847051290bdd1dd4f39e3c3b72cbfc92f8158dc26f9b0",
+      "durationMs": 2280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S014.followup2.v1.wav",
+        "sha256": "8a31dc6de53a07d382bbd136184229ebec2d0bf22a5670ca2eb3d7c9fa9d18ce",
+        "url": "https://aka.doubaocdn.com/s/BHlXWOl4zj",
+        "durationMs": 2280
+      }
+    },
+    {
+      "key": "speak.S014.prompt.v1",
+      "text": "你和谁一起玩？",
+      "src": "/assets/demo-audio/speak.S014.prompt.v1-66432c8978cb-v1.mp3",
+      "sha256": "e8e8f5ad6cd078a841bd856fd1f2c5b307ed16ada6c378c8785ec4c0c9f3b230",
+      "durationMs": 3200,
+      "source": {
+        "file": "/assets/audio/speak/speak.S014.prompt.v1.wav",
+        "sha256": "66432c8978cb39e2a5e128bb64079c4dd0d584d666e78230e7501d9760f0cd8a",
+        "url": "https://aka.doubaocdn.com/s/qp8eNqrKQ6",
+        "durationMs": 3200
+      }
+    },
+    {
+      "key": "speak.S015.followup1.v1",
+      "text": "这个游戏哪里有趣？",
+      "src": "/assets/demo-audio/speak.S015.followup1.v1-e0be2e00aae4-v1.mp3",
+      "sha256": "feccca92aa5ac178b5dc22e53a4cb0cee56bc3d742811ed09bcc6ed8319f2818",
+      "durationMs": 2700,
+      "source": {
+        "file": "/assets/audio/speak/speak.S015.followup1.v1.wav",
+        "sha256": "e0be2e00aae4fe6709f9ff3903d9b7970e431b14f1d0b0f54c3d272132b08284",
+        "url": "https://aka.doubaocdn.com/s/2au0WUZa4W",
+        "durationMs": 2700
+      }
+    },
+    {
+      "key": "speak.S015.followup2.v1",
+      "text": "你想邀请谁一起玩？",
+      "src": "/assets/demo-audio/speak.S015.followup2.v1-c99e88683ea2-v1.mp3",
+      "sha256": "1a546b08a6dd29652300167b34fd952de6cd1b615fa8a334238d4d3550361ad4",
+      "durationMs": 3280,
+      "source": {
+        "file": "/assets/audio/speak/speak.S015.followup2.v1.wav",
+        "sha256": "c99e88683ea24e693ff0ef41d9811280e6b9189b5eb039e533cf958af2c30b09",
+        "url": "https://aka.doubaocdn.com/s/TcV1egvAHQ",
+        "durationMs": 3280
+      }
+    },
+    {
+      "key": "speak.S015.prompt.v1",
+      "text": "你最喜欢哪个游戏？为什么？",
+      "src": "/assets/demo-audio/speak.S015.prompt.v1-0a7d4cfb210f-v1.mp3",
+      "sha256": "68b668fb920f1c3ad7e8c99da0b161ca4095b4a9d81df3d725d6524d3fdb06e4",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S015.prompt.v1.wav",
+        "sha256": "0a7d4cfb210f000661a1d3503c14a82434aebf4bde11461fbf7548100edee370",
+        "url": "https://aka.doubaocdn.com/s/Tn77PkYXum",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S016.followup1.v1",
+      "text": "在家玩时需要准备什么？",
+      "src": "/assets/demo-audio/speak.S016.followup1.v1-506b55da1bc4-v1.mp3",
+      "sha256": "f4443698ad42e48576672a6cf0bd8bcb6b2101a1bf67b00e28e75933b0c63460",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S016.followup1.v1.wav",
+        "sha256": "506b55da1bc488179d4f0e1467c741ef934cde4c1fd687fe9c38a4e06f5a7ee4",
+        "url": "https://aka.doubaocdn.com/s/kG2IFTs0X1",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S016.followup2.v1",
+      "text": "你还可以邀请谁一起玩？",
+      "src": "/assets/demo-audio/speak.S016.followup2.v1-6c1014a7c635-v1.mp3",
+      "sha256": "cad55cfc15f0784aea300b319cb43578070bdedb5b31f3272c08678205c0a865",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S016.followup2.v1.wav",
+        "sha256": "6c1014a7c63502b3f899f519de56dc4856cb495301566efdf7c5ac9d674813bf",
+        "url": "https://aka.doubaocdn.com/s/oOfLlgUD7I",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S016.prompt.v1",
+      "text": "如果下雨不能出去玩，你还可以玩什么？",
+      "src": "/assets/demo-audio/speak.S016.prompt.v1-e00ac34508f3-v1.mp3",
+      "sha256": "dfa6ec2acf191d9b89f060a9575dd12bce941948dd8ca8297521f75cdded0e71",
+      "durationMs": 5800,
+      "source": {
+        "file": "/assets/audio/speak/speak.S016.prompt.v1.wav",
+        "sha256": "e00ac34508f3271ead6475cfe43411d8b1a3d50887babe8f5d367888aa7b4c98",
+        "url": "https://aka.doubaocdn.com/s/fSulCaRiTz",
+        "durationMs": 5800
+      }
+    },
+    {
+      "key": "speak.S017.followup1.v1",
+      "text": "你可以怎样问问朋友？",
+      "src": "/assets/demo-audio/speak.S017.followup1.v1-46e519a7b6ba-v1.mp3",
+      "sha256": "ef34a7bd62a0d85b8bce4bacb0013a7babb7e0085ef5b7a0840ae4920f9e704a",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S017.followup1.v1.wav",
+        "sha256": "46e519a7b6ba73d2397ddf3048a6bd7d9339ca069e39e740fa86d662eda4befc",
+        "url": "https://aka.doubaocdn.com/s/w2byiJSxQ1",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S017.followup2.v1",
+      "text": "朋友想安静一会儿时可以怎么办？",
+      "src": "/assets/demo-audio/speak.S017.followup2.v1-88057f24f3c0-v1.mp3",
+      "sha256": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49",
+      "durationMs": 5300,
+      "source": {
+        "file": "/assets/audio/speak/speak.S017.followup2.v1.wav",
+        "sha256": "88057f24f3c064c29435fa0147238105664af95496da690a68a1908e7da7195f",
+        "url": "https://aka.doubaocdn.com/s/0POva8kgpr",
+        "durationMs": 5300
+      }
+    },
+    {
+      "key": "speak.S017.prompt.v1",
+      "text": "朋友不开心，你可以说什么？",
+      "src": "/assets/demo-audio/speak.S017.prompt.v1-02e1a7a6af96-v1.mp3",
+      "sha256": "debdf013ab340fe51f42ac0322f16abca08ac3fe4701307cf3fb56d3b847af23",
+      "durationMs": 4400,
+      "source": {
+        "file": "/assets/audio/speak/speak.S017.prompt.v1.wav",
+        "sha256": "02e1a7a6af968714d43143f5b0e0427126446721e842a9f0368a53dfd7cbc8a4",
+        "url": "https://aka.doubaocdn.com/s/ABFCeS2wuR",
+        "durationMs": 4400
+      }
+    },
+    {
+      "key": "speak.S018.followup1.v1",
+      "text": "你还可以怎样请对方解释？",
+      "src": "/assets/demo-audio/speak.S018.followup1.v1-6c8dd472c53f-v1.mp3",
+      "sha256": "9f0a0ce7fd2bd8776f31414cc8dfbab7e0ab221cdbc3dc50fb21b3d8267bd673",
+      "durationMs": 4580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S018.followup1.v1.wav",
+        "sha256": "6c8dd472c53f6bae8f399ab8fa1c161139882c1b74f1a7d18caee7ef35d76a79",
+        "url": "https://aka.doubaocdn.com/s/md8fiRUwUs",
+        "durationMs": 4580
+      }
+    },
+    {
+      "key": "speak.S018.followup2.v1",
+      "text": "听明白以后你想怎么回应？",
+      "src": "/assets/demo-audio/speak.S018.followup2.v1-1a7d9fdc38a8-v1.mp3",
+      "sha256": "4059a22936d5e0c407b0a42eb8fb912d3332f3b5462358ca44aa362abb885877",
+      "durationMs": 3780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S018.followup2.v1.wav",
+        "sha256": "1a7d9fdc38a815160dc3682f0a99f45f5095231be644d8a5383f79ec18043c69",
+        "url": "https://aka.doubaocdn.com/s/Be4y2wRTHZ",
+        "durationMs": 3780
+      }
+    },
+    {
+      "key": "speak.S018.prompt.v1",
+      "text": "如果没听懂别人说的话，你可以怎么说？",
+      "src": "/assets/demo-audio/speak.S018.prompt.v1-c257eceb1d9b-v1.mp3",
+      "sha256": "9b90d2243791e87bc6eb8b0c6a89df058bdd15c9601cc39aa69de2db495cf84b",
+      "durationMs": 5900,
+      "source": {
+        "file": "/assets/audio/speak/speak.S018.prompt.v1.wav",
+        "sha256": "c257eceb1d9bca6b2e2c8d3a9b215e410d91a8f40cf83503db04c0c70451f5d4",
+        "url": "https://aka.doubaocdn.com/s/063u5BV9wJ",
+        "durationMs": 5900
+      }
+    },
+    {
+      "key": "speak.S019.followup1.v1",
+      "text": "你想加入他们玩什么？",
+      "src": "/assets/demo-audio/speak.S019.followup1.v1-e8ff9d1cec93-v1.mp3",
+      "sha256": "92dd598b916ef07ba8f209ad14cc6e0abcb67f5d81b52c96274120fd234751ec",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S019.followup1.v1.wav",
+        "sha256": "e8ff9d1cec9327fb9896ba2d52250f165b7e80012d393d8ff3cca0d2842c1abc",
+        "url": "https://aka.doubaocdn.com/s/Mp4nGkVc5E",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S019.followup2.v1",
+      "text": "他们回答后你可以说什么？",
+      "src": "/assets/demo-audio/speak.S019.followup2.v1-a2b2b6411ea0-v1.mp3",
+      "sha256": "18f3f0b2b64f39031c65fe4e42d0d13f5b6406039e8375c90edf4af6dd859b5b",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S019.followup2.v1.wav",
+        "sha256": "a2b2b6411ea0f000510a79ba102f5bc7efad43992afc5e0de42f3c4cc1a30d94",
+        "url": "https://aka.doubaocdn.com/s/p6XYW8Pn3S",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S019.prompt.v1",
+      "text": "我们来聊一聊：加入小朋友的游戏。",
+      "src": "/assets/demo-audio/speak.S019.prompt.v1-7eef6cb4f8ab-v1.mp3",
+      "sha256": "7d8dbd65e50b98c9905260d358f9d030828a51318e23a7df348081c9442fd12b",
+      "durationMs": 4800,
+      "source": {
+        "file": "/assets/audio/speak/speak.S019.prompt.v1.wav",
+        "sha256": "7eef6cb4f8ab76bea41ad43733a3f62bb716452d6790db09a9c5bb4de7ce1799",
+        "url": "https://aka.doubaocdn.com/s/gTcdhqZqan",
+        "durationMs": 4800
+      }
+    },
+    {
+      "key": "speak.S019.turn1.v1",
+      "text": "我们正在一起玩。",
+      "src": "/assets/demo-audio/speak.S019.turn1.v1-f810083cc1b1-v1.mp3",
+      "sha256": "d210ffecf8992e4025b7541f7095c15baf2325fd1d94732afaf67b49c30724eb",
+      "durationMs": 2080,
+      "source": {
+        "file": "/assets/audio/speak/speak.S019.turn1.v1.wav",
+        "sha256": "f810083cc1b1bbe5ce5e1ce9bf67be04c9b25f4f749ca2fc56d90263d6ef05fd",
+        "url": "https://aka.doubaocdn.com/s/RVH3mOcSC7",
+        "durationMs": 2080
+      }
+    },
+    {
+      "key": "speak.S019.turn3.v1",
+      "text": "好呀，你想怎么玩？",
+      "src": "/assets/demo-audio/speak.S019.turn3.v1-99a77c9feb1e-v1.mp3",
+      "sha256": "4993ac573c06efbe8eca28b0d472aa4d5e383f89addaeedf20f69cf72ff21fe9",
+      "durationMs": 2780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S019.turn3.v1.wav",
+        "sha256": "99a77c9feb1e2040c112d4fd8b58d2f07d3718cf3af947bcb2b6c8e7ea886b3b",
+        "url": "https://aka.doubaocdn.com/s/hZkV21X3dU",
+        "durationMs": 2780
+      }
+    },
+    {
+      "key": "speak.S020.followup1.v1",
+      "text": "如果朋友还想玩一会儿，你可以怎么说？",
+      "src": "/assets/demo-audio/speak.S020.followup1.v1-97e53aeb0dae-v1.mp3",
+      "sha256": "6031a56e7caba2de33446c9e3ff00790cbbae03d8e4b57452c030cbe3e69658d",
+      "durationMs": 7000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S020.followup1.v1.wav",
+        "sha256": "97e53aeb0dae9657a461132f2be02551f39dfe23ecd3f00ce40407ce35fa20ba",
+        "url": "https://aka.doubaocdn.com/s/GaWt4zs40A",
+        "durationMs": 7000
+      }
+    },
+    {
+      "key": "speak.S020.followup2.v1",
+      "text": "你等待时还想做什么？",
+      "src": "/assets/demo-audio/speak.S020.followup2.v1-e275232cb489-v1.mp3",
+      "sha256": "c14530d8bfd69e8c2463c0b17811856b749967c5086900cf38dfb7172cd04627",
+      "durationMs": 3080,
+      "source": {
+        "file": "/assets/audio/speak/speak.S020.followup2.v1.wav",
+        "sha256": "e275232cb4894d52a214ae1353008650b7676c30bb3b05bf0bf8f8811e99b90e",
+        "url": "https://aka.doubaocdn.com/s/3rZw9Rhff2",
+        "durationMs": 3080
+      }
+    },
+    {
+      "key": "speak.S020.prompt.v1",
+      "text": "我们来聊一聊：想借别人的玩具。",
+      "src": "/assets/demo-audio/speak.S020.prompt.v1-958457210f8a-v1.mp3",
+      "sha256": "d5f625771a827ce324a4218254eecb02042701d9d3376f80c9d5129b89adc546",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S020.prompt.v1.wav",
+        "sha256": "958457210f8a0dfce612bd5d92435f1ff7dcdd6bd53419aa50db21647792d5d2",
+        "url": "https://aka.doubaocdn.com/s/QMmRU2s6Io",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S020.turn1.v1",
+      "text": "我正在玩这辆小汽车。",
+      "src": "/assets/demo-audio/speak.S020.turn1.v1-d0fb4179cf90-v1.mp3",
+      "sha256": "8a42262eab6ec055c092b11174392f1fe819369f9d016fcd8deee79c966bbfbf",
+      "durationMs": 3000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S020.turn1.v1.wav",
+        "sha256": "d0fb4179cf90071f30d6c2bcbe3b1f46efeb12b919660162191835da3ace4dc6",
+        "url": "https://aka.doubaocdn.com/s/6cHQ2yp9Lx",
+        "durationMs": 3000
+      }
+    },
+    {
+      "key": "speak.S020.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "src": "/assets/demo-audio/speak.S020.turn3.v1-f5945d573605-v1.mp3",
+      "sha256": "d34cda2ef28452471c3bf2dafa2b35558a4844911711d5025cfc859159b449c0",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S020.turn3.v1.wav",
+        "sha256": "f5945d573605a5c113b8e3422cce5a68aca473d2f9eb5dcf990a5111375eaa86",
+        "url": "https://aka.doubaocdn.com/s/hzVWFp75J4",
+        "durationMs": 5000
+      }
+    },
+    {
+      "key": "speak.S021.followup1.v1",
+      "text": "等朋友玩完后你想怎样轮流？",
+      "src": "/assets/demo-audio/speak.S021.followup1.v1-f183448c4c30-v1.mp3",
+      "sha256": "9ba59cd377150ca7c0bb042acf941fa278d74fe80727bfd972b433277b59c918",
+      "durationMs": 4580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S021.followup1.v1.wav",
+        "sha256": "f183448c4c30dee7e186080a506633a91763fa64cb1d3104c8f54821cbf2b192",
+        "url": "https://aka.doubaocdn.com/s/NsGoAD6heK",
+        "durationMs": 4580
+      }
+    },
+    {
+      "key": "speak.S021.followup2.v1",
+      "text": "等待的时候可以做什么？",
+      "src": "/assets/demo-audio/speak.S021.followup2.v1-520b457b0207-v1.mp3",
+      "sha256": "6a9aea0398604fdc0c936c2a8d36a812ed1f09d23d4752c1b552e597657aa08f",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S021.followup2.v1.wav",
+        "sha256": "520b457b020727e021f12ddf35b81ae524f34c208b85d6710617565bded6ed27",
+        "url": "https://aka.doubaocdn.com/s/B03bfkyORQ",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S021.prompt.v1",
+      "text": "我们来聊一聊：等待玩具。",
+      "src": "/assets/demo-audio/speak.S021.prompt.v1-88695fdca127-v1.mp3",
+      "sha256": "895761808a0af9d329c803e8a45c5b4b8f083dfac06322d958e4db118cd71e2f",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S021.prompt.v1.wav",
+        "sha256": "88695fdca127fa93775d8f1396f7ff8029b2d61a7c80e4d4f7a19ca3922e49af",
+        "url": "https://aka.doubaocdn.com/s/b6POY9U7Tr",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S021.turn1.v1",
+      "text": "我还在玩这个玩具。",
+      "src": "/assets/demo-audio/speak.S021.turn1.v1-6c617526511c-v1.mp3",
+      "sha256": "db5650e65d506af149fe730d16dba7d89f609c2afbed72e3cc9dfeaddb0984a5",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S021.turn1.v1.wav",
+        "sha256": "6c617526511cdc7ac7c29b294952bbe3ec43076b641928140a44cd4fbfaa4ec9",
+        "url": "https://aka.doubaocdn.com/s/5UV2lppe9q",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S021.turn3.v1",
+      "text": "我玩完后告诉你，好吗？",
+      "src": "/assets/demo-audio/speak.S021.turn3.v1-4c9f10fd6ec6-v1.mp3",
+      "sha256": "d4c7a1da1d00bcb3d7428fcf58cdebbd174f1e1b3e8a43ec3d4e4264d8165fd4",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S021.turn3.v1.wav",
+        "sha256": "4c9f10fd6ec66d7c53d1c55187bd6106dcfe1fc618dfede148a2f8d206b1e430",
+        "url": "https://aka.doubaocdn.com/s/gH6BS815FL",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S022.followup1.v1",
+      "text": "你们还可以商量什么玩法？",
+      "src": "/assets/demo-audio/speak.S022.followup1.v1-5a8eff517052-v1.mp3",
+      "sha256": "23b5aafe7ec482916c83f01e9983b8cecaff0aa211a324915d6bcce1a960cbbf",
+      "durationMs": 3780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S022.followup1.v1.wav",
+        "sha256": "5a8eff517052b03744275aff7c8ea43f4af3f823f8fc7c1fb9af18a1291ea82c",
+        "url": "https://aka.doubaocdn.com/s/PXwKB2yZ9U",
+        "durationMs": 3780
+      }
+    },
+    {
+      "key": "speak.S022.followup2.v1",
+      "text": "轮到朋友时你可以做什么？",
+      "src": "/assets/demo-audio/speak.S022.followup2.v1-91ff8f88def1-v1.mp3",
+      "sha256": "099826c3f4ee63afe450ccbc93029b2b8090f19fbdae4a30c693750f6c2d33ec",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S022.followup2.v1.wav",
+        "sha256": "91ff8f88def1eae6cc46afd1d8221f97a8d582a7e4f2eaf98842851e47003690",
+        "url": "https://aka.doubaocdn.com/s/2Jo35Vwbh9",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "speak.S022.prompt.v1",
+      "text": "我们来聊一聊：两人都想玩。",
+      "src": "/assets/demo-audio/speak.S022.prompt.v1-fcb6195f3c9d-v1.mp3",
+      "sha256": "96f37d220267d3b115fafb430ac2b2a49a234387023f1ec6e5236eee5b469f5a",
+      "durationMs": 4300,
+      "source": {
+        "file": "/assets/audio/speak/speak.S022.prompt.v1.wav",
+        "sha256": "fcb6195f3c9db32e111c03be9c6161b6412c73bc0732aef0d6526c4c661b7be9",
+        "url": "https://aka.doubaocdn.com/s/X6tmNpCZ9f",
+        "durationMs": 4300
+      }
+    },
+    {
+      "key": "speak.S022.turn1.v1",
+      "text": "我们都想玩这个玩具。",
+      "src": "/assets/demo-audio/speak.S022.turn1.v1-a3e5dcab750f-v1.mp3",
+      "sha256": "fad81d5ea152ad2484401d8aab21a2ead2df2ed9a056b83acfdf5de33009bf84",
+      "durationMs": 3780,
+      "source": {
+        "file": "/assets/audio/speak/speak.S022.turn1.v1.wav",
+        "sha256": "a3e5dcab750f118a227abd7fd5e65762ea8a7c8ee4183dbc1f524022c2e14071",
+        "url": "https://aka.doubaocdn.com/s/U5InLGlZAH",
+        "durationMs": 3780
+      }
+    },
+    {
+      "key": "speak.S022.turn3.v1",
+      "text": "我们可以怎么安排？",
+      "src": "/assets/demo-audio/speak.S022.turn3.v1-ea140d6a602c-v1.mp3",
+      "sha256": "e07c34641947a3e35484d7b1e7d370490ab2eec514ba2ecb6182b7dab6150370",
+      "durationMs": 2500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S022.turn3.v1.wav",
+        "sha256": "ea140d6a602c062c4eafeed86f6860b174e7dbdf1902ce11c4f6f9fd726d5a1d",
+        "url": "https://aka.doubaocdn.com/s/vATSZU1XzP",
+        "durationMs": 2500
+      }
+    },
+    {
+      "key": "speak.S023.followup1.v1",
+      "text": "你可以怎样关心朋友？",
+      "src": "/assets/demo-audio/speak.S023.followup1.v1-9b8c52f0dd4f-v1.mp3",
+      "sha256": "a14061b74d25cac82ed2cc2640cfbdca7dcba957b56a3dc89ff3e7e041194bfa",
+      "durationMs": 3400,
+      "source": {
+        "file": "/assets/audio/speak/speak.S023.followup1.v1.wav",
+        "sha256": "9b8c52f0dd4f796f946a410990607b5343ba751184cdd724f963c6545b434e1d",
+        "url": "https://aka.doubaocdn.com/s/R0VbW9UaJU",
+        "durationMs": 3400
+      }
+    },
+    {
+      "key": "speak.S023.followup2.v1",
+      "text": "需要帮助时可以找谁？",
+      "src": "/assets/demo-audio/speak.S023.followup2.v1-9beba387df0b-v1.mp3",
+      "sha256": "93580d6f22604868f5c3da2d76a338512216f6f6d8064e76900114c22e844d77",
+      "durationMs": 3580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S023.followup2.v1.wav",
+        "sha256": "9beba387df0b5a784bf4904d371dcbafc2739959e960ff4189f9bd79f885388e",
+        "url": "https://aka.doubaocdn.com/s/DQzS47Gyuk",
+        "durationMs": 3580
+      }
+    },
+    {
+      "key": "speak.S023.prompt.v1",
+      "text": "我们来聊一聊：朋友摔倒。",
+      "src": "/assets/demo-audio/speak.S023.prompt.v1-ce0fa4e196a7-v1.mp3",
+      "sha256": "6c49eddd39eff1439b618bbbf893eb7dc2a71c955d64103b2bfb4697b265a3b6",
+      "durationMs": 3700,
+      "source": {
+        "file": "/assets/audio/speak/speak.S023.prompt.v1.wav",
+        "sha256": "ce0fa4e196a793c5d163c82277459cebb804750bb1484331ac2bd0a28f3d76ae",
+        "url": "https://aka.doubaocdn.com/s/ckcpdeHFA2",
+        "durationMs": 3700
+      }
+    },
+    {
+      "key": "speak.S023.turn1.v1",
+      "text": "朋友摔倒了。",
+      "src": "/assets/demo-audio/speak.S023.turn1.v1-eaa9007275e0-v1.mp3",
+      "sha256": "d1d9f814207f425106cedf16b2110102f4e55a63d602546ee8453827b3516480",
+      "durationMs": 1700,
+      "source": {
+        "file": "/assets/audio/speak/speak.S023.turn1.v1.wav",
+        "sha256": "eaa9007275e05f3f6c842d941d8785be710ad6081f5aaea15c6003aff16a964e",
+        "url": "https://aka.doubaocdn.com/s/EBz5sWciVN",
+        "durationMs": 1700
+      }
+    },
+    {
+      "key": "speak.S023.turn3.v1",
+      "text": "谢谢你关心，我们可以找大人帮忙。",
+      "src": "/assets/demo-audio/speak.S023.turn3.v1-958bb222e98e-v1.mp3",
+      "sha256": "52b50cfb6f2972ece6bc314839cfc63aa45651faf4bbceecacbed09b1e8459df",
+      "durationMs": 5680,
+      "source": {
+        "file": "/assets/audio/speak/speak.S023.turn3.v1.wav",
+        "sha256": "958bb222e98e5895648fc5813d94bb8040abc466b900aad96c971dab014076e5",
+        "url": "https://aka.doubaocdn.com/s/y7cfapnSLm",
+        "durationMs": 5680
+      }
+    },
+    {
+      "key": "speak.S024.followup1.v1",
+      "text": "朋友回答后你想说什么？",
+      "src": "/assets/demo-audio/speak.S024.followup1.v1-4d291749a530-v1.mp3",
+      "sha256": "07d70059f0576b08565a45073c5195fdb8b4d72616b09b26b4bbb51a65b9c95f",
+      "durationMs": 3700,
+      "source": {
+        "file": "/assets/audio/speak/speak.S024.followup1.v1.wav",
+        "sha256": "4d291749a53093088cd2153732c6b324fe559691fa0576592ffafcb106ae271a",
+        "url": "https://aka.doubaocdn.com/s/0Zt9G6bdkV",
+        "durationMs": 3700
+      }
+    },
+    {
+      "key": "speak.S024.followup2.v1",
+      "text": "你还想问朋友什么？",
+      "src": "/assets/demo-audio/speak.S024.followup2.v1-de45431f9e40-v1.mp3",
+      "sha256": "6e8a4257ff009ed0bc21cd9eec80617b369a3c9655e61133db6b44e69c58e4db",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.S024.followup2.v1.wav",
+        "sha256": "de45431f9e40d1f2ea2dd3c754ecb0d2c29ec92fe45922e5f411b5998c689303",
+        "url": "https://aka.doubaocdn.com/s/2UbhDDhtuV",
+        "durationMs": 3500
+      }
+    },
+    {
+      "key": "speak.S024.prompt.v1",
+      "text": "我们来聊一聊：和朋友聊天。",
+      "src": "/assets/demo-audio/speak.S024.prompt.v1-359141e95df2-v1.mp3",
+      "sha256": "aeaf48d09a7d60de90f34d7bfbeb43e4bf70d61bbe511e6cc5703ca2d7b5443c",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.S024.prompt.v1.wav",
+        "sha256": "359141e95df2a4aa1257f18dcd56f309dfa6d50904f9eee035ca2f55f1ddabe1",
+        "url": "https://aka.doubaocdn.com/s/UuSqSW5ZFy",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "speak.S024.turn1.v1",
+      "text": "我们来聊聊今天的游戏。",
+      "src": "/assets/demo-audio/speak.S024.turn1.v1-1213ff522f78-v1.mp3",
+      "sha256": "63cd0ad1f06d624bcf9850cddf6f0e07c9f136c82a4b314fcf70191117c77294",
+      "durationMs": 4181,
+      "source": {
+        "file": "/assets/audio/speak/speak.S024.turn1.v1.wav",
+        "sha256": "1213ff522f7800002e3bea4a954ecaf0c7e2e99ca1fa19b2486ea5c0845f1dfe",
+        "url": "https://aka.doubaocdn.com/s/Q3KKIKkLf8",
+        "durationMs": 4180
+      }
+    },
+    {
+      "key": "speak.S024.turn3.v1",
+      "text": "我喜欢搭积木，你呢？",
+      "src": "/assets/demo-audio/speak.S024.turn3.v1-ded95707369e-v1.mp3",
+      "sha256": "7f65884224c43c1ab2669b7894a5bfe0abe682ed2e99280f2b28042c933bd62c",
+      "durationMs": 4580,
+      "source": {
+        "file": "/assets/audio/speak/speak.S024.turn3.v1.wav",
+        "sha256": "ded95707369e206cad383652eb0af2b313509f29143705eac090fd70640605e7",
+        "url": "https://aka.doubaocdn.com/s/zO2gEK0VVK",
+        "durationMs": 4580
+      }
+    },
+    {
+      "key": "story.ST001.model.v1",
+      "text": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+      "src": "/assets/demo-audio/story.ST001.model.v1-be0968457500-v1.mp3",
+      "sha256": "b25654340b06932a3f057d3fbc2d127be3e3c890d27bc72dc8e8e5571d6d33c3",
+      "durationMs": 10500,
+      "source": {
+        "file": "/assets/audio/story/story.ST001.model.v1.wav",
+        "sha256": "be0968457500003ce8ea8391f9a24bf069dbaf5ab3fdf2b375c16a3c640c3a61",
+        "url": "https://aka.doubaocdn.com/s/0lb5N6YCSm",
+        "durationMs": 10500
+      }
+    },
+    {
+      "key": "story.ST001.prompt.v1",
+      "text": "请把图片排好，再讲一讲洗手。",
+      "src": "/assets/demo-audio/story.ST001.prompt.v1-759ca45486ae-v1.mp3",
+      "sha256": "1104decac3cc3605c2b496459395d0f553053fbb25d1d7d33df239ac51be1545",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/story/story.ST001.prompt.v1.wav",
+        "sha256": "759ca45486aed3f597ae0cba182eabdfb0d8083d8ce7d737821852e07568a285",
+        "url": "https://aka.doubaocdn.com/s/x6ZEdBHHGQ",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "story.ST002.model.v1",
+      "text": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+      "src": "/assets/demo-audio/story.ST002.model.v1-357495f54ae2-v1.mp3",
+      "sha256": "f7840e404acc237071213a72a95a1236b74dbe9f90e50d7af0c584c472e61541",
+      "durationMs": 10000,
+      "source": {
+        "file": "/assets/audio/story/story.ST002.model.v1.wav",
+        "sha256": "357495f54ae2cbee1e53037b06412b3e7a353ae6da930ecc368c73246381c591",
+        "url": "https://aka.doubaocdn.com/s/stzb2WZAT4",
+        "durationMs": 10000
+      }
+    },
+    {
+      "key": "story.ST002.prompt.v1",
+      "text": "请把图片排好，再讲一讲种花。",
+      "src": "/assets/demo-audio/story.ST002.prompt.v1-b0c884095d7b-v1.mp3",
+      "sha256": "8fd917157b71b0c6eb7037ad2968cbd25765672ef56b9f9dd2e83d4c447825c0",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/story/story.ST002.prompt.v1.wav",
+        "sha256": "b0c884095d7ba35440f394aa9a7879230c6061a2fae2b06a6e65a04c7bbf161c",
+        "url": "https://aka.doubaocdn.com/s/mK3u74QDDR",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "story.ST003.model.v2",
+      "text": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。",
+      "src": "/assets/demo-audio/story.ST003.model.v2-6eb692be8baf-v1.mp3",
+      "sha256": "a2721a9761849bc099c6ba01572b2dffa735a71d45a2663b69e8f0130b860627",
+      "durationMs": 8180,
+      "source": {
+        "file": "/assets/audio/story/story.ST003.model.v2.wav",
+        "sha256": "6eb692be8baf623cc693dd4a7d0e070847f9382e43e89d5bd96cfebe7bee9ca9",
+        "url": "https://aka.doubaocdn.com/s/PVSJxea5sQ",
+        "durationMs": 8180
+      }
+    },
+    {
+      "key": "story.ST003.prompt.v1",
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "src": "/assets/demo-audio/story.ST003.prompt.v1-70367727a6dc-v1.mp3",
+      "sha256": "ddc33dc410bf98d8f902cb5b964ce1a9fece57f2cd2027fe8104676262056539",
+      "durationMs": 5400,
+      "source": {
+        "file": "/assets/audio/story/story.ST003.prompt.v1.wav",
+        "sha256": "70367727a6dc13956acec28608383b6f83e814804361edd2a5cae57147ad3c97",
+        "url": "https://aka.doubaocdn.com/s/zilSXgzBfS",
+        "durationMs": 5400
+      }
+    },
+    {
+      "key": "story.ST004.model.v1",
+      "text": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。",
+      "src": "/assets/demo-audio/story.ST004.model.v1-bd973010d9cc-v1.mp3",
+      "sha256": "a96ea5c070201ab27b2456fe302953a5b192cf03e0acbb68b5edd79af19e0e7a",
+      "durationMs": 9180,
+      "source": {
+        "file": "/assets/audio/story/story.ST004.model.v1.wav",
+        "sha256": "bd973010d9cc7fd16ebeb23d22029b98887b9ebdf9717bdb1540a44e92f82c2d",
+        "url": "https://aka.doubaocdn.com/s/RfChUFZ8h9",
+        "durationMs": 9180
+      }
+    },
+    {
+      "key": "story.ST004.prompt.v1",
+      "text": "请把图片排好，再讲一讲画画。",
+      "src": "/assets/demo-audio/story.ST004.prompt.v1-b5fd9bc38902-v1.mp3",
+      "sha256": "6c1a35d33708e5973cb4a1133673d985ef262c99d79faed2fc4ef60bdb692dba",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/story/story.ST004.prompt.v1.wav",
+        "sha256": "b5fd9bc389020de899cd7eba9dc11d390401be5a9a6c57b5dd8f78599290c3d1",
+        "url": "https://aka.doubaocdn.com/s/VPGRmP1dMU",
+        "durationMs": 5000
+      }
+    },
+    {
+      "key": "story.ST005.model.v1",
+      "text": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。",
+      "src": "/assets/demo-audio/story.ST005.model.v1-1e56ea257ea4-v1.mp3",
+      "sha256": "9b4ff0e145ab548d4452c7ddf4012c2b656f414e64cfefa40a73028c17fae0fd",
+      "durationMs": 9000,
+      "source": {
+        "file": "/assets/audio/story/story.ST005.model.v1.wav",
+        "sha256": "1e56ea257ea40c8bc2b2e247dbb3af4d3130f5ee3a24b08f409c7a9279f17de3",
+        "url": "https://aka.doubaocdn.com/s/2GpN9o4tpW",
+        "durationMs": 9000
+      }
+    },
+    {
+      "key": "story.ST005.prompt.v1",
+      "text": "请把图片排好，再讲一讲准备点心。",
+      "src": "/assets/demo-audio/story.ST005.prompt.v1-7a4060867e42-v1.mp3",
+      "sha256": "b6069a8b185ddba01a39bba6ea4e243b0bfa9f099d8a32ef865e17c7fdab0edd",
+      "durationMs": 5400,
+      "source": {
+        "file": "/assets/audio/story/story.ST005.prompt.v1.wav",
+        "sha256": "7a4060867e42644077ceffba7fcbc3b9fd395a32dc22051184cfbbd6303150b1",
+        "url": "https://aka.doubaocdn.com/s/77UDXHCpsp",
+        "durationMs": 5400
+      }
+    },
+    {
+      "key": "story.ST006.model.v1",
+      "text": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。",
+      "src": "/assets/demo-audio/story.ST006.model.v1-92080e510c12-v1.mp3",
+      "sha256": "45c8ffe259cd7fb83a54e6b179f8c800a2c073d155746bda20afa1bd7e6c34f0",
+      "durationMs": 9380,
+      "source": {
+        "file": "/assets/audio/story/story.ST006.model.v1.wav",
+        "sha256": "92080e510c122896f8264e6f695f78820c3c984636c51f00edeb0d6e112a4c9a",
+        "url": "https://aka.doubaocdn.com/s/mLZba8gQyk",
+        "durationMs": 9380
+      }
+    },
+    {
+      "key": "story.ST006.prompt.v1",
+      "text": "请把图片排好，再讲一讲下雨带伞。",
+      "src": "/assets/demo-audio/story.ST006.prompt.v1-b5e4633f3575-v1.mp3",
+      "sha256": "015710c41c52100db532becffd5bfd82d54d74e378e1def58fa2dfeb60d0512a",
+      "durationMs": 5500,
+      "source": {
+        "file": "/assets/audio/story/story.ST006.prompt.v1.wav",
+        "sha256": "b5e4633f3575c75bd328e7d4e0e57336bc4e48eb5e737c2072415be7d5f72839",
+        "url": "https://aka.doubaocdn.com/s/Uul9VcPaKt",
+        "durationMs": 5500
+      }
+    },
+    {
+      "key": "story.ST007.model.v1",
+      "text": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。",
+      "src": "/assets/demo-audio/story.ST007.model.v1-b9332bdea11d-v1.mp3",
+      "sha256": "2da0aa3280a69f8e48018c9fb226202ed31547d1da02275c40087c73731ecb3d",
+      "durationMs": 9800,
+      "source": {
+        "file": "/assets/audio/story/story.ST007.model.v1.wav",
+        "sha256": "b9332bdea11d3f341561810c01c8f9b57dc4464a47df8307675ed23e88533be3",
+        "url": "https://aka.doubaocdn.com/s/zzgUGpajFb",
+        "durationMs": 9800
+      }
+    },
+    {
+      "key": "story.ST007.prompt.v1",
+      "text": "请把图片排好，再讲一讲寻找小球。",
+      "src": "/assets/demo-audio/story.ST007.prompt.v1-383e9916c62d-v1.mp3",
+      "sha256": "11525f6e45c438c4bc97e0dde3fbe18834b87c0b9c1487047ffd88d3dc4504f3",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/story/story.ST007.prompt.v1.wav",
+        "sha256": "383e9916c62d4ddb2ab4da2209f46b4ddc52cbce9a4eb03d8757b3b52c2aa0a1",
+        "url": "https://aka.doubaocdn.com/s/gaDFkiUdHS",
+        "durationMs": 5000
+      }
+    },
+    {
+      "key": "story.ST008.model.v1",
+      "text": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。",
+      "src": "/assets/demo-audio/story.ST008.model.v1-6b9d193a8776-v1.mp3",
+      "sha256": "831300dc68fd56014340f528f28ace962e91998e428305b92017825c387bd841",
+      "durationMs": 9500,
+      "source": {
+        "file": "/assets/audio/story/story.ST008.model.v1.wav",
+        "sha256": "6b9d193a8776fec7ebb9aa52333bfc2157b86dba9fe73a568aac1d82242ac783",
+        "url": "https://aka.doubaocdn.com/s/feLYnugdz6",
+        "durationMs": 9500
+      }
+    },
+    {
+      "key": "story.ST008.prompt.v1",
+      "text": "请把图片排好，再讲一讲搭积木。",
+      "src": "/assets/demo-audio/story.ST008.prompt.v1-2fb1ba9318f5-v1.mp3",
+      "sha256": "27d4acd0ceebcdb77f85b3a9fe7ea4231bca7e9f603420eb95ac91687614fd18",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/story/story.ST008.prompt.v1.wav",
+        "sha256": "2fb1ba9318f5bc23afbbb7a9e8388348bd0b181a25a31f48ea642daf6c234c09",
+        "url": "https://aka.doubaocdn.com/s/KPBePl9KU7",
+        "durationMs": 4000
+      }
+    },
+    {
+      "key": "story.ST009.model.v1",
+      "text": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。",
+      "src": "/assets/demo-audio/story.ST009.model.v1-4119a952481e-v1.mp3",
+      "sha256": "c5779c5e6b823b1f428da3bc9612424408d5c32f5f8f5dabe0a55104da839333",
+      "durationMs": 9680,
+      "source": {
+        "file": "/assets/audio/story/story.ST009.model.v1.wav",
+        "sha256": "4119a952481e946e1fee627ce0348aab53025bac56b2424c02b87b30f013735a",
+        "url": "https://aka.doubaocdn.com/s/2jMIYFay4J",
+        "durationMs": 9680
+      }
+    },
+    {
+      "key": "story.ST009.prompt.v1",
+      "text": "请把图片排好，再讲一讲玩具轮流玩。",
+      "src": "/assets/demo-audio/story.ST009.prompt.v1-57fddcbb4f24-v1.mp3",
+      "sha256": "94767f6bc7f0eb46b8ed69efa9fe963ecbf7cd943a4c3882e15f5aeed51480c3",
+      "durationMs": 4900,
+      "source": {
+        "file": "/assets/audio/story/story.ST009.prompt.v1.wav",
+        "sha256": "57fddcbb4f24eb2553e498492b797c8e9ffed01525de6d0167da1d2e3c9aa685",
+        "url": "https://aka.doubaocdn.com/s/vilVM9jWqX",
+        "durationMs": 4900
+      }
+    },
+    {
+      "key": "story.ST010.model.v2",
+      "text": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。",
+      "src": "/assets/demo-audio/story.ST010.model.v2-53248f1eab14-v1.mp3",
+      "sha256": "202876abbb5917a686833606ccfa787fcdab003309a0270878dc33f23ea7a5f8",
+      "durationMs": 14300,
+      "source": {
+        "file": "/assets/audio/story/story.ST010.model.v2.wav",
+        "sha256": "53248f1eab144eeea8be448a0fc5c25a2c55895d36db3159b039721d05907fbf",
+        "url": "https://aka.doubaocdn.com/s/JVz5UApuR6",
+        "durationMs": 14300
+      }
+    },
+    {
+      "key": "story.ST010.prompt.v1",
+      "text": "请把图片排好，再讲一讲朋友不开心。",
+      "src": "/assets/demo-audio/story.ST010.prompt.v1-5c5e8b9b03d3-v1.mp3",
+      "sha256": "6fef80b86cf72813eeed34ee187ef46ad0ce19ea9531e04e51843d2562cd4e76",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/story/story.ST010.prompt.v1.wav",
+        "sha256": "5c5e8b9b03d3da30f307893f618edfd169f3e9c9d162397ebe9ce72242eb6a2d",
+        "url": "https://aka.doubaocdn.com/s/nXNRpuOjs8",
+        "durationMs": 5000
+      }
+    },
+    {
+      "key": "story.ST011.model.v1",
+      "text": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。",
+      "src": "/assets/demo-audio/story.ST011.model.v1-94faacdbe48c-v1.mp3",
+      "sha256": "44c3309a3db430b1fa0b95de0b1e867e1b4f0aa12bc6cd6d84b09f4f5cf8afb6",
+      "durationMs": 10600,
+      "source": {
+        "file": "/assets/audio/story/story.ST011.model.v1.wav",
+        "sha256": "94faacdbe48c82546e17d131cb361264d60f39c3cb8093fdcebffdfb92a8eeb9",
+        "url": "https://aka.doubaocdn.com/s/WBHM2Cer4A",
+        "durationMs": 10600
+      }
+    },
+    {
+      "key": "story.ST011.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "src": "/assets/demo-audio/story.ST011.prompt.v1-68c89e4d0a9d-v1.mp3",
+      "sha256": "df2a4d8fde385597abfd409c49dedbb3501d9841edc134513ab027a61d8c53cf",
+      "durationMs": 5400,
+      "source": {
+        "file": "/assets/audio/story/story.ST011.prompt.v1.wav",
+        "sha256": "68c89e4d0a9dce497e81b1ae88e4d1c93c64e7caf6e0cc660837877c77758562",
+        "url": "https://aka.doubaocdn.com/s/NUMotOSnGC",
+        "durationMs": 5400
+      }
+    },
+    {
+      "key": "story.ST012.model.v1",
+      "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+      "src": "/assets/demo-audio/story.ST012.model.v1-2367528a5caf-v1.mp3",
+      "sha256": "52255c6b7a23bfeacba01e7308d9d665e4e49f0f15b771cfdb34e1bb1ec42dbd",
+      "durationMs": 9500,
+      "source": {
+        "file": "/assets/audio/story/story.ST012.model.v1.wav",
+        "sha256": "2367528a5cafcbad1c8c64dcdc2217d0461eeafc501bbd339cbe629051494d4d",
+        "url": "https://aka.doubaocdn.com/s/f2XqpcXcbj",
+        "durationMs": 9500
+      }
+    },
+    {
+      "key": "story.ST012.prompt.v1",
+      "text": "请把图片排好，再讲一讲分享一天。",
+      "src": "/assets/demo-audio/story.ST012.prompt.v1-df3c81475578-v1.mp3",
+      "sha256": "c537107f177525fd81204f8af6a533fcaa4b570193357874ed997d534d4a1384",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/story/story.ST012.prompt.v1.wav",
+        "sha256": "df3c8147557813e13a2b9c10afe31818c7538049996b6499080728cee549e644",
+        "url": "https://aka.doubaocdn.com/s/GmoLRvJUOt",
+        "durationMs": 4500
+      }
+    },
+    {
+      "key": "story.STR001.prompt.v1",
+      "text": "看着图片，讲一讲小朋友的一天。",
+      "src": "/assets/demo-audio/story.STR001.prompt.v1-e9ec724eb011-v1.mp3",
+      "sha256": "38ee8dad8f489adb8305eac70fa40d5292fe8b3a0fdb74cf2a0c71c8da0588a4",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/story/story.STR001.prompt.v1.wav",
+        "sha256": "e9ec724eb01172be687ca18c8e47fd65a4b34f6f2f3088045445133a4de10da1",
+        "url": "https://aka.doubaocdn.com/s/pJMGpB3Jnl",
+        "durationMs": 4500
+      }
+    }
+  ]
+}

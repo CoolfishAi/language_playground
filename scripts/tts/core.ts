@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import type { Exercise } from '../../src/lib/content/schema.ts';
+import { audioTextEntries } from '../../src/lib/content/audio-text.ts';
 export interface TtsRequest { text: string; locale: 'zh-CN'; voiceId: string; speed: number; format: 'mp3' }
 export interface TtsOutput { bytes: Uint8Array; contentType: string; providerRequestId?: string }
 export interface TtsProvider { readonly id: string; synthesize(request: TtsRequest): Promise<TtsOutput> }
@@ -10,11 +11,7 @@ export function collectTasks(exercises: Exercise[], common: Task[] = []): Task[]
   for (const task of common) add(task.key, task.text);
   for (const q of exercises) {
     if (q.status === 'published') continue;
-    add(q.prompt.audioKey, q.prompt.text);
-    for (const hint of q.hints) if (hint.audioKey) add(hint.audioKey, hint.text);
-    if ('followUpQuestions' in q) for (const item of q.followUpQuestions) add(item.audioKey, item.text);
-    if (q.type === 'dialogue') for (const turn of q.dialogueTurns) if (turn.role !== 'child') add(turn.audioKey, turn.text);
-    if ('modelAudioKey' in q) add(q.modelAudioKey, q.modelStory);
+    for (const entry of audioTextEntries(q)) add(entry.key, entry.text);
   }
   return [...tasks].map(([key, text]) => ({ key, text }));
 }
