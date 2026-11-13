@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "defaultChild": "child-girl",
+  "characters": {
+    "child-girl": {
+      "name": "默认小女孩",
+      "gender": "girl",
+      "age": 6,
+      "traits": [
+        "深棕色双低马尾",
+        "薄荷绿发圈",
+        "薄荷绿短袖与奶油色领袖边",
+        "蜜桃色短裤",
+        "奶油色运动鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/child-girl-v1.png",
+          "alt": "穿薄荷绿上衣、扎双低马尾的小女孩",
+          "width": 1448,
+          "height": 1086
+        },
+        "wash-start": {
+          "src": "/assets/demo/st001-girl-card1-gpt-v1.png",
+          "alt": "小女孩打开水龙头",
+          "width": 1448,
+          "height": 1086
+        },
+        "wash-wet": {
+          "src": "/assets/demo/st001-girl-card2-gpt-v1.png",
+          "alt": "小女孩在水流下打湿双手",
+          "width": 1448,
+          "height": 1086
+        },
+        "wash-soap": {
+          "src": "/assets/demo/st001-girl-card3-gpt-v1.png",
+          "alt": "小女孩用洗手液搓出泡泡",
+          "width": 1448,
+          "height": 1086
+        },
+        "wash-finish": {
+          "src": "/assets/demo/st001-girl-card4-gpt-v1.png",
+          "alt": "小女孩依次冲洗双手、关水和擦干",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    }
+  }
+}

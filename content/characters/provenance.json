@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "generator": "built-in-image_gen",
+  "model": null,
+  "defaultChild": "child-girl",
+  "portrait": {
+    "src": "/assets/characters/child-girl-v1.png",
+    "prompt": "Use case: illustration-story. Create a canonical reusable character reference illustration for a language-learning web app for 6-year-old children. Use the attached image ONLY as an art-style and palette reference; do NOT preserve the boy. The default child character MUST be a 6-year-old GIRL. Exactly one friendly East Asian little girl, dark brown shoulder-length hair in TWO LOW PIGTAILS with small mint hair ties, soft wispy bangs, warm brown eyes, rosy cheeks, natural small child's proportions, gentle curious smile. Mint-green short-sleeved T-shirt with simple cream trim, peach knee-length shorts and simple cream sneakers. Full body standing naturally facing front, both arms relaxed and all limbs intact, hands simple and plausible. No age-inappropriate styling or makeup. Beautiful soft hand-painted gouache children's picture-book comic art, gently textured warm ivory paper background, rounded clean brown outlines, sophisticated pastel mint/peach/cream palette, subtle soft shading; match the supplied illustration's rendering quality. Single centered character, large and clear, landscape 4:3 canvas with generous margins for reuse in UI. NO text, letters, numbers, labels, speech bubbles, logos, watermark, scenery, extra children, character-sheet panels or alternate poses.",
+    "styleReference": "先前根据洗手SVG生成的漫画候选，仅作画风参考；人物按用户补充改为女孩",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "635c90552a78ca8b6a97ae620ee499305a29f79d850d6912aabb0a01c4ca6669"
+  }
+}

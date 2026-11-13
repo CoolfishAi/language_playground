@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "generator": "built-in-image_gen",
+  "model": null,
+  "images": [
+    {
+      "key": "listen.L001.option1.v1",
+      "src": "/assets/demo/l001-cat-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/l001-cat.svg",
+      "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old, based on the supplied SVG raster reference. This is a reference for subject, pose and educational meaning, not a request to keep the crude SVG rendering. Soft hand-painted gouache texture, gentle clean brown outlines, rounded appealing forms, pastel cream/mint/peach/sky-blue palette, subtle soft shading, beautiful professional storybook quality. Landscape 4:3 composition, key subject large and clear at mobile size, generous clean margins, uncluttered warm ivory background. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon. Subject: exactly one friendly orange tabby kitten sitting facing the viewer, triangular ears, fine whiskers, curled tail, four clear paws. Simple pale mint ground shadow. Keep neutral equal visual prominence with the companion dog and rabbit cards. No other animals or toys.",
+      "sha256": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
+    },
+    {
+      "key": "listen.L001.option2.v1",
+      "src": "/assets/demo/l001-dog-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/l001-dog.svg",
+      "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old, based on the supplied SVG raster reference. This is a reference for subject, pose and educational meaning, not a request to keep the crude SVG rendering. Soft hand-painted gouache texture, gentle clean brown outlines, rounded appealing forms, pastel cream/mint/peach/sky-blue palette, subtle soft shading, beautiful professional storybook quality. Landscape 4:3 composition, key subject large and clear at mobile size, generous clean margins, uncluttered warm ivory background. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon. Subject: exactly one friendly golden-brown puppy sitting facing the viewer, soft floppy ears and rounded muzzle, curled tail, four clear paws. Simple pale mint ground shadow. Same centered framing, scale, palette, detail and neutral visual prominence as the companion kitten and rabbit cards. No other animals or toys.",
+      "sha256": "d67c585a7891dcc686485d62e1d7bfe57560958fa198033b3cc24c633c897bd7"
+    },
+    {
+      "key": "listen.L001.option3.v1",
+      "src": "/assets/demo/l001-rabbit-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/l001-rabbit.svg",
+      "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old, based on the supplied SVG raster reference. This is a reference for subject, pose and educational meaning, not a request to keep the crude SVG rendering. Soft hand-painted gouache texture, gentle clean brown outlines, rounded appealing forms, pastel cream/mint/peach/sky-blue palette, subtle soft shading, beautiful professional storybook quality. Landscape 4:3 composition, key subject large and clear at mobile size, generous clean margins, uncluttered warm ivory background. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon. Subject: exactly one friendly ivory rabbit sitting facing the viewer, two long upright ears with pink inner ears, small nose, four clear paws. Simple pale mint ground shadow. Same centered framing, scale, palette, detail and neutral visual prominence as the companion kitten and puppy cards. No other animals or toys.",
+      "sha256": "702e5faa6ef415f19d18adeca2a6dac68bd81c90760d81f2e73a2f254ef2836a"
+    },
+    {
+      "key": "speak.S001.scene.v1",
+      "src": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/s001-sleeping-cat.svg",
+      "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old, based on the supplied SVG raster reference. This is a reference for subject, pose and educational meaning, not a request to keep the crude SVG rendering. Soft hand-painted gouache texture, gentle clean brown outlines, rounded appealing forms, pastel cream/mint/peach/sky-blue palette, subtle soft shading, beautiful professional storybook quality. Landscape 4:3 composition, key subject large and clear at mobile size, generous clean margins, uncluttered warm ivory background. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon. Scene: exactly one orange tabby kitten peacefully curled up sleeping on a powder-blue sofa, closed eyes, relaxed curled paws and tail, cozy tranquil living room with only a very faint neutral background. The cat and sofa are both unmistakable. No extra animals, people or distracting objects. No sleeping-letter symbols.",
+      "sha256": "c379887df98f76a9324b74b556b23c1d9555b2a9258627f4104842800c2a91c3"
+    },
+    {
+      "key": "story.ST001.card1.v2",
+      "src": "/assets/demo/st001-girl-card1-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/st001-draft-v2-1.svg",
+      "prompt": "Use case: illustration-story. Create a beautiful children's picture-book comic scene for a 6-year-old. Input image 1 is a raster rendering of an SVG and is a reference for the ACTION and educational meaning only. Input image 2 is the CANONICAL DEFAULT GIRL character: preserve exactly her recognizable face, warm brown eyes, dark-brown hair with TWO LOW PIGTAILS and mint ties, wispy bangs, mint-green short-sleeved shirt with cream trim, peach shorts, six-year-old proportions. The child MUST be this GIRL, never a boy. Match the reference girl's soft hand-painted gouache texture, warm cream paper, gentle clean brown outlines, pastel mint/peach/cream colors and polished rendering. Landscape 4:3 illustration, uncluttered pale mint bathroom wall, pale peach counter, white basin, amber soap dispenser LEFT and folded golden-yellow towel RIGHT. Faucet must be ONE simple silver inverted-U curved spout with exactly ONE down-facing outlet at its LEFT end, NO extra branches, NO second spout. Big clearly readable hands and action at mobile size. Exactly one child per scene (except the intentional last card's three sequential panels). No letters, numbers, labels, captions, logos, watermarks or arrows.First handwashing card: the GIRL stands to the right of the basin and reaches to turn the SINGLE-LEVER faucet ON with one hand; other hand is near the basin. The faucet is still dry at this instant, no stream and no bubbles. Friendly neutral smile, lever and hand easy to see.",
+      "sha256": "89d0366cf130f8b53bd394262468650728b5f6f68d326389296944f80161b282"
+    },
+    {
+      "key": "story.ST001.card2.v2",
+      "src": "/assets/demo/st001-girl-card2-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/st001-draft-v2-2.svg",
+      "prompt": "Use case: illustration-story. Create a beautiful children's picture-book comic scene for a 6-year-old. Input image 1 is a raster rendering of an SVG and is a reference for the ACTION and educational meaning only. Input image 2 is the CANONICAL DEFAULT GIRL character: preserve exactly her recognizable face, warm brown eyes, dark-brown hair with TWO LOW PIGTAILS and mint ties, wispy bangs, mint-green short-sleeved shirt with cream trim, peach shorts, six-year-old proportions. The child MUST be this GIRL, never a boy. Match the reference girl's soft hand-painted gouache texture, warm cream paper, gentle clean brown outlines, pastel mint/peach/cream colors and polished rendering. Landscape 4:3 illustration, uncluttered pale mint bathroom wall, pale peach counter, white basin, amber soap dispenser LEFT and folded golden-yellow towel RIGHT. Faucet must be ONE simple silver inverted-U curved spout with exactly ONE down-facing outlet at its LEFT end, NO extra branches, NO second spout. Big clearly readable hands and action at mobile size. Exactly one child per scene (except the intentional last card's three sequential panels). No letters, numbers, labels, captions, logos, watermarks or arrows.Second card: the GIRL holds BOTH hands directly under the single LEFT down-facing end of the inverted-U silver faucet. A gentle clear stream flows FROM THAT SINGLE LEFT OUTLET onto BOTH hands in the basin to wet them. No soap bubbles yet. No right-hand auxiliary spout or second tube. Keep all props and framing consistent with the other cards.",
+      "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
+    },
+    {
+      "key": "story.ST001.card3.v2",
+      "src": "/assets/demo/st001-girl-card3-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/st001-draft-v2-3.svg",
+      "prompt": "Use case: illustration-story. Create a beautiful children's picture-book comic scene for a 6-year-old. Input image 1 is a raster rendering of an SVG and is a reference for the ACTION and educational meaning only. Input image 2 is the CANONICAL DEFAULT GIRL character: preserve exactly her recognizable face, warm brown eyes, dark-brown hair with TWO LOW PIGTAILS and mint ties, wispy bangs, mint-green short-sleeved shirt with cream trim, peach shorts, six-year-old proportions. The child MUST be this GIRL, never a boy. Match the reference girl's soft hand-painted gouache texture, warm cream paper, gentle clean brown outlines, pastel mint/peach/cream colors and polished rendering. Landscape 4:3 illustration, uncluttered pale mint bathroom wall, pale peach counter, white basin, amber soap dispenser LEFT and folded golden-yellow towel RIGHT. Faucet must be ONE simple silver inverted-U curved spout with exactly ONE down-facing outlet at its LEFT end, NO extra branches, NO second spout. Big clearly readable hands and action at mobile size. Exactly one child per scene (except the intentional last card's three sequential panels). No letters, numbers, labels, captions, logos, watermarks or arrows.Third card: the GIRL rubs BOTH hands together with a clear generous cluster of WHITE SOAP BUBBLES above the basin. Faucet CLOSED and NO water stream. The action is rubbing soapy hands, not pressing the soap pump. Both hands visible, anatomically plausible, no extra fingers or limbs. Same framing and props as other cards.",
+      "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
+    },
+    {
+      "key": "story.ST001.card4.v2",
+      "src": "/assets/demo/st001-girl-card4-gpt-v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/st001-draft-v2-4.svg",
+      "prompt": "Use case: illustration-story. Create a beautiful children's picture-book comic scene for a 6-year-old. Input image 1 is a raster rendering of an SVG and is a reference for the ACTION and educational meaning only. Input image 2 is the CANONICAL DEFAULT GIRL character: preserve exactly her recognizable face, warm brown eyes, dark-brown hair with TWO LOW PIGTAILS and mint ties, wispy bangs, mint-green short-sleeved shirt with cream trim, peach shorts, six-year-old proportions. The child MUST be this GIRL, never a boy. Match the reference girl's soft hand-painted gouache texture, warm cream paper, gentle clean brown outlines, pastel mint/peach/cream colors and polished rendering. Landscape 4:3 illustration, uncluttered pale mint bathroom wall, pale peach counter, white basin, amber soap dispenser LEFT and folded golden-yellow towel RIGHT. Faucet must be ONE simple silver inverted-U curved spout with exactly ONE down-facing outlet at its LEFT end, NO extra branches, NO second spout. Big clearly readable hands and action at mobile size. Exactly one child per scene (except the intentional last card's three sequential panels). No letters, numbers, labels, captions, logos, watermarks or arrows.Fourth and last card: within ONE landscape canvas draw THREE LARGE side-by-side vignettes in narrow cream gutters, no arrows or numbers. Same GIRL and bathroom in every vignette. LEFT: rinse soap off both hands under water from the ONE LEFT outlet of a simple inverted-U silver faucet, no extra spout. MIDDLE: lower the faucet lever to stop water, no stream. RIGHT: dry both clean hands in the golden-yellow towel while the faucet stays OFF. The mint shirt, cream sleeve trim, two low pigtails, amber soap bottle and white basin must be consistent across panels. Hands and actions large and clear, not a distant scene.",
+      "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
+    }
+  ]
+}
