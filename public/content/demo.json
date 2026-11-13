@@ -65,6 +65,316 @@
       ]
     },
     {
+      "id": "L002",
+      "title": "请找到小狗",
+      "moduleId": "listen",
+      "skillId": "animal_recognition",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "听懂“请找到小狗”并选择对应图片。",
+      "prompt": {
+        "text": "请找到小狗",
+        "audioKey": "listen.L002.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，要找哪一种小动物？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只小动物有长长的垂耳朵。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是小狗。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否将听到的“小狗”与图像对应",
+          "记录重听、额外线索与示范；观察图片特征是否清楚"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "小狗",
+          "imageKey": "listen.L002.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "小猫",
+          "imageKey": "listen.L002.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "小鸟",
+          "imageKey": "listen.L002.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L003",
+      "title": "请找到小兔",
+      "moduleId": "listen",
+      "skillId": "animal_recognition",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "听懂“请找到小兔”并选择对应图片。",
+      "prompt": {
+        "text": "请找到小兔",
+        "audioKey": "listen.L003.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，要找哪一种小动物？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只小动物有长长的耳朵。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是小兔。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否将听到的“小兔”与图像对应",
+          "记录重听、额外线索与示范；观察图片特征是否清楚"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "小兔",
+          "imageKey": "listen.L003.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "小鱼",
+          "imageKey": "listen.L003.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "小猫",
+          "imageKey": "listen.L003.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L004",
+      "title": "请找到苹果",
+      "moduleId": "listen",
+      "skillId": "object_recognition",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "听懂“请找到苹果”并选择对应图片。",
+      "prompt": {
+        "text": "请找到苹果",
+        "audioKey": "listen.L004.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听，要找什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每张图，哪一张是苹果？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是苹果。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否将听到的“苹果”与图像对应",
+          "记录重听、额外线索与示范；观察图片特征是否清楚"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "苹果",
+          "imageKey": "listen.L004.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "香蕉",
+          "imageKey": "listen.L004.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "橘子",
+          "imageKey": "listen.L004.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L005",
+      "title": "请找到香蕉",
+      "moduleId": "listen",
+      "skillId": "object_recognition",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "听懂“请找到香蕉”并选择对应图片。",
+      "prompt": {
+        "text": "请找到香蕉",
+        "audioKey": "listen.L005.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听，要找什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "找一找弯弯的水果。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是香蕉。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否将听到的“香蕉”与图像对应",
+          "记录重听、额外线索与示范；观察图片特征是否清楚"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "香蕉",
+          "imageKey": "listen.L005.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "梨子",
+          "imageKey": "listen.L005.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "葡萄",
+          "imageKey": "listen.L005.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L006",
+      "title": "请找到杯子",
+      "moduleId": "listen",
+      "skillId": "object_recognition",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "听懂“请找到杯子”并选择对应图片。",
+      "prompt": {
+        "text": "请找到杯子",
+        "audioKey": "listen.L006.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听，要找什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "找一找哪个有杯子的把手。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指认并示范：“这是杯子。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并自己选图；单纯重听不自动算提示。需要时给线索，直接指认记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否将听到的“杯子”与图像对应",
+          "记录重听、额外线索与示范；观察图片特征是否清楚"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "杯子",
+          "imageKey": "listen.L006.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "碗",
+          "imageKey": "listen.L006.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "盘子",
+          "imageKey": "listen.L006.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
       "id": "L009",
       "title": "找出正在跳绳的小女孩",
       "moduleId": "listen",
@@ -422,6 +732,126 @@
         "version": 1,
         "status": "draft",
         "alt": "一只坐着的小兔",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L002.option1.v1": {
+        "src": "/assets/demo/l001-dog-gpt-v1.png",
+        "version": 1,
+        "status": "draft",
+        "alt": "小狗",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L002.option2.v1": {
+        "src": "/assets/demo/l001-cat-gpt-v1.png",
+        "version": 1,
+        "status": "draft",
+        "alt": "小猫",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L002.option3.v1": {
+        "src": "/assets/demo/bird-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "小鸟",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L003.option1.v1": {
+        "src": "/assets/demo/l001-rabbit-gpt-v1.png",
+        "version": 1,
+        "status": "draft",
+        "alt": "小兔",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L003.option2.v1": {
+        "src": "/assets/demo/fish-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "小鱼",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L003.option3.v1": {
+        "src": "/assets/demo/l001-cat-gpt-v1.png",
+        "version": 1,
+        "status": "draft",
+        "alt": "小猫",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L004.option1.v1": {
+        "src": "/assets/demo/apple-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "苹果",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L004.option2.v1": {
+        "src": "/assets/demo/banana-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "香蕉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L004.option3.v1": {
+        "src": "/assets/demo/orange-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "橘子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L005.option1.v1": {
+        "src": "/assets/demo/banana-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "香蕉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L005.option2.v1": {
+        "src": "/assets/demo/pear-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "梨子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L005.option3.v1": {
+        "src": "/assets/demo/grapes-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "葡萄",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L006.option1.v1": {
+        "src": "/assets/demo/cup-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "杯子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L006.option2.v1": {
+        "src": "/assets/demo/bowl-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "碗",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L006.option3.v1": {
+        "src": "/assets/demo/plate-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "盘子",
         "width": 1448,
         "height": 1086
       },

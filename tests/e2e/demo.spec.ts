@@ -2,6 +2,8 @@ import { expect, test } from '../fixtures/child/test';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { exerciseSchema } from '../../src/lib/content/schema';
 import type { Page } from '@playwright/test';
+import { demoCourseSelectionSchema } from '../../src/lib/content/demo-bundle';
+const demoSelection = demoCourseSelectionSchema.parse(JSON.parse(readFileSync('content/demo/courses.json','utf8')));
 const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
 const speak = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/speak.json', 'utf8')));
 async function decodePictures(page: Page): Promise<void> {
@@ -171,7 +173,7 @@ test('正式入口仍拒绝草稿，演示包不包含伪造语音或审核', as
  const demo = await page.request.get('/content/demo.json');
  const data = await demo.json();
  expect(data.kind).toBe('draft-demo');
- expect(data.questions).toHaveLength(6);
+ expect(data.questions).toHaveLength(demoSelection.exerciseIds.length);
  expect(data.questions.every((q: { status: string; review?: unknown }) => q.status === 'draft' && !q.review)).toBe(true);
  expect(data.manifest.audio).toEqual({});
  await page.goto('/child/module/listen');
@@ -257,4 +259,23 @@ test('连续演示保留两题流程，下一题刷新后仍可完成', async ({
  await page.getByRole('button', { name: '独立完成', exact: true }).click();
  await settleAndReturn(page);
  await expect(page.getByText(/今天完成 1 次.*2 颗星星/)).toBeVisible();
+});
+
+
+test('逐题加载当前漫画批次，所有图片真实解码且不回退 SVG', async ({ page }) => {
+ const response = await page.request.get('/content/demo.json');
+ const bundle = await response.json();
+ expect(bundle.questions.map((q: { id: string }) => q.id)).toEqual(demoSelection.exerciseIds);
+ for (const question of bundle.questions) {
+  await page.goto(`/demo/child/exercise/${question.id}?module=${question.moduleId}&new=1&single=1`);
+  await expect(page.getByRole('heading', { name: question.prompt.text, exact: true })).toBeVisible();
+  const pictures = page.locator('main img');
+  expect(await pictures.count()).toBeGreaterThan(0);
+  for (const picture of await pictures.all()) {
+   await picture.scrollIntoViewIfNeeded();
+   await picture.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
+   expect(decodeURIComponent(await picture.getAttribute('src') ?? '')).toContain('/assets/demo/');
+   expect(decodeURIComponent(await picture.getAttribute('src') ?? '')).not.toContain('.svg');
+  }
+ }
 });

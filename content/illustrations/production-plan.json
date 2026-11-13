@@ -1,0 +1,4068 @@
+{
+  "version": 1,
+  "generator": "built-in-image_gen",
+  "model": null,
+  "scope": {
+    "totalQuestions": 68,
+    "initialDemoQuestions": 6,
+    "remainingQuestions": 62
+  },
+  "assets": [
+    {
+      "sourceSvg": "/assets/images/l001-cat.svg",
+      "bindings": [
+        {
+          "key": "listen.L001.option1.v1",
+          "sourceSvg": "/assets/images/l001-cat.svg",
+          "description": "一只坐着的小猫"
+        },
+        {
+          "key": "listen.L002.option2.v1",
+          "sourceSvg": "/assets/images/l001-cat.svg",
+          "description": "小猫"
+        },
+        {
+          "key": "listen.L003.option3.v1",
+          "sourceSvg": "/assets/images/l001-cat.svg",
+          "description": "小猫"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L001",
+          "title": "请找到小猫",
+          "objective": "听懂“小猫”并选择小猫图片",
+          "prompt": "请找到小猫",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "L002",
+          "title": "请找到小狗",
+          "objective": "听懂“请找到小狗”并选择对应图片。",
+          "prompt": "请找到小狗",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "L003",
+          "title": "请找到小兔",
+          "objective": "听懂“请找到小兔”并选择对应图片。",
+          "prompt": "请找到小兔",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l001-cat",
+      "src": "/assets/demo/l001-cat-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-basic"
+    },
+    {
+      "sourceSvg": "/assets/images/l001-dog.svg",
+      "bindings": [
+        {
+          "key": "listen.L001.option2.v1",
+          "sourceSvg": "/assets/images/l001-dog.svg",
+          "description": "一只坐着的小狗"
+        },
+        {
+          "key": "listen.L002.option1.v1",
+          "sourceSvg": "/assets/images/l001-dog.svg",
+          "description": "小狗"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L001",
+          "title": "请找到小猫",
+          "objective": "听懂“小猫”并选择小猫图片",
+          "prompt": "请找到小猫",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "L002",
+          "title": "请找到小狗",
+          "objective": "听懂“请找到小狗”并选择对应图片。",
+          "prompt": "请找到小狗",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l001-dog",
+      "src": "/assets/demo/l001-dog-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-basic"
+    },
+    {
+      "sourceSvg": "/assets/images/l001-rabbit.svg",
+      "bindings": [
+        {
+          "key": "listen.L001.option3.v1",
+          "sourceSvg": "/assets/images/l001-rabbit.svg",
+          "description": "一只坐着的小兔"
+        },
+        {
+          "key": "listen.L003.option1.v1",
+          "sourceSvg": "/assets/images/l001-rabbit.svg",
+          "description": "小兔"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L001",
+          "title": "请找到小猫",
+          "objective": "听懂“小猫”并选择小猫图片",
+          "prompt": "请找到小猫",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "L003",
+          "title": "请找到小兔",
+          "objective": "听懂“请找到小兔”并选择对应图片。",
+          "prompt": "请找到小兔",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l001-rabbit",
+      "src": "/assets/demo/l001-rabbit-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-basic"
+    },
+    {
+      "sourceSvg": "/assets/images/bird.svg",
+      "bindings": [
+        {
+          "key": "listen.L002.option3.v1",
+          "sourceSvg": "/assets/images/bird.svg",
+          "description": "小鸟"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L002",
+          "title": "请找到小狗",
+          "objective": "听懂“请找到小狗”并选择对应图片。",
+          "prompt": "请找到小狗",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "bird",
+      "src": "/assets/demo/bird-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "42cf96db9f5063a9ee9cdccb28d8c6da21e3738ffe580794ecfbde0c8a1c305b",
+      "sha256": "49d15bbef18657133cd40ff5cb991044c1e4615c346a8b9ae06c5738d4a8e6fe",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小鸟\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到小狗; 听懂“请找到小狗”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\bird.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png",
+        "E:\\project\\language-playground\\public\\assets\\demo\\l001-dog-gpt-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/fish.svg",
+      "bindings": [
+        {
+          "key": "listen.L003.option2.v1",
+          "sourceSvg": "/assets/images/fish.svg",
+          "description": "小鱼"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L003",
+          "title": "请找到小兔",
+          "objective": "听懂“请找到小兔”并选择对应图片。",
+          "prompt": "请找到小兔",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "fish",
+      "src": "/assets/demo/fish-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "7878e027483252cff769c1824cd31aaa0b9ad6e27c143dc11eb0af721648bbfb",
+      "sha256": "302cf657e1a9a610567550044555ca86fe547a935ac70aef65e775a0c2b874af",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 小鱼\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到小兔; 听懂“请找到小兔”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\fish.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/apple.svg",
+      "bindings": [
+        {
+          "key": "listen.L004.option1.v1",
+          "sourceSvg": "/assets/images/apple.svg",
+          "description": "苹果"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L004",
+          "title": "请找到苹果",
+          "objective": "听懂“请找到苹果”并选择对应图片。",
+          "prompt": "请找到苹果",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "apple",
+      "src": "/assets/demo/apple-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "e77aa09940fe14ff94955795c8e1469c927245275fec3b5b090b5d5b803b8ea9",
+      "sha256": "9ce1621058c5d64a05fdfe8a28c97cf21aa55d1981dc88245ef7baee40a6ac88",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 苹果\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到苹果; 听懂“请找到苹果”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\apple.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/banana.svg",
+      "bindings": [
+        {
+          "key": "listen.L004.option2.v1",
+          "sourceSvg": "/assets/images/banana.svg",
+          "description": "香蕉"
+        },
+        {
+          "key": "listen.L005.option1.v1",
+          "sourceSvg": "/assets/images/banana.svg",
+          "description": "香蕉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L004",
+          "title": "请找到苹果",
+          "objective": "听懂“请找到苹果”并选择对应图片。",
+          "prompt": "请找到苹果",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "L005",
+          "title": "请找到香蕉",
+          "objective": "听懂“请找到香蕉”并选择对应图片。",
+          "prompt": "请找到香蕉",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "banana",
+      "src": "/assets/demo/banana-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "4eb2e9da97debd9ca3ea88770de9606dbd27aee4b9223c98d5d3fe649c623b9b",
+      "sha256": "7175681992de33783da6f3c134101c07771800287eb373a5c0904f54aa09d1e8",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 香蕉\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到苹果 / 请找到香蕉; 听懂“请找到苹果”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\banana.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/orange.svg",
+      "bindings": [
+        {
+          "key": "listen.L004.option3.v1",
+          "sourceSvg": "/assets/images/orange.svg",
+          "description": "橘子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L004",
+          "title": "请找到苹果",
+          "objective": "听懂“请找到苹果”并选择对应图片。",
+          "prompt": "请找到苹果",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "orange",
+      "src": "/assets/demo/orange-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "9201a2bfaddaa1baba0cde12795f181498a7570f44e4351e14fa992cbf7e8da4",
+      "sha256": "d5c77065d5729d53ce75408acf5e810d7b1c5b173532de5f9f91e02dae8f07f6",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 橘子\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到苹果; 听懂“请找到苹果”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\orange.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/pear.svg",
+      "bindings": [
+        {
+          "key": "listen.L005.option2.v1",
+          "sourceSvg": "/assets/images/pear.svg",
+          "description": "梨子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L005",
+          "title": "请找到香蕉",
+          "objective": "听懂“请找到香蕉”并选择对应图片。",
+          "prompt": "请找到香蕉",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "pear",
+      "src": "/assets/demo/pear-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "066e6de3340c9bba30e9397cf3732dbc35be4aa85375ea808096d9768c0cbdda",
+      "sha256": "4d4f1436aaabf3b1933d9ce2fc584116b2db3121aa087a771809647533afd5b0",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 梨子\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到香蕉; 听懂“请找到香蕉”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\pear.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/grapes.svg",
+      "bindings": [
+        {
+          "key": "listen.L005.option3.v1",
+          "sourceSvg": "/assets/images/grapes.svg",
+          "description": "葡萄"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L005",
+          "title": "请找到香蕉",
+          "objective": "听懂“请找到香蕉”并选择对应图片。",
+          "prompt": "请找到香蕉",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "grapes",
+      "src": "/assets/demo/grapes-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "9f2dfeaf892af810e62a84d0c541b198a4bc08425b142b849019d2a597f37014",
+      "sha256": "fead0a8b8f628928c66b8aeb680c900099ecaf22f7c6421d7d478db1da54f11d",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 葡萄\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到香蕉; 听懂“请找到香蕉”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\grapes.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/cup.svg",
+      "bindings": [
+        {
+          "key": "listen.L006.option1.v1",
+          "sourceSvg": "/assets/images/cup.svg",
+          "description": "杯子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L006",
+          "title": "请找到杯子",
+          "objective": "听懂“请找到杯子”并选择对应图片。",
+          "prompt": "请找到杯子",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "cup",
+      "src": "/assets/demo/cup-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "9ee75514fc7bac1f6a011e8e9653b48b60d54f82e2d1db7ecf3e9a67669bf2cc",
+      "sha256": "e819afe67dcc945a7d8b3729130ca48b62c1e7d70ebdefb7ba4955437d042547",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 杯子\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到杯子; 听懂“请找到杯子”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\cup.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/bowl.svg",
+      "bindings": [
+        {
+          "key": "listen.L006.option2.v1",
+          "sourceSvg": "/assets/images/bowl.svg",
+          "description": "碗"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L006",
+          "title": "请找到杯子",
+          "objective": "听懂“请找到杯子”并选择对应图片。",
+          "prompt": "请找到杯子",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "bowl",
+      "src": "/assets/demo/bowl-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "43c1f4e3ce7450756d19f6e752dedd59b524fc24853068655f0d246ced9dc305",
+      "sha256": "46c8ac06a8d01b5f83640f79a2ceec9e852c23274877b42a8fc750118ee55953",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 碗\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到杯子; 听懂“请找到杯子”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\bowl.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/plate.svg",
+      "bindings": [
+        {
+          "key": "listen.L006.option3.v1",
+          "sourceSvg": "/assets/images/plate.svg",
+          "description": "盘子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L006",
+          "title": "请找到杯子",
+          "objective": "听懂“请找到杯子”并选择对应图片。",
+          "prompt": "请找到杯子",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "plate",
+      "src": "/assets/demo/plate-comic-v1.jpg",
+      "status": "visually-checked",
+      "batch": "listen-basic",
+      "encoding": "JPEG quality 92, no crop or resize",
+      "masterSha256": "d6e6ea36b99f5a3202b346fe00f25ee221e1280f10641f4ead932fe9cc3ca6f4",
+      "sha256": "6699f4331c2f1e9e36e89eca80c35c58f5d7c4778a6251e9c649909d32202a8a",
+      "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 盘子\nAdditional mandatory constraints: \nLesson context (do NOT render its whole story or text): 请找到杯子; 听懂“请找到杯子”并选择对应图片。",
+      "referenceImages": [
+        "E:\\project\\language-playground\\output\\full-illustration-references\\plate.png",
+        "E:\\project\\language-playground\\public\\assets\\characters\\child-girl-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086
+    },
+    {
+      "sourceSvg": "/assets/images/l007-action-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L007.option1.v2",
+          "sourceSvg": "/assets/images/l007-action-v2-1.svg",
+          "description": "小朋友把牙刷放在嘴边刷牙"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L007",
+          "title": "找出正在刷牙的小朋友",
+          "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
+          "prompt": "找出正在刷牙的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l007-action-v2-1",
+      "src": "/assets/demo/l007-action-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l007-action-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L007.option2.v2",
+          "sourceSvg": "/assets/images/l007-action-v2-2.svg",
+          "description": "小朋友在水龙头的水流下洗手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L007",
+          "title": "找出正在刷牙的小朋友",
+          "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
+          "prompt": "找出正在刷牙的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l007-action-v2-2",
+      "src": "/assets/demo/l007-action-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l007-action-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L007.option3.v2",
+          "sourceSvg": "/assets/images/l007-action-v2-3.svg",
+          "description": "小朋友用勺子吃盘里的食物"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L007",
+          "title": "找出正在刷牙的小朋友",
+          "objective": "听懂“找出正在刷牙的小朋友”并选择对应图片",
+          "prompt": "找出正在刷牙的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l007-action-v2-3",
+      "src": "/assets/demo/l007-action-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l008-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L008.option1.v1",
+          "sourceSvg": "/assets/images/l008-1.svg",
+          "description": "睡觉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L008",
+          "title": "找出正在睡觉的小猫",
+          "objective": "听懂睡觉动作并选择对应的小猫图片。",
+          "prompt": "找出正在睡觉的小猫",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l008-1",
+      "src": "/assets/demo/l008-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l008-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L008.option2.v1",
+          "sourceSvg": "/assets/images/l008-2.svg",
+          "description": "跑步"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L008",
+          "title": "找出正在睡觉的小猫",
+          "objective": "听懂睡觉动作并选择对应的小猫图片。",
+          "prompt": "找出正在睡觉的小猫",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l008-2",
+      "src": "/assets/demo/l008-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l008-eating-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L008.eating.v2",
+          "sourceSvg": "/assets/images/l008-eating-draft-v2.svg",
+          "description": "小猫低头靠近食盆。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L008",
+          "title": "找出正在睡觉的小猫",
+          "objective": "听懂睡觉动作并选择对应的小猫图片。",
+          "prompt": "找出正在睡觉的小猫",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l008-eating-draft-v2",
+      "src": "/assets/demo/l008-eating-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l009-action-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L009.option1.v2",
+          "sourceSvg": "/assets/images/l009-action-v2-1.svg",
+          "description": "小女孩手握跳绳在跳"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L009",
+          "title": "找出正在跳绳的小女孩",
+          "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
+          "prompt": "找出正在跳绳的小女孩",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l009-action-v2-1",
+      "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l009-action-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L009.option2.v2",
+          "sourceSvg": "/assets/images/l009-action-v2-2.svg",
+          "description": "小女孩拿着打开的书"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L009",
+          "title": "找出正在跳绳的小女孩",
+          "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
+          "prompt": "找出正在跳绳的小女孩",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l009-action-v2-2",
+      "src": "/assets/demo/l009-girl-read-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l009-action-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L009.option3.v2",
+          "sourceSvg": "/assets/images/l009-action-v2-3.svg",
+          "description": "小女孩手拿画笔画画"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L009",
+          "title": "找出正在跳绳的小女孩",
+          "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
+          "prompt": "找出正在跳绳的小女孩",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l009-action-v2-3",
+      "src": "/assets/demo/l009-girl-draw-gpt-v1.png",
+      "status": "existing",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l010-action-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L010.option1.v2",
+          "sourceSvg": "/assets/images/l010-action-v2-1.svg",
+          "description": "小朋友在流动的水下搓双手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L010",
+          "title": "找出正在洗手的小朋友",
+          "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
+          "prompt": "找出正在洗手的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l010-action-v2-1",
+      "src": "/assets/demo/l010-action-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l010-action-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L010.option2.v2",
+          "sourceSvg": "/assets/images/l010-action-v2-2.svg",
+          "description": "小朋友把牙刷放在嘴边刷牙"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L010",
+          "title": "找出正在洗手的小朋友",
+          "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
+          "prompt": "找出正在洗手的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l010-action-v2-2",
+      "src": "/assets/demo/l010-action-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l010-action-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L010.option3.v2",
+          "sourceSvg": "/assets/images/l010-action-v2-3.svg",
+          "description": "小朋友双手放在脸上洗脸"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L010",
+          "title": "找出正在洗手的小朋友",
+          "objective": "听懂“找出正在洗手的小朋友”并选择对应图片",
+          "prompt": "找出正在洗手的小朋友",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l010-action-v2-3",
+      "src": "/assets/demo/l010-action-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l011-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L011.option1.v1",
+          "sourceSvg": "/assets/images/l011-1.svg",
+          "description": "红球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L011",
+          "title": "请找到红色的球",
+          "objective": "听懂红色并选择对应的球。",
+          "prompt": "请找到红色的球",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l011-1",
+      "src": "/assets/demo/l011-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l011-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L011.option2.v1",
+          "sourceSvg": "/assets/images/l011-2.svg",
+          "description": "蓝球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L011",
+          "title": "请找到红色的球",
+          "objective": "听懂红色并选择对应的球。",
+          "prompt": "请找到红色的球",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l011-2",
+      "src": "/assets/demo/l011-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l011-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L011.option3.v1",
+          "sourceSvg": "/assets/images/l011-3.svg",
+          "description": "黄球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L011",
+          "title": "请找到红色的球",
+          "objective": "听懂红色并选择对应的球。",
+          "prompt": "请找到红色的球",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l011-3",
+      "src": "/assets/demo/l011-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l012-draft-v3-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L012.option1.v3",
+          "sourceSvg": "/assets/images/l012-draft-v3-1.svg",
+          "description": "一块大积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L012",
+          "title": "请找到最大的积木",
+          "objective": "听懂最大并比较三块积木，选择最大的一块。",
+          "prompt": "请找到最大的积木",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l012-draft-v3-1",
+      "src": "/assets/demo/l012-draft-v3-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l012-draft-v3-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L012.option2.v3",
+          "sourceSvg": "/assets/images/l012-draft-v3-2.svg",
+          "description": "一块中等大小的积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L012",
+          "title": "请找到最大的积木",
+          "objective": "听懂最大并比较三块积木，选择最大的一块。",
+          "prompt": "请找到最大的积木",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l012-draft-v3-2",
+      "src": "/assets/demo/l012-draft-v3-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l012-draft-v3-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L012.option3.v3",
+          "sourceSvg": "/assets/images/l012-draft-v3-3.svg",
+          "description": "一块小积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L012",
+          "title": "请找到最大的积木",
+          "objective": "听懂最大并比较三块积木，选择最大的一块。",
+          "prompt": "请找到最大的积木",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l012-draft-v3-3",
+      "src": "/assets/demo/l012-draft-v3-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l013-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L013.option1.v2",
+          "sourceSvg": "/assets/images/l013-draft-v2-1.svg",
+          "description": "书放在桌面上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L013",
+          "title": "找出书在桌子上的图片",
+          "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
+          "prompt": "找出书在桌子上的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l013-draft-v2-1",
+      "src": "/assets/demo/l013-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l013-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L013.option2.v2",
+          "sourceSvg": "/assets/images/l013-draft-v2-2.svg",
+          "description": "书放在桌子下方"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L013",
+          "title": "找出书在桌子上的图片",
+          "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
+          "prompt": "找出书在桌子上的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l013-draft-v2-2",
+      "src": "/assets/demo/l013-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l013-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L013.option3.v2",
+          "sourceSvg": "/assets/images/l013-draft-v2-3.svg",
+          "description": "书放在书包里面"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L013",
+          "title": "找出书在桌子上的图片",
+          "objective": "听懂“找出书在桌子上的图片”并选择对应图片",
+          "prompt": "找出书在桌子上的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l013-draft-v2-3",
+      "src": "/assets/demo/l013-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l014-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L014.option1.v1",
+          "sourceSvg": "/assets/images/l014-1.svg",
+          "description": "椅子下"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L014",
+          "title": "找出球在椅子下面的图片",
+          "objective": "听懂球在椅子下面并选择对应图片。",
+          "prompt": "找出球在椅子下面的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l014-1",
+      "src": "/assets/demo/l014-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l014-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L014.option2.v1",
+          "sourceSvg": "/assets/images/l014-2.svg",
+          "description": "桌子上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L014",
+          "title": "找出球在椅子下面的图片",
+          "objective": "听懂球在椅子下面并选择对应图片。",
+          "prompt": "找出球在椅子下面的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l014-2",
+      "src": "/assets/demo/l014-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l014-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L014.option3.v1",
+          "sourceSvg": "/assets/images/l014-3.svg",
+          "description": "盒子里"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L014",
+          "title": "找出球在椅子下面的图片",
+          "objective": "听懂球在椅子下面并选择对应图片。",
+          "prompt": "找出球在椅子下面的图片",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l014-3",
+      "src": "/assets/demo/l014-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l015-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L015.option1.v2",
+          "sourceSvg": "/assets/images/l015-draft-v2-1.svg",
+          "description": "红球在打开的盒子里"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L015",
+          "title": "把红色的球放进盒子里",
+          "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
+          "prompt": "请找出把红色的球放进盒子里的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        },
+        {
+          "id": "LA001",
+          "title": "把红球放进盒子",
+          "objective": "听懂指令并将红球实际放进盒子，由家长观察完成方式。",
+          "prompt": "把红色的球放进盒子里。",
+          "type": "instruction_parent_confirm",
+          "modelStory": null
+        }
+      ],
+      "id": "l015-draft-v2-1",
+      "src": "/assets/demo/l015-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l015-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L015.option2.v2",
+          "sourceSvg": "/assets/images/l015-draft-v2-2.svg",
+          "description": "蓝球在打开的盒子里"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L015",
+          "title": "把红色的球放进盒子里",
+          "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
+          "prompt": "请找出把红色的球放进盒子里的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l015-draft-v2-2",
+      "src": "/assets/demo/l015-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l015-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L015.option3.v2",
+          "sourceSvg": "/assets/images/l015-draft-v2-3.svg",
+          "description": "红球在盒盖上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L015",
+          "title": "把红色的球放进盒子里",
+          "objective": "听懂“把红色的球放进盒子里”并选择对应图片",
+          "prompt": "请找出把红色的球放进盒子里的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l015-draft-v2-3",
+      "src": "/assets/demo/l015-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l016-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L016.option1.v2",
+          "sourceSvg": "/assets/images/l016-draft-v2-1.svg",
+          "description": "小熊坐在椅子上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L016",
+          "title": "把小熊放在椅子上",
+          "objective": "听懂“把小熊放在椅子上”并选择对应图片",
+          "prompt": "请找出把小熊放在椅子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l016-draft-v2-1",
+      "src": "/assets/demo/l016-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l016-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L016.option2.v2",
+          "sourceSvg": "/assets/images/l016-draft-v2-2.svg",
+          "description": "小熊在椅子下面"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L016",
+          "title": "把小熊放在椅子上",
+          "objective": "听懂“把小熊放在椅子上”并选择对应图片",
+          "prompt": "请找出把小熊放在椅子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l016-draft-v2-2",
+      "src": "/assets/demo/l016-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l016-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L016.option3.v2",
+          "sourceSvg": "/assets/images/l016-draft-v2-3.svg",
+          "description": "小熊坐在床上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L016",
+          "title": "把小熊放在椅子上",
+          "objective": "听懂“把小熊放在椅子上”并选择对应图片",
+          "prompt": "请找出把小熊放在椅子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l016-draft-v2-3",
+      "src": "/assets/demo/l016-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l017-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L017.option1.v2",
+          "sourceSvg": "/assets/images/l017-draft-v2-1.svg",
+          "description": "书放在桌面上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L017",
+          "title": "把书放在桌子上",
+          "objective": "听懂“把书放在桌子上”并选择对应图片",
+          "prompt": "请找出把书放在桌子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l017-draft-v2-1",
+      "src": "/assets/demo/l017-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l017-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L017.option2.v2",
+          "sourceSvg": "/assets/images/l017-draft-v2-2.svg",
+          "description": "书放在地上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L017",
+          "title": "把书放在桌子上",
+          "objective": "听懂“把书放在桌子上”并选择对应图片",
+          "prompt": "请找出把书放在桌子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l017-draft-v2-2",
+      "src": "/assets/demo/l017-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l017-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L017.option3.v2",
+          "sourceSvg": "/assets/images/l017-draft-v2-3.svg",
+          "description": "书部分露在书包口"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L017",
+          "title": "把书放在桌子上",
+          "objective": "听懂“把书放在桌子上”并选择对应图片",
+          "prompt": "请找出把书放在桌子上的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l017-draft-v2-3",
+      "src": "/assets/demo/l017-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l018-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L018.option1.v1",
+          "sourceSvg": "/assets/images/l018-1.svg",
+          "description": "给妈妈杯子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L018",
+          "title": "请把杯子给妈妈",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "请找出把杯子给妈妈的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l018-1",
+      "src": "/assets/demo/l018-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l018-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L018.option2.v1",
+          "sourceSvg": "/assets/images/l018-2.svg",
+          "description": "给爸爸杯子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L018",
+          "title": "请把杯子给妈妈",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "请找出把杯子给妈妈的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l018-2",
+      "src": "/assets/demo/l018-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l018-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L018.option3.v1",
+          "sourceSvg": "/assets/images/l018-3.svg",
+          "description": "给妈妈球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L018",
+          "title": "请把杯子给妈妈",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "请找出把杯子给妈妈的图片。",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l018-3",
+      "src": "/assets/demo/l018-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l019-take-table-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L019.take-table.v2",
+          "sourceSvg": "/assets/images/l019-take-table-draft-v2.svg",
+          "description": "手拿起桌上的苹果"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L019",
+          "title": "先拿苹果，再把苹果放进盘子",
+          "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l019-take-table-draft-v2",
+      "src": "/assets/demo/l019-take-table-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l019-place-plate-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L019.place-plate.v2",
+          "sourceSvg": "/assets/images/l019-place-plate-draft-v2.svg",
+          "description": "手将苹果放到盘中"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L019",
+          "title": "先拿苹果，再把苹果放进盘子",
+          "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l019-place-plate-draft-v2",
+      "src": "/assets/demo/l019-place-plate-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l019-take-plate-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L019.take-plate.v2",
+          "sourceSvg": "/assets/images/l019-take-plate-draft-v2.svg",
+          "description": "手从盘上拿起苹果"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L019",
+          "title": "先拿苹果，再把苹果放进盘子",
+          "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l019-take-plate-draft-v2",
+      "src": "/assets/demo/l019-take-plate-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l019-hold-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L019.hold.v2",
+          "sourceSvg": "/assets/images/l019-hold-draft-v2.svg",
+          "description": "手拿着苹果，盘子在旁边"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L019",
+          "title": "先拿苹果，再把苹果放进盘子",
+          "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l019-hold-draft-v2",
+      "src": "/assets/demo/l019-hold-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l020-blue-pick-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L020.blue-pick.v2",
+          "sourceSvg": "/assets/images/l020-blue-pick-draft-v2.svg",
+          "description": "小朋友拿着蓝色积木，旁边是空盒"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L020",
+          "title": "先拿蓝色积木，再把红色积木放进盒子",
+          "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l020-blue-pick-draft-v2",
+      "src": "/assets/demo/l020-blue-pick-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l020-red-in-box-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L020.red-in-box.v2",
+          "sourceSvg": "/assets/images/l020-red-in-box-draft-v2.svg",
+          "description": "小朋友把红色积木放向盒内"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L020",
+          "title": "先拿蓝色积木，再把红色积木放进盒子",
+          "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l020-red-in-box-draft-v2",
+      "src": "/assets/demo/l020-red-in-box-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l020-blue-after-red-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L020.blue-after-red.v2",
+          "sourceSvg": "/assets/images/l020-blue-after-red-draft-v2.svg",
+          "description": "小朋友拿着蓝色积木，盒内有红积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L020",
+          "title": "先拿蓝色积木，再把红色积木放进盒子",
+          "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l020-blue-after-red-draft-v2",
+      "src": "/assets/demo/l020-blue-after-red-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l020-red-pick-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L020.red-pick.v2",
+          "sourceSvg": "/assets/images/l020-red-pick-draft-v2.svg",
+          "description": "小朋友从桌面拿起红色积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L020",
+          "title": "先拿蓝色积木，再把红色积木放进盒子",
+          "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l020-red-pick-draft-v2",
+      "src": "/assets/demo/l020-red-pick-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l020-red-hold-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L020.red-hold.v2",
+          "sourceSvg": "/assets/images/l020-red-hold-draft-v2.svg",
+          "description": "小朋友拿着红色积木，旁边是空盒"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L020",
+          "title": "先拿蓝色积木，再把红色积木放进盒子",
+          "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l020-red-hold-draft-v2",
+      "src": "/assets/demo/l020-red-hold-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l021-place-book-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L021.place-book.v2",
+          "sourceSvg": "/assets/images/l021-place-book-draft-v2.svg",
+          "description": "小朋友把书放向桌面"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L021",
+          "title": "先把书放在桌上，再拿起球",
+          "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l021-place-book-draft-v2",
+      "src": "/assets/demo/l021-place-book-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l021-pick-ball-after-book-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L021.pick-ball-after-book.v2",
+          "sourceSvg": "/assets/images/l021-pick-ball-after-book-draft-v2.svg",
+          "description": "书在桌上，小朋友拿起球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L021",
+          "title": "先把书放在桌上，再拿起球",
+          "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l021-pick-ball-after-book-draft-v2",
+      "src": "/assets/demo/l021-pick-ball-after-book-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l021-pick-ball-first-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L021.pick-ball-first.v2",
+          "sourceSvg": "/assets/images/l021-pick-ball-first-draft-v2.svg",
+          "description": "书在地上，小朋友拿起球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L021",
+          "title": "先把书放在桌上，再拿起球",
+          "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l021-pick-ball-first-draft-v2",
+      "src": "/assets/demo/l021-pick-ball-first-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l021-place-book-after-ball-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L021.place-book-after-ball.v2",
+          "sourceSvg": "/assets/images/l021-place-book-after-ball-draft-v2.svg",
+          "description": "小朋友拿着球并把书放向桌面"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L021",
+          "title": "先把书放在桌上，再拿起球",
+          "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l021-place-book-after-ball-draft-v2",
+      "src": "/assets/demo/l021-place-book-after-ball-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l021-book-stays-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L021.book-stays.v2",
+          "sourceSvg": "/assets/images/l021-book-stays-draft-v2.svg",
+          "description": "书和球留在桌上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L021",
+          "title": "先把书放在桌上，再拿起球",
+          "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l021-book-stays-draft-v2",
+      "src": "/assets/demo/l021-book-stays-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l022-shoe-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L022.shoe.v2",
+          "sourceSvg": "/assets/images/l022-shoe-draft-v2.svg",
+          "description": "小朋友坐着穿鞋"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L022",
+          "title": "小朋友先穿鞋，再出门",
+          "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l022-shoe-draft-v2",
+      "src": "/assets/demo/l022-shoe-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l022-door-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L022.door.v2",
+          "sourceSvg": "/assets/images/l022-door-draft-v2.svg",
+          "description": "小朋友从打开的门向外走"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L022",
+          "title": "小朋友先穿鞋，再出门",
+          "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l022-door-draft-v2",
+      "src": "/assets/demo/l022-door-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/seq-13.svg",
+      "bindings": [
+        {
+          "key": "listen.L022.option3.frame1.v1",
+          "sourceSvg": "/assets/images/seq-13.svg",
+          "description": "睡觉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L022",
+          "title": "小朋友先穿鞋，再出门",
+          "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "seq-13",
+      "src": "/assets/demo/seq-13-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/seq-14.svg",
+      "bindings": [
+        {
+          "key": "listen.L022.option3.frame2.v1",
+          "sourceSvg": "/assets/images/seq-14.svg",
+          "description": "继续睡觉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L022",
+          "title": "小朋友先穿鞋，再出门",
+          "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "seq-14",
+      "src": "/assets/demo/seq-14-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/seq-15.svg",
+      "bindings": [
+        {
+          "key": "listen.L023.option1.frame1.v1",
+          "sourceSvg": "/assets/images/seq-15.svg",
+          "description": "洗手"
+        },
+        {
+          "key": "listen.L023.option2.frame2.v1",
+          "sourceSvg": "/assets/images/seq-15.svg",
+          "description": "洗手"
+        },
+        {
+          "key": "listen.L023.option3.frame1.v1",
+          "sourceSvg": "/assets/images/seq-15.svg",
+          "description": "洗手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L023",
+          "title": "小朋友先洗手，再吃点心",
+          "objective": "听懂先洗手再吃点心的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "seq-15",
+      "src": "/assets/demo/seq-15-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/st005-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST005.card3.v2",
+          "sourceSvg": "/assets/images/st005-draft-v2-3.svg",
+          "description": "坐好吃点心"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L023",
+          "title": "小朋友先洗手，再吃点心",
+          "objective": "听懂先洗手再吃点心的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+          "type": "sequence_select",
+          "modelStory": null
+        },
+        {
+          "id": "ST005",
+          "title": "准备点心",
+          "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲准备点心。",
+          "type": "picture_order",
+          "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        }
+      ],
+      "id": "st005-draft-v2-3",
+      "src": "/assets/demo/st005-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/l023-dry-hands-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L023.dry-hands.v2",
+          "sourceSvg": "/assets/images/l023-dry-hands-draft-v2.svg",
+          "description": "双手用毛巾擦干"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L023",
+          "title": "小朋友先洗手，再吃点心",
+          "objective": "听懂先洗手再吃点心的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l023-dry-hands-draft-v2",
+      "src": "/assets/demo/l023-dry-hands-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l024-pour-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L024.pour.v2",
+          "sourceSvg": "/assets/images/l024-pour-draft-v2.svg",
+          "description": "小朋友向小猫的碗倒水"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L024",
+          "title": "先给小猫倒水，再把水碗放在地上",
+          "objective": "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l024-pour-draft-v2",
+      "src": "/assets/demo/l024-pour-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l024-ground-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L024.ground.v2",
+          "sourceSvg": "/assets/images/l024-ground-draft-v2.svg",
+          "description": "小朋友把水碗放在地上"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L024",
+          "title": "先给小猫倒水，再把水碗放在地上",
+          "objective": "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l024-ground-draft-v2",
+      "src": "/assets/demo/l024-ground-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l024-hold-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L024.hold.v2",
+          "sourceSvg": "/assets/images/l024-hold-draft-v2.svg",
+          "description": "小朋友端着水碗"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L024",
+          "title": "先给小猫倒水，再把水碗放在地上",
+          "objective": "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+          "prompt": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+          "type": "sequence_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l024-hold-draft-v2",
+      "src": "/assets/demo/l024-hold-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l025-1-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L025.option1.v2",
+          "sourceSvg": "/assets/images/l025-1-draft-v2.svg",
+          "description": "雨中小朋友站在伞下"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L025",
+          "title": "外面下雨了，小朋友为什么拿伞？",
+          "objective": "联系下雨和挡雨，在给定图片中选择相关画面。",
+          "prompt": "外面下雨了，小朋友为什么拿伞？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l025-1-draft-v2",
+      "src": "/assets/demo/l025-1-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l025-2-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L025.option2.v2",
+          "sourceSvg": "/assets/images/l025-2-draft-v2.svg",
+          "description": "太阳下小朋友旁边有汗滴和热浪"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L025",
+          "title": "外面下雨了，小朋友为什么拿伞？",
+          "objective": "联系下雨和挡雨，在给定图片中选择相关画面。",
+          "prompt": "外面下雨了，小朋友为什么拿伞？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l025-2-draft-v2",
+      "src": "/assets/demo/l025-2-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l025-3-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L025.option3.v2",
+          "sourceSvg": "/assets/images/l025-3-draft-v2.svg",
+          "description": "阳光下小朋友站在伞下"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L025",
+          "title": "外面下雨了，小朋友为什么拿伞？",
+          "objective": "联系下雨和挡雨，在给定图片中选择相关画面。",
+          "prompt": "外面下雨了，小朋友为什么拿伞？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l025-3-draft-v2",
+      "src": "/assets/demo/l025-3-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l026-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L026.option1.v1",
+          "sourceSvg": "/assets/images/l026-1.svg",
+          "description": "吃猫粮"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L026",
+          "title": "小猫饿了，它可能会做什么？",
+          "objective": "联系小猫饥饿与吃东西，在给定图片中选择相关画面。",
+          "prompt": "小猫饿了，它可能会做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l026-1",
+      "src": "/assets/demo/l026-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l026-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L026.option2.v1",
+          "sourceSvg": "/assets/images/l026-2.svg",
+          "description": "睡觉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L026",
+          "title": "小猫饿了，它可能会做什么？",
+          "objective": "联系小猫饥饿与吃东西，在给定图片中选择相关画面。",
+          "prompt": "小猫饿了，它可能会做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l026-2",
+      "src": "/assets/demo/l026-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l026-swimming-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L026.swimming.v2",
+          "sourceSvg": "/assets/images/l026-swimming-draft-v2.svg",
+          "description": "小猫在水中划动前爪"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L026",
+          "title": "小猫饿了，它可能会做什么？",
+          "objective": "联系小猫饥饿与吃东西，在给定图片中选择相关画面。",
+          "prompt": "小猫饿了，它可能会做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l026-swimming-draft-v2",
+      "src": "/assets/demo/l026-swimming-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l027-1-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L027.option1.v2",
+          "sourceSvg": "/assets/images/l027-1-draft-v2.svg",
+          "description": "小朋友拿抹布擦桌上的水"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L027",
+          "title": "杯子里的水洒出来了，先做什么？",
+          "objective": "在少量水洒在桌面的预设情境中选择处理水迹的动作。",
+          "prompt": "杯子里的水洒出来了，先做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l027-1-draft-v2",
+      "src": "/assets/demo/l027-1-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l027-2-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L027.option2.v2",
+          "sourceSvg": "/assets/images/l027-2-draft-v2.svg",
+          "description": "小朋友继续往桌上倒水"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L027",
+          "title": "杯子里的水洒出来了，先做什么？",
+          "objective": "在少量水洒在桌面的预设情境中选择处理水迹的动作。",
+          "prompt": "杯子里的水洒出来了，先做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l027-2-draft-v2",
+      "src": "/assets/demo/l027-2-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l027-3-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "listen.L027.option3.v2",
+          "sourceSvg": "/assets/images/l027-3-draft-v2.svg",
+          "description": "小朋友离开有水的桌子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L027",
+          "title": "杯子里的水洒出来了，先做什么？",
+          "objective": "在少量水洒在桌面的预设情境中选择处理水迹的动作。",
+          "prompt": "杯子里的水洒出来了，先做什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l027-3-draft-v2",
+      "src": "/assets/demo/l027-3-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l028-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L028.option1.v1",
+          "sourceSvg": "/assets/images/l028-1.svg",
+          "description": "留在安全的地方并找老师帮忙"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L028",
+          "title": "找不到妈妈时，可以怎么做？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "找不到妈妈时，可以怎么做？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l028-1",
+      "src": "/assets/demo/l028-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l028-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L028.option2.v1",
+          "sourceSvg": "/assets/images/l028-2.svg",
+          "description": "跟陌生人走"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L028",
+          "title": "找不到妈妈时，可以怎么做？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "找不到妈妈时，可以怎么做？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l028-2",
+      "src": "/assets/demo/l028-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l028-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L028.option3.v1",
+          "sourceSvg": "/assets/images/l028-3.svg",
+          "description": "自己乱跑"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L028",
+          "title": "找不到妈妈时，可以怎么做？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "找不到妈妈时，可以怎么做？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l028-3",
+      "src": "/assets/demo/l028-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l029-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L029.option1.v1",
+          "sourceSvg": "/assets/images/l029-1.svg",
+          "description": "你还好吗？我去叫老师"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L029",
+          "title": "朋友摔倒了，可以先说什么？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "朋友摔倒了，可以先说什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l029-1",
+      "src": "/assets/demo/l029-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l029-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L029.option2.v1",
+          "sourceSvg": "/assets/images/l029-2.svg",
+          "description": "哈哈"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L029",
+          "title": "朋友摔倒了，可以先说什么？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "朋友摔倒了，可以先说什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l029-2",
+      "src": "/assets/demo/l029-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l029-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L029.option3.v1",
+          "sourceSvg": "/assets/images/l029-3.svg",
+          "description": "不理他"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L029",
+          "title": "朋友摔倒了，可以先说什么？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "朋友摔倒了，可以先说什么？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l029-3",
+      "src": "/assets/demo/l029-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l030-1.svg",
+      "bindings": [
+        {
+          "key": "listen.L030.option1.v1",
+          "sourceSvg": "/assets/images/l030-1.svg",
+          "description": "我可以等你玩好再玩吗？"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L030",
+          "title": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l030-1",
+      "src": "/assets/demo/l030-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l030-2.svg",
+      "bindings": [
+        {
+          "key": "listen.L030.option2.v1",
+          "sourceSvg": "/assets/images/l030-2.svg",
+          "description": "抢过来"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L030",
+          "title": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l030-2",
+      "src": "/assets/demo/l030-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/l030-3.svg",
+      "bindings": [
+        {
+          "key": "listen.L030.option3.v1",
+          "sourceSvg": "/assets/images/l030-3.svg",
+          "description": "大声喊"
+        }
+      ],
+      "questions": [
+        {
+          "id": "L030",
+          "title": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "objective": "听懂任务并选择符合情境的图片",
+          "prompt": "别人正在玩玩具，你也想玩，可以怎么说？",
+          "type": "picture_select",
+          "modelStory": null
+        }
+      ],
+      "id": "l030-3",
+      "src": "/assets/demo/l030-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "listen-scenes"
+    },
+    {
+      "sourceSvg": "/assets/images/s001-sleeping-cat.svg",
+      "bindings": [
+        {
+          "key": "speak.S001.scene.v1",
+          "sourceSvg": "/assets/images/s001-sleeping-cat.svg",
+          "description": "小猫在沙发上睡觉"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S001",
+          "title": "小猫在沙发上睡觉",
+          "objective": "看图表达小猫和它的动作",
+          "prompt": "你看到了什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s001-sleeping-cat",
+      "src": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
+      "status": "existing",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s002-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S002.scene.v2",
+          "sourceSvg": "/assets/images/s002-scene-draft-v2.svg",
+          "description": "草地和长椅旁，一个小女孩双手拿着跳绳，双脚离地。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S002",
+          "title": "小女孩在公园跳绳",
+          "objective": "看图表达小女孩跳绳的动作。",
+          "prompt": "小女孩在做什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s002-scene-draft-v2",
+      "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
+      "status": "existing",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s003-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S003.scene.v2",
+          "sourceSvg": "/assets/images/s003-scene-draft-v2.svg",
+          "description": "小朋友在水龙头下洗手。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S003",
+          "title": "小朋友在洗手",
+          "objective": "看图表达小朋友洗手的动作。",
+          "prompt": "图片里的小朋友在做什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s003-scene-draft-v2",
+      "src": "/assets/demo/s003-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s004-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S004.scene.v2",
+          "sourceSvg": "/assets/images/s004-scene-draft-v2.svg",
+          "description": "一位大人在厨房的锅旁拿着勺子。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S004",
+          "title": "妈妈在厨房做饭",
+          "objective": "看图表达人物所在地点与动作。",
+          "prompt": "妈妈在哪里？她在做什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s004-scene-draft-v2",
+      "src": "/assets/demo/s004-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s005-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S005.scene.v2",
+          "sourceSvg": "/assets/images/s005-scene-draft-v2.svg",
+          "description": "小狗在草地上朝球跑。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S005",
+          "title": "小狗在草地上追球",
+          "objective": "看图表达小狗朝球奔跑的动作。",
+          "prompt": "小狗在做什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s005-scene-draft-v2",
+      "src": "/assets/demo/s005-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s006-scene-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S006.scene.v2",
+          "sourceSvg": "/assets/images/s006-scene-v2.svg",
+          "description": "两个小朋友在一起搭积木"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S006",
+          "title": "两个小朋友搭积木",
+          "objective": "说说两人在做什么。",
+          "prompt": "他们在一起做什么？",
+          "type": "picture_description",
+          "modelStory": null
+        }
+      ],
+      "id": "s006-scene-v2",
+      "src": "/assets/demo/s006-scene-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s007-scene-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S007.scene.v2",
+          "sourceSvg": "/assets/images/s007-scene-v2.svg",
+          "description": "小朋友坐在桌边，手拿苹果靠近嘴边"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S007",
+          "title": "小朋友吃苹果",
+          "objective": "在原句中补充吃东西的地方。",
+          "prompt": "在哪里吃？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s007-scene-v2",
+      "src": "/assets/demo/s007-scene-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s008-scene-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S008.scene.v2",
+          "sourceSvg": "/assets/images/s008-scene-v2.svg",
+          "description": "一只小狗在草地上跑，旁边有一棵树"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S008",
+          "title": "小狗跑",
+          "objective": "在原句中补充跑步的地方。",
+          "prompt": "小狗在哪里跑？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s008-scene-v2",
+      "src": "/assets/demo/s008-scene-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s009-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S009.scene.v2",
+          "sourceSvg": "/assets/images/s009-scene-draft-v2.svg",
+          "description": "小朋友手持蜡笔，纸上画着一朵花。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S009",
+          "title": "小女孩画画",
+          "objective": "在画画的基础句中补充画的对象。",
+          "prompt": "她画了什么？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s009-scene-draft-v2",
+      "src": "/assets/demo/s009-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s010-scene-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S010.scene.v2",
+          "sourceSvg": "/assets/images/s010-scene-v2.svg",
+          "description": "两个小朋友一起搭积木城堡"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S010",
+          "title": "小朋友搭积木",
+          "objective": "在原句中补充一起搭的人。",
+          "prompt": "和谁一起搭？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s010-scene-v2",
+      "src": "/assets/demo/s010-scene-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s011-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S011.scene.v2",
+          "sourceSvg": "/assets/images/s011-scene-draft-v2.svg",
+          "description": "小猫低头靠近蓝色水碗，舌头接触水面。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S011",
+          "title": "小猫喝水",
+          "objective": "在小猫喝水的基础句中补充与水碗有关的位置。",
+          "prompt": "小猫在哪里喝水？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s011-scene-draft-v2",
+      "src": "/assets/demo/s011-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s012-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S012.scene.v2",
+          "sourceSvg": "/assets/images/s012-scene-draft-v2.svg",
+          "description": "小朋友弯腰看向桌子下面，头顶的气泡里有一个球。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S012",
+          "title": "男孩找球",
+          "objective": "结合找球情境，用自己的话表达可能的原因。",
+          "prompt": "他为什么在找球？",
+          "type": "sentence_expansion",
+          "modelStory": null
+        }
+      ],
+      "id": "s012-scene-draft-v2",
+      "src": "/assets/demo/s012-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s013-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S013.scene.v1",
+          "sourceSvg": "/assets/images/s013-scene.svg",
+          "description": "你今天在幼儿园玩了什么？"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S013",
+          "title": "你今天在幼儿园玩了什么？",
+          "objective": "用自己的话回应关于活动的问题。",
+          "prompt": "你今天在幼儿园玩了什么？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s013-scene",
+      "src": "/assets/demo/s013-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s014-scene-draft-v3.svg",
+      "bindings": [
+        {
+          "key": "speak.S014.scene.v3",
+          "sourceSvg": "/assets/images/s014-scene-draft-v3.svg",
+          "description": "两个小朋友坐在球的两旁，手靠近球。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S014",
+          "title": "你和谁一起玩？",
+          "objective": "说说和谁一起玩，不必说真实姓名。",
+          "prompt": "你和谁一起玩？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s014-scene-draft-v3",
+      "src": "/assets/demo/s014-scene-draft-v3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s015-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S015.scene.v2",
+          "sourceSvg": "/assets/images/s015-scene-draft-v2.svg",
+          "description": "小朋友身旁有积木、球和拼图。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S015",
+          "title": "你最喜欢哪个游戏？为什么？",
+          "objective": "说出喜欢的游戏并表达相关理由，接受不同偏好和说法。",
+          "prompt": "你最喜欢哪个游戏？为什么？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s015-scene-draft-v2",
+      "src": "/assets/demo/s015-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s016-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S016.scene.v2",
+          "sourceSvg": "/assets/images/s016-scene-draft-v2.svg",
+          "description": "小朋友在屋里，窗外下着雨，旁边有积木和画纸。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S016",
+          "title": "如果下雨不能出去玩，你还可以玩什么？",
+          "objective": "在假设不能外出时，表达一个室内活动的想法。",
+          "prompt": "如果下雨不能出去玩，你还可以玩什么？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s016-scene-draft-v2",
+      "src": "/assets/demo/s016-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s017-scene-draft-v2.svg",
+      "bindings": [
+        {
+          "key": "speak.S017.scene.v2",
+          "sourceSvg": "/assets/images/s017-scene-draft-v2.svg",
+          "description": "两个孩子站在一起，一位皱着眉、嘴角向下，另一位站在旁边。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S017",
+          "title": "朋友不开心，你可以说什么？",
+          "objective": "尝试用自己的话关心、询问或支持朋友。",
+          "prompt": "朋友不开心，你可以说什么？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s017-scene-draft-v2",
+      "src": "/assets/demo/s017-scene-draft-v2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s018-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S018.scene.v1",
+          "sourceSvg": "/assets/images/s018-scene.svg",
+          "description": "如果没听懂别人说的话，你可以怎么说？"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S018",
+          "title": "如果没听懂别人说的话，你可以怎么说？",
+          "objective": "想想怎样请对方帮助你听懂。",
+          "prompt": "如果没听懂别人说的话，你可以怎么说？",
+          "type": "question_answer",
+          "modelStory": null
+        }
+      ],
+      "id": "s018-scene",
+      "src": "/assets/demo/s018-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s019-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S019.scene.v1",
+          "sourceSvg": "/assets/images/s019-scene.svg",
+          "description": "加入小朋友的游戏"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S019",
+          "title": "加入小朋友的游戏",
+          "objective": "先提出加入，再回应对方。",
+          "prompt": "我们来聊一聊：加入小朋友的游戏。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s019-scene",
+      "src": "/assets/demo/s019-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s020-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S020.scene.v1",
+          "sourceSvg": "/assets/images/s020-scene.svg",
+          "description": "想借别人的玩具"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S020",
+          "title": "想借别人的玩具",
+          "objective": "先提出借用，再回应对方。",
+          "prompt": "我们来聊一聊：想借别人的玩具。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s020-scene",
+      "src": "/assets/demo/s020-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s021-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S021.scene.v1",
+          "sourceSvg": "/assets/images/s021-scene.svg",
+          "description": "等待玩具"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S021",
+          "title": "等待玩具",
+          "objective": "先表达轮流想法，再回应对方。",
+          "prompt": "我们来聊一聊：等待玩具。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s021-scene",
+      "src": "/assets/demo/s021-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s022-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S022.scene.v1",
+          "sourceSvg": "/assets/images/s022-scene.svg",
+          "description": "两人都想玩"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S022",
+          "title": "两人都想玩",
+          "objective": "先提出商量，再回应对方。",
+          "prompt": "我们来聊一聊：两人都想玩。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s022-scene",
+      "src": "/assets/demo/s022-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s023-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S023.scene.v1",
+          "sourceSvg": "/assets/images/s023-scene.svg",
+          "description": "朋友摔倒"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S023",
+          "title": "朋友摔倒",
+          "objective": "先表达关心，再回应对方。",
+          "prompt": "我们来聊一聊：朋友摔倒。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s023-scene",
+      "src": "/assets/demo/s023-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/s024-scene.svg",
+      "bindings": [
+        {
+          "key": "speak.S024.scene.v1",
+          "sourceSvg": "/assets/images/s024-scene.svg",
+          "description": "和朋友聊天"
+        }
+      ],
+      "questions": [
+        {
+          "id": "S024",
+          "title": "和朋友聊天",
+          "objective": "先提一个游戏问题，再接对方的话。",
+          "prompt": "我们来聊一聊：和朋友聊天。",
+          "type": "dialogue",
+          "modelStory": null
+        }
+      ],
+      "id": "s024-scene",
+      "src": "/assets/demo/s024-scene-comic-v1.jpg",
+      "status": "planned",
+      "batch": "speak"
+    },
+    {
+      "sourceSvg": "/assets/images/st001-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST001.card1.v2",
+          "sourceSvg": "/assets/images/st001-draft-v2-1.svg",
+          "description": "打开水龙头"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST001",
+          "title": "洗手",
+          "objective": "按合理顺序组织图片并尝试讲述故事",
+          "prompt": "请把图片排好，再讲一讲洗手。",
+          "type": "picture_order",
+          "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+        }
+      ],
+      "id": "st001-draft-v2-1",
+      "src": "/assets/demo/st001-girl-card1-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st001-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST001.card2.v2",
+          "sourceSvg": "/assets/images/st001-draft-v2-2.svg",
+          "description": "打湿双手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST001",
+          "title": "洗手",
+          "objective": "按合理顺序组织图片并尝试讲述故事",
+          "prompt": "请把图片排好，再讲一讲洗手。",
+          "type": "picture_order",
+          "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+        }
+      ],
+      "id": "st001-draft-v2-2",
+      "src": "/assets/demo/st001-girl-card2-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st001-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST001.card3.v2",
+          "sourceSvg": "/assets/images/st001-draft-v2-3.svg",
+          "description": "涂洗手液搓手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST001",
+          "title": "洗手",
+          "objective": "按合理顺序组织图片并尝试讲述故事",
+          "prompt": "请把图片排好，再讲一讲洗手。",
+          "type": "picture_order",
+          "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+        }
+      ],
+      "id": "st001-draft-v2-3",
+      "src": "/assets/demo/st001-girl-card3-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st001-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST001.card4.v2",
+          "sourceSvg": "/assets/images/st001-draft-v2-4.svg",
+          "description": "冲洗、关水、擦干"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST001",
+          "title": "洗手",
+          "objective": "按合理顺序组织图片并尝试讲述故事",
+          "prompt": "请把图片排好，再讲一讲洗手。",
+          "type": "picture_order",
+          "modelStory": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。"
+        }
+      ],
+      "id": "st001-draft-v2-4",
+      "src": "/assets/demo/st001-girl-card4-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st002-plant-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST002.card1.v2",
+          "sourceSvg": "/assets/images/st002-plant-v2-1.svg",
+          "description": "小女孩准备花盆，旁边有种子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST002",
+          "title": "种花",
+          "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲种花。",
+          "type": "picture_order",
+          "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        }
+      ],
+      "id": "st002-plant-v2-1",
+      "src": "/assets/demo/st002-plant-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st002-plant-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST002.card2.v2",
+          "sourceSvg": "/assets/images/st002-plant-v2-2.svg",
+          "description": "小女孩把一粒种子放入花盆"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST002",
+          "title": "种花",
+          "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲种花。",
+          "type": "picture_order",
+          "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        }
+      ],
+      "id": "st002-plant-v2-2",
+      "src": "/assets/demo/st002-plant-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st002-plant-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST002.card3.v2",
+          "sourceSvg": "/assets/images/st002-plant-v2-3.svg",
+          "description": "小女孩用水壶给花盆浇水"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST002",
+          "title": "种花",
+          "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲种花。",
+          "type": "picture_order",
+          "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        }
+      ],
+      "id": "st002-plant-v2-3",
+      "src": "/assets/demo/st002-plant-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st002-plant-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST002.card4.v2",
+          "sourceSvg": "/assets/images/st002-plant-v2-4.svg",
+          "description": "过了许多天，花盆里长出小芽"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST002",
+          "title": "种花",
+          "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲种花。",
+          "type": "picture_order",
+          "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        }
+      ],
+      "id": "st002-plant-v2-4",
+      "src": "/assets/demo/st002-plant-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st003-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST003.card1.v2",
+          "sourceSvg": "/assets/images/st003-draft-v2-1.svg",
+          "description": "准备鞋子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST003",
+          "title": "穿鞋出门",
+          "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲穿鞋出门。",
+          "type": "picture_order",
+          "modelStory": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
+        }
+      ],
+      "id": "st003-draft-v2-1",
+      "src": "/assets/demo/st003-girl-card1-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st003-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST003.card2.v2",
+          "sourceSvg": "/assets/images/st003-draft-v2-2.svg",
+          "description": "穿好鞋子"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST003",
+          "title": "穿鞋出门",
+          "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲穿鞋出门。",
+          "type": "picture_order",
+          "modelStory": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
+        }
+      ],
+      "id": "st003-draft-v2-2",
+      "src": "/assets/demo/st003-girl-card2-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st003-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST003.card3.v2",
+          "sourceSvg": "/assets/images/st003-draft-v2-3.svg",
+          "description": "和家长一起出门"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST003",
+          "title": "穿鞋出门",
+          "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲穿鞋出门。",
+          "type": "picture_order",
+          "modelStory": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
+        }
+      ],
+      "id": "st003-draft-v2-3",
+      "src": "/assets/demo/st003-girl-card3-gpt-v1.png",
+      "status": "existing",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st004-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST004.card1.v2",
+          "sourceSvg": "/assets/images/st004-draft-v2-1.svg",
+          "description": "准备纸笔"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST004",
+          "title": "画画",
+          "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲画画。",
+          "type": "picture_order",
+          "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        }
+      ],
+      "id": "st004-draft-v2-1",
+      "src": "/assets/demo/st004-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st004-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST004.card2.v2",
+          "sourceSvg": "/assets/images/st004-draft-v2-2.svg",
+          "description": "画出小花"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST004",
+          "title": "画画",
+          "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲画画。",
+          "type": "picture_order",
+          "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        }
+      ],
+      "id": "st004-draft-v2-2",
+      "src": "/assets/demo/st004-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st004-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST004.card3.v2",
+          "sourceSvg": "/assets/images/st004-draft-v2-3.svg",
+          "description": "涂上颜色"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST004",
+          "title": "画画",
+          "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲画画。",
+          "type": "picture_order",
+          "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        }
+      ],
+      "id": "st004-draft-v2-3",
+      "src": "/assets/demo/st004-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st004-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST004.card4.v2",
+          "sourceSvg": "/assets/images/st004-draft-v2-4.svg",
+          "description": "展示画作"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST004",
+          "title": "画画",
+          "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲画画。",
+          "type": "picture_order",
+          "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        }
+      ],
+      "id": "st004-draft-v2-4",
+      "src": "/assets/demo/st004-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st005-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST005.card1.v2",
+          "sourceSvg": "/assets/images/st005-draft-v2-1.svg",
+          "description": "洗手"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST005",
+          "title": "准备点心",
+          "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲准备点心。",
+          "type": "picture_order",
+          "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        }
+      ],
+      "id": "st005-draft-v2-1",
+      "src": "/assets/demo/st005-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st005-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST005.card2.v2",
+          "sourceSvg": "/assets/images/st005-draft-v2-2.svg",
+          "description": "把点心放盘中"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST005",
+          "title": "准备点心",
+          "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲准备点心。",
+          "type": "picture_order",
+          "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        }
+      ],
+      "id": "st005-draft-v2-2",
+      "src": "/assets/demo/st005-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st005-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST005.card4.v2",
+          "sourceSvg": "/assets/images/st005-draft-v2-4.svg",
+          "description": "整理桌面"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST005",
+          "title": "准备点心",
+          "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲准备点心。",
+          "type": "picture_order",
+          "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        }
+      ],
+      "id": "st005-draft-v2-4",
+      "src": "/assets/demo/st005-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st006-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST006.card1.v2",
+          "sourceSvg": "/assets/images/st006-draft-v2-1.svg",
+          "description": "看见外面下雨"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST006",
+          "title": "下雨带伞",
+          "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲下雨带伞。",
+          "type": "picture_order",
+          "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        }
+      ],
+      "id": "st006-draft-v2-1",
+      "src": "/assets/demo/st006-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st006-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST006.card2.v2",
+          "sourceSvg": "/assets/images/st006-draft-v2-2.svg",
+          "description": "拿好雨伞"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST006",
+          "title": "下雨带伞",
+          "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲下雨带伞。",
+          "type": "picture_order",
+          "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        }
+      ],
+      "id": "st006-draft-v2-2",
+      "src": "/assets/demo/st006-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st006-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST006.card3.v2",
+          "sourceSvg": "/assets/images/st006-draft-v2-3.svg",
+          "description": "和家长撑伞出门"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST006",
+          "title": "下雨带伞",
+          "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲下雨带伞。",
+          "type": "picture_order",
+          "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        }
+      ],
+      "id": "st006-draft-v2-3",
+      "src": "/assets/demo/st006-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st006-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST006.card4.v2",
+          "sourceSvg": "/assets/images/st006-draft-v2-4.svg",
+          "description": "到达后收伞"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST006",
+          "title": "下雨带伞",
+          "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲下雨带伞。",
+          "type": "picture_order",
+          "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        }
+      ],
+      "id": "st006-draft-v2-4",
+      "src": "/assets/demo/st006-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st007-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST007.card1.v2",
+          "sourceSvg": "/assets/images/st007-draft-v2-1.svg",
+          "description": "发现球不见了"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST007",
+          "title": "寻找小球",
+          "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲寻找小球。",
+          "type": "picture_order",
+          "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        }
+      ],
+      "id": "st007-draft-v2-1",
+      "src": "/assets/demo/st007-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st007-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST007.card2.v2",
+          "sourceSvg": "/assets/images/st007-draft-v2-2.svg",
+          "description": "和家长一起寻找"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST007",
+          "title": "寻找小球",
+          "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲寻找小球。",
+          "type": "picture_order",
+          "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        }
+      ],
+      "id": "st007-draft-v2-2",
+      "src": "/assets/demo/st007-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st007-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST007.card3.v2",
+          "sourceSvg": "/assets/images/st007-draft-v2-3.svg",
+          "description": "在椅子下发现球"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST007",
+          "title": "寻找小球",
+          "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲寻找小球。",
+          "type": "picture_order",
+          "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        }
+      ],
+      "id": "st007-draft-v2-3",
+      "src": "/assets/demo/st007-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st007-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST007.card4.v2",
+          "sourceSvg": "/assets/images/st007-draft-v2-4.svg",
+          "description": "把球收好"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST007",
+          "title": "寻找小球",
+          "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲寻找小球。",
+          "type": "picture_order",
+          "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        }
+      ],
+      "id": "st007-draft-v2-4",
+      "src": "/assets/demo/st007-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st008-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST008.card1.v2",
+          "sourceSvg": "/assets/images/st008-draft-v2-1.svg",
+          "description": "一起商量"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST008",
+          "title": "搭积木",
+          "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲搭积木。",
+          "type": "picture_order",
+          "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        }
+      ],
+      "id": "st008-draft-v2-1",
+      "src": "/assets/demo/st008-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st008-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST008.card2.v2",
+          "sourceSvg": "/assets/images/st008-draft-v2-2.svg",
+          "description": "分工搭建"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST008",
+          "title": "搭积木",
+          "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲搭积木。",
+          "type": "picture_order",
+          "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        }
+      ],
+      "id": "st008-draft-v2-2",
+      "src": "/assets/demo/st008-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st008-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST008.card3.v2",
+          "sourceSvg": "/assets/images/st008-draft-v2-3.svg",
+          "description": "共同调整"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST008",
+          "title": "搭积木",
+          "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲搭积木。",
+          "type": "picture_order",
+          "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        }
+      ],
+      "id": "st008-draft-v2-3",
+      "src": "/assets/demo/st008-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st008-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST008.card4.v2",
+          "sourceSvg": "/assets/images/st008-draft-v2-4.svg",
+          "description": "欣赏城堡"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST008",
+          "title": "搭积木",
+          "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲搭积木。",
+          "type": "picture_order",
+          "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        }
+      ],
+      "id": "st008-draft-v2-4",
+      "src": "/assets/demo/st008-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st009-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST009.card1.v2",
+          "sourceSvg": "/assets/images/st009-draft-v2-1.svg",
+          "description": "两人都想玩"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST009",
+          "title": "玩具轮流玩",
+          "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲玩具轮流玩。",
+          "type": "picture_order",
+          "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        }
+      ],
+      "id": "st009-draft-v2-1",
+      "src": "/assets/demo/st009-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st009-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST009.card2.v2",
+          "sourceSvg": "/assets/images/st009-draft-v2-2.svg",
+          "description": "提出轮流建议"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST009",
+          "title": "玩具轮流玩",
+          "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲玩具轮流玩。",
+          "type": "picture_order",
+          "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        }
+      ],
+      "id": "st009-draft-v2-2",
+      "src": "/assets/demo/st009-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st009-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST009.card3.v2",
+          "sourceSvg": "/assets/images/st009-draft-v2-3.svg",
+          "description": "一人玩另一人等待"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST009",
+          "title": "玩具轮流玩",
+          "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲玩具轮流玩。",
+          "type": "picture_order",
+          "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        }
+      ],
+      "id": "st009-draft-v2-3",
+      "src": "/assets/demo/st009-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st009-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST009.card4.v2",
+          "sourceSvg": "/assets/images/st009-draft-v2-4.svg",
+          "description": "交换玩具"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST009",
+          "title": "玩具轮流玩",
+          "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲玩具轮流玩。",
+          "type": "picture_order",
+          "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        }
+      ],
+      "id": "st009-draft-v2-4",
+      "src": "/assets/demo/st009-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st010-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST010.card1.v2",
+          "sourceSvg": "/assets/images/st010-draft-v2-1.svg",
+          "description": "注意到朋友低落"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST010",
+          "title": "朋友不开心",
+          "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲朋友不开心。",
+          "type": "picture_order",
+          "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        }
+      ],
+      "id": "st010-draft-v2-1",
+      "src": "/assets/demo/st010-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st010-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST010.card2.v2",
+          "sourceSvg": "/assets/images/st010-draft-v2-2.svg",
+          "description": "询问并听他说"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST010",
+          "title": "朋友不开心",
+          "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲朋友不开心。",
+          "type": "picture_order",
+          "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        }
+      ],
+      "id": "st010-draft-v2-2",
+      "src": "/assets/demo/st010-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st010-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST010.card3.v2",
+          "sourceSvg": "/assets/images/st010-draft-v2-3.svg",
+          "description": "提供陪伴"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST010",
+          "title": "朋友不开心",
+          "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲朋友不开心。",
+          "type": "picture_order",
+          "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        }
+      ],
+      "id": "st010-draft-v2-3",
+      "src": "/assets/demo/st010-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st010-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST010.card4.v2",
+          "sourceSvg": "/assets/images/st010-draft-v2-4.svg",
+          "description": "朋友表达感受"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST010",
+          "title": "朋友不开心",
+          "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲朋友不开心。",
+          "type": "picture_order",
+          "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        }
+      ],
+      "id": "st010-draft-v2-4",
+      "src": "/assets/demo/st010-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st011-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST011.card1.v2",
+          "sourceSvg": "/assets/images/st011-draft-v2-1.svg",
+          "description": "看今天需要的物品"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST011",
+          "title": "整理书包",
+          "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲整理书包。",
+          "type": "picture_order",
+          "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        }
+      ],
+      "id": "st011-draft-v2-1",
+      "src": "/assets/demo/st011-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st011-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST011.card2.v2",
+          "sourceSvg": "/assets/images/st011-draft-v2-2.svg",
+          "description": "整理书本"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST011",
+          "title": "整理书包",
+          "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲整理书包。",
+          "type": "picture_order",
+          "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        }
+      ],
+      "id": "st011-draft-v2-2",
+      "src": "/assets/demo/st011-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st011-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST011.card3.v2",
+          "sourceSvg": "/assets/images/st011-draft-v2-3.svg",
+          "description": "放好水杯"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST011",
+          "title": "整理书包",
+          "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲整理书包。",
+          "type": "picture_order",
+          "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        }
+      ],
+      "id": "st011-draft-v2-3",
+      "src": "/assets/demo/st011-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st011-draft-v2-4.svg",
+      "bindings": [
+        {
+          "key": "story.ST011.card4.v2",
+          "sourceSvg": "/assets/images/st011-draft-v2-4.svg",
+          "description": "检查并关好书包"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST011",
+          "title": "整理书包",
+          "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲整理书包。",
+          "type": "picture_order",
+          "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        }
+      ],
+      "id": "st011-draft-v2-4",
+      "src": "/assets/demo/st011-draft-v2-4-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st012-draft-v2-1.svg",
+      "bindings": [
+        {
+          "key": "story.ST012.card1.v2",
+          "sourceSvg": "/assets/images/st012-draft-v2-1.svg",
+          "description": "早上和家长出门"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST012",
+          "title": "分享一天",
+          "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲分享一天。",
+          "type": "picture_order",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        },
+        {
+          "id": "STR001",
+          "title": "讲讲小朋友的一天",
+          "objective": "看着按时间展示的图片，用自己的话讲述小朋友一天的主要事件。",
+          "prompt": "看着图片，讲一讲小朋友的一天。",
+          "type": "story_recall",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        }
+      ],
+      "id": "st012-draft-v2-1",
+      "src": "/assets/demo/st012-draft-v2-1-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st012-draft-v2-2.svg",
+      "bindings": [
+        {
+          "key": "story.ST012.card2.v2",
+          "sourceSvg": "/assets/images/st012-draft-v2-2.svg",
+          "description": "白天和朋友游戏"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST012",
+          "title": "分享一天",
+          "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲分享一天。",
+          "type": "picture_order",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        },
+        {
+          "id": "STR001",
+          "title": "讲讲小朋友的一天",
+          "objective": "看着按时间展示的图片，用自己的话讲述小朋友一天的主要事件。",
+          "prompt": "看着图片，讲一讲小朋友的一天。",
+          "type": "story_recall",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        }
+      ],
+      "id": "st012-draft-v2-2",
+      "src": "/assets/demo/st012-draft-v2-2-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    },
+    {
+      "sourceSvg": "/assets/images/st012-draft-v2-3.svg",
+      "bindings": [
+        {
+          "key": "story.ST012.card3.v2",
+          "sourceSvg": "/assets/images/st012-draft-v2-3.svg",
+          "description": "晚上回家分享"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ST012",
+          "title": "分享一天",
+          "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
+          "prompt": "请把图片排好，再讲一讲分享一天。",
+          "type": "picture_order",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        },
+        {
+          "id": "STR001",
+          "title": "讲讲小朋友的一天",
+          "objective": "看着按时间展示的图片，用自己的话讲述小朋友一天的主要事件。",
+          "prompt": "看着图片，讲一讲小朋友的一天。",
+          "type": "story_recall",
+          "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        }
+      ],
+      "id": "st012-draft-v2-3",
+      "src": "/assets/demo/st012-draft-v2-3-comic-v1.jpg",
+      "status": "planned",
+      "batch": "story"
+    }
+  ]
+}
