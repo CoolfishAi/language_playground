@@ -65,6 +65,68 @@
       ]
     },
     {
+      "id": "L009",
+      "title": "找出正在跳绳的小女孩",
+      "moduleId": "listen",
+      "skillId": "action_comprehension",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "听懂“找出正在跳绳的小女孩”并选择对应图片",
+      "prompt": {
+        "text": "找出正在跳绳的小女孩",
+        "audioKey": "listen.L009.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "注意小女孩在做什么"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里有绳子"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指着“跳绳”的图片说：我选这张。然后邀请孩子自己试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听任务并独立选图；重听本身不算提示。按需给额外线索，再需要时才示范；选错重试或额外线索记提示，直接指认记示范。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解“找出正在跳绳的小女孩”的关键对象、动作或关系",
+          "记录重听、额外提示和直接示范；不要把重听自动计为提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "跳绳",
+          "imageKey": "listen.L009.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "看书",
+          "imageKey": "listen.L009.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "画画",
+          "imageKey": "listen.L009.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
       "id": "S001",
       "title": "小猫在沙发上睡觉",
       "moduleId": "speak",
@@ -116,6 +178,63 @@
         {
           "text": "小猫为什么可能想休息？",
           "audioKey": "speak.S001.followup2.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
+    },
+    {
+      "id": "S002",
+      "title": "小女孩在公园跳绳",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "看图表达小女孩跳绳的动作。",
+      "prompt": {
+        "text": "小女孩在做什么？",
+        "audioKey": "speak.S002.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看她手里拿着什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "她拿着绳子，正在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：“小女孩在跳绳。”再邀请孩子用自己的话说。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己的表达，不要求逐字复述。地点与想象中的伙伴可选，不要求说出公园或固定伙伴。重听不自动算提示，记录实际线索与示范。",
+        "exampleAnswers": [
+          "跳绳",
+          "她在跳绳"
+        ],
+        "observationPoints": [
+          "看图表达小女孩跳绳的动作。",
+          "追问按意愿进行；记录额外帮助，不按速度或句长判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "sceneImageKey": "speak.S002.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小女孩在哪里跳绳？",
+          "audioKey": "speak.S002.followup1.v1"
+        },
+        {
+          "text": "她可能和谁一起玩？",
+          "audioKey": "speak.S002.followup2.v1"
         }
       ],
       "assessmentMode": "parent_review",
@@ -202,6 +321,81 @@
       "modelAudioKey": "story.ST001.model.v1",
       "recallPrompt": "请用自己的话讲讲这个故事。",
       "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST003",
+      "title": "穿鞋出门",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“穿鞋出门”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲穿鞋出门。",
+        "audioKey": "story.ST003.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“穿鞋出门”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“穿好鞋子”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。"
+        ],
+        "observationPoints": [
+          "排序是否表达“穿鞋出门”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 4,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST003.card1.v2",
+          "description": "准备鞋子"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST003.card2.v2",
+          "description": "穿好鞋子"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST003.card3.v2",
+          "description": "和家长一起出门"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3"
+          ]
+        ]
+      },
+      "modelStory": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。",
+      "modelAudioKey": "story.ST003.model.v2",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
     }
   ],
   "manifest": {
@@ -231,11 +425,43 @@
         "width": 1448,
         "height": 1086
       },
+      "listen.L009.option1.v2": {
+        "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩手握跳绳在跳",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L009.option2.v2": {
+        "src": "/assets/demo/l009-girl-read-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩拿着打开的书",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L009.option3.v2": {
+        "src": "/assets/demo/l009-girl-draw-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩手拿画笔画画",
+        "width": 1448,
+        "height": 1086
+      },
       "speak.S001.scene.v1": {
         "src": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
         "version": 1,
         "status": "draft",
         "alt": "小猫在沙发上睡觉",
+        "width": 1448,
+        "height": 1086
+      },
+      "speak.S002.scene.v2": {
+        "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "草地和长椅旁，一个小女孩双手拿着跳绳，双脚离地。",
         "width": 1448,
         "height": 1086
       },
@@ -268,6 +494,30 @@
         "version": 2,
         "status": "draft",
         "alt": "冲洗、关水、擦干",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST003.card1.v2": {
+        "src": "/assets/demo/st003-girl-card1-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "准备鞋子",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST003.card2.v2": {
+        "src": "/assets/demo/st003-girl-card2-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "穿好鞋子",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST003.card3.v2": {
+        "src": "/assets/demo/st003-girl-card3-gpt-v1.png",
+        "version": 2,
+        "status": "draft",
+        "alt": "和家长一起出门",
         "width": 1448,
         "height": 1086
       }

@@ -18,6 +18,17 @@ const artwork = { version: 1, generator: 'built-in-image_gen', model: null, imag
 })) };
 
 describe('draft demonstration content', () => {
+  it('expands the configured themes while retaining each source difficulty and version', () => {
+    const ids = ['L001','L009','S001','S002','ST001','ST003'];
+    const expanded = { ...artwork, images: questions.filter(q => ids.includes(q.id)).flatMap(collectReferences).filter(ref => ref.kind === 'images').map(ref => ({ key: ref.key, src: `/assets/demo/${ref.key}.png`, width: 800, height: 600, sourceSvg: manifest.images[ref.key as keyof typeof manifest.images].src, prompt: 'Isolated fixture', sha256: '0'.repeat(64) })) };
+    const bundle = buildDemoBundle(questions, manifest, expanded, () => true, ids);
+    expect(bundle.questions.map(q => q.id)).toEqual(ids);
+    expect(bundle.questions.map(q => q.difficulty)).toEqual([1,2,1,1,2,2]);
+    for (const q of bundle.questions) expect(q).toEqual(questions.find(source => source.id === q.id));
+    expect(Object.keys(bundle.manifest.images)).toHaveLength(15);
+    expect(() => buildDemoBundle(questions, manifest, expanded, () => true, [])).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, expanded, () => true, ['L001','L001'])).toThrow();
+  });
   it('keeps original drafts and uses only the three illustrated pilot exercises without audio', () => {
     const before = JSON.stringify(questions);
     const bundle = buildDemoBundle(questions, manifest, artwork, () => true);

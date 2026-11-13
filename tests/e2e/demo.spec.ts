@@ -5,6 +5,7 @@ import type { Page } from '@playwright/test';
 const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
 const speak = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/speak.json', 'utf8')));
 async function decodePictures(page: Page): Promise<void> {
+ mkdirSync('output/qa/demo', { recursive: true });
  for (const image of await page.locator('img').all()) {
   await image.scrollIntoViewIfNeeded();
   await image.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
@@ -19,7 +20,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await page.goto('/demo');
  await expect(page.getByText('草稿演示', { exact: true })).toBeVisible();
  await page.getByRole('link', { name: /听一听/ }).click();
- await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await page.locator('a[data-demo-exercise="L001"]').click();
  await page.getByRole('button', { name: '小狗', exact: true }).click();
  await page.getByRole('button', { name: '再试一次', exact: true }).click();
  await page.getByRole('button', { name: '提示', exact: true }).click();
@@ -38,7 +39,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
 
  await page.getByRole('link', { name: /说一说/ }).click();
- await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await page.locator('a[data-demo-exercise="S001"]').click();
  await page.getByRole('button', { name: '参考表达' }).click();
  const example = speak.find(question => question.id === 'S001')?.parentGuide.exampleAnswers.join('；');
  if (!example) throw new Error('Missing speak reference');
@@ -52,7 +53,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
 
  await page.getByRole('link', { name: /讲故事/ }).click();
- await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await page.locator('a[data-demo-exercise="ST001"]').click();
  const cards = page.getByRole('listitem');
  await expect(cards).toHaveCount(4);
  for (let i = 0; i < 4; i++) {
@@ -100,7 +101,7 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
  await page.goto('/demo/library');
  await expect(page.getByRole('heading', { name: '人物与插画 UI 库' })).toBeVisible();
  const images = page.getByRole('img');
- await expect(images).toHaveCount(5);
+ await expect(images).toHaveCount(12);
  for (const image of await images.all()) {
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate(element => element instanceof HTMLImageElement && element.complete && element.naturalWidth > 0)).toBe(true);
@@ -121,9 +122,90 @@ test('正式入口仍拒绝草稿，演示包不包含伪造语音或审核', as
  const demo = await page.request.get('/content/demo.json');
  const data = await demo.json();
  expect(data.kind).toBe('draft-demo');
- expect(data.questions).toHaveLength(3);
+ expect(data.questions).toHaveLength(6);
  expect(data.questions.every((q: { status: string; review?: unknown }) => q.status === 'draft' && !q.review)).toBe(true);
  expect(data.manifest.audio).toEqual({});
  await page.goto('/child/module/listen');
  await expect(page.getByRole('heading', { name: '这里的游戏还在准备中' })).toBeVisible();
+});
+
+async function sortCards(page: Page, count: number): Promise<void> {
+ const cards = page.getByRole('listitem');
+ for (let i = 0; i < count; i++) {
+  const id = `card${i + 1}`;
+  for (let tries = 0; tries < count; tries++) {
+   const order = await cards.evaluateAll(elements => elements.map(element => element.getAttribute('data-card-id')));
+   const position = order.indexOf(id);
+   if (position === i) break;
+   expect(position).toBeGreaterThan(i);
+   await page.locator(`[data-card-id="${id}"] [data-direction="up"]`).click();
+   await expect.poll(async () => (await cards.evaluateAll(elements => elements.map(element => element.getAttribute('data-card-id')))).indexOf(id)).toBe(position - 1);
+  }
+ }
+}
+async function settleAndReturn(page: Page): Promise<void> {
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await expect(page.getByRole('status').filter({ hasText: '你完成了这一题！' })).toBeVisible();
+ await page.getByRole('button', { name: '下一题' }).click();
+ await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await page.getByRole('link', { name: '返回首页', exact: true }).click();
+}
+
+test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原级别', async ({ page }) => {
+ await page.setViewportSize({ width: 375, height: 812 });
+ await page.goto('/demo/library');
+ await expect(page.locator('a[data-demo-exercise="L009"]')).toContainText('L2');
+ await page.locator('a[data-demo-exercise="L009"]').click();
+ await expect(page.getByRole('heading', { name: '找出正在跳绳的小女孩' })).toBeVisible();
+ await page.reload();
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/jump-mobile.png', fullPage: true });
+ await page.getByRole('button', { name: '跳绳', exact: true }).click();
+ await settleAndReturn(page);
+ await page.getByRole('link', { name: /听一听/ }).click();
+ await expect(page.getByLabel('当前关卡')).toContainText('L1');
+ await page.goto('/demo/child/module/speak');
+ await page.locator('a[data-demo-exercise="S002"]').click();
+ await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/action-mobile.png', fullPage: true });
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await settleAndReturn(page);
+ await page.goto('/demo/child/module/story');
+ await page.locator('a[data-demo-exercise="ST003"]').click();
+ await expect(page.getByRole('listitem')).toHaveCount(3);
+ await sortCards(page, 3);
+ await page.getByRole('button', { name: '排好了' }).click();
+ await page.getByRole('button', { name: '看示范故事' }).click();
+ const question = story.find(q => q.id === 'ST003');
+ if (!question || !('modelStory' in question)) throw new Error('Missing model');
+ await expect(page.getByText(question.modelStory, { exact: true })).toBeVisible();
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/shoes-mobile.png', fullPage: true });
+ expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+ await page.getByRole('button', { name: '示范后完成', exact: true }).click();
+ await settleAndReturn(page);
+ await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();
+ await page.getByRole('link', { name: '家长入口' }).click();
+ await page.getByLabel('3 + 4 = ?').fill('7');
+ await page.getByRole('button', { name: '进入家长模式' }).click();
+ await page.getByRole('link', { name: '训练历史', exact: true }).click();
+ for (const id of ['L009','S002','ST003']) await expect(page.getByText(`题目 ${id}`, { exact: true })).toBeVisible();
+});
+
+test('连续演示保留两题流程，下一题刷新后仍可完成', async ({ page }) => {
+ const firstQuestion = speak.find(question => question.id === 'S001');
+ if (!firstQuestion) throw new Error('Missing first speak theme');
+ await page.goto('/demo/child/module/speak');
+ await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await expect(page.getByRole('heading', { name: firstQuestion.prompt.text })).toBeVisible();
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await page.getByRole('button', { name: '下一题' }).click();
+ await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
+ await page.reload();
+ await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await settleAndReturn(page);
+ await expect(page.getByText(/今天完成 1 次.*2 颗星星/)).toBeVisible();
 });

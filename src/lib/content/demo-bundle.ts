@@ -6,6 +6,7 @@ const artworkSchema = z.strictObject({
   version: z.literal(1), generator: z.literal('built-in-image_gen'), model: z.string().nullable(),
   images: z.array(z.strictObject({ key: z.string().min(1), src: z.string().regex(/^\/assets\/demo\/[A-Za-z0-9._-]+\.(png|jpe?g)$/), width: z.number().int().positive(), height: z.number().int().positive(), sourceSvg: z.string().min(1), prompt: z.string().min(1), sha256: z.string().regex(/^[a-f0-9]{64}$/) })),
 });
+export const demoCourseSelectionSchema = z.strictObject({ version: z.literal(1), exerciseIds: z.array(z.string().min(1)).min(1).refine(ids => new Set(ids).size === ids.length, 'Duplicate demo exercise IDs') });
 export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.literal('draft-demo'), questions: z.array(exerciseSchema).min(1), manifest: manifestSchema }).superRefine((bundle, ctx) => {
   const fail = (message: string): void => { ctx.addIssue({ code: 'custom', message }); };
   if (new Set(bundle.questions.map(q => q.id)).size !== bundle.questions.length) fail('Duplicate demo IDs');
@@ -21,12 +22,13 @@ export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.
 export type DemoBundle = z.infer<typeof demoBundleSchema>;
 export function parseDemoBundle(input: unknown): DemoBundle { return demoBundleSchema.parse(input); }
 
-export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean): DemoBundle {
+export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean, exerciseIds: readonly string[] = ['L001', 'S001', 'ST001']): DemoBundle {
   const all = validateBank(input);
   const source = manifestSchema.parse(manifestInput);
   const artwork = artworkSchema.parse(artworkInput);
   if (new Set(artwork.images.map(image => image.key)).size !== artwork.images.length) throw new Error('Duplicate demo image keys');
-  const questions = ['L001', 'S001', 'ST001'].map(id => {
+  const selection = demoCourseSelectionSchema.parse({ version: 1, exerciseIds });
+  const questions = selection.exerciseIds.map(id => {
     const question = all.find(q => q.id === id);
     if (!question) throw new Error(`Missing pilot exercise: ${id}`);
     return question;
