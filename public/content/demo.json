@@ -1119,6 +1119,912 @@
       ]
     },
     {
+      "id": "L019",
+      "title": "先拿苹果，再把苹果放进盘子",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+        "audioKey": "listen.L019.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组第一张和第二张，苹果和盘子发生了什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先拿苹果，再把苹果放进盘子。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先拿苹果再放进盘子的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "正确顺序",
+          "frames": [
+            {
+              "imageKey": "listen.L019.take-table.v2",
+              "description": "拿苹果"
+            },
+            {
+              "imageKey": "listen.L019.place-plate.v2",
+              "description": "把苹果放进盘子"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先放盘子再拿苹果",
+          "frames": [
+            {
+              "imageKey": "listen.L019.place-plate.v2",
+              "description": "把苹果放进盘子"
+            },
+            {
+              "imageKey": "listen.L019.take-plate.v2",
+              "description": "拿苹果"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "只拿苹果",
+          "frames": [
+            {
+              "imageKey": "listen.L019.take-table.v2",
+              "description": "拿苹果"
+            },
+            {
+              "imageKey": "listen.L019.hold.v2",
+              "description": "拿着苹果"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L020",
+      "title": "先拿蓝色积木，再把红色积木放进盒子",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+        "audioKey": "listen.L020.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组第一张和第二张，积木是什么颜色？发生了什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先拿蓝色积木，再把红色积木放进盒子。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先拿蓝色积木再把红色积木放进盒子的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "蓝积木后红积木入盒",
+          "frames": [
+            {
+              "imageKey": "listen.L020.blue-pick.v2",
+              "description": "拿蓝色积木"
+            },
+            {
+              "imageKey": "listen.L020.red-in-box.v2",
+              "description": "把红色积木放进盒子"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "反向",
+          "frames": [
+            {
+              "imageKey": "listen.L020.red-in-box.v2",
+              "description": "把红色积木放进盒子"
+            },
+            {
+              "imageKey": "listen.L020.blue-after-red.v2",
+              "description": "拿蓝色积木"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "只拿红积木",
+          "frames": [
+            {
+              "imageKey": "listen.L020.red-pick.v2",
+              "description": "拿红色积木"
+            },
+            {
+              "imageKey": "listen.L020.red-hold.v2",
+              "description": "拿着红色积木"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L021",
+      "title": "先把书放在桌上，再拿起球",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+        "audioKey": "listen.L021.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组左边和右边，书和球分别发生了什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先把书放在桌上，再拿起球。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先把书放在桌上再拿起球的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "放书后拿球",
+          "frames": [
+            {
+              "imageKey": "listen.L021.place-book.v2",
+              "description": "把书放在桌上"
+            },
+            {
+              "imageKey": "listen.L021.pick-ball-after-book.v2",
+              "description": "拿起球"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先拿球",
+          "frames": [
+            {
+              "imageKey": "listen.L021.pick-ball-first.v2",
+              "description": "拿起球"
+            },
+            {
+              "imageKey": "listen.L021.place-book-after-ball.v2",
+              "description": "把书放在桌上"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "只放书",
+          "frames": [
+            {
+              "imageKey": "listen.L021.place-book.v2",
+              "description": "把书放在桌上"
+            },
+            {
+              "imageKey": "listen.L021.book-stays.v2",
+              "description": "书留在桌上"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L022",
+      "title": "小朋友先穿鞋，再出门",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先穿鞋再出门的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+        "audioKey": "listen.L022.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组左边和右边，小朋友在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先穿鞋，再出门。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先穿鞋再出门的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "穿鞋后出门",
+          "frames": [
+            {
+              "imageKey": "listen.L022.shoe.v2",
+              "description": "穿鞋"
+            },
+            {
+              "imageKey": "listen.L022.door.v2",
+              "description": "出门"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先出门",
+          "frames": [
+            {
+              "imageKey": "listen.L022.door.v2",
+              "description": "出门"
+            },
+            {
+              "imageKey": "listen.L022.shoe.v2",
+              "description": "穿鞋"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "先睡觉",
+          "frames": [
+            {
+              "imageKey": "listen.L022.option3.frame1.v1",
+              "description": "睡觉"
+            },
+            {
+              "imageKey": "listen.L022.option3.frame2.v1",
+              "description": "继续睡觉"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L023",
+      "title": "小朋友先洗手，再吃点心",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先洗手再吃点心的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+        "audioKey": "listen.L023.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组的第一张和第二张，小朋友分别在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先洗手，再吃点心。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先洗手再吃点心的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 4,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "洗手后吃点心",
+          "frames": [
+            {
+              "imageKey": "listen.L023.option1.frame1.v1",
+              "description": "洗手"
+            },
+            {
+              "imageKey": "story.ST005.card3.v2",
+              "description": "吃点心"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先吃点心",
+          "frames": [
+            {
+              "imageKey": "story.ST005.card3.v2",
+              "description": "吃点心"
+            },
+            {
+              "imageKey": "listen.L023.option2.frame2.v1",
+              "description": "洗手"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "只洗手",
+          "frames": [
+            {
+              "imageKey": "listen.L023.option3.frame1.v1",
+              "description": "洗手"
+            },
+            {
+              "imageKey": "listen.L023.dry-hands.v2",
+              "description": "擦干双手"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L024",
+      "title": "先给小猫倒水，再把水碗放在地上",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+      "prompt": {
+        "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+        "audioKey": "listen.L024.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，先做什么，再做什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每组第一张和第二张，分别在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着两张图示范：“先倒水，再把水碗放在地上。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "听懂先给小猫倒水再把水碗放在地上的顺序并选择对应图片组。",
+          "观察是否注意两格顺序及动作；记录实际线索和示范，不推断真实动作完成"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "倒水后放碗",
+          "frames": [
+            {
+              "imageKey": "listen.L024.pour.v2",
+              "description": "给小猫倒水"
+            },
+            {
+              "imageKey": "listen.L024.ground.v2",
+              "description": "把水碗放在地上"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先放碗",
+          "frames": [
+            {
+              "imageKey": "listen.L024.ground.v2",
+              "description": "把水碗放在地上"
+            },
+            {
+              "imageKey": "listen.L024.pour.v2",
+              "description": "给小猫倒水"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "只倒水",
+          "frames": [
+            {
+              "imageKey": "listen.L024.pour.v2",
+              "description": "给小猫倒水"
+            },
+            {
+              "imageKey": "listen.L024.hold.v2",
+              "description": "拿着水碗"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L025",
+      "title": "外面下雨了，小朋友为什么拿伞？",
+      "moduleId": "listen",
+      "skillId": "cause_effect",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "联系下雨和挡雨，在给定图片中选择相关画面。",
+      "prompt": {
+        "text": "外面下雨了，小朋友为什么拿伞？",
+        "audioKey": "listen.L025.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听，外面是什么天气？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图里，小朋友用伞挡住了雨？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指图示范：“下雨了，伞挡雨，衣服就不容易淋湿。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中伞也可遮阳，下雨时也可能有太阳或很热；接纳其他合理解释，画面和答案仍需审核。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "观察孩子如何理解情境和图片，不要求复述或真实操作",
+          "记录实际帮助，不按速度判断；多解及图意需人工复核"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "防止淋湿",
+          "imageKey": "listen.L025.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "因为很热",
+          "imageKey": "listen.L025.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "因为太阳大",
+          "imageKey": "listen.L025.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L026",
+      "title": "小猫饿了，它可能会做什么？",
+      "moduleId": "listen",
+      "skillId": "cause_effect",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "联系小猫饥饿与吃东西，在给定图片中选择相关画面。",
+      "prompt": {
+        "text": "小猫饿了，它可能会做什么？",
+        "audioKey": "listen.L026.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听，小猫怎么了？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看每张图，小猫在做什么？哪一张和肚子饿有关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指图示范：“小猫饿了，可以吃猫粮。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中猫饿时也可能做其他事；接纳合理解释，图片和答案仍需审核。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "观察孩子如何理解情境和图片，不要求复述或真实操作",
+          "记录实际帮助，不按速度判断；多解及图意需人工复核"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "吃猫粮",
+          "imageKey": "listen.L026.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "睡觉",
+          "imageKey": "listen.L026.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "游泳",
+          "imageKey": "listen.L026.swimming.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L027",
+      "title": "杯子里的水洒出来了，先做什么？",
+      "moduleId": "listen",
+      "skillId": "cause_effect",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "在少量水洒在桌面的预设情境中选择处理水迹的动作。",
+      "prompt": {
+        "text": "杯子里的水洒出来了，先做什么？",
+        "audioKey": "listen.L027.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看桌上发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "哪张图里，小朋友正在处理桌上的水？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指图示范：“这张图里，小朋友拿抹布擦水。”再邀请孩子自己选择。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中告诉大人或先扶稳杯子也可能合理；热水、电器、碎玻璃或地面湿滑时由大人处理。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "观察孩子如何理解情境和图片，不要求复述或真实操作",
+          "记录实际帮助，不按速度判断；多解及图意需人工复核"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "拿抹布擦水",
+          "imageKey": "listen.L027.option1.v2"
+        },
+        {
+          "id": "option2",
+          "label": "继续倒水",
+          "imageKey": "listen.L027.option2.v2"
+        },
+        {
+          "id": "option3",
+          "label": "跑开",
+          "imageKey": "listen.L027.option3.v2"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L028",
+      "title": "找不到妈妈时，可以怎么做？",
+      "moduleId": "listen",
+      "skillId": "social_comprehension",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "听懂任务并选择符合情境的图片",
+      "prompt": {
+        "text": "找不到妈妈时，可以怎么做？",
+        "audioKey": "listen.L028.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听任务，注意关键词。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看图片里的物品和动作。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长示范选择，再邀请孩子试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解任务中的词语或动作",
+          "是否需要重听或提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "留在安全的地方并找老师帮忙",
+          "imageKey": "listen.L028.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "跟陌生人走",
+          "imageKey": "listen.L028.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "自己乱跑",
+          "imageKey": "listen.L028.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L029",
+      "title": "朋友摔倒了，可以先说什么？",
+      "moduleId": "listen",
+      "skillId": "social_comprehension",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "听懂任务并选择符合情境的图片",
+      "prompt": {
+        "text": "朋友摔倒了，可以先说什么？",
+        "audioKey": "listen.L029.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听任务，注意关键词。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看图片里的物品和动作。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长示范选择，再邀请孩子试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解任务中的词语或动作",
+          "是否需要重听或提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "你还好吗？我去叫老师",
+          "imageKey": "listen.L029.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "哈哈",
+          "imageKey": "listen.L029.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "不理他",
+          "imageKey": "listen.L029.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "L030",
+      "title": "别人正在玩玩具，你也想玩，可以怎么说？",
+      "moduleId": "listen",
+      "skillId": "social_comprehension",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "听懂任务并选择符合情境的图片",
+      "prompt": {
+        "text": "别人正在玩玩具，你也想玩，可以怎么说？",
+        "audioKey": "listen.L030.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听任务，注意关键词。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看图片里的物品和动作。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长示范选择，再邀请孩子试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子听音选择；需要时逐步提示。可以讨论其他安全、合理的做法。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否理解任务中的词语或动作",
+          "是否需要重听或提示"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "我可以等你玩好再玩吗？",
+          "imageKey": "listen.L030.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "抢过来",
+          "imageKey": "listen.L030.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "大声喊",
+          "imageKey": "listen.L030.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
       "id": "LA001",
       "title": "把红球放进盒子",
       "moduleId": "listen",
@@ -3279,6 +4185,358 @@
         "version": 1,
         "status": "draft",
         "alt": "给妈妈球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L019.take-table.v2": {
+        "src": "/assets/demo/l019-take-table-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "手拿起桌上的苹果",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L019.place-plate.v2": {
+        "src": "/assets/demo/l019-place-plate-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "手将苹果放到盘中",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L019.take-plate.v2": {
+        "src": "/assets/demo/l019-take-plate-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "手从盘上拿起苹果",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L019.hold.v2": {
+        "src": "/assets/demo/l019-hold-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "手拿着苹果，盘子在旁边",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L020.blue-pick.v2": {
+        "src": "/assets/demo/l020-blue-pick-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友拿着蓝色积木，旁边是空盒",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L020.red-in-box.v2": {
+        "src": "/assets/demo/l020-red-in-box-draft-v2-comic-v2.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友把红色积木放向盒内",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L020.blue-after-red.v2": {
+        "src": "/assets/demo/l020-blue-after-red-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友拿着蓝色积木，盒内有红积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L020.red-pick.v2": {
+        "src": "/assets/demo/l020-red-pick-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友从桌面拿起红色积木",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L020.red-hold.v2": {
+        "src": "/assets/demo/l020-red-hold-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友拿着红色积木，旁边是空盒",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L021.place-book.v2": {
+        "src": "/assets/demo/l021-place-book-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友把书放向桌面",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L021.pick-ball-after-book.v2": {
+        "src": "/assets/demo/l021-pick-ball-after-book-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书在桌上，小朋友拿起球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L021.pick-ball-first.v2": {
+        "src": "/assets/demo/l021-pick-ball-first-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书在地上，小朋友拿起球",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L021.place-book-after-ball.v2": {
+        "src": "/assets/demo/l021-place-book-after-ball-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友拿着球并把书放向桌面",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L021.book-stays.v2": {
+        "src": "/assets/demo/l021-book-stays-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "书和球留在桌上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L022.shoe.v2": {
+        "src": "/assets/demo/l022-shoe-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友坐着穿鞋",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L022.door.v2": {
+        "src": "/assets/demo/l022-door-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友从打开的门向外走",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L022.option3.frame1.v1": {
+        "src": "/assets/demo/seq-13-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "睡觉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L022.option3.frame2.v1": {
+        "src": "/assets/demo/seq-14-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "继续睡觉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L023.option1.frame1.v1": {
+        "src": "/assets/demo/seq-15-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "洗手",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST005.card3.v2": {
+        "src": "/assets/demo/st005-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "坐好吃点心",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L023.option2.frame2.v1": {
+        "src": "/assets/demo/seq-15-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "洗手",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L023.option3.frame1.v1": {
+        "src": "/assets/demo/seq-15-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "洗手",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L023.dry-hands.v2": {
+        "src": "/assets/demo/l023-dry-hands-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "双手用毛巾擦干",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L024.pour.v2": {
+        "src": "/assets/demo/l024-pour-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友向小猫的碗倒水",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L024.ground.v2": {
+        "src": "/assets/demo/l024-ground-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友把水碗放在地上",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L024.hold.v2": {
+        "src": "/assets/demo/l024-hold-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友端着水碗",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L025.option1.v2": {
+        "src": "/assets/demo/l025-1-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "雨中小朋友站在伞下",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L025.option2.v2": {
+        "src": "/assets/demo/l025-2-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "太阳下小朋友旁边有汗滴和热浪",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L025.option3.v2": {
+        "src": "/assets/demo/l025-3-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "阳光下小朋友站在伞下",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L026.option1.v1": {
+        "src": "/assets/demo/l026-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "吃猫粮",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L026.option2.v1": {
+        "src": "/assets/demo/l026-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "睡觉",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L026.swimming.v2": {
+        "src": "/assets/demo/l026-swimming-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小猫在水中划动前爪",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L027.option1.v2": {
+        "src": "/assets/demo/l027-1-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友拿抹布擦桌上的水",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L027.option2.v2": {
+        "src": "/assets/demo/l027-2-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友继续往桌上倒水",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L027.option3.v2": {
+        "src": "/assets/demo/l027-3-draft-v2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小朋友离开有水的桌子",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L028.option1.v1": {
+        "src": "/assets/demo/l028-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "留在安全的地方并找老师帮忙",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L028.option2.v1": {
+        "src": "/assets/demo/l028-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "跟陌生人走",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L028.option3.v1": {
+        "src": "/assets/demo/l028-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "自己乱跑",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L029.option1.v1": {
+        "src": "/assets/demo/l029-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "你还好吗？我去叫老师",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L029.option2.v1": {
+        "src": "/assets/demo/l029-2-comic-v2.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "哈哈",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L029.option3.v1": {
+        "src": "/assets/demo/l029-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "不理他",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L030.option1.v1": {
+        "src": "/assets/demo/l030-1-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "我可以等你玩好再玩吗？",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L030.option2.v1": {
+        "src": "/assets/demo/l030-2-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "抢过来",
+        "width": 1448,
+        "height": 1086
+      },
+      "listen.L030.option3.v1": {
+        "src": "/assets/demo/l030-3-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "大声喊",
         "width": 1448,
         "height": 1086
       },
