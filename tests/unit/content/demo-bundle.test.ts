@@ -1,0 +1,43 @@
+import { describe, expect, it } from 'vitest';
+import { buildDemoBundle, parseDemoBundle } from '../../../src/lib/content/demo-bundle';
+import { parsePublishedBundle } from '../../../src/lib/content/published-bundle';
+import { collectReferences } from '../../../src/lib/content/assets';
+import { validateBank } from '../../../src/lib/content/schema';
+import listen from '../../../content/question-bank/listen.json';
+import speak from '../../../content/question-bank/speak.json';
+import story from '../../../content/question-bank/story.json';
+import manifest from '../../../content/manifest.json';
+
+const questions = validateBank([...listen, ...speak, ...story]);
+const pilot = questions.filter(q => ['L001', 'S001', 'ST001'].includes(q.id));
+const references = pilot.flatMap(collectReferences).filter(ref => ref.kind === 'images');
+const artwork = { version: 1, generator: 'built-in-image_gen', model: null, images: references.map(ref => ({
+  key: ref.key, src: `/assets/demo/${ref.key}.png`, width: 800, height: 600,
+  sourceSvg: manifest.images[ref.key as keyof typeof manifest.images].src,
+  prompt: 'Isolated fixture, not generated artwork', sha256: '0'.repeat(64),
+})) };
+
+describe('draft demonstration content', () => {
+  it('keeps original drafts and uses only the three illustrated pilot exercises without audio', () => {
+    const before = JSON.stringify(questions);
+    const bundle = buildDemoBundle(questions, manifest, artwork, () => true);
+    expect(bundle.questions.map(q => q.id)).toEqual(['L001', 'S001', 'ST001']);
+    expect(bundle.questions.every(q => q.status === 'draft' && !q.review)).toBe(true);
+    expect(bundle.manifest.audio).toEqual({});
+    expect(Object.keys(bundle.manifest.images)).toHaveLength(8);
+    expect(Object.values(bundle.manifest.images).every(image => image.src.startsWith('/assets/demo/') && image.status === 'draft')).toBe(true);
+    expect(JSON.stringify(questions)).toBe(before);
+    expect(parseDemoBundle(bundle)).toEqual(bundle);
+    expect(() => parsePublishedBundle(bundle)).toThrow();
+  });
+  it('rejects incomplete or missing artwork and missing pilot content', () => {
+    expect(() => buildDemoBundle(questions, manifest, { ...artwork, images: artwork.images.slice(1) }, () => true)).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, artwork, () => false)).toThrow();
+    expect(() => buildDemoBundle(questions.filter(q => q.id !== 'ST001'), manifest, artwork, () => true)).toThrow();
+  });
+  it('rejects fake publication and ungenerated SVG substitutes in the demo catalog', () => {
+    const bundle = buildDemoBundle(questions, manifest, artwork, () => true);
+    expect(() => parseDemoBundle({ ...bundle, questions: bundle.questions.map(q => ({ ...q, status: 'published', review: { reviewer: 'fake', reviewedAt: '2026-01-01T00:00:00Z' } })) })).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, { ...artwork, images: artwork.images.map(image => ({ ...image, src: image.sourceSvg })) }, () => true)).toThrow();
+  });
+});

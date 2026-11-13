@@ -19,9 +19,10 @@
     "validate:content": "node --experimental-strip-types scripts/validate-content.ts",
     "validate:assets": "node --experimental-strip-types scripts/validate-assets.ts",
     "build:question-index": "node --experimental-strip-types scripts/build-question-index.ts",
-    "predev": "pnpm build:published",
-    "prebuild": "pnpm build:published",
+    "predev": "pnpm build:published && pnpm build:demo",
+    "prebuild": "pnpm build:published && pnpm build:demo",
     "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
+    "build:demo": "node --experimental-strip-types scripts/build-demo-content.ts",
     "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
     "test:e2e:compat": "playwright test --config playwright.compat.config.ts",
     "test:e2e:webkit:remote": "playwright test --config playwright.webkit-remote.config.ts"

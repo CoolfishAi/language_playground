@@ -1,0 +1,22 @@
+'use client';
+import { createContext, useContext, type ReactNode } from 'react';
+import Link from 'next/link';
+import { getBrowserRepository, type AppRepository } from '@/lib/db';
+import { parsePublishedBundle, type PublishedBundle } from '@/lib/content/published-bundle';
+import { parseDemoBundle } from '@/lib/content/demo-bundle';
+
+interface AppRuntime {
+  demo: boolean;
+  contentUrl: string;
+  href(path: string): string;
+  getRepository(): AppRepository;
+  parseBundle(input: unknown): PublishedBundle;
+}
+const published: AppRuntime = { demo: false, contentUrl: '/content/published.json', href: path => path, getRepository: () => getBrowserRepository(), parseBundle: parsePublishedBundle };
+const draftDemo: AppRuntime = { demo: true, contentUrl: '/content/demo.json', href: path => `/demo${path}`, getRepository: () => getBrowserRepository('demo'), parseBundle: parseDemoBundle };
+const RuntimeContext = createContext<AppRuntime>(published);
+export function useAppRuntime(): AppRuntime { return useContext(RuntimeContext); }
+export function DemoRuntimeProvider({ children }: { children: ReactNode }): React.JSX.Element { return <RuntimeContext.Provider value={draftDemo}>{children}</RuntimeContext.Provider>; }
+export function DemoNotice(): React.JSX.Element {
+ return <aside className="bg-amber-50 border-b border-amber-200 px-4 py-3 text-sm text-slate-700"><div className="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2"><span><strong>草稿演示</strong> · 请家长朗读，正式配音待补 · 演示记录单独保存</span><nav className="flex gap-4"><Link className="inline-flex min-h-12 items-center underline" href="/demo/library">人物 UI 库</Link><Link className="inline-flex min-h-12 items-center underline" href="/child">返回正式入口</Link></nav></div></aside>;
+}

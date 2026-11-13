@@ -1,0 +1,129 @@
+import { expect, test } from '../fixtures/child/test';
+import { mkdirSync, readFileSync } from 'node:fs';
+import { exerciseSchema } from '../../src/lib/content/schema';
+import type { Page } from '@playwright/test';
+const story = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/story.json', 'utf8')));
+const speak = exerciseSchema.array().parse(JSON.parse(readFileSync('content/question-bank/speak.json', 'utf8')));
+async function decodePictures(page: Page): Promise<void> {
+ for (const image of await page.locator('img').all()) {
+  await image.scrollIntoViewIfNeeded();
+  await image.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
+ }
+ await page.evaluate(() => window.scrollTo(0, 0));
+}
+
+test('草稿演示三模块完整结算、刷新恢复、家长历史和正式数据隔离', async ({ page }) => {
+ await page.setViewportSize({ width: 375, height: 812 });
+ const media: string[] = [];
+ page.on('request', request => { if (/\.(mp3|wav|aac)(\?|$)/.test(request.url())) media.push(request.url()); });
+ await page.goto('/demo');
+ await expect(page.getByText('草稿演示', { exact: true })).toBeVisible();
+ await page.getByRole('link', { name: /听一听/ }).click();
+ await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await page.getByRole('button', { name: '小狗', exact: true }).click();
+ await page.getByRole('button', { name: '再试一次', exact: true }).click();
+ await page.getByRole('button', { name: '提示', exact: true }).click();
+ await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
+ await page.reload();
+ await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
+ await expect(page.getByRole('button', { name: '播放音频' })).toHaveCount(0);
+ mkdirSync('output/qa/demo', { recursive: true });
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/listen-mobile.png', fullPage: true });
+ await page.getByRole('button', { name: '小猫', exact: true }).click();
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await page.getByRole('button', { name: '下一题' }).click();
+ await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await page.getByRole('link', { name: '返回首页', exact: true }).click();
+
+ await page.getByRole('link', { name: /说一说/ }).click();
+ await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ await page.getByRole('button', { name: '参考表达' }).click();
+ const example = speak.find(question => question.id === 'S001')?.parentGuide.exampleAnswers.join('；');
+ if (!example) throw new Error('Missing speak reference');
+ await expect(page.getByText(example, { exact: true })).toBeVisible();
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/speak-mobile.png', fullPage: true });
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await page.getByRole('button', { name: '下一题' }).click();
+ await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await page.getByRole('link', { name: '返回首页', exact: true }).click();
+
+ await page.getByRole('link', { name: /讲故事/ }).click();
+ await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ const cards = page.getByRole('listitem');
+ await expect(cards).toHaveCount(4);
+ for (let i = 0; i < 4; i++) {
+  const id = `card${i + 1}`;
+  for (let tries = 0; tries < 4; tries++) {
+   const order = await cards.evaluateAll(elements => elements.map(element => element.getAttribute('data-card-id')));
+   const position = order.indexOf(id);
+   if (position === i) break;
+   expect(position).toBeGreaterThan(i);
+   await page.locator(`[data-card-id="${id}"] [data-direction="up"]`).click();
+   await expect.poll(async () => (await cards.evaluateAll(elements => elements.map(element => element.getAttribute('data-card-id')))).indexOf(id)).toBe(position - 1);
+  }
+ }
+ await page.getByRole('button', { name: '排好了' }).click();
+ await page.getByRole('button', { name: '看示范故事' }).click();
+ const storyQuestion = story.find(question => question.id === 'ST001');
+ if (!storyQuestion || !('modelStory' in storyQuestion)) throw new Error('Missing story model');
+ const model = storyQuestion.modelStory;
+ await expect(page.getByText(model, { exact: true })).toBeVisible();
+ await decodePictures(page);
+ await page.screenshot({ path: 'output/qa/demo/story-mobile.png', fullPage: true });
+ await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await page.getByRole('button', { name: '完成', exact: true }).click();
+ await page.getByRole('button', { name: '下一题' }).click();
+ await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await page.getByRole('link', { name: '返回首页', exact: true }).click();
+ await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();
+
+ await page.getByRole('link', { name: '家长入口' }).click();
+ await page.getByLabel('3 + 4 = ?').fill('7');
+ await page.getByRole('button', { name: '进入家长模式' }).click();
+ await page.getByRole('link', { name: '训练历史', exact: true }).click();
+ for (const id of ['L001', 'S001', 'ST001']) await expect(page.getByText(`题目 ${id}`, { exact: true })).toBeVisible();
+ await expect(page.getByText('完成方式：示范后完成', { exact: true })).toHaveCount(2);
+ await page.reload();
+ await expect(page.getByText('题目 ST001', { exact: true })).toBeVisible();
+ const databases = await page.evaluate(() => indexedDB.databases());
+ expect(databases.map(db => db.name)).toContain('language-playground-demo');
+ expect(databases.map(db => db.name)).not.toContain('language-playground');
+ expect(media).toEqual([]);
+});
+
+test('女孩角色库和平板演示图片可加载且无页面横向溢出', async ({ page }) => {
+ await page.setViewportSize({ width: 768, height: 1024 });
+ await page.goto('/demo/library');
+ await expect(page.getByRole('heading', { name: '人物与插画 UI 库' })).toBeVisible();
+ const images = page.getByRole('img');
+ await expect(images).toHaveCount(5);
+ for (const image of await images.all()) {
+  await image.scrollIntoViewIfNeeded();
+  await expect.poll(() => image.evaluate(element => element instanceof HTMLImageElement && element.complete && element.naturalWidth > 0)).toBe(true);
+ }
+ expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+ mkdirSync('output/qa/demo', { recursive: true });
+ await page.screenshot({ path: 'output/qa/demo/characters-tablet.png', fullPage: true });
+ await page.goto('/demo/child/exercise/story');
+ await expect(page.getByRole('listitem')).toHaveCount(4);
+ await decodePictures(page);
+ expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+ await page.screenshot({ path: 'output/qa/demo/story-tablet.png', fullPage: true });
+});
+
+test('正式入口仍拒绝草稿，演示包不包含伪造语音或审核', async ({ page }) => {
+ const normal = await page.request.get('/content/published.json');
+ expect((await normal.json()).questions).toEqual([]);
+ const demo = await page.request.get('/content/demo.json');
+ const data = await demo.json();
+ expect(data.kind).toBe('draft-demo');
+ expect(data.questions).toHaveLength(3);
+ expect(data.questions.every((q: { status: string; review?: unknown }) => q.status === 'draft' && !q.review)).toBe(true);
+ expect(data.manifest.audio).toEqual({});
+ await page.goto('/child/module/listen');
+ await expect(page.getByRole('heading', { name: '这里的游戏还在准备中' })).toBeVisible();
+});

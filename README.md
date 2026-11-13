@@ -29,6 +29,8 @@
 
 音频专项制作见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)：包含当前全量语音正文、逐条生成提示词、建议文件名、试听顺序，以及未决定配音的提示和泛化候选。
 
+草稿演示入口为 `/demo`，可用 L001、S001、ST001 体验三模块完整训练流程，暂由家长朗读，演示记录单独存储。人物默认是 6 岁女孩，角色设定与组件用法见 [CHARACTERS.md](CHARACTERS.md)，可视化 UI 库为 `/demo/library`。运行与验收说明见 [DEMO.md](DEMO.md)。
+
 ## MVP 范围
 
 - 儿童首页、听一听、说一说、讲故事与结果页。
