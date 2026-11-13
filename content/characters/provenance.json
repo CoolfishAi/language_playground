@@ -18,5 +18,103 @@
     "width": 1448,
     "height": 1086,
     "sha256": "dc69c0844d6f153d9c3ae4c42cdaef9cd25813ea828ee1c7f79b31f9879e581d"
-  }
+  },
+  "supportingCharacters": [
+    {
+      "id": "family-sister",
+      "src": "/assets/characters/family-sister-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: the girl's OLDER SISTER, exactly 10 years old and in fifth grade as specified by the user. Depict a preteen CHILD, visibly older and taller-proportioned than the six-year-old reference, never adult or teenager styling. Dark-brown hair in one long braid over shoulder, natural bangs, warm brown eyes. Pale-yellow cardigan over plain sky-blue top, blue straight-leg trousers, cream sneakers. Standing relaxed with arms at sides. No makeup or adult styling. Do not print age or school grade.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "c478440e47ff0f6794ba6b19478a1099f9d68eb641b7f6ab9ff22839c8d04cb8"
+    },
+    {
+      "id": "family-father",
+      "src": "/assets/characters/family-father-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: FATHER, a 38-year-old East Asian adult man whose job is programmer. Dark-brown short tidy hair, warm brown eyes, gentle approachable smile, mature adult proportions. Plain muted slate-blue casual shirt, dark navy trousers, simple brown walking shoes. Holding ONE CLOSED unbranded thin laptop naturally under one arm; other arm relaxed, no visible screen or code. Friendly everyday father, not a stereotype, no headset or office scenery.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "167b2ac3940d3f05fcf49d68eca8935d50f481b5ff277fc2f34aa56a9d514d11"
+    },
+    {
+      "id": "family-grandmother",
+      "src": "/assets/characters/family-grandmother-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: MATERNAL GRANDMOTHER, a contemporary East Asian woman in her FIFTIES, emotionally considerate and warm toward others. Dark-brown neat short softly waved hair with only a few grey strands, kind attentive brown eyes, genuine gentle welcoming smile, upright healthy adult posture. Muted coral cardigan over cream blouse, light sage trousers, taupe flat shoes. Both hands relaxed and visible. Do not exaggerate old age: no hunched back, no deep wrinkles, no all-white hair, no cane. Express kindness without caricature.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "be308499726d8a4f71e27fe0cc7dfdcf16f6aa560151a5660b408c72eecaf810"
+    },
+    {
+      "id": "family-brother",
+      "src": "/assets/characters/family-brother-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: the girl's BROTHER, called Nini, a boy attending FIRST GRADE of primary school. Exact age is unspecified; use natural early-primary-school-child appearance, not a teenager. Dark-brown short soft hair, warm brown eyes, friendly small smile. Simple sky-blue long-sleeve top, navy shorts and cream sneakers. Standing naturally, arms relaxed. No age or name text, no school insignia, no assigned personality beyond a neutral friendly portrait.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "42c5f1337eedd0f8459a58212f2687ecb42fdceb83df5d237dad75951fdf455b"
+    },
+    {
+      "id": "family-grandfather",
+      "src": "/assets/characters/family-grandfather-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: MATERNAL GRANDFATHER, a mature East Asian adult man, usually quiet but very caring toward the children. Exact age is unspecified. Neat short salt-and-pepper hair, warm observant brown eyes, subtle small kind smile rather than a big open-mouth grin. Relaxed upright posture with arms at sides, never stern or angry. Light tan overshirt over cream top, muted olive trousers, simple brown shoes. No cane or props, no invented occupation or interests.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "2c47ecc59b2a569c91a321aa13d0628171c79e1ce232205f8aa5d7f0dffa057f"
+    },
+    {
+      "id": "kindergarten-friend-a",
+      "src": "/assets/characters/kindergarten-friend-a-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: a PROVISIONAL kindergarten friend, a little GIRL because child characters default to girls unless specified. Personal name, exact age, class and personality are NOT specified and must not be invented or written. Distinct visual proposal only: dark-brown short bob with soft bangs, peach top, cream overalls and light-brown shoes, normal kindergarten-child proportions, friendly neutral smile. Different hairstyle and clothes from the canonical girl.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "85cdcacd078583fba1ba6e405228f8724707e8d43fae2caff8eccee56e6458a8"
+    },
+    {
+      "id": "kindergarten-friend-b",
+      "src": "/assets/characters/kindergarten-friend-b-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: a SECOND PROVISIONAL kindergarten friend, a little GIRL because child characters default to girls unless specified. Name, exact age, class and personality are unknown, do not invent them. Distinct visual proposal: dark-brown hair in TWO HIGH PIGTAILS, plain cream shirt, soft lavender pinafore dress over shirt, pale-blue shoes. Natural kindergarten-child proportions and friendly neutral smile. Clearly distinguish from canonical girl's TWO LOW pigtails, mint shirt and peach shorts. No school logos.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "b126d5c009f0a96354a7e1777058712ae31da04e600931b83ee57257473b1228"
+    },
+    {
+      "id": "kindergarten-teacher",
+      "src": "/assets/characters/kindergarten-teacher-v1.png",
+      "prompt": "Use case: illustration-story. Create ONE reusable full-body character portrait for a warm children's language-learning picture-book app. Input 1 is the default six-year-old girl and input 2 is the mother; these are STYLE, FAMILY RESEMBLANCE and PALETTE references only. Do not copy their age, hairstyle or clothing. Match their polished soft hand-painted gouache, delicate brown outlines, warm ivory paper texture, soft pastel mint/peach/cream/sky-blue colors, appealing rounded forms. Landscape 4:3 canvas, centered single person, entire head and shoes visible with generous margins, simple ivory background and soft ground shadow, no scenery. Natural readable pose, plausible hands, warm approachable expression, appropriate child/adult proportions. NO text, letters, numbers, captions, brands, watermark, labels, extra people, panels or collage. Subject: a PROVISIONAL kindergarten TEACHER, adult woman as an explicitly replaceable visual draft, not a claim about the real teacher. Exact age, name, gender of actual teacher, class and personality are unknown and must not be written. Dark-brown hair half tied back, soft teal cardigan over cream blouse, beige trousers and brown flat shoes. Clearly adult proportions, calm attentive welcoming neutral expression, hands relaxed, professional everyday clothing. No classroom, pointer, text, named badge or exaggerated teacher stereotype.",
+      "styleReferences": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/characters/parent-mother-v1.png"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "baade3476f38c6660411cca8a26113d2ff253654c9d65347456d3e7202cc0ec2"
+    }
+  ]
 }
