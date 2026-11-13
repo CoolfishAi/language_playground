@@ -43,6 +43,61 @@
           "alt": "小女孩依次冲洗双手、关水和擦干",
           "width": 1448,
           "height": 1086
+        },
+        "jump-rope": {
+          "src": "/assets/demo/l009-girl-jump-gpt-v1.png",
+          "alt": "小女孩在公园跳绳",
+          "width": 1448,
+          "height": 1086
+        },
+        "read-book": {
+          "src": "/assets/demo/l009-girl-read-gpt-v1.png",
+          "alt": "小女孩在公园看书",
+          "width": 1448,
+          "height": 1086
+        },
+        "draw-picture": {
+          "src": "/assets/demo/l009-girl-draw-gpt-v1.png",
+          "alt": "小女孩在公园画画",
+          "width": 1448,
+          "height": 1086
+        },
+        "shoes-ready": {
+          "src": "/assets/demo/st003-girl-card1-gpt-v1.png",
+          "alt": "小女孩准备鞋子",
+          "width": 1448,
+          "height": 1086
+        },
+        "shoes-on": {
+          "src": "/assets/demo/st003-girl-card2-gpt-v1.png",
+          "alt": "小女孩穿好鞋子",
+          "width": 1448,
+          "height": 1086
+        },
+        "go-out": {
+          "src": "/assets/demo/st003-girl-card3-gpt-v1.png",
+          "alt": "小女孩和妈妈一起走出家门",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "parent-mother": {
+      "name": "家长（妈妈）",
+      "gender": "woman",
+      "ageGroup": "adult",
+      "traits": [
+        "深棕色低马尾",
+        "淡紫色长袖上衣",
+        "奶油色长裤",
+        "棕色平底鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/parent-mother-v1.png",
+          "alt": "穿淡紫色上衣、扎低马尾的成年家长妈妈",
+          "width": 1448,
+          "height": 1086
         }
       }
     }

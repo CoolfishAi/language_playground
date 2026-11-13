@@ -10,5 +10,13 @@
     "width": 1448,
     "height": 1086,
     "sha256": "635c90552a78ca8b6a97ae620ee499305a29f79d850d6912aabb0a01c4ca6669"
+  },
+  "parentMother": {
+    "src": "/assets/characters/parent-mother-v1.png",
+    "prompt": "Use case: illustration-story. Create a canonical reusable parent character for the same children's language-learning picture-book world as the supplied girl illustration. The reference is for FAMILY RESEMBLANCE, watercolor/gouache style and palette ONLY, not the girl's identity or age. Exactly ONE ADULT MOTHER, clearly adult height and proportions, kind warm brown eyes, dark brown shoulder-length hair tied in one LOW PONYTAIL, soft side-swept bangs, gentle reassuring smile. Plain muted lilac long-sleeved blouse, cream straight trousers and simple muted-brown flat walking shoes. No jewelry, makeup emphasis or extra accessories. Full body standing naturally facing forward, arms relaxed, anatomically plausible hands. Same refined soft gouache paper texture and gentle brown outlines as the girl's reference. Warm ivory background, single centered character with generous margins, landscape 4:3 canvas. NO child in this portrait, no additional people, no text, labels, numbers, logos, watermark, or character-sheet panels.",
+    "styleReference": "默认女孩标准形象：child-girl-v1.png",
+    "width": 1448,
+    "height": 1086,
+    "sha256": "dc69c0844d6f153d9c3ae4c42cdaef9cd25813ea828ee1c7f79b31f9879e581d"
   }
 }

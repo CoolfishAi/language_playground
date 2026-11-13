@@ -4,11 +4,14 @@ import rawCatalog from '../../../content/characters/catalog.json';
 
 const image = z.strictObject({ src: z.string().regex(/^\/assets\/(characters|demo)\/[A-Za-z0-9._-]+\.png$/), alt: z.string().min(1), width: z.number().int().positive(), height: z.number().int().positive() });
 const catalogSchema = z.strictObject({ version: z.literal(1), defaultChild: z.literal('child-girl'), characters: z.strictObject({
- 'child-girl': z.strictObject({ name: z.string().min(1), gender: z.literal('girl'), age: z.literal(6), traits: z.array(z.string().min(1)), poses: z.strictObject({ portrait: image, 'wash-start': image, 'wash-wet': image, 'wash-soap': image, 'wash-finish': image }) }),
+ 'child-girl': z.strictObject({ name: z.string().min(1), gender: z.literal('girl'), age: z.literal(6), traits: z.array(z.string().min(1)), poses: z.strictObject({ portrait: image, 'wash-start': image, 'wash-wet': image, 'wash-soap': image, 'wash-finish': image, 'jump-rope': image, 'read-book': image, 'draw-picture': image, 'shoes-ready': image, 'shoes-on': image, 'go-out': image }) }),
+ 'parent-mother': z.strictObject({ name: z.string().min(1), gender: z.literal('woman'), ageGroup: z.literal('adult'), traits: z.array(z.string().min(1)), poses: z.strictObject({ portrait: image }) }),
 }) });
 export const characterCatalog = catalogSchema.parse(rawCatalog);
 export type CharacterPose = keyof typeof characterCatalog.characters['child-girl']['poses'];
-export function CharacterIllustration({ pose = 'portrait', decorative = false, className, priority = false }: { pose?: CharacterPose; decorative?: boolean; className?: string; priority?: boolean }): React.JSX.Element {
- const artwork = characterCatalog.characters[characterCatalog.defaultChild].poses[pose];
+type CharacterIllustrationProps = ({ characterId?: 'child-girl'; pose?: CharacterPose } | { characterId: 'parent-mother'; pose?: 'portrait' }) & { decorative?: boolean; className?: string; priority?: boolean };
+export function CharacterIllustration(props: CharacterIllustrationProps): React.JSX.Element {
+ const { decorative = false, className, priority = false } = props;
+ const artwork = props.characterId === 'parent-mother' ? characterCatalog.characters['parent-mother'].poses.portrait : characterCatalog.characters['child-girl'].poses[props.pose ?? 'portrait'];
  return <Image src={artwork.src} alt={decorative ? '' : artwork.alt} width={artwork.width} height={artwork.height} className={className} priority={priority} sizes="(max-width: 600px) 90vw, 440px" />;
 }
