@@ -157,6 +157,170 @@
           "height": 1086
         }
       }
+    },
+    "family-sister": {
+      "name": "姐姐",
+      "group": "family",
+      "detailsStatus": "partial",
+      "facts": [
+        "10岁",
+        "小学五年级"
+      ],
+      "visualNotes": [
+        "深棕色单辫",
+        "浅黄色开衫、浅蓝色上衣、蓝色长裤、奶油色运动鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/family-sister-v1.png",
+          "alt": "扎单辫、穿浅黄色开衫的姐姐漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "family-father": {
+      "name": "爸爸",
+      "group": "family",
+      "detailsStatus": "partial",
+      "facts": [
+        "38岁",
+        "职业：程序员"
+      ],
+      "visualNotes": [
+        "深棕色短发",
+        "蓝灰色衬衫、深蓝色长裤、棕色休闲鞋",
+        "手臂夹着合上的无品牌笔记本电脑"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/family-father-v1.png",
+          "alt": "穿蓝灰色衬衫、夹着合上电脑的爸爸漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "family-grandmother": {
+      "name": "外婆",
+      "group": "family",
+      "detailsStatus": "partial",
+      "facts": [
+        "50多岁",
+        "情商高",
+        "为人亲切"
+      ],
+      "visualNotes": [
+        "深棕色短发，少量灰色发丝",
+        "珊瑚粉开衫、奶油色内搭、浅绿长裤、棕灰色平底鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/family-grandmother-v1.png",
+          "alt": "穿珊瑚粉开衫、微笑的外婆漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "family-brother": {
+      "name": "哥哥（尼尼）",
+      "group": "family",
+      "detailsStatus": "partial",
+      "facts": [
+        "平时她叫他“尼尼”",
+        "小学一年级"
+      ],
+      "visualNotes": [
+        "深棕色短发",
+        "浅蓝色上衣、深蓝色短裤、奶油色运动鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/family-brother-v1.png",
+          "alt": "穿浅蓝色上衣、深蓝色短裤的哥哥尼尼漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "family-grandfather": {
+      "name": "外公",
+      "group": "family",
+      "detailsStatus": "partial",
+      "facts": [
+        "平时话不多",
+        "对孩子们很好"
+      ],
+      "visualNotes": [
+        "深棕夹灰的整齐短发",
+        "浅棕外套、奶油色内搭、橄榄绿长裤、棕色鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/family-grandfather-v1.png",
+          "alt": "穿浅棕外套、神情温和的外公漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "kindergarten-friend-a": {
+      "name": "幼儿园小朋友 A",
+      "group": "kindergarten",
+      "detailsStatus": "pending",
+      "facts": [],
+      "visualNotes": [
+        "暂用女孩形象，具体信息待补",
+        "深棕色短波波头",
+        "蜜桃色上衣、奶油色背带裤、浅棕色鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/kindergarten-friend-a-v1.png",
+          "alt": "短波波头、穿奶油色背带裤的幼儿园同伴草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "kindergarten-friend-b": {
+      "name": "幼儿园小朋友 B",
+      "group": "kindergarten",
+      "detailsStatus": "pending",
+      "facts": [],
+      "visualNotes": [
+        "暂用女孩形象，具体信息待补",
+        "深棕色双高马尾",
+        "奶油色上衣、浅紫色背带裙、浅蓝色鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/kindergarten-friend-b-v1.png",
+          "alt": "扎双高马尾、穿浅紫色背带裙的幼儿园同伴草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
+    },
+    "kindergarten-teacher": {
+      "name": "幼儿园老师",
+      "group": "kindergarten",
+      "detailsStatus": "pending",
+      "facts": [],
+      "visualNotes": [
+        "暂用成年女性教师形象；性别、年龄和外观未确认",
+        "深棕色半扎发",
+        "柔和蓝绿色开衫、奶油色上衣、米色长裤、棕色平底鞋"
+      ],
+      "poses": {
+        "portrait": {
+          "src": "/assets/characters/kindergarten-teacher-v1.png",
+          "alt": "穿蓝绿色开衫的幼儿园教师漫画草稿",
+          "width": 1448,
+          "height": 1086
+        }
+      }
     }
   }
 }

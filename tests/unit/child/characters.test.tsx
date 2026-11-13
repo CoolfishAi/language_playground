@@ -2,6 +2,23 @@ import { afterEach, expect, it } from 'vitest';
 import { cleanup, render, screen } from '@testing-library/react';
 import { CharacterIllustration, characterCatalog } from '@/components/characters';
 afterEach(cleanup);
+it.each(['family-sister', 'family-father', 'family-grandmother', 'family-brother', 'family-grandfather', 'kindergarten-friend-a', 'kindergarten-friend-b', 'kindergarten-teacher'] as const)('renders the new supporting character %s', characterId => {
+ render(<CharacterIllustration characterId={characterId} />);
+ const image = screen.getByRole('img');
+ expect(image.getAttribute('alt')).toBeTruthy();
+ expect(decodeURIComponent(image.getAttribute('src') ?? '')).toContain(`/assets/characters/${characterId}-v1.png`);
+ expect(characterCatalog.defaultChild).toBe('child-girl');
+});
+it('retains the provided family facts and leaves kindergarten details pending', () => {
+ expect(characterCatalog.characters['family-sister'].facts).toEqual(['10岁', '小学五年级']);
+ expect(characterCatalog.characters['family-father'].facts).toEqual(['38岁', '职业：程序员']);
+ expect(characterCatalog.characters['family-grandmother'].facts).toEqual(['50多岁', '情商高', '为人亲切']);
+ expect(characterCatalog.characters['family-brother'].facts).toEqual(['平时她叫他“尼尼”', '小学一年级']);
+ expect(characterCatalog.characters['family-grandfather'].facts).toEqual(['平时话不多', '对孩子们很好']);
+ for (const id of ['kindergarten-friend-a','kindergarten-friend-b','kindergarten-teacher'] as const) {
+  expect(characterCatalog.characters[id]).toMatchObject({ detailsStatus: 'pending', facts: [], group: 'kindergarten' });
+ }
+});
 it.each([
  ['animal-cat', '小猫', 'l001-cat-gpt-v1.png'],
  ['animal-dog', '小狗', 'l001-dog-gpt-v1.png'],

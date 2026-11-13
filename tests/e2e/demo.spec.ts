@@ -101,7 +101,7 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
  await page.goto('/demo/library');
  await expect(page.getByRole('heading', { name: '人物与插画 UI 库' })).toBeVisible();
  const images = page.getByRole('img');
- await expect(images).toHaveCount(16);
+ await expect(images).toHaveCount(24);
  for (const image of await images.all()) {
   await image.scrollIntoViewIfNeeded();
   await expect.poll(() => image.evaluate(element => element instanceof HTMLImageElement && element.complete && element.naturalWidth > 0)).toBe(true);
@@ -117,6 +117,31 @@ test('女孩角色库和平板演示图片可加载且无页面横向溢出', as
 });
 
 for (const width of [375, 768]) {
+ test(`家庭与幼儿园角色在 ${width}px 保留已知信息并展示待补资料`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 1024 });
+  await page.goto('/demo/library');
+  const family = page.getByRole('region', { name: '家庭成员', exact: true });
+  const kindergarten = page.getByRole('region', { name: '幼儿园角色', exact: true });
+  await page.getByRole('link', { name: '家庭成员', exact: true }).focus();
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/#family$/);
+  await expect(family.getByRole('img')).toHaveCount(6);
+  for (const name of ['姐姐','爸爸','外婆','哥哥（尼尼）','外公']) await expect(family.getByRole('heading', { name, exact: true })).toBeVisible();
+  for (const fact of ['10岁','小学五年级','38岁','职业：程序员','50多岁','情商高','为人亲切','小学一年级','平时话不多','对孩子们很好']) await expect(family.getByText(fact, { exact: true })).toBeVisible();
+  await expect(kindergarten.getByRole('img')).toHaveCount(3);
+  await expect(kindergarten.getByText('资料待补充：姓名、年龄、班级及其他具体信息。', { exact: true })).toHaveCount(3);
+  mkdirSync('output/qa/demo', { recursive: true });
+  for (const [id, section] of [['family', family], ['kindergarten', kindergarten]] as const) {
+   for (const picture of await section.getByRole('img').all()) {
+    await picture.scrollIntoViewIfNeeded();
+    await picture.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
+    const ratio = await picture.evaluate(element => element.getBoundingClientRect().width / element.getBoundingClientRect().height);
+    expect(ratio).toBeCloseTo(4 / 3, 1);
+   }
+   await section.screenshot({ path: `output/qa/demo/${id}-${width}.png` });
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+ });
  test(`动物角色库在 ${width}px 可通过键盘进入且四幅漫画完整加载`, async ({ page }) => {
   await page.setViewportSize({ width, height: 1024 });
   await page.goto('/demo/library');
