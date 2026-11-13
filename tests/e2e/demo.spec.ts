@@ -30,7 +30,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
  await page.reload();
  await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
- await expect(page.getByRole('button', { name: '播放音频' })).toHaveCount(0);
+ await expect(page.getByRole('button', { name: '播放音频' })).toHaveCount(1);
  mkdirSync('output/qa/demo', { recursive: true });
  await decodePictures(page);
  await page.screenshot({ path: 'output/qa/demo/listen-mobile.png', fullPage: true });
@@ -199,7 +199,8 @@ test('正式入口仍拒绝草稿，演示包不包含伪造语音或审核', as
  expect(data.kind).toBe('draft-demo');
  expect(data.questions).toHaveLength(demoSelection.exerciseIds.length);
  expect(data.questions.every((q: { status: string; review?: unknown }) => q.status === 'draft' && !q.review)).toBe(true);
- expect(data.manifest.audio).toEqual({});
+ expect(Object.keys(data.manifest.audio)).toHaveLength(141);
+ expect(Object.values(data.manifest.audio).every((audio) => typeof audio === 'object' && audio !== null && 'status' in audio && audio.status === 'draft')).toBe(true);
  await page.goto('/child/module/listen');
  await expect(page.getByRole('heading', { name: '这里的游戏还在准备中' })).toBeVisible();
 });

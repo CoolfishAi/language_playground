@@ -1,4 +1,6 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { demoAudioCatalogSchema } from '../src/lib/content/demo-audio.ts';
 import { buildDemoBundle, demoCourseSelectionSchema } from '../src/lib/content/demo-bundle.ts';
 import { isValidPublicAsset } from '../src/lib/content/file-validation.ts';
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
@@ -9,8 +11,12 @@ try {
   return input as unknown[];
  });
  const selection = demoCourseSelectionSchema.parse(read('content/demo/courses.json'));
- const bundle = buildDemoBundle(questions, read('content/manifest.json'), read('content/demo/illustrations.json'), isValidPublicAsset, selection.exerciseIds);
+ const catalog = demoAudioCatalogSchema.parse(read('content/demo/audio.json'));
+ for (const item of catalog.items) {
+  if (!isValidPublicAsset(item.src, 'audio') || createHash('sha256').update(readFileSync(`public${item.src}`)).digest('hex') !== item.sha256) throw new Error(`Invalid candidate audio file: ${item.key}`);
+ }
+ const bundle = buildDemoBundle(questions, read('content/manifest.json'), read('content/demo/illustrations.json'), isValidPublicAsset, selection.exerciseIds, { catalog, common: read('content/common-audio.json') });
  mkdirSync('public/content', { recursive: true });
  writeFileSync('public/content/demo.json', JSON.stringify(bundle, null, 2) + '\n');
- console.log(`Draft demo bundle: ${bundle.questions.length} exercises, ${Object.keys(bundle.manifest.images).length} generated images; no audio`);
+ console.log(`Draft demo bundle: ${bundle.questions.length} exercises, ${Object.keys(bundle.manifest.images).length} generated images, ${Object.keys(bundle.manifest.audio).length} unreviewed audio candidates`);
 } catch (error) { console.error(error); process.exitCode = 1; }

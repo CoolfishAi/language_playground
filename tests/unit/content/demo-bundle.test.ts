@@ -7,6 +7,9 @@ import listen from '../../../content/question-bank/listen.json';
 import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
 import manifest from '../../../content/manifest.json';
+import { audioTextEntries } from '../../../src/lib/content/audio-text';
+import { audioSources, demoAudioSources } from '../../../src/lib/audio';
+import common from '../../../content/common-audio.json';
 
 const questions = validateBank([...listen, ...speak, ...story]);
 const pilot = questions.filter(q => ['L001', 'S001', 'ST001'].includes(q.id));
@@ -18,6 +21,22 @@ const artwork = { version: 1, generator: 'built-in-image_gen', model: null, imag
 })) };
 
 describe('draft demonstration content', () => {
+  it('allows checked draft audio only inside a demo and rejects missing or mismatched candidates', () => {
+    const entries = [common.encouragement, ...pilot.flatMap(audioTextEntries)];
+    const catalog = { version: 1, kind: 'unreviewed-audio-candidates', provenance: { provider: null, model: null, voiceId: null, speed: null, generatedDate: '2026-11-13', voiceDescription: '试听候选', reviewStatus: 'pending' }, encoding: { format: 'mp3', sampleRate: 44100, channels: 1, bitRateKbps: 96 }, items: entries.map(entry => ({ ...entry, src: `/assets/demo-audio/${entry.key}.mp3`, sha256: '0'.repeat(64), durationMs: 1000, source: { file: `/assets/audio/common/${entry.key}.wav`, sha256: '1'.repeat(64), url: 'https://example.com/fixture', durationMs: 1000 } })) };
+    const audio = { catalog, common };
+    const bundle = buildDemoBundle(questions, manifest, artwork, () => true, ['L001','S001','ST001'], audio);
+    expect(Object.keys(bundle.manifest.audio)).toHaveLength(entries.length);
+    expect(Object.values(bundle.manifest.audio).every(item => item.status === 'draft' && item.provider === 'unconfirmed-delivery')).toBe(true);
+    expect(audioSources(bundle.manifest)).toEqual({});
+    expect(Object.keys(demoAudioSources(bundle))).toHaveLength(entries.length);
+    expect(() => demoAudioSources({ ...bundle, kind: undefined })).toThrow();
+    expect(() => parsePublishedBundle(bundle)).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, artwork, (src, kind) => kind !== 'audio', ['L001','S001','ST001'], audio)).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, artwork, () => true, ['L001','S001','ST001'], { common, catalog: { ...catalog, items: catalog.items.slice(1) } })).toThrow();
+    expect(() => buildDemoBundle(questions, manifest, artwork, () => true, ['L001','S001','ST001'], { common, catalog: { ...catalog, items: catalog.items.map(item => ({ ...item, text: '错误正文' })) } })).toThrow();
+    expect(() => parseDemoBundle({ ...bundle, manifest: { ...bundle.manifest, audio: { ...bundle.manifest.audio, [entries[0].key]: { ...bundle.manifest.audio[entries[0].key], status: 'published' } } } })).toThrow();
+  });
   it('expands the configured themes while retaining each source difficulty and version', () => {
     const ids = ['L001','L009','S001','S002','ST001','ST003'];
     const expanded = { ...artwork, images: questions.filter(q => ids.includes(q.id)).flatMap(collectReferences).filter(ref => ref.kind === 'images').map(ref => ({ key: ref.key, src: `/assets/demo/${ref.key}.png`, width: 800, height: 600, sourceSvg: manifest.images[ref.key as keyof typeof manifest.images].src, prompt: 'Isolated fixture', sha256: '0'.repeat(64) })) };
