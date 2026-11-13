@@ -1,5 +1,6 @@
 import type { ButtonHTMLAttributes, HTMLAttributes, JSX, ReactNode } from "react";
 import Image from "next/image";
+import { AppIllustration } from "@/components/illustrations";
 import styles from "./ui.module.css";
 
 type ChildButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & { loading?: boolean; variant?: "primary" | "secondary" };
@@ -38,7 +39,7 @@ export function StarReward({ count, motionEnabled = true }: { count: number; mot
 }
 type EmptyStateProps = { title: string; description?: ReactNode; illustration?: ReactNode; action?: ReactNode };
 export function EmptyState({ title, description, illustration, action }: EmptyStateProps): JSX.Element {
-  return <section className={styles.empty}><div className={styles.illustration}>{illustration ?? <svg aria-hidden="true" viewBox="0 0 120 90" width="120" height="90"><ellipse cx="60" cy="77" rx="46" ry="8" fill="var(--color-primary-light)" /><rect x="27" y="24" width="66" height="48" rx="15" fill="var(--color-primary)" /><path d="M43 24V19a17 17 0 0 1 34 0v5" fill="none" stroke="var(--color-focus)" strokeWidth="4" /><circle cx="49" cy="46" r="3" fill="var(--color-text)" /><circle cx="71" cy="46" r="3" fill="var(--color-text)" /><path d="M52 57q8 7 16 0" fill="none" stroke="var(--color-text)" strokeWidth="3" strokeLinecap="round" /></svg>}</div><h2>{title}</h2>{description && <div>{description}</div>}{action}</section>;
+  return <section className={styles.empty}><div className={styles.illustration}>{illustration ?? <AppIllustration illustrationId="ui-empty" decorative className="w-[200px] max-w-full h-auto rounded-2xl" />}</div><h2>{title}</h2>{description && <div>{description}</div>}{action}</section>;
 }
 export function ResponsiveContainer({ className = "", children, ...props }: HTMLAttributes<HTMLDivElement>): JSX.Element {
   return <div {...props} className={`${styles.container} ${className}`}>{children}</div>;

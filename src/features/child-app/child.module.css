@@ -18,3 +18,5 @@
 .start { display:inline-block; padding:16px 32px; min-height:56px; border-radius:18px; background:var(--color-primary); color:var(--color-text); font-weight:700; text-decoration:none; }
 .start:focus-visible { outline:3px solid var(--color-focus); outline-offset:3px; }
 .level { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; padding:16px 24px; background:var(--color-surface); border-radius:var(--radius-card); box-shadow:var(--shadow-card); }
+
+@media (max-width:600px) { .illustratedHero { flex-direction:column; align-items:stretch; } .illustratedHero .characterHero { width:min(100%,260px); align-self:center; } }

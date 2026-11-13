@@ -1,5 +1,6 @@
 'use client';
 import Image from 'next/image';
+import { AppIllustration } from '@/components/illustrations';
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -44,7 +45,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
   cleanup = () => { if (activePlayer.current === player) activePlayer.current = null; save(); document.removeEventListener('visibilitychange', visibility); window.removeEventListener('pagehide', save); window.removeEventListener('pageshow', visibility); off(); offAudio(); session.dispose(); player.dispose(); }; ownedSession = undefined; ownedPlayer = undefined;
  } catch { ownedSession?.dispose(); ownedPlayer?.dispose(); if (live) setError('暂时无法加载游戏，请返回后再试。'); } }; void load(); return () => { live = false; cleanup(); }; }, [moduleId, theme, startNew, singleExercise, sessionId, exerciseId, router, runtime]);
  const run = async (action: () => Promise<void>, retry = action): Promise<void> => { if (busy) return; setBusy(true); try { await action(); retryAction.current = null; setError(''); } catch { retryAction.current = retry; setError('保存未完成，请再试一次。'); } finally { setBusy(false); } };
- if (!ready || !state || !state.attempt) return <main><ResponsiveContainer className={styles.shell}><Link href={runtime.href(`/child/module/${moduleId}`)}>← 返回</Link>{error ? <EmptyState title={error} /> : <p role="status">正在准备游戏…</p>}</ResponsiveContainer></main>;
+ if (!ready || !state || !state.attempt) return <main><ResponsiveContainer className={styles.shell}><Link href={runtime.href(`/child/module/${moduleId}`)}>← 返回</Link>{error ? <EmptyState title={error} /> : <div><AppIllustration illustrationId="ui-preparing" decorative className="w-[240px] max-w-full h-auto rounded-3xl my-6" /><p role="status">正在准备游戏…</p></div>}</ResponsiveContainer></main>;
  const { session, bundle, player } = ready; const q = bundle.questions.find(item => item.id === state.refs[state.index].id && item.version === state.refs[state.index].version)!; const attempt = state.attempt;
  const images = Object.fromEntries(Object.entries(bundle.manifest.images).map(([key, value]) => [key, value.src]));
  const change = (fn: () => void): void => { void run(() => session.change(fn), () => session.save()); };

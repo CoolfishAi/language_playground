@@ -53,7 +53,7 @@ describe("shared UI", () => {
 
   it("provides a decorative illustration by default", () => {
     const { container } = render(<EmptyState title="还没有记录" />);
-    expect(container.querySelector("svg[aria-hidden='true']")).toBeInTheDocument();
+    expect(container.querySelector("img[alt='']")).toBeInTheDocument();
   });
 
   it("exposes selected picture and activates it from a button", () => {
