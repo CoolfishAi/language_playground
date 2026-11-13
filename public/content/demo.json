@@ -3678,6 +3678,87 @@
       "assessmentMode": "auto_order_parent_recall"
     },
     {
+      "id": "ST002",
+      "title": "种花",
+      "moduleId": "story",
+      "skillId": "cause_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“种花”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲种花。",
+        "audioKey": "story.ST002.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“种花”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“放入种子”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。"
+        ],
+        "observationPoints": [
+          "排序是否表达“种花”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST002.card1.v2",
+          "description": "准备花盆"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST002.card2.v2",
+          "description": "放入种子"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST002.card3.v2",
+          "description": "浇水"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST002.card4.v2",
+          "description": "种子发芽"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+      "modelAudioKey": "story.ST002.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
       "id": "ST003",
       "title": "穿鞋出门",
       "moduleId": "story",
@@ -3751,6 +3832,768 @@
       "modelAudioKey": "story.ST003.model.v2",
       "recallPrompt": "请用自己的话讲讲这个故事。",
       "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST004",
+      "title": "画画",
+      "moduleId": "story",
+      "skillId": "event_sequence",
+      "difficulty": 2,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“画画”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲画画。",
+        "audioKey": "story.ST004.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“画画”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“画出小花”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。"
+        ],
+        "observationPoints": [
+          "排序是否表达“画画”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST004.card1.v2",
+          "description": "准备纸笔"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST004.card2.v2",
+          "description": "画出小花"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST004.card3.v2",
+          "description": "涂上颜色"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST004.card4.v2",
+          "description": "展示画作"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。",
+      "modelAudioKey": "story.ST004.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST005",
+      "title": "准备点心",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“准备点心”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲准备点心。",
+        "audioKey": "story.ST005.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“准备点心”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“把点心放盘中”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。"
+        ],
+        "observationPoints": [
+          "排序是否表达“准备点心”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST005.card1.v2",
+          "description": "洗手"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST005.card2.v2",
+          "description": "把点心放盘中"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST005.card3.v2",
+          "description": "坐好吃点心"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST005.card4.v2",
+          "description": "整理桌面"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。",
+      "modelAudioKey": "story.ST005.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST006",
+      "title": "下雨带伞",
+      "moduleId": "story",
+      "skillId": "cause_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“下雨带伞”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲下雨带伞。",
+        "audioKey": "story.ST006.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“下雨带伞”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“拿好雨伞”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“下雨带伞”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST006.card1.v2",
+          "description": "看见外面下雨"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST006.card2.v2",
+          "description": "拿好雨伞"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST006.card3.v2",
+          "description": "和家长撑伞出门"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST006.card4.v2",
+          "description": "到达后收伞"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。",
+      "modelAudioKey": "story.ST006.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST007",
+      "title": "寻找小球",
+      "moduleId": "story",
+      "skillId": "problem_solution",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“寻找小球”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲寻找小球。",
+        "audioKey": "story.ST007.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“寻找小球”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“和家长一起寻找”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。",
+        "exampleAnswers": [
+          "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“寻找小球”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST007.card1.v2",
+          "description": "发现球不见了"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST007.card2.v2",
+          "description": "和家长一起寻找"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST007.card3.v2",
+          "description": "在椅子下发现球"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST007.card4.v2",
+          "description": "把球收好"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。",
+      "modelAudioKey": "story.ST007.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST008",
+      "title": "搭积木",
+      "moduleId": "story",
+      "skillId": "cooperative_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“搭积木”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲搭积木。",
+        "audioKey": "story.ST008.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“搭积木”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“分工搭建”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
+        "exampleAnswers": [
+          "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。"
+        ],
+        "observationPoints": [
+          "排序是否表达“搭积木”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST008.card1.v2",
+          "description": "一起商量"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST008.card2.v2",
+          "description": "分工搭建"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST008.card3.v2",
+          "description": "共同调整"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST008.card4.v2",
+          "description": "欣赏城堡"
+        }
+      ],
+      "orderRule": {
+        "kind": "parent_review",
+        "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+      },
+      "modelStory": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。",
+      "modelAudioKey": "story.ST008.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST009",
+      "title": "玩具轮流玩",
+      "moduleId": "story",
+      "skillId": "social_narrative",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“玩具轮流玩”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲玩具轮流玩。",
+        "audioKey": "story.ST009.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“玩具轮流玩”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“提出轮流建议”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。",
+        "exampleAnswers": [
+          "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。"
+        ],
+        "observationPoints": [
+          "排序是否表达“玩具轮流玩”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST009.card1.v2",
+          "description": "两人都想玩"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST009.card2.v2",
+          "description": "提出轮流建议"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST009.card3.v2",
+          "description": "一人玩另一人等待"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST009.card4.v2",
+          "description": "交换玩具"
+        }
+      ],
+      "orderRule": {
+        "kind": "parent_review",
+        "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+      },
+      "modelStory": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。",
+      "modelAudioKey": "story.ST009.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST010",
+      "title": "朋友不开心",
+      "moduleId": "story",
+      "skillId": "social_narrative",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“朋友不开心”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲朋友不开心。",
+        "audioKey": "story.ST010.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“朋友不开心”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“询问并听他说”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。 不要求朋友立刻开心或说明画面未显示的原因。",
+        "exampleAnswers": [
+          "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。"
+        ],
+        "observationPoints": [
+          "排序是否表达“朋友不开心”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST010.card1.v2",
+          "description": "注意到朋友低落"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST010.card2.v2",
+          "description": "询问并听他说"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST010.card3.v2",
+          "description": "提供陪伴"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST010.card4.v2",
+          "description": "朋友表达感受"
+        }
+      ],
+      "orderRule": {
+        "kind": "parent_review",
+        "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+      },
+      "modelStory": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。",
+      "modelAudioKey": "story.ST010.model.v2",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST011",
+      "title": "整理书包",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 3,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“整理书包”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲整理书包。",
+        "audioKey": "story.ST011.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“整理书包”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“整理书本”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 根据图意和孩子解释判断合理顺序，不强制唯一排列。 书本和水杯可互换先后。",
+        "exampleAnswers": [
+          "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。"
+        ],
+        "observationPoints": [
+          "排序是否表达“整理书包”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST011.card1.v2",
+          "description": "看今天需要的物品"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST011.card2.v2",
+          "description": "整理书本"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST011.card3.v2",
+          "description": "放好水杯"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.ST011.card4.v2",
+          "description": "检查并关好书包"
+        }
+      ],
+      "orderRule": {
+        "kind": "parent_review",
+        "guidance": "结合画面判断合理顺序，允许其他合理安排。"
+      },
+      "modelStory": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。",
+      "modelAudioKey": "story.ST011.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "ST012",
+      "title": "分享一天",
+      "moduleId": "story",
+      "skillId": "experience_narrative",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "按合理顺序排列“分享一天”图片并用自己的话讲述主线。",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲分享一天。",
+        "audioKey": "story.ST012.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看“分享一天”中事情怎样开始。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "比较“白天和朋友游戏”和其他画面的先后。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先排序再邀请讲述，分别观察帮助程度，一组只结算一次；示范不是唯一答案，不要求逐字复述。 可以讲虚构人物，不索取真实个人信息。",
+        "exampleAnswers": [
+          "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        ],
+        "observationPoints": [
+          "排序是否表达“分享一天”的合理先后",
+          "讲述是否表达事件主线；分别记录排序、讲述的提示或示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 3,
+      "status": "draft",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST012.card1.v2",
+          "description": "早上和家长出门"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST012.card2.v2",
+          "description": "白天和朋友游戏"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST012.card3.v2",
+          "description": "晚上回家分享"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3"
+          ]
+        ]
+      },
+      "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+      "modelAudioKey": "story.ST012.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STR001",
+      "title": "讲讲小朋友的一天",
+      "moduleId": "story",
+      "skillId": "experience_narrative",
+      "difficulty": 4,
+      "mode": "teaching",
+      "objective": "看着按时间展示的图片，用自己的话讲述小朋友一天的主要事件。",
+      "prompt": {
+        "text": "看着图片，讲一讲小朋友的一天。",
+        "audioKey": "story.STR001.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "早上发生了什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来呢？白天和晚上发生了什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先邀请孩子自由讲述，按需提示或手动播放示范。家长根据讲述及实际帮助确认；不要求排序、逐字复述或提供个人信息。孩子不想讲时可选择暂未完成。",
+        "exampleAnswers": [
+          "早上出门，白天玩，晚上给家人讲。",
+          "小朋友先和家长出门，后来跟朋友玩，回家分享今天的事。"
+        ],
+        "observationPoints": [
+          "是否表达一天中的主要事件及先后",
+          "是否需要连接提示或完整示范",
+          "表达方式可以不同，不按字数或语速判断"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "draft",
+      "variantOf": "ST012",
+      "type": "story_recall",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.ST012.card1.v2",
+          "description": "早上和家长出门"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.ST012.card2.v2",
+          "description": "白天和朋友游戏"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.ST012.card3.v2",
+          "description": "晚上回家分享"
+        }
+      ],
+      "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+      "modelAudioKey": "story.ST012.model.v1",
+      "assessmentMode": "parent_review"
     }
   ],
   "manifest": {
@@ -4764,6 +5607,38 @@
         "width": 1448,
         "height": 1086
       },
+      "story.ST002.card1.v2": {
+        "src": "/assets/demo/st002-plant-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩准备花盆，旁边有种子",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST002.card2.v2": {
+        "src": "/assets/demo/st002-plant-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩把一粒种子放入花盆",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST002.card3.v2": {
+        "src": "/assets/demo/st002-plant-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "小女孩用水壶给花盆浇水",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST002.card4.v2": {
+        "src": "/assets/demo/st002-plant-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "过了许多天，花盆里长出小芽",
+        "width": 1448,
+        "height": 1086
+      },
       "story.ST003.card1.v2": {
         "src": "/assets/demo/st003-girl-card1-gpt-v1.png",
         "version": 2,
@@ -4785,6 +5660,278 @@
         "version": 2,
         "status": "draft",
         "alt": "和家长一起出门",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST004.card1.v2": {
+        "src": "/assets/demo/st004-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "准备纸笔",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST004.card2.v2": {
+        "src": "/assets/demo/st004-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "画出小花",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST004.card3.v2": {
+        "src": "/assets/demo/st004-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "涂上颜色",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST004.card4.v2": {
+        "src": "/assets/demo/st004-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "展示画作",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST005.card1.v2": {
+        "src": "/assets/demo/st005-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "洗手",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST005.card2.v2": {
+        "src": "/assets/demo/st005-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "把点心放盘中",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST005.card4.v2": {
+        "src": "/assets/demo/st005-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "整理桌面",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST006.card1.v2": {
+        "src": "/assets/demo/st006-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "看见外面下雨",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST006.card2.v2": {
+        "src": "/assets/demo/st006-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "拿好雨伞",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST006.card3.v2": {
+        "src": "/assets/demo/st006-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "和家长撑伞出门",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST006.card4.v2": {
+        "src": "/assets/demo/st006-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "到达后收伞",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST007.card1.v2": {
+        "src": "/assets/demo/st007-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "发现球不见了",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST007.card2.v2": {
+        "src": "/assets/demo/st007-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "和家长一起寻找",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST007.card3.v2": {
+        "src": "/assets/demo/st007-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "在椅子下发现球",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST007.card4.v2": {
+        "src": "/assets/demo/st007-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "把球收好",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST008.card1.v2": {
+        "src": "/assets/demo/st008-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "一起商量",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST008.card2.v2": {
+        "src": "/assets/demo/st008-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "分工搭建",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST008.card3.v2": {
+        "src": "/assets/demo/st008-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "共同调整",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST008.card4.v2": {
+        "src": "/assets/demo/st008-draft-v2-4-comic-v2.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "欣赏城堡",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST009.card1.v2": {
+        "src": "/assets/demo/st009-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "两人都想玩",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST009.card2.v2": {
+        "src": "/assets/demo/st009-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "提出轮流建议",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST009.card3.v2": {
+        "src": "/assets/demo/st009-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "一人玩另一人等待",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST009.card4.v2": {
+        "src": "/assets/demo/st009-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "交换玩具",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST010.card1.v2": {
+        "src": "/assets/demo/st010-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "注意到朋友低落",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST010.card2.v2": {
+        "src": "/assets/demo/st010-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "询问并听他说",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST010.card3.v2": {
+        "src": "/assets/demo/st010-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "提供陪伴",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST010.card4.v2": {
+        "src": "/assets/demo/st010-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "朋友表达感受",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST011.card1.v2": {
+        "src": "/assets/demo/st011-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "看今天需要的物品",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST011.card2.v2": {
+        "src": "/assets/demo/st011-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "整理书本",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST011.card3.v2": {
+        "src": "/assets/demo/st011-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "放好水杯",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST011.card4.v2": {
+        "src": "/assets/demo/st011-draft-v2-4-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "检查并关好书包",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST012.card1.v2": {
+        "src": "/assets/demo/st012-draft-v2-1-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "早上和家长出门",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST012.card2.v2": {
+        "src": "/assets/demo/st012-draft-v2-2-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "白天和朋友游戏",
+        "width": 1448,
+        "height": 1086
+      },
+      "story.ST012.card3.v2": {
+        "src": "/assets/demo/st012-draft-v2-3-comic-v1.jpg",
+        "version": 2,
+        "status": "draft",
+        "alt": "晚上回家分享",
         "width": 1448,
         "height": 1086
       }

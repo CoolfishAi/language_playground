@@ -16,6 +16,9 @@ it('ships actual generated files with matching hashes and unchanged source exerc
   return data as unknown[];
  }));
  const artwork = z.object({ images: z.array(z.object({ key: z.string(), src: z.string(), sha256: z.string(), sourceSvg: z.string() })) }).parse(read('content/demo/illustrations.json'));
+ expect(bundle.questions.map(question => question.id)).toEqual(source.map(question => question.id));
+ expect(bundle.questions).toHaveLength(68);
+ expect(Object.keys(bundle.manifest.images)).toHaveLength(167);
  for (const question of bundle.questions) {
   expect(question).toEqual(source.find(item => item.id === question.id));
   for (const ref of collectReferences(question).filter(ref => ref.kind === 'images')) {
