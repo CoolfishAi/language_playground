@@ -52,6 +52,12 @@ import { CharacterIllustration } from '@/components/characters';
 | wash-wet | 打湿双手 | `st001-girl-card2-gpt-v1.png` |
 | wash-soap | 搓手起泡 | `st001-girl-card3-gpt-v1.png` |
 | wash-finish | 冲洗、关水、擦干 | `st001-girl-card4-gpt-v1.png` |
+| jump-rope | 公园跳绳 | `l009-girl-jump-gpt-v1.png` |
+| read-book | 公园看书 | `l009-girl-read-gpt-v1.png` |
+| draw-picture | 公园画画 | `l009-girl-draw-gpt-v1.png` |
+| shoes-ready | 准备鞋子 | `st003-girl-card1-gpt-v1.png` |
+| shoes-on | 穿好鞋子 | `st003-girl-card2-gpt-v1.png` |
+| go-out | 和妈妈出门 | `st003-girl-card3-gpt-v1.png` |
 
 组件从角色清单读取真实路径与尺寸，使用 Next Image 选源及响应式尺寸，不在业务页面重复写人物文件路径。装饰图使用空 alt；教学图片使用描述动作的 alt，不把“正确答案”等提示塞进描述。保持图片比例和关键信息，不能为了布局裁去手、道具或发型。
 
@@ -95,3 +101,19 @@ Use case: illustration-story. Create a canonical reusable character reference il
 - 角色库、演示素材与正式题库的发布状态分开。当前演示题目仍是 draft，不新增假审核或正式音频。
 - 历史 SVG 和旧制作稿保留为来源；本轮临时生成的男孩候选不接入女孩演示或 UI 库。
 - 正式发布前继续进行内容与审美审核、儿童理解、手机/平板可辨性、无障碍描述及实际设备检查。
+
+## 7. 家长角色与穿鞋故事
+
+新增成年家长 ID `parent-mother`：深棕色低马尾，淡紫色长袖上衣、奶油色长裤、棕色平底鞋。保持成人比例，明显高于女孩。标准图为 `public/assets/characters/parent-mother-v1.png`，实际提示词和来源记录于 `content/characters/provenance.json`。
+
+```tsx
+<CharacterIllustration characterId="parent-mother" />
+<CharacterIllustration pose="jump-rope" />
+<CharacterIllustration pose="go-out" />
+```
+
+默认参数继续展示女孩。母亲角色仅用于需要成年陪伴者的情节，不改变题库中“家长”的中性文案，也不要求儿童把所有照顾者都称作妈妈。
+
+穿鞋场景允许为动作需要脱鞋：第一张为袜子加地面一双鞋，第二张为双脚穿好同一双鞋，第三张穿鞋与成人牵手向门外走。保持薄荷墙、蜜桃地面、左侧木凳与右侧木门的大方向一致；不增加多余鞋子。最后一张人物朝外、背向室内，避免“进屋”和“出门”混淆。家居小装饰不是排序判断条件。
+
+公园动作三图使用同一女孩；教学差异来自跳绳、阅读和画画，不能依赖服装颜色辨认答案。配套案例见 [content/demo/THEMES.md](content/demo/THEMES.md)。
