@@ -38,9 +38,14 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const runtime = useAppRuntime();
  const actionFocus = useRef<HTMLElement | null>(null);
  const trainingRoot = useRef<HTMLElement | null>(null);
+ const imageRetries = useRef(new Map<HTMLImageElement, () => void>());
  const [imageFailures, setImageFailures] = useState<{ attemptId: string; images: HTMLImageElement[] }>({ attemptId: '', images: [] });
  const router = useRouter(); const activePlayer = useRef<AudioPlayer | null>(null); const playbackEpoch = useRef(0); const encouraged = useRef(new Set<string>()); const retryAction = useRef<(() => Promise<void>) | null>(null); const [ready, setReady] = useState<Ready | null>(null); const [state, setState] = useState<TrainingState | null>(null); const [audio, setAudio] = useState<AudioState | null>(null); const [error, setError] = useState(''); const [busy, setBusy] = useState(false);
  const phase = state?.phase;
+ useEffect(() => {
+  const retries = imageRetries.current;
+  return () => { for (const cleanup of retries.values()) cleanup(); retries.clear(); };
+ }, [state?.attempt?.id]);
  useEffect(() => {
   if (busy) return;
   const target = actionFocus.current; actionFocus.current = null;
@@ -95,6 +100,18 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const retryImages = (): void => {
   for (const image of failedImages) {
    if (!image.isConnected) continue;
+   imageRetries.current.get(image)?.();
+   const retryAttemptId = attempt.id;
+   let active = true;
+   const cleanup = (): void => { active = false; image.removeEventListener('load', loaded); image.removeEventListener('error', cleanup); if (imageRetries.current.get(image) === cleanup) imageRetries.current.delete(image); };
+   const loaded = (): void => {
+    if (!active) return;
+    cleanup();
+    setImageFailures(current => current.attemptId === retryAttemptId ? { ...current, images: current.images.filter(item => item !== image) } : current);
+   };
+   image.addEventListener('load', loaded, { once: true });
+   image.addEventListener('error', cleanup, { once: true });
+   imageRetries.current.set(image, cleanup);
    // Refresh failed candidates while keeping responsive descriptors and optimizer parameters.
    reloadImage(image);
    // Responsive candidates may decode successfully without another native load event.
@@ -102,10 +119,8 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
    // let a late retry remove failures belonging to another training attempt.
    if (typeof image.decode === 'function') {
     void image.decode().then(() => {
-     if (!image.isConnected || !image.complete || image.naturalWidth === 0) return;
-     setImageFailures(current => current.attemptId === attempt.id
-      ? { ...current, images: current.images.filter(item => item !== image) }
-      : current);
+     if (!active || !image.isConnected || !image.complete || image.naturalWidth === 0) return;
+     loaded();
     }, () => {});
    }
   }

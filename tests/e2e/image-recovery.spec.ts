@@ -32,9 +32,11 @@ test('教学图片失败后持续阻止作答，重试失败可再次重试并�
  await expect(image).toHaveAttribute('srcset', /_next\/image/);
  await expect(cat).toBeDisabled();
  const retry = page.getByRole('button', {name:'重新加载图片'});
+ await image.evaluate(el => el.addEventListener('error', () => el.setAttribute('data-retry-error', 'true'), {once:true}));
  const before = requests;
  await retry.click();
  await expect.poll(() => requests).toBeGreaterThan(before);
+ await expect(image).toHaveAttribute('data-retry-error', 'true');
  await expect(warning).toBeVisible();
  await expect(cat).toBeDisabled();
  available = true;
