@@ -2131,5 +2131,131 @@
     "acceptedOptionIds": [
       "option1"
     ]
+  },
+  {
+    "id": "LG002",
+    "title": "换个场景找洗手",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "generalization",
+    "objective": "在另一幅生活场景中听懂洗手动作并选择对应图片",
+    "prompt": {
+      "text": "找出正在洗手的小朋友",
+      "audioKey": "listen.L010.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先听一听要找什么动作。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪张图里小朋友正把双手放在水龙头下清洗。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着洗手图说：小朋友在洗手，我选这张。再邀请孩子自己试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "与L010保持相同动作理解目标，只换图片场景。先听音再选图；重听本身不计提示，额外线索和直接示范分别记录。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否在新画面中辨认洗手动作",
+        "记录重听、额外提示和直接示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "洗手",
+        "imageKey": "speak.S003.scene.v2"
+      },
+      {
+        "id": "option2",
+        "label": "刷牙",
+        "imageKey": "listen.L010.option2.v2"
+      },
+      {
+        "id": "option3",
+        "label": "吃饭",
+        "imageKey": "listen.L007.option3.v2"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ],
+    "variantOf": "L010"
+  },
+  {
+    "id": "LG003",
+    "title": "换张图片找桌上的书",
+    "moduleId": "listen",
+    "skillId": "spatial_comprehension",
+    "difficulty": 2,
+    "mode": "generalization",
+    "objective": "在不同桌椅和书本的图片中辨认书在桌面上的位置关系",
+    "prompt": {
+      "text": "找出书在桌子上的图片",
+      "audioKey": "listen.L013.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "注意书和桌子的位置"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看书与桌面的关系"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着“书在桌子上”的图片说：我选这张。然后邀请孩子自己试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "仍观察书与桌面的上下位置，不要求真实搬动书本；整组改用另一套场景。先让孩子独立选图，额外指向或完整指认按实际帮助记录。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否在新场景中辨认书在桌上",
+        "不因图中书本外观或桌椅不同而增加任务条件"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "书在桌上",
+        "imageKey": "listen.L017.option1.v2"
+      },
+      {
+        "id": "option2",
+        "label": "书在地上",
+        "imageKey": "listen.L017.option2.v2"
+      },
+      {
+        "id": "option3",
+        "label": "书在包里",
+        "imageKey": "listen.L017.option3.v2"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ],
+    "variantOf": "L013"
   }
 ]

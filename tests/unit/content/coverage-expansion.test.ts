@@ -1,0 +1,71 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { collectReferences } from '../../../src/lib/content/assets';
+import { isValidPublicAsset } from '../../../src/lib/content/file-validation';
+import { manifestSchema, validateBank } from '../../../src/lib/content/schema';
+import { audioTextEntries } from '../../../src/lib/content/audio-text';
+import { z } from 'zod';
+
+const bank = validateBank(['listen', 'speak', 'story'].flatMap(name => JSON.parse(readFileSync(`content/question-bank/${name}.json`, 'utf8'))));
+const manifest = manifestSchema.parse(JSON.parse(readFileSync('content/manifest.json', 'utf8')));
+
+describe('resource-backed generalization expansion', () => {
+  it.each([
+    ['LG002', 'L010', 'speak.S003.scene.v2'],
+    ['LG003', 'L013', 'listen.L017.option1.v2'],
+    ['SG002', 'S008', 'speak.S005.scene.v2'],
+  ])('%s keeps the skill and level while changing the task image', (id, originalId, newImage) => {
+    const exercise = bank.find(q => q.id === id);
+    const original = bank.find(q => q.id === originalId);
+    expect(exercise).toBeDefined();
+    expect(original).toBeDefined();
+    if (!exercise || !original) return;
+    expect(exercise).toMatchObject({ variantOf: original.id, difficulty: original.difficulty, skillId: original.skillId, mode: 'generalization' });
+    expect(exercise.prompt).toEqual(original.prompt);
+    const refs = collectReferences(exercise);
+    expect(refs.some(ref => ref.kind === 'images' && ref.key === newImage)).toBe(true);
+    const originalImages = collectReferences(original).filter(ref => ref.kind === 'images').map(ref => manifest.images[ref.key].src);
+    expect(originalImages).not.toContain(manifest.images[newImage].src);
+    for (const ref of refs) {
+      const asset = manifest[ref.kind]?.[ref.key];
+      expect(asset, ref.key).toBeDefined();
+      if (asset) expect(isValidPublicAsset(asset.src, ref.kind), ref.key).toBe(true);
+    }
+    expect(manifest.audio[exercise.prompt.audioKey].text).toBe(exercise.prompt.text);
+    if ('followUpQuestions' in exercise) for (const followUp of exercise.followUpQuestions) expect(manifest.audio[followUp.audioKey].text).toBe(followUp.text);
+    expect(exercise.review).toBeUndefined();
+  });
+});
+
+describe('future coverage production inputs', () => {
+  const root = 'content/coverage-production/2026-11-15';
+  const planned = validateBank(JSON.parse(readFileSync(`${root}/questions.json`, 'utf8')));
+  const existingStory = validateBank(JSON.parse(readFileSync('content/task-delivery/05-generalization/story.json', 'utf8')));
+  const production = z.object({
+    runtimeIncluded: z.literal(false),
+    audioTasks: z.array(z.object({ key: z.string(), text: z.string(), availability: z.enum(['missing', 'existing']) })),
+    imageTasks: z.array(z.object({ key: z.string(), availability: z.enum(['missing', 'existing']), scene: z.string().min(1), src: z.never().optional() })),
+  }).parse(JSON.parse(readFileSync(`${root}/production-manifest.json`, 'utf8')));
+
+  it('specifies distinct content for remaining module/mode/level cells without adding unavailable media to runtime', () => {
+    expect(planned).toHaveLength(14);
+    expect(planned.filter(q => q.difficulty === 5)).toHaveLength(6);
+    const future = [...planned, ...existingStory];
+    const all = validateBank([...bank, ...future]);
+    for (const moduleId of ['listen', 'speak', 'story']) for (const mode of ['teaching', 'generalization']) for (const difficulty of [1, 2, 3, 4, 5]) {
+      expect(all.some(q => q.moduleId === moduleId && q.mode === mode && q.difficulty === difficulty), `${moduleId}/${mode}/L${difficulty}`).toBe(true);
+    }
+    for (const q of future) {
+      expect(bank.some(active => active.id === q.id)).toBe(false);
+      expect(q.review).toBeUndefined();
+      for (const ref of collectReferences(q)) {
+        const tasks = ref.kind === 'audio' ? production.audioTasks : production.imageTasks;
+        expect(tasks.some(task => task.key === ref.key), `${q.id}/${ref.key}`).toBe(true);
+      }
+      for (const entry of audioTextEntries(q)) expect(production.audioTasks.find(task => task.key === entry.key)?.text).toBe(entry.text);
+    }
+    expect(production.audioTasks.filter(task => task.availability === 'missing')).toHaveLength(31);
+    expect(production.imageTasks.filter(task => task.availability === 'missing')).toHaveLength(34);
+    expect(production.imageTasks.filter(task => task.availability === 'existing')).toHaveLength(4);
+  });
+});

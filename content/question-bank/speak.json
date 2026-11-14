@@ -1575,5 +1575,66 @@
       }
     ],
     "assessmentMode": "parent_review"
+  },
+  {
+    "id": "SG002",
+    "title": "换个场景说小狗在哪里跑",
+    "moduleId": "speak",
+    "skillId": "sentence_expansion",
+    "difficulty": 2,
+    "mode": "generalization",
+    "objective": "在小狗追球的新画面中，为小狗跑补充地点信息",
+    "prompt": {
+      "text": "小狗在哪里跑？",
+      "audioKey": "speak.S008.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看小狗脚下是什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "指一指小狗脚下的地方，小狗在这里做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：“小狗在草地上跑。”再邀请孩子用自己的话说。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "沿用S008的L2地点扩展目标，只换成小狗追球的新画面。先让孩子围绕“小狗跑”补充地点，不额外要求说出追球原因；任务自带追问可选，额外线索和完整示范按实际帮助记录。",
+      "exampleAnswers": [
+        "小狗在草地上跑",
+        "小狗在草地上跑着追球",
+        "它在草地上跑"
+      ],
+      "observationPoints": [
+        "是否在原句中补充草地这一地点信息",
+        "说出追球可作为自然补充，不新增必答条件",
+        "记录实际额外提示和示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "sceneImageKey": "speak.S005.scene.v2",
+    "followUpQuestions": [
+      {
+        "text": "小狗在哪里跑？",
+        "audioKey": "speak.S008.followup1.v1"
+      },
+      {
+        "text": "小狗为什么可能跑起来？",
+        "audioKey": "speak.S008.followup2.v1"
+      }
+    ],
+    "assessmentMode": "parent_review",
+    "type": "sentence_expansion",
+    "baseSentence": "小狗跑",
+    "variantOf": "S008"
   }
 ]

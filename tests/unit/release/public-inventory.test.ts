@@ -86,10 +86,10 @@ describe('deployment public asset inventory',()=>{
   const result=spawnSync(process.execPath,['--experimental-strip-types',script],{cwd:root,encoding:'utf8',timeout:15000});
   expect(result.status).toBe(1);expect(readdirSync(outside)).toEqual([]);
  }),20000);
- it('covers the real 70-question preview without WAV, source SVG or pending garden frames',()=>{
+ it('covers the real 73-question catalog without WAV, source SVG or pending garden frames',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
-  expect(report.summary).toMatchObject({demoQuestions:70,publishedQuestions:70});
+  expect(report.summary).toMatchObject({demoQuestions:73,publishedQuestions:73});
   expect(report.runtime.filter(file=>file.roles.includes('demo') && file.src.endsWith('.mp3'))).toHaveLength(141);
   expect(report.runtime.some(file=>/\.wav$|\/assets\/images\/|stg001-garden-/i.test(file.src))).toBe(false);
   expect(report.excluded.filter(file=>file.reason==='original-audio')).toHaveLength(141);

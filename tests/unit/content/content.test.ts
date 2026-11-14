@@ -12,9 +12,9 @@ if (draft.type !== 'picture_select') throw new Error('Expected a picture-selecti
 const published = { ...draft, status: 'published', review: { reviewedAt: '2026-01-01T00:00:00Z', reviewer: 'editor' } };
 
 describe('content contract', () => {
-  it('validates the complete draft bank and rejects duplicates', () => {
+  it('validates the complete current bank and rejects duplicates', () => {
     const all = [...listen, ...speak, ...story];
-    expect(validateBank(all)).toHaveLength(70);
+    expect(validateBank(all)).toHaveLength(73);
     expect(() => validateBank([...all, draft])).toThrow();
     expect(manifestSchema.parse(empty)).toEqual(empty);
   });

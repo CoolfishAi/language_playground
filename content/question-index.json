@@ -320,6 +320,26 @@
     "type": "picture_select"
   },
   {
+    "id": "LG002",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 2,
+    "mode": "generalization",
+    "skillId": "action_comprehension",
+    "type": "picture_select"
+  },
+  {
+    "id": "LG003",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 2,
+    "mode": "generalization",
+    "skillId": "spatial_comprehension",
+    "type": "picture_select"
+  },
+  {
     "id": "S001",
     "version": 2,
     "status": "draft",
@@ -568,6 +588,16 @@
     "mode": "generalization",
     "skillId": "picture_description",
     "type": "picture_description"
+  },
+  {
+    "id": "SG002",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 2,
+    "mode": "generalization",
+    "skillId": "sentence_expansion",
+    "type": "sentence_expansion"
   },
   {
     "id": "ST001",

@@ -21,7 +21,7 @@ it('ships actual generated files with matching hashes and unchanged source exerc
  }));
  const artwork = z.object({ images: z.array(z.object({ key: z.string(), src: z.string(), sha256: z.string(), sourceSvg: z.string() })) }).parse(read('content/demo/illustrations.json'));
  expect(bundle.questions.map(question => question.id)).toEqual(source.map(question => question.id));
- expect(bundle.questions).toHaveLength(70);
+ expect(bundle.questions).toHaveLength(73);
  expect(Object.keys(bundle.manifest.images)).toHaveLength(170);
  for (const question of bundle.questions) {
   expect(question).toEqual(source.find(item => item.id === question.id));
@@ -55,11 +55,14 @@ it('registers every active comic as a traceable draft without approving content 
  }
  expect(ledger.entries).toHaveLength(70);
  const checks = publicChecks('public');
- for (const q of bundle.questions) {
+ const historical = bundle.questions.filter(q => ledger.entries.some(e => e.id === q.id));
+ expect(historical).toHaveLength(ledger.entries.length);
+ expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id)).map(q => q.id)).toEqual(['LG002','LG003','SG002']);
+ for (const q of historical) {
   const entry = ledger.entries.find(e => e.id === q.id)!;
   expect(validateEntry(q, manifest, entry, checks.fileHash)).toEqual([]);
   expect(entry.conclusion).toBe('pending'); expect(entry.review).toBeNull();
   expect(Object.values(entry.checks).every(c => c.status === 'pending')).toBe(true);
  }
- expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(70);
+ expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(73);
 }, 30000);

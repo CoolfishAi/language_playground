@@ -14,9 +14,9 @@ const read = (path:string):unknown=>JSON.parse(readFileSync(path,'utf8'));
 const bank=validateBank(['listen','speak','story'].flatMap(name=>{
  const rows=read(`content/question-bank/${name}.json`); if(!Array.isArray(rows))throw new Error('Invalid bank'); return rows as unknown[];
 }));
-it('adds only the two resource-complete generalization drafts and preserves their base skill, level and assessment',()=>{
+it('preserves the two original resource-complete generalization drafts and preserves their base skill, level and assessment',()=>{
  expect(bank.filter(q=>q.mode==='teaching')).toHaveLength(68);
- const variants=bank.filter(q=>q.mode==='generalization');
+ const variants=bank.filter(q=>['LG001','SG001'].includes(q.id));
  expect(variants.map(q=>q.id)).toEqual(['LG001','SG001']);
  expect(bank.some(q=>q.id==='STG001')).toBe(false);
  for(const q of variants){
@@ -30,7 +30,7 @@ it('uses exact existing voice/text and real registered comics, with pending revi
  const manifest=manifestSchema.parse(read('content/manifest.json'));
  const catalog=artworkCatalogSchema.parse(read('content/demo/illustrations.json'));
  const ledger=ledgerSchema.parse(read('content/reviews/ledger.json'));
- const variants=bank.filter(q=>q.mode==='generalization'); expect(variants).toHaveLength(2);
+ const variants=bank.filter(q=>['LG001','SG001'].includes(q.id)); expect(variants).toHaveLength(2);
  const checks=publicChecks('public');
  for(const q of variants){
   for(const item of audioTextEntries(q)){expect(manifest.audio[item.key].text).toBe(item.text);expect(manifest.audio[item.key].status).toBe('draft');}
