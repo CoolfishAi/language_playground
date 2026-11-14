@@ -56,6 +56,10 @@ Next.js App Router、React、TypeScript strict、pnpm、Tailwind CSS、Motion、
 
 依赖版本由 package.json 和 pnpm-lock.yaml 锁定；使用 Node.js 22.12 及以上的 22.x 或 24.x（本次 pnpm 脚本使用 22.23.4）及 pnpm 10.33.0。无需后端、注册账号或实时 AI 服务即可完成 MVP。
 
+## UI 设计交付
+
+[设计稿索引](design/README.md) · [设计规范](DESIGN.md) · [页面与交互交接](UI_HANDOFF.md)。原始PNG与来源清单已归档；当前为草稿，视觉方案代码还原和真机验收仍待进行。
+
 ## 开发方式
 
 先读 AGENTS.md → PRD.md → DESIGN.md，再阅读本阶段涉及的数据、内容与测试文档。按 SDD + TDD 小步推进，每阶段定义验收条件、先写测试、实现、检查 diff 并报告结果。

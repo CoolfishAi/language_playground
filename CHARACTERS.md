@@ -181,3 +181,8 @@ Use case: illustration-story. Create a canonical reusable character reference il
 新增小兔芽芽标准图、欢迎、空态、击掌庆祝及准备游戏 5 张 UI 插画。芽芽是头顶两片绿芽的白兔，和课程动物小兔分别维护。欢迎和庆祝采用默认女孩搭配芽芽；奖励数量仍由真实训练记录显示，不绘入图片。入口为 `/demo/library#ui-art`。
 
 共享组件为 `AppIllustration`，显式传入 `illustrationId`；用于装饰时传 `decorative`，不重复朗读。完整提示词、角色参考、文件路径和 SHA-256 保存于 `content/illustrations/library.json`，项目文件在 `public/assets/scenes/` 和 `public/assets/ui/`。这 10 张素材由内置 image_gen 生成并进行制作检查，继续保持 draft，尚未作为人工审批通过的正式素材发布。
+
+
+## UI 设计板中的人物使用（2026-11-14）
+
+本轮UI整板参考归档于 [design/README.md](design/README.md)。板内女孩和小兔仅作布局与风格示意，不替代本文件的标准人物，不直接作为新增角色素材发布。若整板中的发圈、发型、服装或比例发生漂移，工程素材仍以本文件的固定设定和审核后的标准图为准；不得从整板裁切后自动标记为正式角色。
