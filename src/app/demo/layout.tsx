@@ -1,5 +1,2 @@
-import type { ReactNode } from 'react';
-import { DemoNotice, DemoRuntimeProvider } from '@/features/child-app/runtime';
-export default function DemoLayout({ children }: { children: ReactNode }): React.JSX.Element {
- return <DemoRuntimeProvider><DemoNotice />{children}</DemoRuntimeProvider>;
-}
+import { redirect } from 'next/navigation';
+export default function DemoLayout(): never { redirect('/child'); }

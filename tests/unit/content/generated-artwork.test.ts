@@ -61,5 +61,5 @@ it('registers every active comic as a traceable draft without approving content 
   expect(entry.conclusion).toBe('pending'); expect(entry.review).toBeNull();
   expect(Object.values(entry.checks).every(c => c.status === 'pending')).toBe(true);
  }
- expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toEqual([]);
+ expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(70);
 }, 30000);

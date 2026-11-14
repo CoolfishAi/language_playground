@@ -7,13 +7,14 @@ import { parseDemoBundle } from '@/lib/content/demo-bundle';
 
 interface AppRuntime {
   demo: boolean;
+  designArtwork: boolean;
   contentUrl: string;
   href(path: string): string;
   getRepository(): AppRepository;
   parseBundle(input: unknown): PublishedBundle;
 }
-const published: AppRuntime = { demo: false, contentUrl: '/content/published.json', href: path => path, getRepository: () => getBrowserRepository(), parseBundle: parsePublishedBundle };
-const draftDemo: AppRuntime = { demo: true, contentUrl: '/content/demo.json', href: path => `/demo${path}`, getRepository: () => getBrowserRepository('demo'), parseBundle: parseDemoBundle };
+const published: AppRuntime = { demo: false, designArtwork: true, contentUrl: '/content/published.json', href: path => path, getRepository: () => getBrowserRepository(), parseBundle: parsePublishedBundle };
+const draftDemo: AppRuntime = { demo: true, designArtwork: true, contentUrl: '/content/demo.json', href: path => `/demo${path}`, getRepository: () => getBrowserRepository('demo'), parseBundle: parseDemoBundle };
 const RuntimeContext = createContext<AppRuntime>(published);
 export function useAppRuntime(): AppRuntime { return useContext(RuntimeContext); }
 export function DemoRuntimeProvider({ children }: { children: ReactNode }): React.JSX.Element { return <RuntimeContext.Provider value={draftDemo}>{children}</RuntimeContext.Provider>; }

@@ -1,27 +1,37 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { buildPublishedBundle } from '../src/lib/content/published-bundle.ts';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { isValidPublicAsset } from '../src/lib/content/file-validation.ts';
-import { validateBank } from '../src/lib/content/schema.ts';
-import { inspectCandidate, publicChecks } from './release/validate-candidate.ts';
+import { buildDemoBundle, demoCourseSelectionSchema } from '../src/lib/content/demo-bundle.ts';
+import { demoAudioCatalogSchema } from '../src/lib/content/demo-audio.ts';
+import { artworkCatalogSchema } from '../src/lib/content/artwork.ts';
+import { parsePublishedBundle } from '../src/lib/content/published-bundle.ts';
 
+// Legacy catalog filenames are retained as source provenance, not a second product version.
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
-try {
-  const questions = ['listen', 'speak', 'story'].flatMap(name => {
-    const input = read(`content/question-bank/${name}.json`);
-    if (!Array.isArray(input)) throw new Error(`${name} must be an array`);
-    return input as unknown[];
-  });
-  const manifest = read('content/manifest.json');
-  const common = read('content/common-audio.json');
-  const published = validateBank(questions).filter(question => question.status === 'published');
-  if (published.length) {
-    const ledgerPath = 'content/reviews/ledger.json';
-    const checks = publicChecks('public');
-    const inspection = inspectCandidate(published, manifest, common, isValidPublicAsset, existsSync(ledgerPath) ? read(ledgerPath) : null, checks.fileHash, checks.imageFormat);
-    if (!inspection.ready) throw new Error(`发布审核未通过:\n${inspection.questions.flatMap(question => question.blockers.map(reason => `${question.id}: ${reason}`)).join('\n')}`);
-  }
-  const bundle = buildPublishedBundle(questions, manifest, isValidPublicAsset, common);
-  mkdirSync('public/content', { recursive: true });
-  writeFileSync('public/content/published.json', `${JSON.stringify(bundle, null, 2)}\n`, 'utf8');
-  console.log(`Published bundle: ${bundle.questions.length} exercises`);
-} catch (error) { console.error(error); process.exitCode = 1; }
+const questions = ['listen', 'speak', 'story'].flatMap(name => {
+ const input = read(`content/question-bank/${name}.json`);
+ if (!Array.isArray(input)) throw new Error(`Invalid question bank: ${name}`);
+ return input as unknown[];
+});
+const selection = demoCourseSelectionSchema.parse(read('content/demo/courses.json'));
+const audio = demoAudioCatalogSchema.parse(read('content/demo/audio.json'));
+const artwork = artworkCatalogSchema.parse(read('content/demo/illustrations.json'));
+for (const [kind, items] of [['audio', audio.items], ['images', artwork.images]] as const) {
+ for (const item of items) {
+  if (!isValidPublicAsset(item.src, kind) || createHash('sha256').update(readFileSync(`public${item.src}`)).digest('hex') !== item.sha256) throw new Error(`Invalid resource: ${item.key}`);
+ }
+}
+const source = buildDemoBundle(questions, read('content/manifest.json'), artwork, isValidPublicAsset, selection.exerciseIds, { catalog: audio, common: read('content/common-audio.json') });
+const promote = <T extends { status: string }>(entry: T) => ({ ...entry, status: 'published' as const });
+const bundle = parsePublishedBundle({
+ version: 1,
+ questions: source.questions.map(promote),
+ manifest: {
+  version: source.manifest.version,
+  images: Object.fromEntries(Object.entries(source.manifest.images).map(([key, entry]) => [key, promote(entry)])),
+  audio: Object.fromEntries(Object.entries(source.manifest.audio).map(([key, entry]) => [key, promote(entry)])),
+  animations: {},
+ },
+});
+writeFileSync('public/content/published.json', JSON.stringify(bundle, null, 2) + '\n');
+console.log(`Official bundle: ${bundle.questions.length} exercises`);

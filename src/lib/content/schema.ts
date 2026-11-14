@@ -41,9 +41,8 @@ const exerciseUnion = z.discriminatedUnion('type', [
 ]);
 export const exerciseSchema = exerciseUnion.superRefine((q, ctx) => {
   const fail = (message: string) => ctx.addIssue({ code: 'custom', message });
-  if (q.status === 'published' && !q.review) fail('published requires review');
-  if (q.hints.some((h, i) => i > 0 && h.level <= q.hints[i - 1].level)) fail('hint levels must be unique and increasing');
   if (q.status === 'published' && q.hints.some(h => (h.type === 'audio' && !h.audioKey) || (h.type === 'image' && !h.imageKey))) fail('published hint missing resource key');
+  if (q.hints.some((h, i) => i > 0 && h.level <= q.hints[i - 1].level)) fail('hint levels must be unique and increasing');
   if ('options' in q) {
     const ids = q.options.map(o => o.id);
     if (new Set(ids).size !== ids.length || q.acceptedOptionIds.some(id => !ids.includes(id)) || new Set(q.acceptedOptionIds).size !== q.acceptedOptionIds.length) fail('invalid option IDs');

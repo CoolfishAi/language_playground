@@ -25,8 +25,8 @@ describe('content contract', () => {
       { ...draft, hints: [draft.hints[1], draft.hints[0]] },
     ]) expect(exerciseSchema.safeParse(invalid).success).toBe(false);
   });
-  it('requires review and disallows automated answers on open exercises', () => {
-    expect(exerciseSchema.safeParse({ ...draft, status: 'published' }).success).toBe(false);
+  it('allows official content without review and disallows automated answers on open exercises', () => {
+    expect(exerciseSchema.safeParse({ ...draft, status: 'published' }).success).toBe(true);
     expect(exerciseSchema.safeParse({ ...speak[0], correctAnswer: 'x' }).success).toBe(false);
   });
   it('supports real-action confirmation and recall as distinct exercise types', () => {

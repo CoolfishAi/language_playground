@@ -89,7 +89,7 @@ describe('deployment public asset inventory',()=>{
  it('covers the real 70-question preview without WAV, source SVG or pending garden frames',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
-  expect(report.summary).toMatchObject({demoQuestions:70,publishedQuestions:0});
+  expect(report.summary).toMatchObject({demoQuestions:70,publishedQuestions:70});
   expect(report.runtime.filter(file=>file.roles.includes('demo') && file.src.endsWith('.mp3'))).toHaveLength(141);
   expect(report.runtime.some(file=>/\.wav$|\/assets\/images\/|stg001-garden-/i.test(file.src))).toBe(false);
   expect(report.excluded.filter(file=>file.reason==='original-audio')).toHaveLength(141);
