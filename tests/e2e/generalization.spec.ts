@@ -1,3 +1,4 @@
+import {chooseParentOption} from '../fixtures/parent-select';
 import { recordCompletion } from '../fixtures/child/completion';
 import { gotoAfterSettling, reloadAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
@@ -41,7 +42,7 @@ for(const width of [375,768]) {
 
 test('家长切换泛化模式只启动泛化题；缺语音的种菜故事未进入训练',async({page})=>{
  await gotoAfterSettling(page, '/demo/parent/plan'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
- await page.locator('#listen-mode').selectOption('generalization'); await page.getByRole('button',{name:'保存听一听',exact:true}).click(); await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();
+ await chooseParentOption(page,page.locator('#listen-mode'),'泛化模式'); await page.getByRole('button',{name:'保存听一听',exact:true}).click(); await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();
  await gotoAfterSettling(page, '/demo/child/module/listen'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
  await expect(page).toHaveURL(/exercise\/LG001/); await expect(page.getByLabel('训练进度')).toHaveAttribute('aria-valuemax','1');
  const bundle=await(await page.request.get('/content/demo.json')).json(); expect(bundle.questions.some((q:{id:string})=>q.id==='STG001')).toBe(false);

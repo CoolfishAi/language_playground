@@ -28,10 +28,11 @@ export function ParentSelect({id,label,value,options,onChange,disabled=false,pla
   const next={signature,active:Math.max(0,Math.min(options.length-1,active)),keyboard};
   popupRef.current=next;setView({signature,popup:next});
  }
- function close(accept:boolean):void {
+ function close(accept:boolean,restoreFocus=false):void {
   const pending=popupRef.current;
   popupRef.current=null;typed.current={text:'',time:0};setView({signature,popup:null});
   if(accept && !disabled && pending?.signature===signature){const option=options[pending.active];if(option && option.value!==value)onChange(option.value);}
+  if(restoreFocus){trigger.current?.focus({preventScroll:true});trigger.current?.scrollIntoView?.({block:'nearest',inline:'nearest',behavior:'auto'});}
  }
  useEffect(()=>{
   if(!open)return;
@@ -48,9 +49,9 @@ export function ParentSelect({id,label,value,options,onChange,disabled=false,pla
   const pending=popupRef.current?.signature===signature?popupRef.current:null;
   const position=pending?.active ?? Math.max(0,current);
   if(event.key==='Tab'){if(pending)close(true);return;}
-  if(event.key==='Escape'){if(pending){event.preventDefault();close(false);}return;}
-  if(event.key==='Enter' || event.key===' '){event.preventDefault();if(!event.repeat){if(pending)close(true);else show(position,true);}return;}
-  if(event.altKey && event.key==='ArrowUp'){if(pending){event.preventDefault();close(true);}return;}
+  if(event.key==='Escape'){if(pending){event.preventDefault();close(false,true);}return;}
+  if(event.key==='Enter' || event.key===' '){event.preventDefault();if(!event.repeat){if(pending)close(true,true);else show(position,true);}return;}
+  if(event.altKey && event.key==='ArrowUp'){if(pending){event.preventDefault();close(true,true);}return;}
   if(['ArrowDown','ArrowUp','Home','End','PageDown','PageUp'].includes(event.key)){
    event.preventDefault();
    if(event.key==='Home')show(0,true);
@@ -72,10 +73,10 @@ export function ParentSelect({id,label,value,options,onChange,disabled=false,pla
  }
  return <div ref={root} className={styles.select} data-open={open} data-plain={plain} data-count={options.length} data-keyboard={popup?.keyboard || undefined} onBlur={event=>{if(!event.currentTarget.contains(event.relatedTarget))close(true);}}>
   <label id={`${id}-label`} htmlFor={id}>{label}</label>
-  <button ref={trigger} id={id} type="button" role="combobox" aria-labelledby={`${id}-label`} aria-haspopup="listbox" aria-controls={listId} aria-expanded={open} aria-activedescendant={open?optionId(active):undefined} disabled={disabled || !options.length} className={styles.trigger} onKeyDown={keyDown} onClick={()=>{if(popupRef.current?.signature===signature)close(false);else show(Math.max(0,current),false);}}>
+  <button ref={trigger} id={id} type="button" role="combobox" aria-labelledby={`${id}-label`} aria-haspopup="listbox" aria-controls={listId} aria-expanded={open} aria-activedescendant={open?optionId(active):undefined} disabled={disabled || !options.length} className={styles.trigger} onKeyDown={keyDown} onClick={()=>{trigger.current?.focus({preventScroll:true});if(popupRef.current?.signature===signature)close(false,true);else show(Math.max(0,current),false);}}>
    <span>{options[current]?.label ?? '请选择'}{!plain && <span aria-hidden="true">　⌄</span>}</span>{plain && <span aria-hidden="true">⌄</span>}
   </button>
-  {open && <ul id={listId} role="listbox" aria-labelledby={`${id}-label`} className={styles.options}>{options.map((option,index)=><li key={option.value} id={optionId(index)} role="option" aria-label={option.label} aria-selected={index===active} data-active={index===active} className={styles.option} onMouseDown={event=>event.preventDefault()} onPointerMove={event=>{if(event.pointerType==='mouse' && index!==popupRef.current?.active)show(index,false);}} onClick={()=>{show(index,false);close(true);trigger.current?.focus({preventScroll:true});}}>{!plain && index===active && <span aria-hidden="true">✓ </span>}{option.label}</li>)}</ul>}
+  {open && <ul id={listId} role="listbox" aria-labelledby={`${id}-label`} className={styles.options}>{options.map((option,index)=><li key={option.value} id={optionId(index)} role="option" aria-label={option.label} aria-selected={index===active} data-active={index===active} className={styles.option} onMouseDown={event=>event.preventDefault()} onPointerMove={event=>{if(event.pointerType==='mouse' && index!==popupRef.current?.active)show(index,false);}} onClick={()=>{show(index,false);close(true,true);}}>{!plain && index===active && <span aria-hidden="true">✓ </span>}{option.label}</li>)}</ul>}
  </div>;
 }
 

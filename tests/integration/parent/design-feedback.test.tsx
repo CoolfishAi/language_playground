@@ -1,3 +1,4 @@
+import {chooseParentOption} from '../../fixtures/parent-control';
 import 'fake-indexeddb/auto';
 import {afterEach,expect,it,vi} from 'vitest';
 import {cleanup,fireEvent,render,screen,within} from '@testing-library/react';
@@ -9,13 +10,13 @@ const repository=()=>createLocalRepository({name:`parent-design-${crypto.randomU
 it('retries only the failed module update and preserves the other unsaved plan',async()=>{
  const repo=repository();const update=repo.updateSettings.bind(repo);const save=vi.spyOn(repo,'updateSettings').mockRejectedValueOnce(new Error('offline')).mockImplementation(update);
  render(<Plan repository={repo}/>);
- fireEvent.change(await screen.findByLabelText('建议难度',{selector:'#listen-difficulty'}),{target:{value:'3'}});
- fireEvent.change(screen.getByLabelText('建议难度',{selector:'#speak-difficulty'}),{target:{value:'4'}});
+ chooseParentOption(await screen.findByLabelText('建议难度',{selector:'#listen-difficulty'}),'L3');
+ chooseParentOption(screen.getByLabelText('建议难度',{selector:'#speak-difficulty'}),'L4');
  fireEvent.click(screen.getByRole('button',{name:'保存听一听'}));await screen.findByText('保存失败，请重试。');
  fireEvent.click(screen.getByRole('button',{name:'重试保存'}));await screen.findByText('已保存');
  expect(save).toHaveBeenCalledTimes(2);expect(save.mock.calls[0]).toEqual(save.mock.calls[1]);
  expect((await repo.readSettings()).modules.listen.difficulty).toBe(3);expect((await repo.readSettings()).modules.speak.difficulty).toBe(1);
- expect(screen.getByLabelText('建议难度',{selector:'#speak-difficulty'})).toHaveValue('4');
+ expect(screen.getByLabelText('建议难度',{selector:'#speak-difficulty'})).toHaveTextContent('L4');
 });
 it('shows a pending observation without clearing the entered note',async()=>{
  const repo=repository();let release=()=>{};vi.spyOn(repo,'saveObservation').mockImplementation(input=>new Promise<Awaited<ReturnType<typeof repo.saveObservation>>>(resolve=>{release=()=>resolve(input);}));

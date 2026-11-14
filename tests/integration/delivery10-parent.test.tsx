@@ -1,3 +1,4 @@
+import {chooseParentOption} from '../fixtures/parent-control';
 import 'fake-indexeddb/auto';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
@@ -19,8 +20,8 @@ describe('delivery 10 parent regression with isolated data', () => {
   expect(screen.getByLabelText('每日训练时间（分钟）')).toHaveValue(15);
   fireEvent.click(screen.getByRole('button', {name:'保存时间'}));
   await screen.findByText('每日时间已保存');
-  fireEvent.change(screen.getByLabelText('建议难度', {selector:'#speak-difficulty'}), {target:{value:'4'}});
-  fireEvent.change(screen.getByLabelText('训练模式', {selector:'#speak-mode'}), {target:{value:'generalization'}});
+  chooseParentOption(screen.getByLabelText('建议难度', {selector:'#speak-difficulty'}),'L4');
+  chooseParentOption(screen.getByLabelText('训练模式', {selector:'#speak-mode'}),'泛化模式');
   fireEvent.click(screen.getByLabelText('主动提问'));
   fireEvent.click(screen.getByRole('button', {name:'保存说一说'}));
   await vi.waitFor(async () => expect((await r.readSettings()).modules.speak.mode).toBe('generalization'));
@@ -45,7 +46,7 @@ describe('delivery 10 parent regression with isolated data', () => {
   const view = render(<Observation repository={r}/>);
   fireEvent.click(await screen.findByRole('button', {name:'保存观察'}));
   expect(screen.getByRole('alert')).toHaveTextContent('请填写具体观察');
-  fireEvent.change(screen.getByLabelText('观察场景'), {target:{value:'narrative'}});
+  chooseParentOption(screen.getByLabelText('观察场景'),'按顺序讲述');
   fireEvent.change(screen.getByLabelText('具体表现和补充说明'), {target:{value:'  测试观察  '}});
   fireEvent.click(screen.getByRole('button', {name:'保存观察'}));
   expect(await screen.findByText('测试观察')).toBeInTheDocument();

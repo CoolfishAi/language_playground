@@ -1,3 +1,4 @@
+import {chooseParentOption} from '../fixtures/parent-select';
 import {test,expect,type Page} from '@playwright/test';
 import {mkdirSync} from 'node:fs';
 
@@ -47,7 +48,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await page.setViewportSize({width,height:1024});await installFailures(page);
   await page.goto('/demo/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
   await page.getByLabel('3 + 4 = ?').fill('7');await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
-  for(const level of ['1','2','3','4','5']){await page.locator('#listen-difficulty').selectOption(level);await capture(page,width,`plan-L${level}`);}
+  for(const level of ['1','2','3','4','5']){await chooseParentOption(page,page.locator('#listen-difficulty'),`L${level}`);await capture(page,width,`plan-L${level}`);}
   await holdStorage(page);try{await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await expect(page.getByRole('button',{name:'保存说一说'})).toBeDisabled();await capture(page,width,'plan-saving');}finally{await release(page);}
   await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();await capture(page,width,'plan-saved');
   await page.goto('/demo/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'module-empty-demo');
@@ -55,7 +56,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await page.goto('/demo/child/module/listen');await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,width,'module-disabled-demo');
   await page.goto('/demo/parent/plan');await page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})}).getByLabel('开启此模块').check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
   await page.getByLabel('每日训练时间（分钟）').fill('15');await page.getByRole('button',{name:'保存时间'}).click();await expect(page.getByText('每日时间已保存',{exact:true})).toBeVisible();await capture(page,width,'daily-saved');
-  await page.locator('#listen-difficulty').selectOption('4');await fail(page,'plan');await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('保存失败，请重试。')).toBeVisible();await expect(page.locator('#listen-difficulty')).toHaveValue('4');await capture(page,width,'plan-failed');
+  await chooseParentOption(page,page.locator('#listen-difficulty'),'L4');await fail(page,'plan');await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('保存失败，请重试。')).toBeVisible();await expect(page.locator('#listen-difficulty')).toHaveText('L4　⌄');await capture(page,width,'plan-failed');
   await fail(page,'');await page.getByRole('button',{name:'重试保存'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await capture(page,width,'plan-retried');
  });
  test(`家长观察保存状态逐屏 ${width}px`,async({page})=>{
