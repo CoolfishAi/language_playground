@@ -20,7 +20,12 @@ export async function configure(page:Page,q:Exercise):Promise<Exercise[]>{
  await section.getByRole('checkbox',{name:'开启此模块',exact:true}).check();
  for(const theme of trainingModules[q.moduleId].skills)await section.getByRole('checkbox',{name:theme.title,exact:true}).setChecked(theme.id===q.skillId);
  for(const theme of trainingModules[q.moduleId].skills)await expect(section.getByRole('checkbox',{name:theme.title,exact:true})).toBeChecked({checked:theme.id===q.skillId});await page.getByRole('button',{name:`保存${trainingModules[q.moduleId].title}`,exact:true}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
- await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:new RegExp(trainingModules[q.moduleId].title)}).click();await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
+ await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();
+ await expect(page).toHaveURL(url=>url.pathname==='/child');
+ await expect(page.getByRole('status')).toContainText('今天完成');
+ await page.getByRole('link',{name:new RegExp(trainingModules[q.moduleId].title)}).click();
+ await expect(page).toHaveURL(url=>url.pathname===`/child/module/${q.moduleId}`);
+ await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
  await expect(page).toHaveURL(url=>url.pathname.startsWith('/child/exercise/'));
  return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.mode===q.mode && item.skillId===q.skillId);
 }
@@ -68,5 +73,9 @@ export async function complete(page:Page,q:Exercise,options:{playPrompt?:boolean
  await page.getByRole('button',{name:'下一题',exact:true}).click();
 }
 export async function exportData(page:Page):Promise<unknown>{
- await gate(page,'/parent/settings');const event=page.waitForEvent('download');await page.getByRole('button',{name:'导出 JSON',exact:true}).click();const file=await (await event).path();if(!file)throw new Error('Missing exported file');return JSON.parse(readFileSync(file,'utf8'));
+ await gate(page,'/parent/settings');const event=page.waitForEvent('download');await page.getByRole('button',{name:'导出 JSON',exact:true}).click();
+ const stream=await (await event).createReadStream();if(!stream)throw new Error('Missing exported backup stream');
+ stream.setEncoding('utf8');let json='';
+ for await(const chunk of stream){if(typeof chunk!=='string')throw new Error('Expected UTF-8 backup stream');json+=chunk;}
+ return JSON.parse(json);
 }

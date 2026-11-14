@@ -14,7 +14,11 @@ test('退出弹窗隔离背景、恢复焦点并保存进度', async ({page},tes
  await expect(dialog.getByRole('button',{name:'关闭'})).toBeFocused();
  expect(await dialog.evaluate(el=>(el as HTMLDialogElement).matches(':modal'))).toBe(true);
  for(let i=0;i<4;i++) { await page.keyboard.press('Tab'); expect(await dialog.evaluate(el=>el.contains(document.activeElement) || document.activeElement===document.body)).toBe(true); }
- const box=await dialog.boundingBox(); expect(box).toBeTruthy(); expect(box!.x).toBeGreaterThanOrEqual(0); expect(box!.x+box!.width).toBeLessThanOrEqual(375); expect(Math.abs(box!.x-(375-box!.width)/2)).toBeLessThan(2);
+ // A stable scrollbar gutter reduces the root's layout box even when innerWidth/clientWidth include it.
+ const layout=await page.evaluate(()=>{const root=document.documentElement.getBoundingClientRect();return {left:root.left,width:root.width,right:root.right};});
+ const box=await dialog.boundingBox();expect(box).toBeTruthy();if(!box)throw new Error('Missing dialog bounds');
+ expect(box.x).toBeGreaterThanOrEqual(layout.left);expect(box.x+box.width).toBeLessThanOrEqual(layout.right);
+ expect(Math.abs(box.x+box.width/2-(layout.left+layout.width/2))).toBeLessThan(2);
  await page.screenshot({path:testInfo.outputPath('exit-dialog.png')});
  await page.keyboard.press('Escape');
  await expect(dialog).toBeHidden(); await expect(back).toBeFocused();

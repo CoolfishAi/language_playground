@@ -19,13 +19,15 @@ async function decodeAssets(page:Page,images:z.infer<typeof picture>[]):Promise<
 
 test('正式三模块课程结算、提示重试、刷新恢复和家长历史共用本地记录',async({page},info)=>{
  test.setTimeout(180000);await page.setViewportSize({width:375,height:812});
+ await page.addInitScript(()=>{const original=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){this.addEventListener('playing',()=>{document.documentElement.dataset.playedSrc=this.currentSrc;},{once:true});return original.call(this);};});
+
  const listen=question('L001');let course=await startAt(page,listen);
  await page.getByRole('button',{name:'小狗',exact:true}).click();await page.getByRole('button',{name:'再试一次',exact:true}).click();
  await page.getByRole('button',{name:'提示',exact:true}).click();await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await page.reload();await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();await decodePictures(page);await page.screenshot({path:info.outputPath('listen-mobile.png'),fullPage:true});
  await page.getByRole('button',{name:'小猫',exact:true}).click();await finishRemainder(page,course,listen);
  const speak=question('S001');course=await startAt(page,speak);await page.getByRole('button',{name:'参考表达',exact:true}).click();await expect(page.getByText(speak.parentGuide.exampleAnswers.join('；'),{exact:true})).toBeVisible();await recordCompletion(page,'独立完成');await finishRemainder(page,course,speak);
- const story=question('ST001');course=await startAt(page,story);await sortCards(page,story);await page.getByRole('button',{name:'听示范故事',exact:true}).click();await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'暂停音频',exact:true}).click();await recordCompletion(page,'独立完成');await finishRemainder(page,course,story);
+ const story=question('ST001');if(story.type!=='picture_order')throw new Error('Expected story order');course=await startAt(page,story);await sortCards(page,story);await page.getByRole('button',{name:'听示范故事',exact:true}).click();await expect.poll(async()=>{const src=await page.locator('html').getAttribute('data-played-src');return src?new URL(src).pathname:null;}).toBe(bank.manifest.audio[story.modelAudioKey].src);await expect(page.locator('[data-audio-state]')).toHaveAttribute('data-audio-state','idle');await page.getByRole('button',{name:'暂停示范故事',exact:true}).click();await page.locator('html').evaluate(el=>{delete el.dataset.playedSrc;});await page.getByRole('button',{name:'继续听示范故事',exact:true}).click();await expect.poll(async()=>{const src=await page.locator('html').getAttribute('data-played-src');return src?new URL(src).pathname:null;}).toBe(bank.manifest.audio[story.modelAudioKey].src);await recordCompletion(page,'独立完成');await finishRemainder(page,course,story);
  await page.goto('/child');await expect(page.getByText(/今天完成 3 次/)).toBeVisible();await gate(page,'/parent/history');
  for(const id of ['L001','S001','ST001'])await expect(page.getByText(`题目 ${id}`,{exact:true})).toBeVisible();
  await expect(page.getByText('完成方式：示范后完成',{exact:true})).toHaveCount(2);await page.reload();await expect(page.getByText('题目 ST001',{exact:true})).toBeVisible();

@@ -2,6 +2,8 @@ import { test, expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
 import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
 for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:768,height:1024},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 页面与组件逐屏证据 ${width}x${height}`,async({page})=>{
+ // This case visits all nine exercise types plus child and parent screens.
+ test.slow();
  await page.setViewportSize({width,height});
  const bundle=parsePublishedBundle(await(await page.request.get('/content/published.json')).json());
  const root=`output/qa/figma/${width}`;mkdirSync(root,{recursive:true});
@@ -38,5 +40,16 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
  }
  await page.goto('/parent/gate');await expect(page.getByLabel('3 + 4 = ?')).toBeVisible();await capture('parent-gate');
  await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
- for(const path of ['','/plan','/history','/observation','/settings']){await page.goto(`/parent${path}`);await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();await capture(`parent-${path.slice(1)||'overview'}`);}
+ await expect(page).toHaveURL(url=>url.pathname==='/parent');
+ await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'今日概览',exact:true})).toBeVisible();
+ await capture('parent-overview');
+ for(const [path,heading] of [['/plan','训练计划'],['/history','训练历史'],['/observation','家长观察'],['/settings','设置']]){
+  await page.goto(`/parent${path}`);
+  await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
+  // The shell appears before IndexedDB resolves. Capture the loaded view, not
+  // its temporary illustration, which can disappear between image operations.
+  await expect(page.getByRole('heading',{name:heading,exact:true})).toBeVisible();
+  await capture(`parent-${path.slice(1)}`);
+ }
 });

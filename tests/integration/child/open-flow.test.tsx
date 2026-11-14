@@ -53,7 +53,7 @@ it('故事排序和复述分开保存，只结算一次', async () => {
  vi.spyOn(HTMLMediaElement.prototype, 'play').mockResolvedValue(undefined);
  await waitFor(() => expect(screen.getByRole('button',{name:'听示范故事'})).toBeEnabled());
  fireEvent.click(screen.getByRole('button',{name:'听示范故事'}));
- await waitFor(() => expect(screen.getByRole('button',{name:'听示范故事'})).toBeEnabled());
+ await waitFor(() => expect(screen.getByRole('button',{name:'暂停示范故事'})).toBeEnabled());
  await revealCompletion();
  await waitFor(() => expect(screen.getByRole('button',{name:'独立完成'})).toBeEnabled());
  await revealCompletion();
