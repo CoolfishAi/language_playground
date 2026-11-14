@@ -2,7 +2,9 @@
 
 > 来源：现有 AGENTS.md 与引用聊天中的验收清单。分层用例、异常路径和报告模板为落地补充。T01 已建立应用与测试工具链；本文件的完整产品用例仍需各阶段逐项实施，不能把基础工程通过视为全部产品验收通过。
 
-## 当前验收结果（2026-11-12）
+> 2026-11-14 本轮状态：69 文件 397 项单元/集成、lint/typecheck/build 通过；浏览器按平台分别记录，见 [P06 复验](content/reviews/P06_BROWSER_QA_2026-11-14.md)。已修复禁用提示焦点和故事复述慢加载占位，并新增部署资源只读盘点。内容批准、真人辅助技术、真机和非空正式发布仍待完成。以下 2026-11-12 记录按历史阶段理解，后续交付按日期追加。
+
+## 历史验收结果（2026-11-12）
 
 **完整 MVP 验收尚未通过。** 产品逻辑沿用 `dc2c8d8`；后续为测试工具及文档更新。Windows 前轮构建 BUILD_ID 为 `g8m_YeJo9ELEUpAWMOdxq`，新增 Linux 复验构建为 `Z8RDNTXUNoZtX7sR7T6HC`。测试主机为 Windows 10 专业版 10.0.19045；Linux 浏览器位于官方 Ubuntu 24.04.5 容器。浏览器为 Chromium 158.0.8127.18、Firefox 159.0、Playwright WebKit 27.2，平台结果分别记录。
 
@@ -66,6 +68,7 @@
 | `pnpm validate:content` | 全库 Schema、ID、引用与题型规则 |
 | `pnpm validate:assets` | published 资源存在与 manifest 完整性 |
 | `pnpm build:published` | 生成仅含发布题目及其引用资源的浏览器静态 bundle |
+| `pnpm release:inventory` | 只读盘点当前应用与归档 public 素材，输出实际哈希/引用/分类，不批准或部署 |
 | `pnpm build` | Next.js production build |
 
 Playwright 本地可用开发服务器调试，最终验收针对 production build 启动的服务运行；不得假设浏览器已安装或已有服务可用。
@@ -275,3 +278,19 @@ TDD 初始登记测试因缺少实现失败，新增实现后通过。首次全�
 TDD 的入口标签测试先失败，增加模式文案后通过；集成测试确认现有引擎本来就按题目 mode 保存，无需新增引擎逻辑。初次用例中的备份字段/设置键及 JSON 加载方式已按实际 Schema 修正；历史制作基线测试明确检查原 68 道 teaching，保留源 SVG、哈希与原文断言，随后全量回归通过。初次类型检查暴露的设置键问题已修正，没有将失败计为通过。
 
 已检查新图的动物辨识、默认女孩和四幅分镜连续性；浏览器截图保存在本地 `output/qa/p03/final/`，已查看 375px LG001 和 768px SG001。12 份相关文档的 115 个本地链接及 Markdown 围栏检查通过，本机生产预览首页和两份内容包 HTTP 200。上述是工程与制作检查，未替代逐字人耳听检、家长内容审批、真实儿童体验、真实读屏器或手机/iPad 真机验收。本轮 P03 只完成两道泛化，剩余 STG001 配音要求见 [待配音正文与提示词](content/task-delivery/05-generalization/AUDIO_PENDING.md)，资源和证据见 [P03 记录](content/task-delivery/05-generalization/P03_PROGRESS_2026-11-14.md)。
+
+## 2026-11-14 P06/P07 无新配音工程收尾
+
+修复 WebKit 在提示用尽后仍将焦点留在禁用按钮时的交接；用户已离开则不覆盖其焦点。另先用慢图测试复现复述分镜加载后按钮上移 55px，再按 manifest 真实比例占位，保留原展示宽度。补齐远程课程制作文件访问、saveAs 下载、有界请求结束后的硬导航，以及实际浏览器身份和代表媒体 200/MIME/Range/206 探针；没有关闭 console/pageerror 断言。
+
+- `pnpm test --maxWorkers=4`：69 文件、397/397 单元/集成通过。
+- Chromium 158.0.8127.18、Firefox 159.0、官方 Linux WebKit 27.2：针对构建 `rRAWEdYb_ZBKmujdU3Zaf` 各 183/183 E2E 通过，0 跳过、0 重试后通过。三平台合计 549 项，不包含下面的 Windows WebKit 局部探针。
+- Windows WebKit 27.2：环境/Range、音频失败兜底通过；原生 playing 一项失败，局部 2 过 1 失败。没有宣称 Windows 全量、Safari/iOS 真机或快速硬导航通过。
+- lint、typecheck、生产构建、70 题内容/资源、70 条台账一致性（0 issues）通过。新增盘点七项测试先因缺实现失败，实现后通过；首轮真实大资源扫描超时后采用单项 20 秒上限，文件/哈希检查未放宽。
+- `pnpm release:inventory`：899 个 public 文件，当前引用 325 个/105080067 字节，另外 574 个/110296541 字节分为原始 WAV、交付元数据、制作 SVG 和已登记未引用资源。只输出忽略目录报告，原件和人工结论未改动。
+
+初轮 Firefox 180/180；初轮 Linux WebKit 121 过、59 失败，主要为本地文件路径、远程下载、焦点和硬导航/播放。定向 26 项最初为 23 过、3 失败；保留原始 trace，再修正下载和图片布局后进行最终全量，不将初次失败改写为通过。首次类型检查和命令行参数问题已修正；文档链接检查起初把 chatgpt-conversation URI 当成本地文件，修正检查器后通过。边界、证据与机器快照见 [P06 记录](content/reviews/P06_BROWSER_QA_2026-11-14.md)。
+
+已查看 Linux WebKit 375/768px 复述截图；截图与控件/环境记录按平台保存在本机 output/qa/p06/final/。Windows 媒体限制、快速硬替换文档、真人读屏/缩放/屏幕键盘、真实触屏/手机/iPad、141 条逐字听检、70 题/420 项人工审核、家庭试用及非空正式小批仍待完成，当前发布 0 题。没有制作新配音或替代人工批准。
+
+八份相关文档的 85 个本地链接与 Markdown 围栏通过，原始浏览器报告 SHA-256 和盘点五份输入指纹一致。比对本轮开始的 bb56b5a，题库、manifest、人工台账及音频/人物/插画目录保持原值。临时 Linux 容器已停止；本机预览 Ready 后首页、demo.json 和 published.json 均 HTTP 200，分别为 70/0 题。
