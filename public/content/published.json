@@ -7458,7 +7458,7 @@
         "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
         "version": 1,
         "status": "published",
-        "text": "太棒啦！",
+        "text": "太棒了！",
         "locale": "zh-CN",
         "voiceId": "unconfirmed",
         "provider": "doubao",
@@ -8368,15 +8368,15 @@
         "contentHash": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49"
       },
       "speak.S018.prompt.v1": {
-        "src": "/assets/demo-audio/speak.S018.prompt.v1-c257eceb1d9b-v1.mp3",
+        "src": "/assets/demo-audio/speak.S018.prompt.v1-trimmed-782ce39ce7ef.mp3",
         "version": 1,
         "status": "published",
         "text": "如果没听懂别人说的话，你可以怎么说？",
         "locale": "zh-CN",
         "voiceId": "unconfirmed",
         "provider": "doubao",
-        "durationMs": 5900,
-        "contentHash": "9b90d2243791e87bc6eb8b0c6a89df058bdd15c9601cc39aa69de2db495cf84b"
+        "durationMs": 4350,
+        "contentHash": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e"
       },
       "speak.S018.followup1.v1": {
         "src": "/assets/demo-audio/speak.S018.followup1.v1-6c8dd472c53f-v1.mp3",

@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "date": "2026-11-15",
+  "method": "Unprompted local base/small Whisper checkpoints plus independent SenseVoice CTC; no hotwords or expected text supplied; punctuation and Mandarin pronoun homophones normalized",
+  "independentModel": {
+    "name": "Systran/faster-whisper-small",
+    "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671"
+  },
+  "items": [
+    {
+      "key": "common.encourage.v1",
+      "beforeText": "太棒啦！",
+      "beforeSha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "independentTranscript": "太棒了!",
+      "afterText": "太棒了！",
+      "afterSha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "resolution": "text-corrected",
+      "explanation": "两种模型均读为太棒了；对齐当前文字，音频及已选音色不变。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "太棒了。"
+    },
+    {
+      "key": "listen.L009.prompt.v1",
+      "beforeText": "找出正在跳绳的小女孩",
+      "beforeSha256": "cbf08d264959b75fb70e810e27920e83bf1b5b3a65209e446cd47a642ff8bcbf",
+      "independentTranscript": "找出正在跳繩的小女孩。",
+      "afterText": "找出正在跳绳的小女孩",
+      "afterSha256": "cbf08d264959b75fb70e810e27920e83bf1b5b3a65209e446cd47a642ff8bcbf",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "找出正在跳绳的小女孩。"
+    },
+    {
+      "key": "listen.L012.prompt.v1",
+      "beforeText": "请找到最大的积木",
+      "beforeSha256": "8b564721d653f4a3fcb87551c2c947d103b7814c1c68dc708b1b40be83846664",
+      "independentTranscript": "請找到最大的積木。",
+      "afterText": "请找到最大的积木",
+      "afterSha256": "8b564721d653f4a3fcb87551c2c947d103b7814c1c68dc708b1b40be83846664",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "请找到最大的积木。"
+    },
+    {
+      "key": "speak.S006.followup2.v1",
+      "beforeText": "他们可以怎样一起搭？",
+      "beforeSha256": "8afecef87a619dba574e958ed87bbaa0eda4d45f89c2ebe439c3f78158d06568",
+      "independentTranscript": "它们可以怎样一起搭?",
+      "afterText": "他们可以怎样一起搭？",
+      "afterSha256": "8afecef87a619dba574e958ed87bbaa0eda4d45f89c2ebe439c3f78158d06568",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "他们可以怎样一起搭？"
+    },
+    {
+      "key": "speak.S009.followup2.v1",
+      "beforeText": "她还可以给画加些什么？",
+      "beforeSha256": "8dc5492521c4ae6bfa8307829f4ed685d7a4bc3bf17422832ebbfadd3805b0ac",
+      "independentTranscript": "它還可以給畫家些什麼?",
+      "afterText": "她还可以给画加些什么？",
+      "afterSha256": "8dc5492521c4ae6bfa8307829f4ed685d7a4bc3bf17422832ebbfadd3805b0ac",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "他还可以给画加些什么？"
+    },
+    {
+      "key": "speak.S017.followup2.v1",
+      "beforeText": "朋友想安静一会儿时可以怎么办？",
+      "beforeSha256": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49",
+      "independentTranscript": "朋友想安靜一会儿时可以怎么办?",
+      "afterText": "朋友想安静一会儿时可以怎么办？",
+      "afterSha256": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "朋友想安静一会儿时可以怎么办？"
+    },
+    {
+      "key": "speak.S018.prompt.v1",
+      "beforeText": "如果没听懂别人说的话，你可以怎么说？",
+      "beforeSha256": "9b90d2243791e87bc6eb8b0c6a89df058bdd15c9601cc39aa69de2db495cf84b",
+      "independentTranscript": "如果没听懂别人说的话,听我的话,你可以怎么说?",
+      "afterText": "如果没听懂别人说的话，你可以怎么说？",
+      "afterSha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+      "resolution": "extra-speech-removed",
+      "explanation": "两种模型均确认多出听我的话；在静音区间2.600至4.150秒之间剪除该句，保留相邻完整语句和自然停顿；剪后两模型均匹配原定题干。",
+      "postEditTranscripts": [
+        {
+          "model": "base",
+          "sha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+          "text": "如果沒聽懂別人說的話,你可以怎麼說?"
+        },
+        {
+          "model": "small",
+          "sha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+          "text": "如果没听懂别人说的话,你可以怎么说?"
+        },
+        {
+          "model": "SenseVoice CTC",
+          "sha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+          "text": "如果没听懂别人说的话，你可以怎么说？"
+        }
+      ],
+      "crossArchitectureTranscript": "如果没听懂别人说的话，你可以怎么说？"
+    },
+    {
+      "key": "speak.S020.followup1.v1",
+      "beforeText": "如果朋友还想玩一会儿，你可以怎么说？",
+      "beforeSha256": "6031a56e7caba2de33446c9e3ff00790cbbae03d8e4b57452c030cbe3e69658d",
+      "independentTranscript": "如果朋友還想玩一會兒,你可以怎麼說?",
+      "afterText": "如果朋友还想玩一会儿，你可以怎么说？",
+      "afterSha256": "6031a56e7caba2de33446c9e3ff00790cbbae03d8e4b57452c030cbe3e69658d",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "如果朋友还想玩一会儿，你可以怎么说？"
+    },
+    {
+      "key": "speak.S021.prompt.v1",
+      "beforeText": "我们来聊一聊：等待玩具。",
+      "beforeSha256": "895761808a0af9d329c803e8a45c5b4b8f083dfac06322d958e4db118cd71e2f",
+      "independentTranscript": "我们来聊一聊,等待玩具。",
+      "afterText": "我们来聊一聊：等待玩具。",
+      "afterSha256": "895761808a0af9d329c803e8a45c5b4b8f083dfac06322d958e4db118cd71e2f",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "我们来聊一聊等待玩具。"
+    },
+    {
+      "key": "speak.S024.turn3.v1",
+      "beforeText": "我喜欢搭积木，你呢？",
+      "beforeSha256": "7f65884224c43c1ab2669b7894a5bfe0abe682ed2e99280f2b28042c933bd62c",
+      "independentTranscript": "我喜歡大積木。你呢?",
+      "afterText": "我喜欢搭积木，你呢？",
+      "afterSha256": "7f65884224c43c1ab2669b7894a5bfe0abe682ed2e99280f2b28042c933bd62c",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "我喜欢搭积木，你呢？"
+    },
+    {
+      "key": "story.ST008.prompt.v1",
+      "beforeText": "请把图片排好，再讲一讲搭积木。",
+      "beforeSha256": "27d4acd0ceebcdb77f85b3a9fe7ea4231bca7e9f603420eb95ac91687614fd18",
+      "independentTranscript": "请把图片排好,再讲一讲搭机幕。",
+      "afterText": "请把图片排好，再讲一讲搭积木。",
+      "afterSha256": "27d4acd0ceebcdb77f85b3a9fe7ea4231bca7e9f603420eb95ac91687614fd18",
+      "resolution": "recognition-error",
+      "explanation": "独立SenseVoice CTC确认完整语句，标点与他/她/它等同音字形不影响实际朗读；此前Whisper识别差异不构成媒体错配，保留原文件。",
+      "postEditTranscripts": [],
+      "crossArchitectureTranscript": "请把图片排好，再讲一讲搭积木。"
+    }
+  ],
+  "crossArchitectureModel": {
+    "name": "sherpa-onnx SenseVoice CTC int8 2024-07-17",
+    "runtimeVersion": "2.0.1",
+    "sha256": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+    "source": "https://k2-fsa.github.io/sherpa/onnx/sense-voice/pretrained.html"
+  }
+}

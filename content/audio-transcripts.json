@@ -1,0 +1,1135 @@
+{
+  "version": 1,
+  "date": "2026-11-15",
+  "method": "Unprompted local transcription; exact Simplified Chinese/punctuation normalization or Mandarin phonetic match; independent SenseVoice for eleven investigated clips",
+  "items": [
+    {
+      "key": "common.encourage.v1",
+      "text": "太棒了！",
+      "sha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "transcript": "太棒了。",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "sha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1",
+      "transcript": "请找到小猫",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L002.prompt.v1",
+      "text": "请找到小狗",
+      "sha256": "f0dca7827ba79dadd13d94abe876695dca48ea7b55b564ddf7dbcad75caff3cd",
+      "transcript": "請找到小狗",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L003.prompt.v1",
+      "text": "请找到小兔",
+      "sha256": "2d555f5fc2212dcd5db52c6f6280f6ec0d5d8db5884896e97cb6e1a0329597ef",
+      "transcript": "请找到小兔",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L004.prompt.v1",
+      "text": "请找到苹果",
+      "sha256": "ec222bb97e2d1b6a2dc9038c7d24d7ee88f4ba9a17ae5b3c07046155158fb3b2",
+      "transcript": "请找到苹果",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L005.prompt.v1",
+      "text": "请找到香蕉",
+      "sha256": "71fe5e8185df9f271ccfc1b6ccba4ceb5065bba2b7c5469e20e034cdcfc8b580",
+      "transcript": "請找到香蕉",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L006.prompt.v1",
+      "text": "请找到杯子",
+      "sha256": "89ab68714663dbf41130811fcab5b326071c5553315cd3729f071de14ba6ff33",
+      "transcript": "请找到杯子",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L007.prompt.v1",
+      "text": "找出正在刷牙的小朋友",
+      "sha256": "3f274cfa7621b473fe3e8a3d9214d28d6f480eb2e56caf71e54d161fddb33bb6",
+      "transcript": "找出正在刷牙的小朋友",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L008.prompt.v1",
+      "text": "找出正在睡觉的小猫",
+      "sha256": "cc7e4909a65af73f44dcdaaf2c5663eeec8a23547a5b55d8cf46208bba624cf4",
+      "transcript": "找出正在睡觉的小猫",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L009.prompt.v1",
+      "text": "找出正在跳绳的小女孩",
+      "sha256": "cbf08d264959b75fb70e810e27920e83bf1b5b3a65209e446cd47a642ff8bcbf",
+      "transcript": "找出正在跳绳的小女孩。",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "listen.L010.prompt.v1",
+      "text": "找出正在洗手的小朋友",
+      "sha256": "cb035818bd45f73ec58d1affc4af5a3f016d5974db531ccea867c8e98592d301",
+      "transcript": "找出正在洗手的小朋友",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L011.prompt.v1",
+      "text": "请找到红色的球",
+      "sha256": "b7ab00c5a6871030acb16c094e30a6f68f4408da35854c1f7aa84f6aaa0c5c1b",
+      "transcript": "请找到红色的球",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L012.prompt.v1",
+      "text": "请找到最大的积木",
+      "sha256": "8b564721d653f4a3fcb87551c2c947d103b7814c1c68dc708b1b40be83846664",
+      "transcript": "请找到最大的积木。",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "listen.L013.prompt.v1",
+      "text": "找出书在桌子上的图片",
+      "sha256": "8939c0c63564d0ed490f1d0a04c533bbe8cf037e73aef80068310d05d87537dc",
+      "transcript": "找出书在桌子上的图片",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L014.prompt.v1",
+      "text": "找出球在椅子下面的图片",
+      "sha256": "8f504cb11f96ff0f7cd8334da0b11c0a6ac20c528c22eac3cec8822f1c52b2f9",
+      "transcript": "找出球在椅子下面的图片",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L015.prompt.v1",
+      "text": "请找出把红色的球放进盒子里的图片。",
+      "sha256": "617f53427b89d64a3d6a05d589610ed8cb601df6e91c2fbf83d4fa2d43b03aea",
+      "transcript": "請找出把紅色的球放進盒子裡的圖片",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L016.prompt.v1",
+      "text": "请找出把小熊放在椅子上的图片。",
+      "sha256": "c533d83c2ab075d55cf4ddb696d2c7eaa00cd34833cc71b367b4657f22fbacad",
+      "transcript": "請找出,把小熊放在椅子上的圖片。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L017.prompt.v1",
+      "text": "请找出把书放在桌子上的图片。",
+      "sha256": "a7c17d461727aab29cbeaaf26c42f644fd9e3d806ca7a78c7ca0c702275151bc",
+      "transcript": "請找出,把書放在桌子上的圖片。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L018.prompt.v1",
+      "text": "请找出把杯子给妈妈的图片。",
+      "sha256": "e98ebd1f907013d3e689814292381570e650ddbcd3206e5d031ffeb55e4c6812",
+      "transcript": "請找出把杯子給媽媽的圖片",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L019.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+      "sha256": "7f7464c920218f3be446d8f13d9f73fe90b9603395d4737fec552688f1596a56",
+      "transcript": "拿组图片和我说的一样先拿苹果再把苹果放进盘子",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L020.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿蓝色积木，再把红色积木放进盒子。",
+      "sha256": "0fb9dbd17fc9ba21c6cde5343a58744f0c54d9cf6d114b094a32c4ff1e9c88ff",
+      "transcript": "拿组图片和我说的一样先拿蓝色机幕再把红色机幕放进盒子",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L021.prompt.v1",
+      "text": "哪组图片和我说的一样？先把书放在桌上，再拿起球。",
+      "sha256": "64688f7f37f35008a005ddecabac706dbafa9a5b86bbc7374dfa85f9af6641bd",
+      "transcript": "拿组图片和我说的一样先把书放在桌上再拿起球",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L022.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先穿鞋，再出门。",
+      "sha256": "1532b9b3477b4c73603ac10327118c8e6251b9eee351da78aa02abafc8183cc9",
+      "transcript": "拿组图片和我说的一样小朋友先穿鞋再出门",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L023.prompt.v1",
+      "text": "哪组图片和我说的一样？小朋友先洗手，再吃点心。",
+      "sha256": "ec298c1eb38d307eab3dcb0b95a64ce3d2221191439b11bdf6e09b7292dddc8e",
+      "transcript": "拿组图片和我说的一样小朋友先洗手再吃点心",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L024.prompt.v1",
+      "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放在地上。",
+      "sha256": "93afa0f3f2e74d6441f239d0a43a4e4b2ec600c09217c9b48cf25ad0aa807fa0",
+      "transcript": "拿组图片和我说的一样先给小猫倒水再把水碗放在地上",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L025.prompt.v1",
+      "text": "外面下雨了，小朋友为什么拿伞？",
+      "sha256": "84d418035546c5a5f06054e1cd9ea2b7dbd1e1df00a804e96ba3d9b76d4fcc25",
+      "transcript": "外面下雨了小朋友为什么拿散",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L026.prompt.v1",
+      "text": "小猫饿了，它可能会做什么？",
+      "sha256": "69177997589f95538c98258fb5810e40dfdcc68d99c508188c92481e2a3faa04",
+      "transcript": "小貓饿了他可能會做什麼?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L027.prompt.v1",
+      "text": "杯子里的水洒出来了，先做什么？",
+      "sha256": "f628ef1062e9e74730bc51adefa88e7167f0bb3bf05bb1a077117bc2fb2d62f6",
+      "transcript": "杯子里的水撒出来了先做什么",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "listen.L028.prompt.v1",
+      "text": "找不到妈妈时，可以怎么做？",
+      "sha256": "53e1871f1298e294484ba4359c6975a4e2bdd378c315eb904025040e8937f5f1",
+      "transcript": "找不到妈妈时,可以怎么做?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L029.prompt.v1",
+      "text": "朋友摔倒了，可以先说什么？",
+      "sha256": "407e0347d1694d0c1e7674f9895489c095e2b5dc55081af3f4ca09469d9a9e31",
+      "transcript": "朋友摔倒了可以先说什么",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.L030.prompt.v1",
+      "text": "别人正在玩玩具，你也想玩，可以怎么说？",
+      "sha256": "489c36bf780c360805fc94528e3d364a8ce5dbe88f723823686bec51530bbbb4",
+      "transcript": "別人正在玩玩具,你也想玩,可以怎麼說?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "listen.LA001.prompt.v1",
+      "text": "把红色的球放进盒子里。",
+      "sha256": "72df7c6935ede695161754a28ed0745540a48fa2b60a732bb8e8217ad2be2091",
+      "transcript": "把红色的球放进盒子里",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "sha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85",
+      "transcript": "你看到了什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S001.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "sha256": "b10f5c6e40739b1c0df8f3b2840aeb4f68837a0ea0e77a831a5073f16692277a",
+      "transcript": "小猫在哪里睡觉",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S001.followup2.v1",
+      "text": "小猫为什么可能想休息？",
+      "sha256": "09e7d009973ff6bb1cd138d4abce486b1b82d32a82023c3bb1f7d9dc0c564545",
+      "transcript": "小猫,为什么可能想休息?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S002.prompt.v1",
+      "text": "小女孩在做什么？",
+      "sha256": "f1a60f2ffa26bae398cc86d09e6d6c88003e4fc7d1f8f25ff058c7d432ba9afa",
+      "transcript": "小女孩,在做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S002.followup1.v1",
+      "text": "小女孩在哪里跳绳？",
+      "sha256": "46e51a89e598674015b2fdbbbc0648e582f8b93a816bb9f43e8374dc93cf2c46",
+      "transcript": "小女孩在哪里跳生",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S002.followup2.v1",
+      "text": "她可能和谁一起玩？",
+      "sha256": "76a8a1c864782d758983eddc6fc4f0cc55219fd95ee6fa8bef9066e14b174d96",
+      "transcript": "他可能和谁一起玩",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S003.prompt.v1",
+      "text": "图片里的小朋友在做什么？",
+      "sha256": "001540c62d47efa59bfa38354854a937fb61e0c90c35f648da55d14f98269b9b",
+      "transcript": "圖片里的小朋友在做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S003.followup1.v1",
+      "text": "小朋友用什么洗手？",
+      "sha256": "5b2da4c1e2536b9ed6a09b40c059f7f815a541f37d1a09406764917fdc134437",
+      "transcript": "小朋友,用什么洗手?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S003.followup2.v1",
+      "text": "洗手后还要做什么？",
+      "sha256": "de3e3b5aea05bc5076ed7e980f1550356b774d72bd3d0d0fa17ce364264f6faa",
+      "transcript": "洗手后,还要做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S004.prompt.v1",
+      "text": "妈妈在哪里？她在做什么？",
+      "sha256": "cedc872d20e9f2518e7e60ed139b31036367fb7d0831eaca277914f718d3e1be",
+      "transcript": "妈妈在哪里,她在做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S004.followup1.v1",
+      "text": "妈妈在厨房做什么？",
+      "sha256": "9db1a9f7d0a61086982cd4d01b334f9c3429fc386e628a570dcf37756748d39b",
+      "transcript": "媽媽在廚房做什麼?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S004.followup2.v1",
+      "text": "你觉得她可能在做什么饭？",
+      "sha256": "3b99ead6be601dc3d76cf1c7ba8748aeaf048751ac92819fb45a62290b915803",
+      "transcript": "你觉得,他可能在做什么饭?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S005.prompt.v1",
+      "text": "小狗在做什么？",
+      "sha256": "635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358",
+      "transcript": "小狗在做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S005.followup1.v1",
+      "text": "小狗在哪里追球？",
+      "sha256": "de9eb48006c2cfd2acf5df54d79301922fc0b7c78216d684e40f040f8dc245df",
+      "transcript": "小狗在哪里追求?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S005.followup2.v1",
+      "text": "小狗追到球后可能做什么？",
+      "sha256": "8faaa081ff800f6cb39e4db7594e8d3cea8e0a4bc4adccd680c4c46de5b3309d",
+      "transcript": "小狗追到球后,可能做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S006.prompt.v1",
+      "text": "他们在一起做什么？",
+      "sha256": "d5ea886a4ac2a96d86695927e3cd928b6a7326dbfa219f01a51fb822f84676e5",
+      "transcript": "他們在一起做什麼?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S006.followup1.v1",
+      "text": "小朋友们在搭什么？",
+      "sha256": "65859da8c84ea2656dbff883abf46f1d3c9bd7e0a22df8b6fd6da0f8526640de",
+      "transcript": "小朋友们,在搭什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S006.followup2.v1",
+      "text": "他们可以怎样一起搭？",
+      "sha256": "8afecef87a619dba574e958ed87bbaa0eda4d45f89c2ebe439c3f78158d06568",
+      "transcript": "他们可以怎样一起搭？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S007.prompt.v1",
+      "text": "在哪里吃？",
+      "sha256": "f4a9fb9374907043efc31b2fdadc3d45726528446f58f00240a55e0680464ae4",
+      "transcript": "在哪裡吃?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S007.followup1.v1",
+      "text": "小朋友在哪里吃苹果？",
+      "sha256": "4bfe8f5205e0311ec6e424f2531d34892bc80eef6502e7e3fd778b950e1c3ecc",
+      "transcript": "小朋友在哪里吃蘋果",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S007.followup2.v1",
+      "text": "他还可以和谁一起吃？",
+      "sha256": "05fdd934640d6c586b30b694cf1ea939aba02b2b1627e44d99cd59215aef3f7c",
+      "transcript": "它还可以和水一起吃",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S008.prompt.v1",
+      "text": "小狗在哪里跑？",
+      "sha256": "9c69ab614c9f7cbf09cb1dee98f10611c9ef086441879d3fb9b1b3270275ffb2",
+      "transcript": "小狗在哪里跑",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S008.followup1.v1",
+      "text": "小狗在哪里跑？",
+      "sha256": "499298862cd3ca8e196ba8a46803996b66f326407fa7d4206772af2d7aea7260",
+      "transcript": "小狗在哪里跑?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S008.followup2.v1",
+      "text": "小狗为什么可能跑起来？",
+      "sha256": "51b0b2f01b2a953851c7de67656e33842d57a2b63ef47efa20899807f8ffefb3",
+      "transcript": "小狗,为什么,可能跑起来?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S009.prompt.v1",
+      "text": "她画了什么？",
+      "sha256": "e61ce6c3e1a8afd8871c641554b438ef200d5df3d4ad06973248bc19c832fbf0",
+      "transcript": "他畫了什麼?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S009.followup1.v1",
+      "text": "小女孩画了什么？",
+      "sha256": "353b499947e8eb9ba05a727fbec5f4f64a577d5d4fed71addaf3e88af39499c3",
+      "transcript": "小女孩画了什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S009.followup2.v1",
+      "text": "她还可以给画加些什么？",
+      "sha256": "8dc5492521c4ae6bfa8307829f4ed685d7a4bc3bf17422832ebbfadd3805b0ac",
+      "transcript": "他还可以给画加些什么？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S010.prompt.v1",
+      "text": "和谁一起搭？",
+      "sha256": "7c0ac3d2382e36cdf56b68744f5d482e7f181b5d29fb6cb67793b8a6115de32c",
+      "transcript": "和水一起搭",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S010.followup1.v1",
+      "text": "小朋友和谁一起搭积木？",
+      "sha256": "0005be950d848688385069c88e3a39b9bda69c1cc14a74313dd1132bd570a9c5",
+      "transcript": "小朋友和谁一起搭机幕",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S010.followup2.v1",
+      "text": "他们搭出来的东西是什么样的？",
+      "sha256": "44b18e660ec2ec4873144d0d185716b1196b34496ef7ebdde5081b41e5d83dab",
+      "transcript": "它们搭出来的东西是什么样的?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S011.prompt.v1",
+      "text": "小猫在哪里喝水？",
+      "sha256": "b300b672a5b479c519aadb7c4b6b008b81d1fbc1244ced40ff3a3eb72c7743c9",
+      "transcript": "小猫在哪里喝水?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S011.followup1.v1",
+      "text": "小猫在哪里喝水？",
+      "sha256": "2f4f1c360de9ff43e5ab06cda8f81babc7265ebf9cf4ea9047990c9c20401cf2",
+      "transcript": "小貓在哪裡喝水?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S011.followup2.v1",
+      "text": "它喝完水可能做什么？",
+      "sha256": "19914095a789edeaf5514edc5d7068c2c55ca32ddb056238daa8e94eab6ba1c1",
+      "transcript": "他喝完水,可能做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S012.prompt.v1",
+      "text": "他为什么在找球？",
+      "sha256": "f8a2006add1005328180c898696c325987ef5479cc8c3b9526f241f5a59d44ff",
+      "transcript": "他為什麼在找球?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S012.followup1.v1",
+      "text": "他为什么在找球？",
+      "sha256": "0f0ed392be6d91c20cfcd94be715bd8591415b48dca9f3b9cd20b497c17787e3",
+      "transcript": "他為什麼在找球?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S012.followup2.v1",
+      "text": "他可以去哪里找？",
+      "sha256": "ce2bb0ddd7816b9b077af33544363aeb5e1b8ca1e86bbb03adb11ca0c28b03a8",
+      "transcript": "他可以去哪裡找",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S013.prompt.v1",
+      "text": "你今天在幼儿园玩了什么？",
+      "sha256": "6c922d57ca670668ede2c0d6ae9827d642a7bda5697a53c62e7536a0f2602d43",
+      "transcript": "你今天在幼儿园玩了什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S013.followup1.v1",
+      "text": "你是和谁一起玩的？",
+      "sha256": "0cd292f6c59835115588bea701439af1b68e7ad1dace5f9b4f29a19c77e9d8b7",
+      "transcript": "你是和谁一起玩的",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S013.followup2.v1",
+      "text": "你喜欢这个游戏的什么地方？",
+      "sha256": "65b4a1513d5f8384ea649c0723be32256dc1ed3cfb60550349dd8c10ad2bc132",
+      "transcript": "你喜欢这个游戏的什么地方?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S014.prompt.v1",
+      "text": "你和谁一起玩？",
+      "sha256": "e8e8f5ad6cd078a841bd856fd1f2c5b307ed16ada6c378c8785ec4c0c9f3b230",
+      "transcript": "你和谁一起玩?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S014.followup1.v1",
+      "text": "你们一起玩了什么？",
+      "sha256": "b323b32c252c1662699c1321b19ab3598ab5cf7ddac00d534d84244437a58bcc",
+      "transcript": "你们一起玩了什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S014.followup2.v1",
+      "text": "你想问朋友什么？",
+      "sha256": "dfbd1c3597951a14136847051290bdd1dd4f39e3c3b72cbfc92f8158dc26f9b0",
+      "transcript": "你想问朋友什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S015.prompt.v1",
+      "text": "你最喜欢哪个游戏？为什么？",
+      "sha256": "68b668fb920f1c3ad7e8c99da0b161ca4095b4a9d81df3d725d6524d3fdb06e4",
+      "transcript": "你最喜欢哪个游戏?为什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S015.followup1.v1",
+      "text": "这个游戏哪里有趣？",
+      "sha256": "feccca92aa5ac178b5dc22e53a4cb0cee56bc3d742811ed09bcc6ed8319f2818",
+      "transcript": "这个游戏,哪里有去?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S015.followup2.v1",
+      "text": "你想邀请谁一起玩？",
+      "sha256": "1a546b08a6dd29652300167b34fd952de6cd1b615fa8a334238d4d3550361ad4",
+      "transcript": "你想邀请谁一起玩?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S016.prompt.v1",
+      "text": "如果下雨不能出去玩，你还可以玩什么？",
+      "sha256": "dfa6ec2acf191d9b89f060a9575dd12bce941948dd8ca8297521f75cdded0e71",
+      "transcript": "如果下雨,不能出去玩,你还可以玩什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S016.followup1.v1",
+      "text": "在家玩时需要准备什么？",
+      "sha256": "f4443698ad42e48576672a6cf0bd8bcb6b2101a1bf67b00e28e75933b0c63460",
+      "transcript": "再加完食,需要准备什么?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S016.followup2.v1",
+      "text": "你还可以邀请谁一起玩？",
+      "sha256": "cad55cfc15f0784aea300b319cb43578070bdedb5b31f3272c08678205c0a865",
+      "transcript": "你還可以邀請誰一起玩?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S017.prompt.v1",
+      "text": "朋友不开心，你可以说什么？",
+      "sha256": "debdf013ab340fe51f42ac0322f16abca08ac3fe4701307cf3fb56d3b847af23",
+      "transcript": "朋友不开心,你可以说什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S017.followup1.v1",
+      "text": "你可以怎样问问朋友？",
+      "sha256": "ef34a7bd62a0d85b8bce4bacb0013a7babb7e0085ef5b7a0840ae4920f9e704a",
+      "transcript": "你可以怎樣問問朋友",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S017.followup2.v1",
+      "text": "朋友想安静一会儿时可以怎么办？",
+      "sha256": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49",
+      "transcript": "朋友想安静一会儿时可以怎么办？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S018.prompt.v1",
+      "text": "如果没听懂别人说的话，你可以怎么说？",
+      "sha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+      "transcript": "如果没听懂别人说的话，你可以怎么说？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S018.followup1.v1",
+      "text": "你还可以怎样请对方解释？",
+      "sha256": "9f0a0ce7fd2bd8776f31414cc8dfbab7e0ab221cdbc3dc50fb21b3d8267bd673",
+      "transcript": "你還可以怎樣,請對方解釋。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S018.followup2.v1",
+      "text": "听明白以后你想怎么回应？",
+      "sha256": "4059a22936d5e0c407b0a42eb8fb912d3332f3b5462358ca44aa362abb885877",
+      "transcript": "聽明白以後,你想怎麼回應?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S019.prompt.v1",
+      "text": "我们来聊一聊：加入小朋友的游戏。",
+      "sha256": "7d8dbd65e50b98c9905260d358f9d030828a51318e23a7df348081c9442fd12b",
+      "transcript": "我们来聊一聊加入小朋友的游戏",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S019.followup1.v1",
+      "text": "你想加入他们玩什么？",
+      "sha256": "92dd598b916ef07ba8f209ad14cc6e0abcb67f5d81b52c96274120fd234751ec",
+      "transcript": "你想加入他们玩什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S019.followup2.v1",
+      "text": "他们回答后你可以说什么？",
+      "sha256": "18f3f0b2b64f39031c65fe4e42d0d13f5b6406039e8375c90edf4af6dd859b5b",
+      "transcript": "他们回答后,你可以说什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S019.turn1.v1",
+      "text": "我们正在一起玩。",
+      "sha256": "d210ffecf8992e4025b7541f7095c15baf2325fd1d94732afaf67b49c30724eb",
+      "transcript": "我們正在一起玩",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S019.turn3.v1",
+      "text": "好呀，你想怎么玩？",
+      "sha256": "4993ac573c06efbe8eca28b0d472aa4d5e383f89addaeedf20f69cf72ff21fe9",
+      "transcript": "好呀,你想怎麼玩?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S020.prompt.v1",
+      "text": "我们来聊一聊：想借别人的玩具。",
+      "sha256": "d5f625771a827ce324a4218254eecb02042701d9d3376f80c9d5129b89adc546",
+      "transcript": "我们来聊一聊,想借别人的玩具",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S020.followup1.v1",
+      "text": "如果朋友还想玩一会儿，你可以怎么说？",
+      "sha256": "6031a56e7caba2de33446c9e3ff00790cbbae03d8e4b57452c030cbe3e69658d",
+      "transcript": "如果朋友还想玩一会儿，你可以怎么说？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S020.followup2.v1",
+      "text": "你等待时还想做什么？",
+      "sha256": "c14530d8bfd69e8c2463c0b17811856b749967c5086900cf38dfb7172cd04627",
+      "transcript": "你等待时还想做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S020.turn1.v1",
+      "text": "我正在玩这辆小汽车。",
+      "sha256": "8a42262eab6ec055c092b11174392f1fe819369f9d016fcd8deee79c966bbfbf",
+      "transcript": "我正在玩这辆小汽车",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S020.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "sha256": "d34cda2ef28452471c3bf2dafa2b35558a4844911711d5025cfc859159b449c0",
+      "transcript": "我还想玩一会儿,你愿意等一下吗?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S021.prompt.v1",
+      "text": "我们来聊一聊：等待玩具。",
+      "sha256": "895761808a0af9d329c803e8a45c5b4b8f083dfac06322d958e4db118cd71e2f",
+      "transcript": "我们来聊一聊等待玩具。",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "speak.S021.followup1.v1",
+      "text": "等朋友玩完后你想怎样轮流？",
+      "sha256": "9ba59cd377150ca7c0bb042acf941fa278d74fe80727bfd972b433277b59c918",
+      "transcript": "等朋友玩完后,你想怎样轮流?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S021.followup2.v1",
+      "text": "等待的时候可以做什么？",
+      "sha256": "6a9aea0398604fdc0c936c2a8d36a812ed1f09d23d4752c1b552e597657aa08f",
+      "transcript": "等待的时候可以做什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S021.turn1.v1",
+      "text": "我还在玩这个玩具。",
+      "sha256": "db5650e65d506af149fe730d16dba7d89f609c2afbed72e3cc9dfeaddb0984a5",
+      "transcript": "我還在玩這個玩具",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S021.turn3.v1",
+      "text": "我玩完后告诉你，好吗？",
+      "sha256": "d4c7a1da1d00bcb3d7428fcf58cdebbd174f1e1b3e8a43ec3d4e4264d8165fd4",
+      "transcript": "我完完後告訴你,好嗎?",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "speak.S022.prompt.v1",
+      "text": "我们来聊一聊：两人都想玩。",
+      "sha256": "96f37d220267d3b115fafb430ac2b2a49a234387023f1ec6e5236eee5b469f5a",
+      "transcript": "我们来聊一聊,两人都想玩",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S022.followup1.v1",
+      "text": "你们还可以商量什么玩法？",
+      "sha256": "23b5aafe7ec482916c83f01e9983b8cecaff0aa211a324915d6bcce1a960cbbf",
+      "transcript": "你們還可以商量什麼玩法?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S022.followup2.v1",
+      "text": "轮到朋友时你可以做什么？",
+      "sha256": "099826c3f4ee63afe450ccbc93029b2b8090f19fbdae4a30c693750f6c2d33ec",
+      "transcript": "輪到朋友時,你可以做什麼?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S022.turn1.v1",
+      "text": "我们都想玩这个玩具。",
+      "sha256": "fad81d5ea152ad2484401d8aab21a2ead2df2ed9a056b83acfdf5de33009bf84",
+      "transcript": "我们都想玩这个玩具",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S022.turn3.v1",
+      "text": "我们可以怎么安排？",
+      "sha256": "e07c34641947a3e35484d7b1e7d370490ab2eec514ba2ecb6182b7dab6150370",
+      "transcript": "我们可以怎么安排",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S023.prompt.v1",
+      "text": "我们来聊一聊：朋友摔倒。",
+      "sha256": "6c49eddd39eff1439b618bbbf893eb7dc2a71c955d64103b2bfb4697b265a3b6",
+      "transcript": "我们来聊一聊朋友摔倒",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S023.followup1.v1",
+      "text": "你可以怎样关心朋友？",
+      "sha256": "a14061b74d25cac82ed2cc2640cfbdca7dcba957b56a3dc89ff3e7e041194bfa",
+      "transcript": "你可以怎樣關心朋友",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S023.followup2.v1",
+      "text": "需要帮助时可以找谁？",
+      "sha256": "93580d6f22604868f5c3da2d76a338512216f6f6d8064e76900114c22e844d77",
+      "transcript": "需要帮助时可以找谁?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S023.turn1.v1",
+      "text": "朋友摔倒了。",
+      "sha256": "d1d9f814207f425106cedf16b2110102f4e55a63d602546ee8453827b3516480",
+      "transcript": "朋友摔倒了",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S023.turn3.v1",
+      "text": "谢谢你关心，我们可以找大人帮忙。",
+      "sha256": "52b50cfb6f2972ece6bc314839cfc63aa45651faf4bbceecacbed09b1e8459df",
+      "transcript": "謝謝你關心,我們可以找大人幫忙。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S024.prompt.v1",
+      "text": "我们来聊一聊：和朋友聊天。",
+      "sha256": "aeaf48d09a7d60de90f34d7bfbeb43e4bf70d61bbe511e6cc5703ca2d7b5443c",
+      "transcript": "我们来聊一聊和朋友聊天",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S024.followup1.v1",
+      "text": "朋友回答后你想说什么？",
+      "sha256": "07d70059f0576b08565a45073c5195fdb8b4d72616b09b26b4bbb51a65b9c95f",
+      "transcript": "朋友回答后,你想说什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S024.followup2.v1",
+      "text": "你还想问朋友什么？",
+      "sha256": "6e8a4257ff009ed0bc21cd9eec80617b369a3c9655e61133db6b44e69c58e4db",
+      "transcript": "你还想问朋友什么?",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S024.turn1.v1",
+      "text": "我们来聊聊今天的游戏。",
+      "sha256": "63cd0ad1f06d624bcf9850cddf6f0e07c9f136c82a4b314fcf70191117c77294",
+      "transcript": "我們來聊聊今天的遊戲",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "speak.S024.turn3.v1",
+      "text": "我喜欢搭积木，你呢？",
+      "sha256": "7f65884224c43c1ab2669b7894a5bfe0abe682ed2e99280f2b28042c933bd62c",
+      "transcript": "我喜欢搭积木，你呢？",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "story.ST001.prompt.v1",
+      "text": "请把图片排好，再讲一讲洗手。",
+      "sha256": "1104decac3cc3605c2b496459395d0f553053fbb25d1d7d33df239ac51be1545",
+      "transcript": "請把圖片排好,再講一講洗手",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST001.model.v1",
+      "text": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+      "sha256": "b25654340b06932a3f057d3fbc2d127be3e3c890d27bc72dc8e8e5571d6d33c3",
+      "transcript": "小朋友先打开水龙头,打施双手,然后用洗手叶搓手,最后冲洗关水擦干",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST002.prompt.v1",
+      "text": "请把图片排好，再讲一讲种花。",
+      "sha256": "8fd917157b71b0c6eb7037ad2968cbd25765672ef56b9f9dd2e83d4c447825c0",
+      "transcript": "請把圖片排好,再講一講中花",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST002.model.v1",
+      "text": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+      "sha256": "f7840e404acc237071213a72a95a1236b74dbe9f90e50d7af0c584c472e61541",
+      "transcript": "小女孩先准备花盆,放入种子,然后浇水,过了一些日子,小雅掌出来了。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST003.prompt.v1",
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "sha256": "ddc33dc410bf98d8f902cb5b964ce1a9fece57f2cd2027fe8104676262056539",
+      "transcript": "请把图片排好,再讲一讲穿鞋出门。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST003.model.v2",
+      "text": "小朋友先准备好鞋子，再把鞋穿好，最后和家长一起出门。",
+      "sha256": "a2721a9761849bc099c6ba01572b2dffa735a71d45a2663b69e8f0130b860627",
+      "transcript": "小朋友先准备好鞋子,再把鞋穿好最后和家长一起出门",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST004.prompt.v1",
+      "text": "请把图片排好，再讲一讲画画。",
+      "sha256": "6c1a35d33708e5973cb4a1133673d985ef262c99d79faed2fc4ef60bdb692dba",
+      "transcript": "請把圖片排好,再講一講話話。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST004.model.v1",
+      "text": "她先准备纸笔，画了一朵小花，然后涂上颜色，最后给家人看。",
+      "sha256": "a96ea5c070201ab27b2456fe302953a5b192cf03e0acbb68b5edd79af19e0e7a",
+      "transcript": "它先准备纸笔,画了一朵小花,然后图上颜色,最后给家人看。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST005.prompt.v1",
+      "text": "请把图片排好，再讲一讲准备点心。",
+      "sha256": "b6069a8b185ddba01a39bba6ea4e243b0bfa9f099d8a32ef865e17c7fdab0edd",
+      "transcript": "请把图片排好,再讲一讲准备点心",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST005.model.v1",
+      "text": "小朋友先洗手，把点心放进盘子，坐好慢慢吃，最后整理桌面。",
+      "sha256": "9b4ff0e145ab548d4452c7ddf4012c2b656f414e64cfefa40a73028c17fae0fd",
+      "transcript": "小朋友先洗手,把點心放進盤子,做好慢慢吃,最後整理桌面",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST006.prompt.v1",
+      "text": "请把图片排好，再讲一讲下雨带伞。",
+      "sha256": "015710c41c52100db532becffd5bfd82d54d74e378e1def58fa2dfeb60d0512a",
+      "transcript": "请把图片排好,再讲一讲,下雨带散",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST006.model.v1",
+      "text": "外面下雨了，小朋友拿好伞，和家长撑伞出门，到地方后把伞收好。",
+      "sha256": "45c8ffe259cd7fb83a54e6b179f8c800a2c073d155746bda20afa1bd7e6c34f0",
+      "transcript": "外面下雨了,小朋友拿好散,和家长撑散出门,到地方后把散收好。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST007.prompt.v1",
+      "text": "请把图片排好，再讲一讲寻找小球。",
+      "sha256": "11525f6e45c438c4bc97e0dde3fbe18834b87c0b9c1487047ffd88d3dc4504f3",
+      "transcript": "請把圖片排好,再講一講尋找小球",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST007.model.v1",
+      "text": "小朋友找不到球，就和家长一起找，在椅子下面找到了，最后把球收好。",
+      "sha256": "2da0aa3280a69f8e48018c9fb226202ed31547d1da02275c40087c73731ecb3d",
+      "transcript": "小朋友找不到球,就和家长一起找。在椅子下面找到了,最后把球收好。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST008.prompt.v1",
+      "text": "请把图片排好，再讲一讲搭积木。",
+      "sha256": "27d4acd0ceebcdb77f85b3a9fe7ea4231bca7e9f603420eb95ac91687614fd18",
+      "transcript": "请把图片排好，再讲一讲搭积木。",
+      "model": "SenseVoice CTC int8",
+      "comparison": "independent-exact"
+    },
+    {
+      "key": "story.ST008.model.v1",
+      "text": "两个朋友先商量搭城堡，然后分工搭建，发现不稳就一起调整，最后欣赏城堡。",
+      "sha256": "831300dc68fd56014340f528f28ace962e91998e428305b92017825c387bd841",
+      "transcript": "两个朋友先商量搭成宝,然后分工搭建,发现部纹就一起调整,最后欣赏成宝。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST009.prompt.v1",
+      "text": "请把图片排好，再讲一讲玩具轮流玩。",
+      "sha256": "94767f6bc7f0eb46b8ed69efa9fe963ecbf7cd943a4c3882e15f5aeed51480c3",
+      "transcript": "請把圖片排好,再講一講玩具輪流完。",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST009.model.v1",
+      "text": "两个人都想玩小汽车，就商量轮流玩，一个人先玩，过一会儿再交换。",
+      "sha256": "c5779c5e6b823b1f428da3bc9612424408d5c32f5f8f5dabe0a55104da839333",
+      "transcript": "两个人都想玩小汽车就商量轮流完一个人先玩过一会儿再交换",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST010.prompt.v1",
+      "text": "请把图片排好，再讲一讲朋友不开心。",
+      "sha256": "6fef80b86cf72813eeed34ee187ef46ad0ce19ea9531e04e51843d2562cd4e76",
+      "transcript": "請把圖片排好,再講一講朋友不開心",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST010.model.v2",
+      "text": "小朋友看到朋友不开心，先问发生了什么，听朋友说，再问他需不需要陪伴。朋友又说了自己的感受。",
+      "sha256": "202876abbb5917a686833606ccfa787fcdab003309a0270878dc33f23ea7a5f8",
+      "transcript": "小朋友看到朋友不开心先问发生了什么听朋友说再问他需不需要陪伴朋友又说了自己的感受",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST011.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "sha256": "df2a4d8fde385597abfd409c49dedbb3501d9841edc134513ab027a61d8c53cf",
+      "transcript": "請把圖片排好再講一講整理書包",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST011.model.v1",
+      "text": "小朋友先看看今天要带什么，把书本和水杯放好，最后检查书包并关好。",
+      "sha256": "44c3309a3db430b1fa0b95de0b1e867e1b4f0aa12bc6cd6d84b09f4f5cf8afb6",
+      "transcript": "小朋友,先看看今天要戴什么?把书本和水杯放好,最后检查书包,并关好!",
+      "model": "faster-whisper/base",
+      "comparison": "phonetic-match"
+    },
+    {
+      "key": "story.ST012.prompt.v1",
+      "text": "请把图片排好，再讲一讲分享一天。",
+      "sha256": "c537107f177525fd81204f8af6a533fcaa4b570193357874ed997d534d4a1384",
+      "transcript": "請把圖片排好,再講一講分享一天",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.ST012.model.v1",
+      "text": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
+      "sha256": "52255c6b7a23bfeacba01e7308d9d665e4e49f0f15b771cfdb34e1bb1ec42dbd",
+      "transcript": "早上,小朋友和家长出门,白天和朋友玩游戏。晚上回家分享今天的事情。",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    },
+    {
+      "key": "story.STR001.prompt.v1",
+      "text": "看着图片，讲一讲小朋友的一天。",
+      "sha256": "38ee8dad8f489adb8305eac70fa40d5292fe8b3a0fdb74cf2a0c71c8da0588a4",
+      "transcript": "看着图片,讲一讲小朋友的一天",
+      "model": "faster-whisper/base",
+      "comparison": "exact"
+    }
+  ]
+}

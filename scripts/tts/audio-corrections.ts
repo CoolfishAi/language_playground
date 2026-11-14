@@ -7,6 +7,15 @@ const correctionsSchema = z.strictObject({
   key: z.string().min(1), text: z.string().min(1),
   sourceKey: z.string().min(1), sourceSha256: z.string().regex(/^[a-f0-9]{64}$/),
  })).refine(items => new Set(items.map(item => item.key)).size === items.length, 'Duplicate correction keys'),
+ textCorrections: z.array(z.strictObject({
+  key: z.string().min(1), sourceText: z.string().min(1), sourceSha256: z.string().regex(/^[a-f0-9]{64}$/), text: z.string().min(1),
+ })).default([]).refine(items => new Set(items.map(item => item.key)).size === items.length, 'Duplicate text correction keys'),
+ edits: z.array(z.strictObject({
+  key: z.string().min(1), sourceSha256: z.string().regex(/^[a-f0-9]{64}$/),
+  src: z.string().regex(/^\/assets\/demo-audio\/[A-Za-z0-9._-]+\.mp3$/),
+  sha256: z.string().regex(/^[a-f0-9]{64}$/), durationMs: z.number().int().positive(),
+  removedStartMs: z.number().int().nonnegative(), removedEndMs: z.number().int().positive(),
+ })).default([]).refine(items => new Set(items.map(item => item.key)).size === items.length, 'Duplicate edited keys'),
 });
 
 /** Correct mislabelled deliveries without rewriting the original files or receipts. */
@@ -22,5 +31,19 @@ export function correctAudioBindings(input: unknown, correctionsInput: unknown):
   }
   return [correction.key, { ...source, key: target.key, text: target.text }] as const;
  }));
+ for (const correction of corrections.textCorrections) {
+  const source = originals.get(correction.key);
+  if (!source || source.text !== correction.sourceText || source.sha256 !== correction.sourceSha256 || replacements.has(correction.key)) {
+   throw new Error(`Audio text correction no longer matches source: ${correction.key}`);
+  }
+  replacements.set(correction.key, { ...source, text: correction.text });
+ }
+ for (const edit of corrections.edits) {
+  const source = originals.get(edit.key);
+  if (!source || source.sha256 !== edit.sourceSha256 || edit.removedEndMs <= edit.removedStartMs || edit.removedEndMs >= source.durationMs || edit.durationMs >= source.durationMs || replacements.has(edit.key)) {
+   throw new Error(`Audio edit no longer matches source: ${edit.key}`);
+  }
+  replacements.set(edit.key, { ...source, src: edit.src, sha256: edit.sha256, durationMs: edit.durationMs });
+ }
  return demoAudioCatalogSchema.parse({ ...catalog, items: catalog.items.map(item => replacements.get(item.key) ?? item) });
 }

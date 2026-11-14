@@ -37,5 +37,24 @@
       "sourceKey": "listen.L006.prompt.v1",
       "sourceSha256": "3f274cfa7621b473fe3e8a3d9214d28d6f480eb2e56caf71e54d161fddb33bb6"
     }
+  ],
+  "textCorrections": [
+    {
+      "key": "common.encourage.v1",
+      "sourceText": "太棒啦！",
+      "sourceSha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "text": "太棒了！"
+    }
+  ],
+  "edits": [
+    {
+      "key": "speak.S018.prompt.v1",
+      "sourceSha256": "9b90d2243791e87bc6eb8b0c6a89df058bdd15c9601cc39aa69de2db495cf84b",
+      "src": "/assets/demo-audio/speak.S018.prompt.v1-trimmed-782ce39ce7ef.mp3",
+      "sha256": "782ce39ce7ef74e7195f9000d8a4ece501ee4b34f1fd1ff2f68979bbacaa4a1e",
+      "durationMs": 4350,
+      "removedStartMs": 2600,
+      "removedEndMs": 4150
+    }
   ]
 }
