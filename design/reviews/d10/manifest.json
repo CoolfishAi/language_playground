@@ -1,0 +1,49 @@
+{
+  "date": "2026-11-14",
+  "source": "Figma prototype in in-app browser",
+  "environment": "390x844 design frame in desktop prototype viewer; not a physical phone",
+  "records": [
+    {
+      "path": "design/reviews/d10/next-question.png",
+      "width": 621,
+      "height": 892,
+      "sha256": "e8fea8e6a1c10c892cbe19331fef11fb7654c0153016f3aba006006e3c4e41c8"
+    },
+    {
+      "path": "design/reviews/d10/sequence-select.png",
+      "width": 621,
+      "height": 892,
+      "sha256": "7967fe0429268b4b8ebf04f718890ba4efe175b72ec4f0f58fb06fa05cbfa556"
+    },
+    {
+      "path": "design/reviews/d10/result.png",
+      "width": 621,
+      "height": 892,
+      "sha256": "4f56d9af0a6f85209b80b7a90ab1c0845b2f625bf61dd638c6422272606a14a4"
+    },
+    {
+      "path": "design/reviews/d10/parent-overview.png",
+      "width": 621,
+      "height": 892,
+      "sha256": "610f7dbfe72acf6b59fdde1064206129656903282337002a5366fca27d6dead3"
+    },
+    {
+      "path": "design/reviews/d10/story-reordered.png",
+      "width": 799,
+      "height": 892,
+      "sha256": "e644bb6d920c14b274afc5dcbd5e4f96ca5b808ea26fa9f43818634df8183d6a"
+    },
+    {
+      "path": "design/reviews/d10/exit-dialog.png",
+      "width": 799,
+      "height": 892,
+      "sha256": "e081f499902304e6c98b4b31416fc2aa8ceb183b0910812920a21214c7836578"
+    },
+    {
+      "path": "design/reviews/d10/continue-order.png",
+      "width": 799,
+      "height": 892,
+      "sha256": "739f12b81bbcb1387e9971d8d638e98a0f0e114bfa56ed40a7170f9e142d38b8"
+    }
+  ]
+}
