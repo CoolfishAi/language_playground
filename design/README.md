@@ -1,5 +1,7 @@
 # 语言小乐园 UI 设计稿
 
+可编辑分层稿：[Figma 设计文件](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua) · [目录、图层与验证说明](FIGMA.md)。
+
 归档日期：2026-11-14。11张原始PNG：1张选定设计系统参考、10张生成设计板。全部为设计草稿，不是生产素材或可编辑Figma文件。
 
 ## 设计板索引
