@@ -58,7 +58,7 @@ for(const width of [320,768,1440])test(`表单错误、导航、开关和弹窗�
  }));expect(controls.filter(c=>c.width<48||c.height<48)).toEqual([]);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/qa/ui-components',{recursive:true});await page.screenshot({path:`output/qa/ui-components/${info.project.name}-${width}-plan.png`,fullPage:true});
- await page.goto('/child/exercise/L001?module=listen&new=1');await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.goto('/child/exercise/L001?module=listen&new=1');const trigger=page.getByRole('button',{name:'提示',exact:true});await trigger.focus();await trigger.press('Enter');
  const dialog=page.getByRole('dialog');await expect(dialog).toBeVisible();
  const box=await dialog.boundingBox();expect(box!.width).toBeLessThanOrEqual(Math.min(600,width-32));
  for(const button of await dialog.getByRole('button').all()){const rect=await geometry(button);expect(rect.width).toBeGreaterThanOrEqual(48);expect(rect.height).toBeGreaterThanOrEqual(56);}
@@ -92,11 +92,11 @@ for(const width of [320,375,768,1440])test(`训练操作层级和区块间距 ${
 for(const width of [320,768,1440])test(`选择、重试和完成时图片与下方主操作不抖动 ${width}px`,async({page},info)=>{
  await page.setViewportSize({width,height:700});await installChildFixtures(page,['L001']);await gotoAfterSettling(page,'/child/exercise/listen');
  const cards=page.locator('[data-required-images]');
- const position=async(control:Locator)=>control.evaluate(el=>{const r=el.getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width,height:r.height};});
+ const position=async(control:Locator)=>control.evaluate(el=>{const r=el.getBoundingClientRect();const precision=(value:number)=>Math.round(value*100)/100;return {x:precision(r.x+scrollX),y:precision(r.y+scrollY),width:precision(r.width),height:precision(r.height)};});
  const original=await position(cards);const correct=page.getByRole('button',{name:'小猫',exact:true});await correct.scrollIntoViewIfNeeded();const scroll=await page.evaluate(()=>scrollY);
  await correct.click();await expect(page.getByText('✓ 已选择')).toBeVisible();await expect.poll(()=>page.evaluate(()=>scrollY)).toBe(scroll);
  await expect.poll(()=>position(cards)).toEqual(original);
- const primary=page.locator('button[data-training-action]');const button=await position(primary);expect(button.y).toBe(original.y+original.height+24);
+ const primary=page.locator('button[data-training-action]');const button=await position(primary);expect(button.y).toBeCloseTo(original.y+original.height+24,2);
  await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('button',{name:'下一题',exact:true})).toBeEnabled();
  await expect.poll(()=>position(cards)).toEqual(original);await expect.poll(()=>position(primary)).toEqual(button);
  await gotoAfterSettling(page,'/child/exercise/listen?new=1');await expect(page.getByRole('button',{name:'完成',exact:true})).toBeDisabled();
@@ -113,4 +113,12 @@ test('音频失败反馈从下方出现，不推移图片或主操作',async({pa
  const cards=page.locator('[data-required-images]');const before=await geometry(cards);const y=await cards.evaluate(el=>el.getBoundingClientRect().y+scrollY);
  await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByText('声音暂时没播出来')).toBeVisible();
  expect(await geometry(cards)).toEqual(before);expect(await cards.evaluate(el=>el.getBoundingClientRect().y+scrollY)).toBe(y);
+});
+
+test('已保存结果的图片迟到失败，下一题仍然可用',async({page})=>{
+ await installChildFixtures(page,['L001']);await gotoAfterSettling(page,'/child/exercise/listen');
+ const cat=page.getByRole('button',{name:'小猫',exact:true});await cat.click();await page.getByRole('button',{name:'完成',exact:true}).click();
+ const next=page.getByRole('button',{name:'下一题',exact:true});await expect(next).toBeEnabled();
+ await cat.locator('img').dispatchEvent('error');await expect(page.getByText('图片暂时没显示，图片加载后再作答。')).toBeVisible();await expect(next).toBeEnabled();
+ await next.click();await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
 });

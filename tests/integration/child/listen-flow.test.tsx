@@ -34,6 +34,9 @@ it('听一听加载发布题目，答错重试并保存奖励', async () => {
  const session = await repo.findResumableSession(profile.id,'listen');
  expect(session?.checkpoint?.attempt?.result).toBe('prompted');
  await waitFor(() => expect(session?.checkpoint?.settled).toBe(true));
+ // A late image failure must not lock an already saved result at the shared action slot.
+ fireEvent.error(screen.getByRole('img',{name:'小猫'}));
+ await waitFor(()=>expect(screen.getByRole('button',{name:'下一题'})).toBeEnabled());
  fireEvent.click(screen.getByRole('button', {name:'下一题'}));
  await waitFor(async () => expect((await repo.getSession(session!.id))?.status).toBe('completed'));
  cleanup();

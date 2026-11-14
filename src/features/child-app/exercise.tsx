@@ -186,7 +186,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
 
 
  <ActionGroup data-answer-actions className={exerciseStyles.supportActions}>
- {(isChoice || canRetry || canFinish || state.settled) && <ChildButton data-training-action className={exerciseStyles.primaryAction} loading={busy} disabled={busy || imageBlocked || (!canRetry && !canFinish && !state.settled)} onClick={()=>{if(canRetry)change(()=>session.engine.retry());else if(state.settled)advance();else if(canFinish)void run(finish);}}>{state.settled ? '下一题' : canRetry ? '再试一次' : '完成'}</ChildButton>}
+ {(isChoice || canRetry || canFinish || state.settled) && <ChildButton data-training-action className={exerciseStyles.primaryAction} loading={busy} disabled={busy || (imageBlocked && !canRetry && !state.settled) || (!canRetry && !canFinish && !state.settled)} onClick={()=>{if(canRetry)change(()=>session.engine.retry());else if(state.settled)advance();else if(canFinish)void run(finish);}}>{state.settled ? '下一题' : canRetry ? '再试一次' : '完成'}</ChildButton>}
  <ActionGroup className={state.phase==='reviewing' ? exerciseStyles.reservedAction : undefined} aria-hidden={state.phase==='reviewing' || undefined}>
  <ChildButton variant="secondary" disabled={state.phase==='reviewing' || busy || attempt.hintCount >= q.hints.length} onClick={() => {change(() => { const nextHint = q.hints[attempt.hintCount]; session.engine.hint(); if (nextHint?.type === 'example') session.engine.showExample(); });setHintOpen(true);}}>提示</ChildButton>
  <ChildButton variant="tertiary" disabled={state.phase==='reviewing' || busy} onClick={() => change(() => session.engine.skip())}>跳过</ChildButton>
