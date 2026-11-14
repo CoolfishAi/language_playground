@@ -53,7 +53,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const hasPromptAudio = !runtime.demo || Boolean(bundle.manifest.audio[q.prompt.audioKey]);
  const modelControls = 'modelAudioKey' in q ? <>{runtime.demo && <ChildButton variant="secondary" disabled={busy} onClick={() => change(() => session.engine.showExample())}>看示范故事</ChildButton>}{(!runtime.demo || bundle.manifest.audio[q.modelAudioKey]) && <ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { await session.engine.model(); await session.save(); }, () => session.save()); }}>听示范故事</ChildButton>}</> : null;
  const taskAudio = audio?.key !== ENCOURAGEMENT_AUDIO_KEY ? audio : null;
- const play = (): void => { if (taskAudio?.status === 'playing') player.pause(); else void player.play(q.prompt.audioKey); };
+ const play = (): void => { if (taskAudio?.status === 'playing') player.pause(); else void player.play(taskAudio?.status === 'paused' && taskAudio.key ? taskAudio.key : q.prompt.audioKey); };
  const finish = async (): Promise<void> => {
   const id = session.engine.getState().attempt?.id; const epoch = playbackEpoch.current;
   await session.finish();
