@@ -10,7 +10,7 @@
 
 ## 文案和清单
 
-需要逐条复制制作时，使用 [全量音频生成文档与提示词](AUDIO_GENERATION.md)：汇总当前 141 条带键语音的完整提示词和建议文件名，并另列 204 条无键提示、未入库泛化候选，避免将待决内容直接并入制作批次。这是当前题库快照，题库修改后须同步核对正文与版本。
+需要逐条复制制作时，使用 [全量音频生成文档与提示词](AUDIO_GENERATION.md)：汇总当前 141 条带键语音的完整提示词和建议文件名，并另列 210 条无键提示、未入库泛化候选，避免将待决内容直接并入制作批次。这是当前题库快照，题库修改后须同步核对正文与版本。
 
 从项目根目录运行：
 
@@ -22,15 +22,15 @@ node --experimental-strip-types scripts/tts/export-delivery.ts
 
 本轮按“试听 → 代表课程 → 小批验收”推进。可直接用于制作的正文见 [FIRST_BATCH.md](content/task-delivery/03-audio/FIRST_BATCH.md)；同次导出的 `first-batch.json/csv` 合并 6 条试听及 L001、S001、ST001 的全部现有音频引用，按键去重，目前共 10 项，保留三题版本。先制作并试听 6 条，再用确认的统一音色制作其余 4 条；该制作计划现已收到全量候选，实际文件与待听检状态以本批接收记录为准。三题无 audioKey 的文字提示不在本包中，不能视作已具备语音提示。任一候选缺失或引用没有对应文案时导出失败，不交付不完整包。
 
-同时导出以下 204 条提示整理文件：
+同时导出以下 210 条提示整理文件：
 
 - [UNKEYED_HINTS.md](content/task-delivery/03-audio/UNKEYED_HINTS.md)：按题目和级别列出全部原文、分类和建议。
 - [unkeyed-hints-review.csv](content/task-delivery/03-audio/unkeyed-hints-review.csv)：便于筛选模块、题目版本、提示类型与建议；它是可重建的导出，人工结论应另存到版本化审核台账，避免再次导出覆盖填写内容。
 - `unkeyed-hints-review.json`：当前源题库的结构化快照，保留逐条人工决策 pending。
 
-实际为 136 条文字线索、68 条家长示范，共 184 种不同文案。当前全部继续以文字和家长陪伴使用，不新增音频键或目标文件。文字线索仅作为以后审核后可选配音项；家长示范含操作指引，保留文字示范及既有帮助记录，不直接批量合成给孩子听的语音。
+实际为 140 条文字线索、70 条家长示范，共 190 种不同文案。当前全部继续以文字和家长陪伴使用，不新增音频键或目标文件。文字线索仅作为以后审核后可选配音项；家长示范含操作指引，保留文字示范及既有帮助记录，不直接批量合成给孩子听的语音。
 
-`matchingAudioKeys` 仅为规范化文字相同的参考；当前仅 STR001 第三级提示与 `story.ST012.model.v1` 同文，未自动关联。示范播放时机和帮助统计仍需分别审核。204 条不是现有 141 条带键音频的缺失；文字和 example 类型本身可合法保留，不需要为了通过发布校验伪装成 audio。
+`matchingAudioKeys` 仅为规范化文字相同的参考；当前 STR001 第三级提示与 `story.ST012.model.v1`、SG001 第二级提示与 `speak.S005.prompt.v1` 同文，均未自动将文字提示改为音频。示范播放时机和帮助统计仍需分别审核。210 条不是现有 141 条带键音频的缺失；文字和 example 类型本身可合法保留，不需要为了通过发布校验伪装成 audio。
 
 完整整理结果见 [提示整理记录](content/task-delivery/03-audio/HINTS_REVIEW_2026-11-14.md)。
 
@@ -65,3 +65,7 @@ node --experimental-strip-types scripts/tts/import-delivery.ts <上一步输出�
 采用清晰、温和、自然的普通话，任务和两步指令保留清晰先后关系；不使用责备语气，不以参考表达限定开放题的答案。听检数字、方位、颜色、停顿、自然时长和音量；故事音频与分镜一致，不能暗示跨天事件立即发生。
 
 播放器复用 `src/lib/audio` 与 AudioPlayButton，支持播放、暂停、重播、缺失和失败提示；后台暂停、切题清理，恢复时不突然自动出声。SpeechSynthesis 仅为显式开发备用。测试替身不能证明真实素材音质、儿童理解或真机兼容性。首版不采集或上传儿童录音，不做自动评分。
+
+## P03 本地 ffmpeg 复用与剩余配音
+
+LG001/SG001 共三个音频引用逐字复用已确认音色，运行时仍引用原文件。运行 `node --experimental-strip-types scripts/tts/verify-generalization-reuse.ts` 可导出三段 MP3 stream copy 并核对 PCM 完全相同；证据见 [复用记录](content/task-delivery/05-generalization/audio-reuse-proof.json)。原 141 条音频不增加、不重制。STG001 两段正文没有完整同文音源，现有录音中没有菜/苗/播，ffmpeg 不能生成这些新朗读；[待补正文与提示词](content/task-delivery/05-generalization/AUDIO_PENDING.md)保留两项待交付。完整原件到位后再转码/核验/登记，音色和人工结论不由转码代替。
