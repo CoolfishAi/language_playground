@@ -8,8 +8,8 @@ test('点击播放可触发原生音频事件，刷新不自动播放', async ({
  await page.reload(); await expect(page.getByRole('button',{name:'播放音频'})).toBeVisible();
  await expect(page.locator('html')).not.toHaveAttribute('data-played','yes');
 });
-test('音频失败时仍可作答', async ({page}) => {
- await installChildFixtures(page); await page.route('**/fixture/tone.mp3', route => route.abort());
+test('音频失败时仍可作答', async ({page,fixtureMedia}) => {
+ await installChildFixtures(page); fixtureMedia.corrupt('/fixture/tone.mp3');
  await page.goto('/child/exercise/listen'); await page.getByRole('button',{name:'播放音频'}).click();
  await expect(page.getByText('音频暂时无法播放，请再试一次。')).toBeVisible();
  await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();

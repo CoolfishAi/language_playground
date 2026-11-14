@@ -1,7 +1,10 @@
 import { test as base, expect } from '@playwright/test';
+import {startFixtureMediaServer,bindFixtureMedia,unbindFixtureMedia,type FixtureMediaServer} from './media-server';
 export { expect };
-export const test = base.extend<{ checkConsole: void }>({
- checkConsole: [async ({page}, use, testInfo) => {
+export const test = base.extend<{ checkConsole: void; fixtureMedia:FixtureMediaServer }>({
+ fixtureMedia:async({context},runFixture)=>{const server=await startFixtureMediaServer();bindFixtureMedia(context,server);try{await runFixture(server);}finally{unbindFixtureMedia(context);await server.close();}},
+ checkConsole: [async ({page,fixtureMedia}, use, testInfo) => {
+  void fixtureMedia;
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(`pageerror: ${error.message}`));
   page.on('console', message => { if (message.type() === 'error') errors.push(message.text()); });

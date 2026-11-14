@@ -2,7 +2,7 @@ import { gotoAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import type { Page } from '@playwright/test';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 
 async function controlInventory(page: Page) {
  return page.locator('a,button,input,select,textarea,summary').evaluateAll(elements=>elements.filter(el=>el.getClientRects().length).map(el=>{
@@ -13,11 +13,9 @@ async function controlInventory(page: Page) {
  }));
 }
 
-test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂停', async ({page})=>{
+test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂停', async ({page,fixtureMedia})=>{
  await installChildFixtures(page,['L001']);
- let release=()=>{};
- const hold=new Promise<void>(resolve=>{release=resolve;});
- await page.route('**/fixture/tone.mp3',async route=>{await hold;await route.fulfill({contentType:'audio/mpeg',body:readFileSync('tests/fixtures/child/test-tone.mp3')});});
+ const release=fixtureMedia.hold('/fixture/tone.mp3');
  try {
   await gotoAfterSettling(page, '/child/exercise/listen'); const play=page.getByRole('button',{name:'播放音频',exact:true});
   await play.focus(); await play.press('Enter'); await expect(page.getByRole('button',{name:'音频加载中',exact:true})).toBeDisabled(); release();
