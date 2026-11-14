@@ -2068,5 +2068,68 @@
     "steps": [
       "把红色的球放进盒子里。"
     ]
+  },
+  {
+    "id": "LG001",
+    "title": "请找到小猫",
+    "moduleId": "listen",
+    "skillId": "animal_recognition",
+    "difficulty": 1,
+    "mode": "generalization",
+    "type": "picture_select",
+    "objective": "听到小猫并从动物图片中辨认出来",
+    "prompt": {
+      "text": "请找到小猫",
+      "audioKey": "listen.L001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听要找哪种小动物。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪只动物有猫耳朵和胡须。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指认小猫，再邀请孩子试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子听音选择；重听不等于提示，需要时再逐步帮助。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否辨认出小猫",
+        "记录重听、提示和示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 2,
+    "status": "draft",
+    "variantOf": "L001",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小猫",
+        "imageKey": "listen.LG001.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小狗",
+        "imageKey": "listen.LG001.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小兔",
+        "imageKey": "listen.LG001.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
   }
 ]

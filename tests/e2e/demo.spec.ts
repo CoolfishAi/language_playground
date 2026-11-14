@@ -230,7 +230,7 @@ async function settleAndReturn(page: Page): Promise<void> {
 test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原级别', async ({ page }) => {
  await page.setViewportSize({ width: 375, height: 812 });
  await page.goto('/demo/library');
- await page.getByText('查看全部 68 个主题', { exact: true }).click();
+ await page.getByText('查看全部 70 个主题', { exact: true }).click();
  await expect(page.locator('a[data-demo-exercise="L009"]')).toContainText('L2');
  await page.locator('a[data-demo-exercise="L009"]').click();
  await expect(page.getByRole('heading', { name: '找出正在跳绳的小女孩' })).toBeVisible();

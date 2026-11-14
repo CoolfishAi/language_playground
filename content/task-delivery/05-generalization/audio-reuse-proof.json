@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "kind": "exact-existing-speech-reuse",
+  "sourceCatalog": "content/demo/audio.json",
+  "items": [
+    {
+      "exerciseId": "LG001",
+      "audioKey": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "source": "/assets/audio/zh-CN/listen/631d9f2c59dadcda41226b0ae7afc834ab40a87f2ca0206f9fd288d9a1821d81-a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1.mp3",
+      "sourceSha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1",
+      "provider": "doubao",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0",
+      "output": "output/qa/p03/audio-reuse/LG001-1.mp3",
+      "sha256": "71e5ca097d8fdc7de5d203034bf21b703b8cf4128c98bb55a5951f5e535a48cd",
+      "durationMs": 2000,
+      "pcmSha256": "1ba6f7fcacadedef70e2954b23c63aaa339793af2da8ac1fb291014f00352977",
+      "operation": "ffmpeg stream copy; identical decoded PCM; no new speech synthesis",
+      "reviewStatus": "pending"
+    },
+    {
+      "exerciseId": "SG001",
+      "audioKey": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "source": "/assets/audio/zh-CN/speak/0fc47c14c4c0db4aeb5876deb888261eb6a5fd7256d06d85adb5906ac0799670-4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85.mp3",
+      "sourceSha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85",
+      "provider": "doubao",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0",
+      "output": "output/qa/p03/audio-reuse/SG001-1.mp3",
+      "sha256": "39aa94c5a62bbb431aaf2ee9006bdcba7d6cf2eb191a1ed166ead6640b5247de",
+      "durationMs": 2000,
+      "pcmSha256": "84329b1d447cbc8da236af3bdc2cebeadac8b6b5588fd1f46e93aae421726d71",
+      "operation": "ffmpeg stream copy; identical decoded PCM; no new speech synthesis",
+      "reviewStatus": "pending"
+    },
+    {
+      "exerciseId": "SG001",
+      "audioKey": "speak.S005.prompt.v1",
+      "text": "小狗在做什么？",
+      "source": "/assets/audio/zh-CN/speak/d0823b8b85b18d6e9bd2d4a7549d9938b9003fba11b7dc316de411f74a4e2998-635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358.mp3",
+      "sourceSha256": "635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358",
+      "provider": "doubao",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0",
+      "output": "output/qa/p03/audio-reuse/SG001-2.mp3",
+      "sha256": "fde8a914959bc5f164bffcc0f8f3cab875616cc000b92e5002c498e6dcc59eca",
+      "durationMs": 2280,
+      "pcmSha256": "b6e5305076890b09ed352481dfd9591eaeb2ff7d785c3eee94a6594586bb99cf",
+      "operation": "ffmpeg stream copy; identical decoded PCM; no new speech synthesis",
+      "reviewStatus": "pending"
+    }
+  ],
+  "unavailable": [
+    {
+      "key": "story.STG001.prompt.v1",
+      "text": "请把图片排好，再讲一讲种菜苗。",
+      "status": "requires-new-source-recording",
+      "missingCharacters": [
+        "菜",
+        "苗"
+      ]
+    },
+    {
+      "key": "story.STG001.model.v1",
+      "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+      "status": "requires-new-source-recording",
+      "missingCharacters": [
+        "菜",
+        "播",
+        "苗"
+      ]
+    }
+  ]
+}

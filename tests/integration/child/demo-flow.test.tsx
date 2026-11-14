@@ -23,6 +23,19 @@ for (const image of realArtwork.images) {
 const artwork = { version: 1, generator: 'built-in-image_gen', model: null, images: bank.filter(q => ['L001','L009','S001','S002','ST001','ST003'].includes(q.id)).flatMap(collectReferences).filter(ref => ref.kind === 'images').map(ref => ({ key: ref.key, src: `/assets/demo/${ref.key}.png`, width: 800, height: 600, sourceSvg: manifest.images[ref.key].src, prompt: 'isolated test fixture', sha256: '0'.repeat(64) })) };
 const bundle = buildDemoBundle(bank, manifest, artwork, () => true);
 
+it('single generalization previews use the exercise mode while keeping parent preferences unchanged', async()=>{
+ const original=bundle.questions.find(q=>q.id==='S001')!;
+ const variant={...original,id:'TEST-GENERALIZATION',mode:'generalization' as const,variantOf:original.id};
+ const repo=getBrowserRepository('demo');await repo.clearLocalData();
+ expect((await repo.readSettings()).modules.speak.mode).toBe('teaching');
+ vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({...bundle,questions:[variant]})})));
+ render(<DemoRuntimeProvider><ExercisePage moduleId="speak" exerciseId={variant.id} singleExercise startNew/></DemoRuntimeProvider>);
+ await screen.findByRole('heading',{name:variant.prompt.text});
+ const profile=await repo.getOrCreateProfile();
+ expect((await repo.findResumableSession(profile.id,'speak'))?.checkpoint).toMatchObject({mode:'generalization',difficulty:variant.difficulty});
+ expect((await repo.readSettings()).modules.speak.mode).toBe('teaching');
+});
+
 it('explicit L2 demo previews preserve the source level and leave parent preferences unchanged on restore', async () => {
  const expanded = buildDemoBundle(bank, manifest, artwork, () => true, ['L001','L009','S001','S002','ST001','ST003']);
  const repo = getBrowserRepository('demo'); await repo.clearLocalData();

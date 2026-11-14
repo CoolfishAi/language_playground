@@ -1505,6 +1505,69 @@
       "sha256": "31f507136ed9416e9644be01693a2d1059a081acc1d655cb678db3a5640df82d",
       "key": "story.ST012.card3.v2",
       "sourceSvg": "/assets/images/st012-draft-v2-3.svg"
+    },
+    {
+      "key": "listen.LG001.option1.v1",
+      "src": "/assets/demo/lg001-cat-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/lg001-cat-source-v1.svg",
+      "prompt": "Use case: illustration-story. Create one new polished warm picture-book comic card for a language-learning game for six-year-olds. Input image 1 is the SVG composition/subject reference only; input image 2 is the established gouache art style, not the pose to copy. Transform the simple animal reference into a beautiful NEW generalization stimulus: exactly ONE friendly orange tabby CAT in a three-quarter SIDE VIEW standing naturally on four paws, head turned gently toward viewer, clear triangular cat ears, fine whiskers, feline muzzle and curved tail. Clearly different pose from the old front-facing seated kitten. A simple pale sage grass strip, two tiny grass tufts and warm ivory background, no other animals/people/objects. Professional soft gouache paper texture, gentle brown outlines, pastel cream, sage, peach palette. Equal neutral visual prominence with companion dog and rabbit cards; entire animal large, centered, uncropped, all paws visible, generous margins. Single landscape 4:3 image. No text, letters, numbers, labels, speech balloons, symbols, logos, watermarks or answer cues. Not an icon or crude SVG. Preserve animal identity and educational meaning.",
+      "sha256": "763e29b6cb6fbb02c3229206c0ed5632852f7dd561b5298e4de15039e2a4c127"
+    },
+    {
+      "key": "listen.LG001.option2.v1",
+      "src": "/assets/demo/lg001-dog-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/lg001-dog-source-v1.svg",
+      "prompt": "Use case: illustration-story. One polished children's picture-book comic card for a language-learning app for six-year-olds. First reference is the SVG subject reference; second is the NEW cat card for exact illustration texture, framing, background and visual prominence. Match warm softly painted gouache, gentle brown outlines, ivory paper, pale sage grass strip and two tiny grass tufts. Entire animal centered and uncropped, generous equal margins, landscape 4:3. No letters, numbers, labels, logos, extra animals, people, toys or answer cues. This is a NEW generalization image, not the old seated frontal animal. exactly ONE friendly golden-brown DOG, clear floppy ears and broad puppy muzzle, standing naturally on four paws in a three-quarter SIDE VIEW with head gently turned toward viewer and soft curved tail. Same scale and neutral visual prominence as cat. ",
+      "sha256": "9bcd1579ec47aec8bf504fdd94f851ad0d24a39f035536d37146f8aea7cc5d9b"
+    },
+    {
+      "key": "listen.LG001.option3.v1",
+      "src": "/assets/demo/lg001-rabbit-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/lg001-rabbit-source-v1.svg",
+      "prompt": "Use case: illustration-story. One polished children's picture-book comic card for a language-learning app for six-year-olds. First reference is the SVG subject reference; second is the NEW cat card for exact illustration texture, framing, background and visual prominence. Match warm softly painted gouache, gentle brown outlines, ivory paper, pale sage grass strip and two tiny grass tufts. Entire animal centered and uncropped, generous equal margins, landscape 4:3. No letters, numbers, labels, logos, extra animals, people, toys or answer cues. This is a NEW generalization image, not the old seated frontal animal. exactly ONE friendly cream-white RABBIT, unmistakable long upright pink-lined rabbit ears, small nose and whiskers, seated in a natural three-quarter SIDE VIEW with two small forepaws and broad rounded hind feet visible, one small round fluffy tail. Match body prominence to cat card while allowing taller ears. ",
+      "sha256": "c274221ac1d748020a389c6f5c7de6d8481f33e4679c3bb6d61718be39b593c4"
+    },
+    {
+      "key": "story.STG001.card1.v1",
+      "src": "/assets/demo/stg001-garden-1-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/stg001-garden-1-source-v1.svg",
+      "prompt": "Use case: illustration-story. Create frame 1 of a continuous educational picture-book story about sowing vegetables in a garden, for a six-year-old. Image 1 is the simple SVG composition/meaning reference, not final aesthetics. Image 2 is the canonical GIRL reference: preserve her six-year-old face, dark brown double low pigtails with mint ties, mint-green short-sleeve shirt with cream edges, peach shorts, cream shoes, soft brown eyes. Beautiful gentle gouache paper texture, rounded brown outlines, cream/mint/peach pastels. New scene: exactly this ONE girl crouches on the LEFT of a low rectangular vegetable soil bed, using a SMALL HAND TROWEL to loosen/prepare the bare brown soil. Her hands and trowel are clearly visible in the soil; this is PREPARING THE GARDEN, no seeds being dropped, no watering and NO sprouts/plants in the bed yet. A simple low wooden border around the soil bed, three shallow rows of loose soil, small pale-sage garden fence in the distant background and two unobtrusive rounded bushes. Keep the bed on the right and girl on the left, a small pale-blue watering can resting unused near the bed's far right edge for continuity. The garden bed must look like soil at GROUND LEVEL, not a flower pot or tabletop. No other people. Landscape 4:3, uncluttered clear mobile-size storytelling, entire girl, hands and plot uncropped with generous margins. No text, letters, numbers, calendars, captions, logos, speech balloons, arrows, answer marks or watermark. Match the established project picture-book quality. This is one full illustration, not a storyboard grid.",
+      "sha256": "53e518e62475346793b60c2136850b74ca57933f22b9e8b072e1a6e754ab37f6"
+    },
+    {
+      "key": "story.STG001.card2.v1",
+      "src": "/assets/demo/stg001-garden-2-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/stg001-garden-2-source-v1.svg",
+      "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FRAME: the girl crouches beside the bed and clearly DROPS A FEW SMALL BROWN SEEDS from the fingers of one hand into a prepared shallow soil row. Her other palm holds several seeds, with just a few falling visibly into the furrow. The tiny trowel is resting on the grass to the girl's left, and the pale-blue watering can remains unused on the far-right grass just like frame 1. No watering action, NO shoots or plants in the bed. This is sowing, not digging. Keep the seeds large enough to recognize at phone size without exaggerating into stones.",
+      "sha256": "e781f5d0ebc711ae2587d28a54fb3fbc629bd06974e6792bf36458a0c5f38adb"
+    },
+    {
+      "key": "story.STG001.card3.v1",
+      "src": "/assets/demo/stg001-garden-3-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/stg001-garden-3-source-v1.svg",
+      "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FRAME: the same girl is on the LEFT, holding the same pale-blue watering can and gently WATERING the three soil rows. A modest clearly visible stream of blue droplets falls from the can's rose spout to darkening soil. The small trowel rests on the left-side grass. Seeds are now covered; NO shoots or plants anywhere in the bed, no packet, no sowing action, no magical immediate growth. Distinguish wet soil from the preceding dry sowing frame.",
+      "sha256": "8556603df7c477f6db34e77a46dc11ba338ff52c72e78f4b2b641d751398ea9b"
+    },
+    {
+      "key": "story.STG001.card4.v1",
+      "src": "/assets/demo/stg001-garden-4-comic-v1.jpg",
+      "width": 1448,
+      "height": 1086,
+      "sourceSvg": "/assets/images/stg001-garden-4-source-v1.svg",
+      "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FINAL FRAME: MANY DAYS LATER, rows of small healthy leafy VEGETABLE SEEDLINGS have emerged in the same ground-level bed. The same girl crouches on the LEFT and looks at the little seedlings with a gentle pleased expression, hands relaxed near her knees, not actively sowing, digging or watering. Show three modest tidy rows of small green broad-leaf seedlings, not flowers, not mature vegetables. The pale-blue watering can rests unused on far-right grass and the small trowel rests on the left grass. Subtly fresh morning light suggests a later day, but no symbols or magic. Growth is gradual over days, never an instant watering effect.",
+      "sha256": "2ac07a47a5f7af4dfcff63c50a639cc93581c89844abefb69567397d5daa852f"
     }
   ]
 }

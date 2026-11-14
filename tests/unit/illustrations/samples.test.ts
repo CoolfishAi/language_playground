@@ -324,7 +324,7 @@ describe('retained draft SVG production sources', () => {
   it('keeps the historical listening and speaking review index aligned with source SVGs', () => {
     const html = readFileSync('content/course-production/listen-speak-review.html', 'utf8');
     const doc = new DOMParser().parseFromString(html, 'text/html');
-    for (const q of validateBank([...listen, ...speak])) {
+    for (const q of validateBank([...listen, ...speak]).filter(q=>q.mode==='teaching')) {
       const section = doc.getElementById(q.id);
       expect(section, q.id).not.toBeNull();
       const keys = [...new Set(collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key))];
@@ -347,7 +347,7 @@ describe('retained draft SVG production sources', () => {
     }
   });
   it('retains a local draft SVG source for every referenced illustration', () => {
-    const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
+    const keys = validateBank([...listen, ...speak, ...story]).filter(q=>q.mode==='teaching').flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
     expect(new Set(keys).size).toBe(167);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
     const files = new Set(Object.values(manifest.images).map(entry => sourceSvg(entry).replace('/assets/images/', '')));

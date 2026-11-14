@@ -1,10 +1,15 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { ModuleView } from '@/features/child-app/module';
+import { DemoCourseLinks } from '@/features/child-app/demo-courses';
 afterEach(cleanup);
 const { push } = vi.hoisted(() => ({push:vi.fn()}));
 vi.mock('next/navigation', () => ({useRouter: () => ({push})}));
 describe('模块页面', () => {
+ it('identifies a generalization preview without changing its level or creating another mode setting',()=>{
+  render(<DemoCourseLinks questions={[{id:'LG001',title:'请找到小猫',moduleId:'listen',difficulty:1,mode:'generalization',objective:'辨认小猫'}]}/>);
+  expect(screen.getByRole('link',{name:/L1 · 换个场景 · 请找到小猫/})).toHaveAttribute('href','/demo/child/exercise/LG001?module=listen&new=1&single=1');
+ });
  it('正式题库为空时展示插画空态', () => {
   render(<ModuleView moduleId="listen" status="empty" />);
   expect(screen.getByRole('heading', {name:'听一听'})).toBeInTheDocument();

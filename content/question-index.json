@@ -310,6 +310,16 @@
     "type": "instruction_parent_confirm"
   },
   {
+    "id": "LG001",
+    "version": 2,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 1,
+    "mode": "generalization",
+    "skillId": "animal_recognition",
+    "type": "picture_select"
+  },
+  {
     "id": "S001",
     "version": 2,
     "status": "draft",
@@ -548,6 +558,16 @@
     "mode": "teaching",
     "skillId": "active_question",
     "type": "dialogue"
+  },
+  {
+    "id": "SG001",
+    "version": 2,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 1,
+    "mode": "generalization",
+    "skillId": "picture_description",
+    "type": "picture_description"
   },
   {
     "id": "ST001",

@@ -13,9 +13,9 @@ describe('audio delivery inventory', () => {
     const exercises = validateBank([...listen, ...speak, ...story]);
     const before = JSON.stringify(exercises);
     const rows = makeUnkeyedHintReview(exercises, collectTasks(exercises, [common.encouragement]));
-    expect(rows).toHaveLength(204);
-    expect(rows.filter(row => row.category === 'child-text-cue')).toHaveLength(136);
-    expect(rows.filter(row => row.category === 'parent-example')).toHaveLength(68);
+    expect(rows).toHaveLength(210);
+    expect(rows.filter(row => row.category === 'child-text-cue')).toHaveLength(140);
+    expect(rows.filter(row => row.category === 'parent-example')).toHaveLength(70);
     expect(rows.filter(row => row.category === 'parent-example').every(row => row.audioRecommendation === 'keep-parent-guidance')).toBe(true);
     const recall = rows.find(row => row.exerciseId === 'STR001' && row.level === 3)!;
     expect(recall.matchingAudioKeys).toEqual(['story.ST012.model.v1']);
@@ -23,8 +23,8 @@ describe('audio delivery inventory', () => {
     expect(rows.every(row => row.decision === 'pending' && !('audioKey' in row))).toBe(true);
     expect(JSON.stringify(exercises)).toBe(before);
     expect(hintReviewCsv(rows)).toContain('家长可以示范');
-    expect(hintReviewMarkdown(rows)).toContain('136');
-    expect(hintReviewMarkdown(rows)).toContain('68');
+    expect(hintReviewMarkdown(rows)).toContain('140');
+    expect(hintReviewMarkdown(rows)).toContain('70');
     const changed = [{ ...exercises[0], hints: [{ ...exercises[0].hints[0], type: 'audio' as const }] }];
     expect(makeUnkeyedHintReview(changed, [])[0].category).toBe('resource-review');
   });

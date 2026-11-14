@@ -21,8 +21,8 @@ it('ships actual generated files with matching hashes and unchanged source exerc
  }));
  const artwork = z.object({ images: z.array(z.object({ key: z.string(), src: z.string(), sha256: z.string(), sourceSvg: z.string() })) }).parse(read('content/demo/illustrations.json'));
  expect(bundle.questions.map(question => question.id)).toEqual(source.map(question => question.id));
- expect(bundle.questions).toHaveLength(68);
- expect(Object.keys(bundle.manifest.images)).toHaveLength(167);
+ expect(bundle.questions).toHaveLength(70);
+ expect(Object.keys(bundle.manifest.images)).toHaveLength(170);
  for (const question of bundle.questions) {
   expect(question).toEqual(source.find(item => item.id === question.id));
   for (const ref of collectReferences(question).filter(ref => ref.kind === 'images')) {
@@ -44,16 +44,16 @@ it('registers every active comic as a traceable draft without approving content 
  const ledger = ledgerSchema.parse(read('content/reviews/ledger.json'));
  const bundle = parseDemoBundle(read('public/content/demo.json'));
  const keys = new Set(bundle.questions.flatMap(collectReferences).filter(r => r.kind === 'images').map(r => r.key));
- expect(keys.size).toBe(167);
- expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(159);
- expect(Object.keys(manifest.images)).toHaveLength(295);
+ expect(keys.size).toBe(170);
+ expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(162);
+ expect(Object.keys(manifest.images)).toHaveLength(302);
  expect(Object.values(manifest.images).filter(i => i.src.endsWith('.svg'))).toHaveLength(128);
  for (const key of keys) {
   const image = manifest.images[key];
   expect(matchesRegisteredArtwork(image, catalog.images.find(i => i.key === key)!, catalog)).toBe(true);
   expect(image.status).toBe('draft'); expect(image.artwork?.model).toBeNull();
  }
- expect(ledger.entries).toHaveLength(68);
+ expect(ledger.entries).toHaveLength(70);
  const checks = publicChecks('public');
  for (const q of bundle.questions) {
   const entry = ledger.entries.find(e => e.id === q.id)!;

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360"><title>Vegetable garden story frame 3</title><rect width="480" height="360" rx="28" fill="#fff9f1"/><path d="M0 290 Q240 268 480 290 V360 H0Z" fill="#e6f5ec"/><g stroke="#665b59" stroke-width="4" stroke-linecap="round">
+<ellipse cx="127" cy="116" rx="18" ry="35" fill="#68585a"/><ellipse cx="193" cy="116" rx="18" ry="35" fill="#68585a"/>
+<circle cx="160" cy="97" r="33" fill="#f3c8a7"/><path d="M129 86 Q160 38 191 86" fill="#68585a"/>
+<circle cx="149" cy="98" r="3"/><circle cx="171" cy="98" r="3"/><path d="M149 112 Q160 120 171 112" fill="none"/>
+<path d="M137 134 H183 L191 203 H129Z" fill="#78cda9"/><path d="M131 203 H189 L182 236 H163 L160 220 L156 236 H138Z" fill="#f3b9a1"/>
+<path d="M143 238 V275 M178 238 V275" fill="none" stroke="#f3c8a7" stroke-width="13"/>
+<path d="M130 279 H151 M170 279 H192" stroke="#e7d5b9" stroke-width="16"/>
+<path d="M138 151 L113 190 M181 151 L220 193" fill="none" stroke="#f3c8a7" stroke-width="12"/></g><path d="M236 211 H410 L440 293 H212Z" fill="#ae7953" stroke="#665b59" stroke-width="4"/><path d="M220 159 H254 V190 H220Z M220 166 Q204 152 204 175 Q204 189 220 181 M254 170 L281 157 L286 166 L254 184" fill="#8cccf2" stroke="#665b59" stroke-width="3"/><path d="M281 177 L294 225 M287 174 L307 225" stroke="#69b9e1" stroke-width="4"/></svg>

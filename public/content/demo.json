@@ -2073,6 +2073,69 @@
       ]
     },
     {
+      "id": "LG001",
+      "title": "请找到小猫",
+      "moduleId": "listen",
+      "skillId": "animal_recognition",
+      "difficulty": 1,
+      "mode": "generalization",
+      "objective": "听到小猫并从动物图片中辨认出来",
+      "prompt": {
+        "text": "请找到小猫",
+        "audioKey": "listen.L001.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "再听一听要找哪种小动物。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪只动物有猫耳朵和胡须。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长指认小猫，再邀请孩子试一试。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子听音选择；重听不等于提示，需要时再逐步帮助。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否辨认出小猫",
+          "记录重听、提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "variantOf": "L001",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "小猫",
+          "imageKey": "listen.LG001.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "小狗",
+          "imageKey": "listen.LG001.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "小兔",
+          "imageKey": "listen.LG001.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
       "id": "S001",
       "title": "小猫在沙发上睡觉",
       "moduleId": "speak",
@@ -3594,6 +3657,60 @@
           "exampleAnswers": []
         }
       ]
+    },
+    {
+      "id": "SG001",
+      "title": "小狗追球",
+      "moduleId": "speak",
+      "skillId": "picture_description",
+      "difficulty": 1,
+      "mode": "generalization",
+      "objective": "用自己的话描述图片中的小狗和动作",
+      "prompt": {
+        "text": "你看到了什么？",
+        "audioKey": "speak.S001.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看图片里有什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "小狗在做什么？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小狗在追球。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先听孩子自己说；对象和动作表达清楚即可，示例不是唯一答案。",
+        "exampleAnswers": [
+          "小狗在追球",
+          "狗狗跑着追球"
+        ],
+        "observationPoints": [
+          "是否说出对象和动作",
+          "记录额外提示和示范"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "draft",
+      "variantOf": "S001",
+      "sceneImageKey": "speak.S005.scene.v2",
+      "followUpQuestions": [
+        {
+          "text": "小狗在做什么？",
+          "audioKey": "speak.S005.prompt.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "picture_description"
     },
     {
       "id": "ST001",
@@ -6067,6 +6184,51 @@
           "sourceSvg": "/assets/images/l030-3.svg",
           "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 大声喊\nAdditional mandatory constraints: 同伴拿玩具车，女孩张大嘴大声喊，双手举起，没有文字或拟声词\nLesson context (do NOT render its whole story or text): 别人正在玩玩具，你也想玩，可以怎么说？; 听懂任务并选择符合情境的图片",
           "sha256": "a424648031b8e041c86a426e1d2edf6701b2884966046b001e682772d5cd0d26"
+        }
+      },
+      "listen.LG001.option1.v1": {
+        "src": "/assets/demo/lg001-cat-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "草地上侧身站立的橘色小猫",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/lg001-cat-source-v1.svg",
+          "prompt": "Use case: illustration-story. Create one new polished warm picture-book comic card for a language-learning game for six-year-olds. Input image 1 is the SVG composition/subject reference only; input image 2 is the established gouache art style, not the pose to copy. Transform the simple animal reference into a beautiful NEW generalization stimulus: exactly ONE friendly orange tabby CAT in a three-quarter SIDE VIEW standing naturally on four paws, head turned gently toward viewer, clear triangular cat ears, fine whiskers, feline muzzle and curved tail. Clearly different pose from the old front-facing seated kitten. A simple pale sage grass strip, two tiny grass tufts and warm ivory background, no other animals/people/objects. Professional soft gouache paper texture, gentle brown outlines, pastel cream, sage, peach palette. Equal neutral visual prominence with companion dog and rabbit cards; entire animal large, centered, uncropped, all paws visible, generous margins. Single landscape 4:3 image. No text, letters, numbers, labels, speech balloons, symbols, logos, watermarks or answer cues. Not an icon or crude SVG. Preserve animal identity and educational meaning.",
+          "sha256": "763e29b6cb6fbb02c3229206c0ed5632852f7dd561b5298e4de15039e2a4c127"
+        }
+      },
+      "listen.LG001.option2.v1": {
+        "src": "/assets/demo/lg001-dog-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "草地上侧身站立的垂耳小狗",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/lg001-dog-source-v1.svg",
+          "prompt": "Use case: illustration-story. One polished children's picture-book comic card for a language-learning app for six-year-olds. First reference is the SVG subject reference; second is the NEW cat card for exact illustration texture, framing, background and visual prominence. Match warm softly painted gouache, gentle brown outlines, ivory paper, pale sage grass strip and two tiny grass tufts. Entire animal centered and uncropped, generous equal margins, landscape 4:3. No letters, numbers, labels, logos, extra animals, people, toys or answer cues. This is a NEW generalization image, not the old seated frontal animal. exactly ONE friendly golden-brown DOG, clear floppy ears and broad puppy muzzle, standing naturally on four paws in a three-quarter SIDE VIEW with head gently turned toward viewer and soft curved tail. Same scale and neutral visual prominence as cat.",
+          "sha256": "9bcd1579ec47aec8bf504fdd94f851ad0d24a39f035536d37146f8aea7cc5d9b"
+        }
+      },
+      "listen.LG001.option3.v1": {
+        "src": "/assets/demo/lg001-rabbit-comic-v1.jpg",
+        "version": 1,
+        "status": "draft",
+        "alt": "草地上侧坐的长耳小兔",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/lg001-rabbit-source-v1.svg",
+          "prompt": "Use case: illustration-story. One polished children's picture-book comic card for a language-learning app for six-year-olds. First reference is the SVG subject reference; second is the NEW cat card for exact illustration texture, framing, background and visual prominence. Match warm softly painted gouache, gentle brown outlines, ivory paper, pale sage grass strip and two tiny grass tufts. Entire animal centered and uncropped, generous equal margins, landscape 4:3. No letters, numbers, labels, logos, extra animals, people, toys or answer cues. This is a NEW generalization image, not the old seated frontal animal. exactly ONE friendly cream-white RABBIT, unmistakable long upright pink-lined rabbit ears, small nose and whiskers, seated in a natural three-quarter SIDE VIEW with two small forepaws and broad rounded hind feet visible, one small round fluffy tail. Match body prominence to cat card while allowing taller ears.",
+          "sha256": "c274221ac1d748020a389c6f5c7de6d8481f33e4679c3bb6d61718be39b593c4"
         }
       },
       "speak.S001.scene.v1": {

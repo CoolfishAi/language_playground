@@ -1521,5 +1521,59 @@
         "exampleAnswers": []
       }
     ]
+  },
+  {
+    "id": "SG001",
+    "title": "小狗追球",
+    "moduleId": "speak",
+    "skillId": "picture_description",
+    "difficulty": 1,
+    "mode": "generalization",
+    "type": "picture_description",
+    "objective": "用自己的话描述图片中的小狗和动作",
+    "prompt": {
+      "text": "你看到了什么？",
+      "audioKey": "speak.S001.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看图片里有什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "小狗在做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：小狗在追球。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听孩子自己说；对象和动作表达清楚即可，示例不是唯一答案。",
+      "exampleAnswers": [
+        "小狗在追球",
+        "狗狗跑着追球"
+      ],
+      "observationPoints": [
+        "是否说出对象和动作",
+        "记录额外提示和示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 2,
+    "status": "draft",
+    "variantOf": "S001",
+    "sceneImageKey": "speak.S005.scene.v2",
+    "followUpQuestions": [
+      {
+        "text": "小狗在做什么？",
+        "audioKey": "speak.S005.prompt.v1"
+      }
+    ],
+    "assessmentMode": "parent_review"
   }
 ]

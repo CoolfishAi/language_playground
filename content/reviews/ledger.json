@@ -4707,6 +4707,129 @@
       "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
+    },
+    {
+      "id": "LG001",
+      "version": 2,
+      "questionHash": "7652d69495cada774ec74d69ffb0297bc1596cdf62244c78f324da2e476eb60d",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "listen.L001.prompt.v1",
+          "version": 1,
+          "metadataHash": "9344f52d0078f7fddbdf75475208cabe610dd9c49d576d0b978e59c19ac161aa",
+          "fileHash": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1"
+        },
+        {
+          "kind": "images",
+          "key": "listen.LG001.option1.v1",
+          "version": 1,
+          "metadataHash": "c0932143c25233ebf7b396c470591974de179c408ff61d9aa6d4f21bd1c6cefa",
+          "fileHash": "763e29b6cb6fbb02c3229206c0ed5632852f7dd561b5298e4de15039e2a4c127"
+        },
+        {
+          "kind": "images",
+          "key": "listen.LG001.option2.v1",
+          "version": 1,
+          "metadataHash": "5580cc93d2eed682c23468cbe8441a2d01421c1ac15bba6a291124bcd9cea270",
+          "fileHash": "9bcd1579ec47aec8bf504fdd94f851ad0d24a39f035536d37146f8aea7cc5d9b"
+        },
+        {
+          "kind": "images",
+          "key": "listen.LG001.option3.v1",
+          "version": 1,
+          "metadataHash": "250ea8f581c1384d93bb67d8fe93a9019200711bca917d7de2d01c23441842e0",
+          "fileHash": "c274221ac1d748020a389c6f5c7de6d8481f33e4679c3bb6d61718be39b593c4"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
+    },
+    {
+      "id": "SG001",
+      "version": 2,
+      "questionHash": "5b87cf553096f9e7ae8e79079c87db106fbc57886eb2e86a7cfd48d4113b0341",
+      "resources": [
+        {
+          "kind": "audio",
+          "key": "speak.S001.prompt.v1",
+          "version": 1,
+          "metadataHash": "c0cc3e04bc04ad8363f0f0bedf03dc14617d0327ee5d30948e8656c6fadcd767",
+          "fileHash": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85"
+        },
+        {
+          "kind": "audio",
+          "key": "speak.S005.prompt.v1",
+          "version": 1,
+          "metadataHash": "ff48f3ba43f2532dda41738697fbfdbe9b9a3cf4401befc11d5759482b910e16",
+          "fileHash": "635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358"
+        },
+        {
+          "kind": "images",
+          "key": "speak.S005.scene.v2",
+          "version": 3,
+          "metadataHash": "4e361a51ffc2c58325f641c68a006a9f67e556c68938c16c6fffdad80d9744d4",
+          "fileHash": "da9749a5170eb53b003c52d37220871a5281f3e3dd639ee440ab7c6ea7679e96"
+        }
+      ],
+      "machineStructure": "passed",
+      "checks": {
+        "objective": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "image": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "hints": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "audio": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "parent": {
+          "status": "pending",
+          "evidence": ""
+        },
+        "childUnderstanding": {
+          "status": "pending",
+          "evidence": ""
+        }
+      },
+      "changeReason": "",
+      "conclusion": "pending",
+      "review": null
     }
   ]
 }

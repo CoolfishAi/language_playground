@@ -14,7 +14,7 @@ import manifest from '../../content/manifest.json';
 describe('generalization delivery 05', () => {
   const bank = validateBank([...listen, ...speak, ...story]);
   it('keeps the original skill, difficulty and exercise type with unique draft IDs', () => {
-    const bases = [...originals, ...originalsSpeak, ...originalsStory];
+    const bases = [...originals, ...originalsSpeak, ...originalsStory].filter(q=>q.mode==='teaching');
     expect(bank.map(q => q.id)).toEqual(['LG001', 'SG001', 'STG001']);
     for (const q of bank) {
       const base = bases.find(b => b.id === q.variantOf);
@@ -39,7 +39,7 @@ describe('generalization delivery 05', () => {
     expect(exercise.hints.find(h => h.level === 3)?.text).toContain(exercise.modelStory);
   });
   it('distinguishes real resources from explicitly pending keys', () => {
-    const pending = new Set(['listen.LG001.option1.v1','listen.LG001.option2.v1','listen.LG001.option3.v1','story.STG001.card1.v1','story.STG001.card2.v1','story.STG001.card3.v1','story.STG001.card4.v1','listen.LG001.prompt.v1','speak.SG001.prompt.v1','speak.SG001.followup1.v1','story.STG001.prompt.v1','story.STG001.model.v1']);
+    const pending = new Set(['listen.LG001.prompt.v1','speak.SG001.prompt.v1','speak.SG001.followup1.v1','story.STG001.prompt.v1','story.STG001.model.v1']);
     const actualPending = new Set<string>();
     for (const q of bank) for (const ref of collectReferences(q)) {
       const entries: Record<string, { src: string }> = manifest[ref.kind] ?? {};
