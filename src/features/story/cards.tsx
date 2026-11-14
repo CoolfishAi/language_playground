@@ -2,7 +2,7 @@
 import Image from 'next/image';
 import { useLayoutEffect, useRef, useState } from 'react';
 import { DndContext, KeyboardSensor, PointerSensor, closestCenter, useSensor, useSensors, type Announcements, type DragEndEvent } from '@dnd-kit/core';
-import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from '@dnd-kit/sortable';
+import { SortableContext, arrayMove, rectSortingStrategy, sortableKeyboardCoordinates, useSortable } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
 import { ChildButton } from '@/components/ui';
 import type { Exercise } from '@/types/exercise';
@@ -47,5 +47,5 @@ export function StoryCards({ cards, order, images, onChange, disabled = false, m
   const card = cards.find(card=>card.id===id);
   if (card) setMoved({id, imageKey:card.imageKey, destination:index + delta});
  };
- return <><p role="status" aria-live="polite" aria-atomic="true" className="sr-only">{message}</p><DndContext sensors={sensors} collisionDetection={closestCenter} onDragStart={()=>setMoved(null)} onDragEnd={end} accessibility={{announcements, screenReaderInstructions:{draggable:'按空格键拿起图片，用方向键调整位置，再按空格键放下；按 Escape 键取消。也可以使用上移、下移按钮。'}}}><SortableContext items={order} strategy={verticalListSortingStrategy}><ol ref={list} className="grid gap-4 sm:grid-cols-2">{order.map((id,index) => { const card = cards.find(item => item.id === id); return card ? <SortableCard key={id} card={card} src={images[card.imageKey]} index={index} count={order.length} disabled={disabled} motionEnabled={motionEnabled} move={(delta,focused) => moveCard(id,index,delta,focused)} /> : null; })}</ol></SortableContext></DndContext></>;
+ return <><p role="status" aria-live="polite" aria-atomic="true" className="sr-only">{message}</p><DndContext sensors={sensors} collisionDetection={closestCenter} onDragStart={()=>setMoved(null)} onDragEnd={end} accessibility={{announcements, screenReaderInstructions:{draggable:'按空格键拿起图片，用方向键调整位置，再按空格键放下；按 Escape 键取消。也可以使用上移、下移按钮。'}}}><SortableContext items={order} strategy={rectSortingStrategy}><ol ref={list} className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{order.map((id,index) => { const card = cards.find(item => item.id === id); return card ? <SortableCard key={id} card={card} src={images[card.imageKey]} index={index} count={order.length} disabled={disabled} motionEnabled={motionEnabled} move={(delta,focused) => moveCard(id,index,delta,focused)} /> : null; })}</ol></SortableContext></DndContext></>;
 }

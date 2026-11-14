@@ -13,7 +13,9 @@
 .button:active:not(:disabled), .picture:active:not(:disabled), .audio:active:not(:disabled) { transform: scale(.98); }
 .button { min-width: var(--touch-target-min); min-height: var(--button-height); padding: var(--space-3) var(--space-6); border-radius: var(--radius-button); font-size: var(--font-size-action); font-weight: 700; line-height: var(--line-height-body); }
 .primary { background: var(--color-primary); }
-.secondary { background: var(--color-secondary); }
+.secondary { background: var(--color-surface); border-color: var(--color-focus); }
+.button:disabled { background: #e5e7eb; opacity: 1; }
+.button[aria-busy="true"] { background: var(--color-primary-light); }
 .picture { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); min-width: var(--picture-option-min-width); min-height: var(--touch-target-min); padding: var(--space-3); background: var(--color-surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
 .picture[aria-pressed="true"] { border-color: var(--color-selected-border); }
 .picture img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
