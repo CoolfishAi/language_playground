@@ -66,6 +66,26 @@ async function setup(moduleId: 'listen' | 'speak' | 'story') {
  await screen.findByRole('heading', { name: question.prompt.text });
  return { repo, question };
 }
+it('moves focus to the hint panel when the browser retains focus on the exhausted disabled hint button', async()=>{
+ await setup('listen');
+ const hint=screen.getByRole('button',{name:'提示'});
+ for(let i=0;i<2;i++){hint.focus();fireEvent.click(hint);await waitFor(()=>expect(hint).toBeEnabled());}
+ const panel=screen.getByRole('region',{name:'小提示'});const focus=vi.spyOn(panel,'focus');
+ hint.focus();fireEvent.click(hint);
+ // WebKit can keep activeElement on a native button after it becomes disabled.
+ vi.spyOn(document,'activeElement','get').mockReturnValue(hint);
+ await waitFor(()=>expect(hint).toBeDisabled());
+ await waitFor(()=>expect(focus).toHaveBeenCalled());
+});
+it('keeps focus on the navigation link when the user leaves an in-flight hint action',async()=>{
+ await setup('listen');
+ const hint=screen.getByRole('button',{name:'提示'});
+ for(let i=0;i<2;i++){hint.focus();fireEvent.click(hint);await waitFor(()=>expect(hint).toBeEnabled());}
+ const panel=screen.getByRole('region',{name:'小提示'});const focus=vi.spyOn(panel,'focus');
+ hint.focus();fireEvent.click(hint);const back=screen.getByRole('link',{name:'← 返回'});back.focus();
+ await waitFor(()=>expect(screen.getByRole('button',{name:'跳过'})).toBeEnabled());
+ expect(back).toHaveFocus();expect(focus).not.toHaveBeenCalled();
+});
 it('draft listen flow saves hints and restores without touching published records or requesting audio', async () => {
  const formal = getBrowserRepository(); const formalProfile = await formal.getOrCreateProfile(); const before = await formal.totalStars(formalProfile.id);
  const { repo, question } = await setup('listen');

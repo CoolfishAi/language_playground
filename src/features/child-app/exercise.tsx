@@ -28,7 +28,9 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  useEffect(() => {
   if (busy) return;
   const target = actionFocus.current; actionFocus.current = null;
-  if (!target || document.activeElement !== document.body) return;
+  if (!target) return;
+  const focused = document.activeElement;
+  if (focused !== document.body && focused !== target) return;
   if (target.isConnected && !target.matches(':disabled')) { target.focus(); return; }
   const root = trainingRoot.current;
   const fallback = root?.querySelector<HTMLElement>('button[data-training-action]:not(:disabled)')
@@ -87,7 +89,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  {q.type === 'instruction_parent_confirm' && state.phase !== 'reviewing' && <ParentConfirm disabled={busy} onConfirm={confirm} />}
  {q.moduleId === 'speak' && <><SpeakContent textOnly={runtime.demo && !hasPromptAudio} key={q.id} disabled={busy || state.phase === 'reviewing'} question={q} turn={attempt.dialogueTurn} onTurn={turn => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.dialogueTurn(turn); })} onPlay={key => { void player.play(key); }} onExample={() => change(() => session.engine.showExample())} />{state.phase !== 'reviewing' && (q.type !== 'dialogue' || attempt.dialogueTurn === q.dialogueTurns.length - 1) && <ParentConfirm disabled={busy} onConfirm={confirm} />}</>}
  {q.type === 'picture_order' && <><StoryCards key={q.id} motionEnabled={ready.motionEnabled} cards={q.cards} order={attempt.cardOrder} images={images} onChange={ids => change(() => session.engine.setCardOrder(ids))} disabled={busy || state.phase === 'reviewing'} />{state.phase !== 'reviewing' && <ChildButton disabled={busy} onClick={() => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.order(attempt.cardOrder); })}>排好了</ChildButton>}{state.phase === 'reviewing' && attempt.orderResult === null && q.orderRule.kind === 'parent_review' && <><p>{q.orderRule.guidance}</p><ParentConfirm disabled={busy} onConfirm={result => change(() => session.engine.confirmOrder(result))} /></>}{attempt.orderResult !== null && attempt.result === null && <><p>{q.recallPrompt}</p>{modelControls}<ParentConfirm disabled={busy} onConfirm={confirm} /></>}</>}
- {q.type === 'story_recall' && <><div className="grid gap-4 sm:grid-cols-3">{q.cards.map(card => <Image unoptimized key={card.id} src={images[card.imageKey]} alt={card.description} width={220} height={220} />)}</div>{state.phase !== 'reviewing' && modelControls}{state.phase !== 'reviewing' && <ParentConfirm disabled={busy} onConfirm={confirm} />}</>}
+ {q.type === 'story_recall' && <><div className="grid gap-4 sm:grid-cols-3">{q.cards.map(card => <Image unoptimized key={card.id} src={images[card.imageKey]} alt={card.description} width={bundle.manifest.images[card.imageKey].width} height={bundle.manifest.images[card.imageKey].height} className="w-[220px] max-w-full h-auto" />)}</div>{state.phase !== 'reviewing' && modelControls}{state.phase !== 'reviewing' && <ParentConfirm disabled={busy} onConfirm={confirm} />}</>}
 
 
  {runtime.demo && 'modelStory' in q && attempt.modelCount > 0 && <HintPanel title="示范故事">{q.modelStory}</HintPanel>}
