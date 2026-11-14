@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "status": "draft",
+  "date": "2026-11-14",
+  "scope": "Figma design assets only; no runtime or question-bank changes",
+  "items": [
+    {
+      "key": "header",
+      "title": "首页欢迎横幅",
+      "target": "2048×512，宽横幅；女孩、芽芽与绿植",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/header.png",
+        "width": 600,
+        "height": 155,
+        "sha256": "57e6aa3b402e75171684f5f6e392638ef4255e91cbf26c50df492c0ddd67d876"
+      },
+      "candidate": {
+        "path": "public/assets/ui/welcome-v1.jpg",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "headphones",
+      "title": "听一听图标",
+      "target": "1024×1024，透明底；薄荷耳机与星星",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/headphones.png",
+        "width": 120,
+        "height": 75,
+        "sha256": "0c6c8ddf872bfc96657315cf1d393941560bdbec755e0871c29d9bdb0f0bb948"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "speech",
+      "title": "说一说图标",
+      "target": "1024×1024，透明底；双对话气泡",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/speech.png",
+        "width": 106,
+        "height": 72,
+        "sha256": "8718284837185e395d86a8b5aaf62a70b5b35e9f39ed3b950871c6fb29d8839c"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "book",
+      "title": "讲故事图标",
+      "target": "1024×1024，透明底；打开的故事书",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/book.png",
+        "width": 119,
+        "height": 66,
+        "sha256": "baf4e08db72cee6fbe7cf3ea8c608d4218292d9b2a0ef42dc6a81a4272a6b892"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "jump",
+      "title": "选图：跳绳",
+      "target": "2048×1536；默认女孩在公园跳绳",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/jump.png",
+        "width": 200,
+        "height": 172,
+        "sha256": "bf5868809ebc33ea94bc3cb65a7c2f500c7a1dcad31322881b556fee949e9825"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-jump-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "6296a9d0e91257b20987f735394a42833f072bb295a0f26c5bfd95d455262fcb"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "read",
+      "title": "选图：读书",
+      "target": "2048×1536；默认女孩读书",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/read.png",
+        "width": 200,
+        "height": 171,
+        "sha256": "dd200c5d0fc3a0dd802fd75b643bb56c60a470177d0a76cde39d357b4ed7fcc7"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-read-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "8223ee60a9ab04b1047993c142a3b967a3476c70cae29f9ab0bf04a76ab7adc5"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "draw",
+      "title": "选图：画画",
+      "target": "2048×1536；默认女孩画画",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/draw.png",
+        "width": 199,
+        "height": 171,
+        "sha256": "9e89fa91742ab795f607e028f0560971e8e156b9d244a0da0b84d9283d13174d"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-draw-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "442c752e4e4e97785c85611cec3b2ac67596b9d0a5446f0d0a2c61ee2904f962"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "wet",
+      "title": "故事：打湿双手",
+      "target": "2048×1536；同一浴室、人物和服装",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/wet.png",
+        "width": 200,
+        "height": 142,
+        "sha256": "d4636b99f558e1bdd4e1204d13b66b00fd6efad736625681f4dd46f02eaccf1a"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card2-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "soap",
+      "title": "故事：搓手起泡",
+      "target": "2048×1536；同一浴室、人物和服装",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/soap.png",
+        "width": 199,
+        "height": 142,
+        "sha256": "1c366a5a5b00639629f406d0d900756ee32838d4520ade78bde4e4318a43af8d"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card3-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "dry",
+      "title": "故事：擦干双手",
+      "target": "2048×1536；项目候选为多格连续动作，需人工选择",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/dry.png",
+        "width": 200,
+        "height": 142,
+        "sha256": "176118ba5c0ee970f420379b5d52090da7ad072f941c154303d8df35d63d3d87"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card4-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
+      },
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "scene",
+      "title": "表达：浇花大屏",
+      "target": "2560×896，宽场景；完整呈现浇水动作",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/scene.png",
+        "width": 592,
+        "height": 199,
+        "sha256": "89eb9b7dbc77485e708133a563b9c73b0d751d22d7a9869da1a5f4248868d0d1"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "sceneMobile",
+      "title": "表达：浇花手机",
+      "target": "2048×1536；与大屏同一女孩和场景",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/sceneMobile.png",
+        "width": 326,
+        "height": 230,
+        "sha256": "44183e9beaa54d740601761c75faa8a5a375bb09748086bb4c9de52930544b5d"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "instruction",
+      "title": "动作指令：汽车入盒",
+      "target": "2048×1536；女孩、成人、红色小汽车和蓝色盒子",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/instruction.png",
+        "width": 335,
+        "height": 181,
+        "sha256": "15c165aee22d59ce6ae62fe4fd12f2f7173441fdeaddee43c8ddda22bdb0d257"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "play",
+      "title": "回答问题：一起玩",
+      "target": "2048×1536；两个女孩在公园玩球",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/play.png",
+        "width": 310,
+        "height": 159,
+        "sha256": "764cdfaf1cc4c3876aebb8978ed2b544012ced5a89560a602ecc20de0da6f283"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    },
+    {
+      "key": "shop",
+      "title": "情景对话：买东西",
+      "target": "2048×1536；女孩与商店成人交流",
+      "status": "draft-awaiting-production-choice",
+      "current": {
+        "path": "design/reference-extracts/v1/shop.png",
+        "width": 280,
+        "height": 166,
+        "sha256": "1cfdc0898e89794c483678be39bb83fde435246d50b2366ad69add1397239402"
+      },
+      "candidate": null,
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+    }
+  ]
+}
