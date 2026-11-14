@@ -1,12 +1,10 @@
 .header { display:grid; grid-template-columns:auto 1fr auto; gap:24px 16px; align-items:center; }
-.header > a { display:inline-flex; min-height:56px; align-items:center; justify-content:center; padding:12px 20px; border:1.5px solid var(--color-focus); border-radius:18px; background:var(--color-surface); color:var(--color-text); font-weight:700; text-decoration:none; }
 .header > a:focus-visible { outline:3px solid var(--color-focus); outline-offset:3px; }
 .header > div { grid-column:1 / -1; min-width:0; }
 .moduleName { text-align:center; font-size:26px; line-height:1.5; }
 .counter { font-size:18px; font-weight:700; white-space:nowrap; }
 .prompt { margin:24px 0; }
 .prompt h1 { margin:0 0 16px; font-size:26px; font-weight:700; line-height:1.5; }
-.prompt button + button { margin-left:12px; }
 .recallCards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; padding:0; list-style:none; }
 .recallCards li { min-width:0; padding:16px; border:1px solid var(--color-border,#c7ddd0); border-radius:24px; background:var(--color-surface); box-shadow:var(--shadow-card); }
 .recallCards img { display:block; width:100%; height:auto; border-radius:18px; }
@@ -26,6 +24,18 @@
 .audioFeedback strong { font-size:18px; }
 .audioFeedback p { margin:0; font-size:16px; }
 .audioFeedback button { max-width:100%; }
+.exerciseLayout { display:flex; flex-direction:column; gap:var(--section-gap); }
+.exerciseLayout > .prompt,.exerciseLayout > .feedback { margin:0; }
+.trainingContent { display:flex; flex-direction:column; gap:var(--section-gap); }
+.trainingContent > button { align-self:flex-start; min-width:min(100%,240px); }
+.trainingContent > .parentConfirm { margin:0; }
+.supportActions > button { min-width:var(--button-min-width); }
+.supportActions { align-items:flex-start; }
+.supportActions > .primaryAction { width:min(100%,240px); }
+.reservedAction { visibility:hidden; pointer-events:none; }
+@media(max-width:600px) { .supportActions > .primaryAction { width:100%; } }
+.audioActions { align-items:center; }
+@media(max-width:600px) { .audioActions > * { width:100%; } }
 .preparing { display:flex; flex-direction:column; gap:24px; margin-top:24px; }
 .preparing img { width:100%; max-width:440px; height:220px; object-fit:contain; border-radius:18px; }
 .preparing h1 { margin:0; font-size:26px; font-weight:700; }

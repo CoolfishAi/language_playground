@@ -1,21 +1,22 @@
 import { test, expect } from '@playwright/test';
 import { mkdirSync } from 'node:fs';
-import { parseDemoBundle } from '../../src/lib/content/demo-bundle';
-for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:768,height:1024},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 草稿逐屏证据 ${width}x${height}`,async({page})=>{
+import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
+for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:768,height:1024},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 页面与组件逐屏证据 ${width}x${height}`,async({page})=>{
  await page.setViewportSize({width,height});
- const bundle=parseDemoBundle(await(await page.request.get('/content/demo.json')).json());
+ const bundle=parsePublishedBundle(await(await page.request.get('/content/published.json')).json());
  const root=`output/qa/figma/${width}`;mkdirSync(root,{recursive:true});
  const capture=async(name:string):Promise<void>=>{
   // Mobile navigation hides the desktop mascot; a hidden lazy image has no decode request.
-  for(const img of await page.locator('main img').all()) if(await img.isVisible()) await img.evaluate(async el=>{if(el instanceof HTMLImageElement)await el.decode();});
+  for(const img of await page.locator('main img').all()) if(await img.isVisible()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(el=>el instanceof HTMLImageElement && el.complete && el.naturalWidth>0)).toBe(true);}
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.screenshot({path:`${root}/${name}.png`,fullPage:true});
  };
- await page.goto('/demo/child');await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();await capture('home');
- for(const moduleId of ['listen','speak','story']){await page.goto(`/demo/child/module/${moduleId}`);await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();await capture(`module-${moduleId}`);}
+ await page.goto('/child');await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();await capture('home');
+ for(const moduleId of ['listen','speak','story']){await page.goto(`/child/module/${moduleId}`);await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();await capture(`module-${moduleId}`);}
  for(const type of ['picture_select','sequence_select','instruction_parent_confirm','picture_description','sentence_expansion','question_answer','dialogue','picture_order','story_recall']){
   const q=bundle.questions.find(q=>q.type===type);if(!q)throw new Error(`Missing ${type}`);
-  await page.goto(`/demo/child/exercise/${q.id}?module=${q.moduleId}&new=1&single=1`);await expect(page.getByRole('heading',{name:q.prompt.text,exact:true})).toBeVisible();await capture(type);
+  await page.route('**/content/published.json',route=>route.fulfill({json:{...bundle,questions:[{...q,difficulty:q.moduleId==='story'?2:1}]}}));
+  await page.goto(`/child/exercise/${q.moduleId}?new=1`);await expect(page.getByRole('heading',{name:q.prompt.text,exact:true})).toBeVisible();await capture(type);
   if(q.type==='dialogue')for(let turn=1;turn<q.dialogueTurns.length;turn++)await page.getByRole('button',{name:'下一回合',exact:true}).click();
   if(q.type==='picture_order'){
    const target=q.orderRule.kind==='accepted_sequences'?q.orderRule.sequences[0]:q.cards.map(card=>card.id);
@@ -35,7 +36,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
    await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();await capture('result');
   }
  }
- await page.goto('/demo/parent/gate');await expect(page.getByLabel('3 + 4 = ?')).toBeVisible();await capture('parent-gate');
+ await page.goto('/parent/gate');await expect(page.getByLabel('3 + 4 = ?')).toBeVisible();await capture('parent-gate');
  await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
- for(const path of ['','/plan','/history','/observation','/settings']){await page.goto(`/demo/parent${path}`);await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();await capture(`parent-${path.slice(1)||'overview'}`);}
+ for(const path of ['','/plan','/history','/observation','/settings']){await page.goto(`/parent${path}`);await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();await capture(`parent-${path.slice(1)||'overview'}`);}
 });

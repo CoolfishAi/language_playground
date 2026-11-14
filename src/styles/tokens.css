@@ -13,6 +13,10 @@
   --color-warning: #e7b96d;
   --color-focus: #176644;
   --color-selected-border: #176644;
+  --color-primary-hover: #8bd5b5;
+  --color-error: #912e2e;
+  --color-border: #c7ddd0;
+  --color-disabled: #e5e7eb;
 
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     "PingFang SC", "Microsoft YaHei", sans-serif;
@@ -22,6 +26,7 @@
   --font-size-action: 1.125rem;
   --font-size-heading: clamp(1.625rem, 2vw + 1rem, 2rem);
   --line-height-body: 1.6;
+  --line-height-action: 1.5;
 
   --space-1: 4px;
   --space-2: 8px;
@@ -38,7 +43,13 @@
   --focus-ring-offset: 2px;
   --touch-target-min: 48px;
   --button-height: 56px;
-  --audio-button-size: 64px;
+  --button-height-large: 64px;
+  --button-min-width: 112px;
+  --control-gap: 12px;
+  --section-gap: 24px;
+  --control-transition: 160ms ease;
+  --audio-button-size: var(--button-height-large);
+  --audio-button-width: 240px;
   --picture-option-min-width: 100px;
 
   --content-width: 960px;

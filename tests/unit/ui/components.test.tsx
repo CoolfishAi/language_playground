@@ -1,11 +1,18 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, PictureOptionCard, StarReward, SuccessFeedback } from "@/components/ui";
+import { ActionGroup, ActionLink, AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, PictureOptionCard, StarReward, SuccessFeedback } from "@/components/ui";
 import type { AudioButtonState } from "@/components/ui";
 
 afterEach(cleanup);
 
 describe("shared UI", () => {
+  it('shares button appearance with navigation while keeping native semantics',()=>{
+    render(<ActionGroup aria-label="操作"><ChildButton variant="tertiary" size="large">跳过</ChildButton><ActionLink href="/child" variant="secondary">返回首页</ActionLink></ActionGroup>);
+    expect(screen.getByRole('button',{name:'跳过'})).toHaveAttribute('data-variant','tertiary');
+    expect(screen.getByRole('button',{name:'跳过'})).toHaveAttribute('data-size','large');
+    expect(screen.getByRole('link',{name:'返回首页'})).toHaveAttribute('data-variant','secondary');
+    expect(screen.getByRole('link',{name:'返回首页'})).toHaveAttribute('href','/child');
+  });
   it('distinguishes a selected picture from a saved completion without revealing the answer label', () => {
     const {rerender}=render(<PictureOptionCard label="小猫" imageSrc="/test.png" hideLabel selected/>);
     expect(screen.getByText('✓ 已选择')).toBeInTheDocument();

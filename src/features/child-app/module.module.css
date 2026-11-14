@@ -34,7 +34,6 @@
 .caption { margin:8px 0 0; font-size:14px; color:var(--color-text-muted); }
 .resumeNotice { font-size:20px; margin:24px 0 16px; }
 .header { justify-content:flex-start; }
-.header a { display:inline-flex; min-height:56px; align-items:center; padding:12px 20px; border:1.5px solid var(--color-focus); border-radius:18px; background:var(--color-surface); text-decoration:none; }
 .themeField { border:0; padding:0; margin:0; min-width:0; }
 .themeField legend { padding:0; font-size:26px; font-weight:700; line-height:1.5; }
 .icon { width:100px; height:100px; object-fit:contain; margin-bottom:16px; }
@@ -46,7 +45,6 @@
 .emptyArt { width:min(100%,320px); height:180px; object-fit:contain; }
 .stateActions { display:flex; flex-wrap:wrap; gap:16px; }
 .stateActions > * { display:flex; align-items:center; justify-content:center; width:min(100%,300px); }
-.secondaryAction { border:1.5px solid var(--color-focus); background:var(--color-surface); }
 @media(max-width:600px) { .stateActions { flex-direction:column; } .stateActions > * { width:100%; } }
 .header { flex-wrap:wrap; }
 .brand { display:flex; align-items:center; gap:12px; font-weight:700; }

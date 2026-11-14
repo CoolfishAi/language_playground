@@ -1,6 +1,6 @@
-.content { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:24px 0; }
+.content { display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin:0; }
 .content > p, .content > div { flex-basis:100%; margin:0; }
 .content > p { font-size:18px; line-height:1.6; }
-.content > div > button + button { margin-left:12px; }
-@media(max-width:600px) { .content > button { flex:1 1 100%; } .content > div > button { width:100%; margin-top:12px; } .content > div > button + button { margin-left:0; } }
+.content > div > p { margin:0 0 16px; }
+@media(max-width:600px) { .content > button { flex:1 1 100%; } }
 .baseSentence { padding:12px; border-radius:18px; background:var(--color-primary-light); }

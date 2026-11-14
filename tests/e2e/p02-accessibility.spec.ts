@@ -55,25 +55,25 @@ for (const settings of [{width:375,height:812,font:100},{width:320,height:812,fo
    await gotoAfterSettling(page, path); await page.getByRole('heading').first().waitFor();
    if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   };
-  await visit('/demo/child'); await inspect('儿童首页');
-  for (const moduleId of ['listen','speak','story']) { await visit(`/demo/child/module/${moduleId}`); await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible(); await inspect(`${moduleId}模块首页`); }
+  await visit('/child'); await inspect('儿童首页');
+  for (const moduleId of ['listen','speak','story']) { await visit(`/child/module/${moduleId}`); await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible(); await inspect(`${moduleId}模块首页`); }
   for (const [id,moduleId] of [['L001','listen'],['L019','listen'],['LA001','listen'],['S001','speak'],['S009','speak'],['S014','speak'],['S019','speak'],['ST001','story'],['STR001','story']]) {
-   await visit(`/demo/child/exercise/${id}?module=${moduleId}&new=1&single=1`);
+   await installChildFixtures(page,[id]); await visit(`/child/exercise/${moduleId}?new=1`);
    await expect(page.getByRole('button',{name:'跳过',exact:true})).toBeVisible(); await inspect(id);
    if(id==='S001') { await page.getByRole('button',{name:'下一个问题'}).click(); await page.getByRole('button',{name:'参考表达',exact:true}).click(); await openCompletion(page); await expect(page.getByRole('button',{name:'独立完成',exact:true})).toBeEnabled(); await inspect('S001展开帮助'); }
    if(id==='ST001') await page.screenshot({path:info.outputPath('story-layout.png'),fullPage:true});
   }
   // Real demo completion supplies the result page and a nonempty parent history.
-  await visit('/demo/child/exercise/L001?module=listen&new=1&single=1');
+  await installChildFixtures(page,['L001']); await visit('/child/exercise/listen?new=1');
   await page.getByRole('button',{name:'小猫',exact:true}).click(); await page.getByRole('button',{name:'完成',exact:true}).click(); await page.getByRole('button',{name:'下一题',exact:true}).click();
   await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
   if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   await inspect('结果页');
-  await visit('/demo/parent'); await inspect('家长确认');
+  await visit('/parent'); await inspect('家长确认');
   await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
   await expect(page.getByRole('heading',{name:'今日概览',exact:true})).toBeVisible(); await inspect('家长概览');
   for (const [path,title] of [['plan','训练计划'],['history','训练历史'],['observation','家长观察'],['settings','设置']]) {
-   await visit(`/demo/parent/${path}`); await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible(); await inspect(title);
+   await visit(`/parent/${path}`); await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible(); await inspect(title);
    if(path==='settings') await page.screenshot({path:info.outputPath('parent-settings.png'),fullPage:true});
   }
   const inventoryPath=info.outputPath('controls.json'); writeFileSync(inventoryPath,JSON.stringify(inventory,null,2));

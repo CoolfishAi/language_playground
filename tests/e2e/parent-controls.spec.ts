@@ -7,7 +7,7 @@ const errors=new WeakMap<Page,string[]>();
 test.beforeEach(({page})=>{const messages:string[]=[];errors.set(page,messages);page.on('pageerror',error=>messages.push(error.message));page.on('console',message=>{if(message.type()==='error')messages.push(message.text());});});
 test.afterEach(({page})=>{expect(errors.get(page)).toEqual([]);});
 async function enter(page:Page,path:string):Promise<void>{
- await page.goto(`/demo/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
+ await page.goto(`/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
 async function capture(page:Page,field:Locator,width:number,name:string,engine:string):Promise<void>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
@@ -23,7 +23,8 @@ for(const {width,height} of [{width:320,height:700},{width:360,height:800},{widt
   await expect(list.getByRole('option',{name:'L1',exact:true})).toHaveAttribute('aria-selected','true');await capture(page,control.locator('..'),width,'difficulty-open',info.project.name);
   await list.getByRole('option',{name:'L5',exact:true}).tap();await expect(control).toContainText('L5');await expect(control).toBeFocused();await expect(control).toBeInViewport();
   await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.reload();await expect(control).toContainText('L5');
-  await control.click();await capture(page,control.locator('..'),width,'difficulty-selected',info.project.name);
+  await control.click();await list.getByRole('option',{name:'L1',exact:true}).hover();await expect(list.getByRole('option',{name:'L5',exact:true})).toHaveAttribute('aria-selected','true');
+  await capture(page,control.locator('..'),width,'difficulty-selected',info.project.name);await expect(list.getByRole('option',{name:'L5',exact:true})).toHaveAttribute('aria-selected','true');await control.press('Enter');await expect(control).toContainText('L5');
  });
  test(`模式键盘、重复按键与触摸 ${width}px`,async({page},info)=>{
   await page.setViewportSize({width,height});await enter(page,'plan');const control=page.locator('#listen-mode');await control.focus();

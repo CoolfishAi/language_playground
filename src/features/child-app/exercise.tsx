@@ -4,9 +4,8 @@ import Image from 'next/image';
 import { AppIllustration } from '@/components/illustrations';
 import { FigmaDraftArtwork } from '@/components/illustrations/figma-draft';
 import { useEffect, useId, useRef, useState, type SyntheticEvent } from 'react';
-import Link from '@/components/navigation/link';
 import { useRouter } from 'next/navigation';
-import { AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, ResponsiveContainer, StarReward, SuccessFeedback } from '@/components/ui';
+import { ActionGroup, ActionLink, AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, ResponsiveContainer, StarReward, SuccessFeedback } from '@/components/ui';
 import { AudioPlayer, audioSources, demoAudioSources, type AudioState } from '@/lib/audio';
 import { ENCOURAGEMENT_AUDIO_KEY } from '@/lib/content/common-audio';
 import { type PublishedBundle } from '@/lib/content/published-bundle';
@@ -44,7 +43,8 @@ function reloadImage(image: HTMLImageElement): void {
 }
 export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme = '', startNew = false, singleExercise = false }: { moduleId: ModuleId; exerciseId?: string; sessionId?: string; theme?: string; startNew?: boolean; singleExercise?: boolean }): React.JSX.Element {
  const runtime = useAppRuntime();
- const actionFocus = useRef<HTMLElement | null>(null);
+ const actionFocus = useRef<{target:HTMLElement|null;attemptId:string|null;pointer:boolean}|null>(null);
+ const inputMethod = useRef<'pointer'|'keyboard'>('keyboard');
  const trainingRoot = useRef<HTMLElement | null>(null);
  const imageRetries = useRef(new Map<HTMLImageElement, () => void>());
  const [imageFailures, setImageFailures] = useState<{ attemptId: string; images: HTMLImageElement[] }>({ attemptId: '', images: [] });
@@ -60,17 +60,19 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  }, [state?.attempt?.id]);
  useEffect(() => {
   if (busy) return;
-  const target = actionFocus.current; actionFocus.current = null;
+  const action = actionFocus.current; actionFocus.current = null;
+  const target = action?.target;
   if (!target) return;
+  const preventScroll=Boolean(action?.pointer && action.attemptId===state?.attempt?.id);
   const focused = document.activeElement;
   if (focused !== document.body && focused !== target) return;
-  if (target.isConnected && !target.matches(':disabled')) { target.focus(); return; }
+  if (target.isConnected && !target.matches(':disabled')) { target.focus({preventScroll}); return; }
   const root = trainingRoot.current;
   const fallback = root?.querySelector<HTMLElement>('button[data-training-action]:not(:disabled)')
    ?? (phase === 'hinting' ? root?.querySelector<HTMLElement>('section[aria-label="小提示"]') : null)
    ?? root?.querySelector<HTMLElement>('h1');
-  fallback?.focus();
- }, [busy, phase]);
+  fallback?.focus({preventScroll});
+ }, [busy, phase, state?.attempt?.id]);
  useEffect(() => { let live = true; let cleanup = (): void => {}; let ownedPlayer: AudioPlayer | undefined; let ownedSession: ChildSession | undefined; const load = async (): Promise<void> => { try {
   const repo = runtime.getRepository(); const [response, settings, profile] = await Promise.all([fetch(runtime.contentUrl), repo.readSettings(), repo.getOrCreateProfile()]);
   if (!response.ok) throw new Error('题目加载失败');
@@ -95,8 +97,8 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
   document.addEventListener('visibilitychange', visibility); window.addEventListener('pagehide', save); window.addEventListener('pageshow', visibility); if (document.hidden) save();
   cleanup = () => { if (activePlayer.current === player) activePlayer.current = null; save(); document.removeEventListener('visibilitychange', visibility); window.removeEventListener('pagehide', save); window.removeEventListener('pageshow', visibility); off(); offAudio(); session.dispose(); player.dispose(); }; ownedSession = undefined; ownedPlayer = undefined;
  } catch (cause) { ownedSession?.dispose(); ownedPlayer?.dispose(); if (live) { setLoadRetryable(!(cause instanceof UnavailableExercise)); setError(cause instanceof UnavailableExercise ? cause.message : '暂时无法加载游戏，请检查连接后再试。'); } } }; void load(); return () => { live = false; cleanup(); }; }, [moduleId, theme, startNew, singleExercise, sessionId, exerciseId, router, runtime, loadAttempt]);
- const run = async (action: () => Promise<void>, retry = action, failureMessage = SAVE_ERROR): Promise<void> => { if (busy) return; actionFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null; setBusy(true); try { await action(); retryAction.current = null; setError(current => current === '当前游戏无法继续，请返回重新开始。' ? current : ''); } catch { retryAction.current = retry; retryError.current = failureMessage; setError(failureMessage);setSaveFailureDismissed(false); } finally { setBusy(false); } };
- if (!ready || !state || !state.attempt) return <main><ResponsiveContainer className={styles.shell}><header className={exerciseStyles.header}><Link href={runtime.href(`/child/module/${moduleId}`)}>← 返回</Link><strong className={exerciseStyles.moduleName}>{trainingModules[moduleId].title}</strong></header>{error ? <EmptyState variant="page" title={loadRetryable ? '暂时无法加载游戏' : error} description={loadRetryable ? '请检查连接后再试。' : undefined} illustration={runtime.demo ? <FigmaDraftArtwork name={loadRetryable?'preparing':error==='这个游戏暂时休息'?'mascot':'empty'} className={exerciseStyles.emptyArt}/> : <AppIllustration illustrationId={loadRetryable?'ui-preparing':error==='这个游戏暂时休息'?'ui-mascot':'ui-empty'} decorative className={exerciseStyles.emptyArt}/>} action={loadRetryable ? <ChildButton onClick={() => { setError(''); setLoadRetryable(false); setLoadAttempt(value => value + 1); }}>再试一次</ChildButton> : undefined} /> : <div className={exerciseStyles.preparing}>{runtime.demo ? <FigmaDraftArtwork name="preparing"/> : <AppIllustration illustrationId="ui-preparing" decorative/>}<h1 role="status">正在准备游戏…</h1><p>准备好后就可以开始。</p><Link className={styles.start} href={runtime.href('/child')}>返回首页</Link></div>}</ResponsiveContainer></main>;
+ const run = async (action: () => Promise<void>, retry = action, failureMessage = SAVE_ERROR): Promise<void> => { if (busy) return; actionFocus.current = {target:document.activeElement instanceof HTMLElement ? document.activeElement : null,attemptId:state?.attempt?.id ?? null,pointer:inputMethod.current==='pointer'}; setBusy(true); try { await action(); retryAction.current = null; setError(current => current === '当前游戏无法继续，请返回重新开始。' ? current : ''); } catch { retryAction.current = retry; retryError.current = failureMessage; setError(failureMessage);setSaveFailureDismissed(false); } finally { setBusy(false); } };
+ if (!ready || !state || !state.attempt) return <main><ResponsiveContainer className={styles.shell}><header className={exerciseStyles.header}><ActionLink href={runtime.href(`/child/module/${moduleId}`)}>← 返回</ActionLink><strong className={exerciseStyles.moduleName}>{trainingModules[moduleId].title}</strong></header>{error ? <EmptyState variant="page" title={loadRetryable ? '暂时无法加载游戏' : error} description={loadRetryable ? '请检查连接后再试。' : undefined} illustration={runtime.designArtwork ? <FigmaDraftArtwork name={loadRetryable?'preparing':error==='这个游戏暂时休息'?'mascot':'empty'} className={exerciseStyles.emptyArt}/> : <AppIllustration illustrationId={loadRetryable?'ui-preparing':error==='这个游戏暂时休息'?'ui-mascot':'ui-empty'} decorative className={exerciseStyles.emptyArt}/>} action={loadRetryable ? <ChildButton onClick={() => { setError(''); setLoadRetryable(false); setLoadAttempt(value => value + 1); }}>再试一次</ChildButton> : undefined} /> : <div className={exerciseStyles.preparing}>{runtime.designArtwork ? <FigmaDraftArtwork name="preparing"/> : <AppIllustration illustrationId="ui-preparing" decorative/>}<h1 role="status">正在准备游戏…</h1><p>准备好后就可以开始。</p><ActionLink variant="primary" href={runtime.href('/child')}>返回首页</ActionLink></div>}</ResponsiveContainer></main>;
  const { session, bundle, player } = ready; const q = bundle.questions.find(item => item.id === state.refs[state.index].id && item.version === state.refs[state.index].version)!; const attempt = state.attempt;
  const hintVisible=hintOpen && state.phase==='hinting';
  const saveFailureVisible=error===SAVE_ERROR && !hintVisible && !exitOpen && !saveFailureDismissed;
@@ -143,7 +145,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const images = Object.fromEntries(Object.entries(bundle.manifest.images).map(([key, value]) => [key, value.src]));
  const change = (fn: () => void): void => { void run(() => session.change(fn), () => session.save()); };
  const hasPromptAudio = !runtime.demo || Boolean(bundle.manifest.audio[q.prompt.audioKey]);
- const modelControls = 'modelAudioKey' in q ? <>{runtime.demo && <ChildButton variant="secondary" disabled={busy} onClick={() => change(() => session.engine.showExample())}>看示范故事</ChildButton>}{(!runtime.demo || bundle.manifest.audio[q.modelAudioKey]) && <ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { await session.engine.model(); await session.save(); }, () => session.save()); }}>听示范故事</ChildButton>}</> : null;
+ const modelControls = 'modelAudioKey' in q ? <ActionGroup>{runtime.demo && <ChildButton variant="secondary" disabled={busy} onClick={() => change(() => session.engine.showExample())}>看示范故事</ChildButton>}{(!runtime.demo || bundle.manifest.audio[q.modelAudioKey]) && <ChildButton variant="secondary" disabled={busy} onClick={() => { void run(async () => { await session.engine.model(); await session.save(); }, () => session.save()); }}>听示范故事</ChildButton>}</ActionGroup> : null;
  const canRetry = state.phase === 'reviewing' && !state.settled && attempt.result === null && (q.type === 'picture_select' || q.type === 'sequence_select' || (q.type === 'picture_order' && q.orderRule.kind === 'accepted_sequences' && attempt.orderResult === null));
  const taskAudio = audio?.key !== ENCOURAGEMENT_AUDIO_KEY ? audio : null;
  const currentHint=attempt.hintCount>0?q.hints[attempt.hintCount-1]:undefined;
@@ -158,20 +160,20 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
    encouraged.current.add(id); void player.play(ENCOURAGEMENT_AUDIO_KEY).catch(() => {});
   }
  };
+ const isChoice=q.type==='picture_select' || q.type==='sequence_select';
+ const canFinish=state.phase==='reviewing' && attempt.result!==null && !state.settled;
+ const advance=():void=>{void run(async()=>{
+  playbackEpoch.current++;await session.next();const nextState=session.engine.getState();
+  if(nextState.phase==='completed')router.push(runtime.href(`/child/result?session=${encodeURIComponent(state.sessionId)}`));
+  else window.history.replaceState(null,'',runtime.href(`/child/exercise/${encodeURIComponent(nextState.refs[nextState.index].id)}?module=${moduleId}&session=${encodeURIComponent(nextState.sessionId)}`));
+ });};
  const select = (id: string): void => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.select(id); });
  const confirm = (result: 'independent'|'prompted'|'modeled'|'not_completed'): void => change(() => { if (session.engine.getState().phase === 'presenting' || session.engine.getState().phase === 'hinting') session.engine.answer(); session.engine.confirm(result); });
- return <main ref={trainingRoot} onErrorCapture={event => imageEvent(event, true)} onLoadCapture={event => imageEvent(event, false)}><ResponsiveContainer className={styles.shell}><header className={exerciseStyles.header}><Link href={runtime.href(`/child/module/${moduleId}`)} onClick={event=>{event.preventDefault();if(!busy){setExitError('');setExitOpen(true);}}}>← 返回</Link><strong className={exerciseStyles.moduleName}>{trainingModules[moduleId].title}</strong><span className={exerciseStyles.counter} aria-hidden="true">{state.index + 1} / {state.refs.length}</span><ExerciseProgress current={state.index + 1} total={state.refs.length} showLabel={false} /></header><section className={exerciseStyles.prompt}><div><h1 tabIndex={-1} className="focus-visible:outline-3 focus-visible:outline-offset-2">{q.prompt.text}</h1><div className={taskAudio?.error || !hasPromptAudio ? exerciseStyles.audioFeedback : undefined}>
- {taskAudio?.error && <div role="status"><strong>{taskAudio.error === 'missing' ? '音频暂缺' : '声音暂时没播出来'}</strong><p>{taskAudio.error === 'missing' ? '请大人读题，或跳过本题。' : '可以重试，或请大人读题。'}</p></div>}
- {hasPromptAudio ? <div><AudioPlayButton state={taskAudio?.error === 'missing' ? 'missing' : taskAudio?.status ?? 'idle'} onClick={play} />{!state.settled && <ChildButton variant="secondary" disabled={busy || (taskAudio?.key === q.prompt.audioKey && taskAudio.error === 'missing')} onClick={() => { void run(async () => { player.stop(); const playback = session.engine.replay(); await session.save(); await playback; }); }}>重听</ChildButton>}</div> : <><strong>音频暂缺</strong><p>请大人读题，或跳过本题。</p><AudioPlayButton state="missing"/></>}
- </div></div></section>
- {imageBlocked && <div role="alert" className={exerciseStyles.audioFeedback}><p>图片暂时没显示，图片加载后再作答。</p><ChildButton variant="secondary" onClick={retryImages}>重新加载图片</ChildButton></div>}
- {(canRetry || (state.phase === 'reviewing' && attempt.result !== null)) && <div className={exerciseStyles.feedback}>
- {canRetry && <p role="status" aria-atomic="true" className={exerciseStyles.retryFeedback}>再试一次吧！</p>}
- {canRetry && <ChildButton data-training-action disabled={busy} onClick={() => change(() => session.engine.retry())}>再试一次</ChildButton>}
- {state.phase === 'reviewing' && attempt.result !== null && !state.settled && <ChildButton data-training-action loading={busy} disabled={imageBlocked} onClick={() => { void run(finish); }}>完成</ChildButton>}
- {state.settled && <><SuccessFeedback>{attempt.result === 'not_completed' ? '我们继续下一题吧！' : '你完成了这一题！'}</SuccessFeedback><StarReward motionEnabled={ready.motionEnabled} count={attempt.result === 'not_completed' ? 0 : q.rewardStars} /><ChildButton data-training-action loading={busy} onClick={() => { void run(async () => { playbackEpoch.current++; await session.next(); const nextState = session.engine.getState(); if (nextState.phase === 'completed') router.push(runtime.href(`/child/result?session=${encodeURIComponent(state.sessionId)}`)); else window.history.replaceState(null, '', runtime.href(`/child/exercise/${encodeURIComponent(nextState.refs[nextState.index].id)}?module=${moduleId}&session=${encodeURIComponent(nextState.sessionId)}`)); }); }}>下一题</ChildButton></>}
- </div>}
- <div data-required-images>
+ return <main ref={trainingRoot} onPointerDownCapture={()=>{inputMethod.current='pointer';}} onKeyDownCapture={()=>{inputMethod.current='keyboard';}} onErrorCapture={event => imageEvent(event, true)} onLoadCapture={event => imageEvent(event, false)}><ResponsiveContainer className={`${styles.shell} ${exerciseStyles.exerciseLayout}`}><header className={exerciseStyles.header}><ActionLink href={runtime.href(`/child/module/${moduleId}`)} onClick={event=>{event.preventDefault();if(!busy){setExitError('');setExitOpen(true);}}}>← 返回</ActionLink><strong className={exerciseStyles.moduleName}>{trainingModules[moduleId].title}</strong><span className={exerciseStyles.counter} aria-hidden="true">{state.index + 1} / {state.refs.length}</span><ExerciseProgress current={state.index + 1} total={state.refs.length} showLabel={false} /></header><section className={exerciseStyles.prompt}><div><h1 tabIndex={-1} className="focus-visible:outline-3 focus-visible:outline-offset-2">{q.prompt.text}</h1><ActionGroup className={exerciseStyles.audioActions}>
+ <AudioPlayButton state={!hasPromptAudio || taskAudio?.error === 'missing' ? 'missing' : taskAudio?.status ?? 'idle'} onClick={play}/>
+ <ChildButton variant="secondary" size="large" className={state.settled ? exerciseStyles.reservedAction : undefined} aria-hidden={state.settled || undefined} disabled={state.settled || busy || !hasPromptAudio || (taskAudio?.key === q.prompt.audioKey && taskAudio.error === 'missing')} onClick={() => { void run(async () => { player.stop(); const playback = session.engine.replay(); await session.save(); await playback; }); }}>重听</ChildButton>
+ </ActionGroup></div></section>
+ <div data-required-images className={exerciseStyles.trainingContent}>
  {q.type === 'picture_select' || q.type === 'sequence_select' ? <ListenChoices question={q} order={attempt.optionOrder} images={images} selectedId={attempt.selectedOptionId} completed={state.settled && attempt.result !== 'not_completed'} onSelect={select} disabled={busy || imageBlocked || state.phase === 'reviewing'} /> : null}
  {q.prompt.imageKey && <Image unoptimized src={images[q.prompt.imageKey]} alt={q.title} width={bundle.manifest.images[q.prompt.imageKey].width} height={bundle.manifest.images[q.prompt.imageKey].height} className={exerciseStyles.sceneImage} />}
  {'sceneImageKey' in q && <Image unoptimized src={images[q.sceneImageKey]} alt={q.title} width={bundle.manifest.images[q.sceneImageKey].width} height={bundle.manifest.images[q.sceneImageKey].height} className={exerciseStyles.sceneImage} />}
@@ -183,9 +185,20 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  </div>
 
 
+ <ActionGroup data-answer-actions className={exerciseStyles.supportActions}>
+ {(isChoice || canRetry || canFinish || state.settled) && <ChildButton data-training-action className={exerciseStyles.primaryAction} loading={busy} disabled={busy || imageBlocked || (!canRetry && !canFinish && !state.settled)} onClick={()=>{if(canRetry)change(()=>session.engine.retry());else if(state.settled)advance();else if(canFinish)void run(finish);}}>{state.settled ? '下一题' : canRetry ? '再试一次' : '完成'}</ChildButton>}
+ <ActionGroup className={state.phase==='reviewing' ? exerciseStyles.reservedAction : undefined} aria-hidden={state.phase==='reviewing' || undefined}>
+ <ChildButton variant="secondary" disabled={state.phase==='reviewing' || busy || attempt.hintCount >= q.hints.length} onClick={() => {change(() => { const nextHint = q.hints[attempt.hintCount]; session.engine.hint(); if (nextHint?.type === 'example') session.engine.showExample(); });setHintOpen(true);}}>提示</ChildButton>
+ <ChildButton variant="tertiary" disabled={state.phase==='reviewing' || busy} onClick={() => change(() => session.engine.skip())}>跳过</ChildButton>
+ </ActionGroup></ActionGroup>
+ {(canRetry || state.settled) && <div className={exerciseStyles.feedback}>
+ {canRetry && <p role="status" aria-atomic="true" className={exerciseStyles.retryFeedback}>再试一次吧！</p>}
+ {state.settled && <><SuccessFeedback>{attempt.result === 'not_completed' ? '我们继续下一题吧！' : '你完成了这一题！'}</SuccessFeedback><StarReward motionEnabled={ready.motionEnabled} count={attempt.result === 'not_completed' ? 0 : q.rewardStars}/></>}
+ </div>}
  {runtime.demo && 'modelStory' in q && attempt.modelCount > 0 && <HintPanel title="示范故事">{q.modelStory}</HintPanel>}
- <div role="status" aria-live="polite" aria-atomic="true">{currentHint && !hintVisible && <HintPanel title="小提示">{hintContent}</HintPanel>}</div>
- {state.phase !== 'reviewing' && <div className="flex flex-wrap gap-3 mt-6"><ChildButton variant="secondary" disabled={busy || attempt.hintCount >= q.hints.length} onClick={() => {change(() => { const nextHint = q.hints[attempt.hintCount]; session.engine.hint(); if (nextHint?.type === 'example') session.engine.showExample(); });setHintOpen(true);}}>提示</ChildButton><ChildButton variant="secondary" disabled={busy} onClick={() => change(() => session.engine.skip())}>跳过</ChildButton></div>}
+ {currentHint && !hintVisible && <div role="status" aria-live="polite" aria-atomic="true"><HintPanel title="小提示">{hintContent}</HintPanel></div>}
+ {(taskAudio?.error || !hasPromptAudio) && <div role="status" className={exerciseStyles.audioFeedback}><strong>{!hasPromptAudio || taskAudio?.error==='missing' ? '音频暂缺' : '声音暂时没播出来'}</strong><p>{!hasPromptAudio || taskAudio?.error==='missing' ? '请大人读题，或跳过本题。' : '可以重试，或请大人读题。'}</p></div>}
+ {imageBlocked && <div role="alert" className={exerciseStyles.audioFeedback}><p>图片暂时没显示，图片加载后再作答。</p><ChildButton variant="secondary" onClick={retryImages}>重新加载图片</ChildButton></div>}
  {error && !hintVisible && !saveFailureVisible && <div role="alert">{error} <ChildButton variant="secondary" onClick={() => { const retry = retryAction.current ?? (() => session.save()); void run(retry, retry, retryError.current); }}>{error === REFRESH_ERROR ? '重新读取' : '重试保存'}</ChildButton></div>}{hintVisible && currentHint && <HintDialog busy={busy} error={error} example={currentHint.type==='example'?'':exampleText} onClose={()=>setHintOpen(false)} onExample={()=>change(()=>session.engine.showExample())} onRetry={()=>{const retry=retryAction.current ?? (()=>session.save());void run(retry,retry,retryError.current);}}>{hintContent}</HintDialog>}{saveFailureVisible && <ExitDialog exitIntent={false} busy={busy} error={error} onContinue={()=>setSaveFailureDismissed(true)} onSave={()=>{const retry=retryAction.current ?? (()=>session.save());void run(retry,retry,retryError.current);}}/>}{exitOpen && <ExitDialog busy={busy} error={exitError} onContinue={()=>setExitOpen(false)} onSave={()=>{if(busy)return;setBusy(true);setExitError('');void session.save().then(()=>{player.stop();router.push(runtime.href('/child'));}).catch(()=>setExitError('保存未完成，答案已保留，请重试。')).finally(()=>setBusy(false));}}/>}</ResponsiveContainer></main>;
 }
 export function ParentConfirm({ onConfirm, disabled = false, completionLabel }: { completionLabel?:string; onConfirm: (result: 'independent'|'prompted'|'modeled'|'not_completed') => void; disabled?: boolean }): React.JSX.Element {

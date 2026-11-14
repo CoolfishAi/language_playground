@@ -2,10 +2,22 @@ import type { ButtonHTMLAttributes, HTMLAttributes, JSX, ReactNode } from "react
 import { PictureOptionImage } from './picture-option-image';
 import { AppIllustration } from "@/components/illustrations";
 import styles from "./ui.module.css";
+import Link from '@/components/navigation/link';
+import type {ComponentProps} from 'react';
 
-type ChildButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & { loading?: boolean; variant?: "primary" | "secondary" };
-export function ChildButton({ children, loading = false, disabled, variant = "primary", className = "", ...props }: ChildButtonProps): JSX.Element {
-  return <button {...props} type={props.type ?? "button"} disabled={disabled || loading} aria-busy={loading || undefined} className={`${styles.button} ${styles[variant]} ${className}`}>{children}</button>;
+type ActionVariant = 'primary'|'secondary'|'tertiary'|'danger';
+type ActionSize = 'compact'|'regular'|'large';
+type ActionAppearance = {variant?:ActionVariant;size?:ActionSize};
+type ChildButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & ActionAppearance & { loading?: boolean };
+export function ChildButton({ children, loading = false, disabled, variant = "primary", size='regular', className = "", ...props }: ChildButtonProps): JSX.Element {
+  return <button {...props} type={props.type ?? "button"} disabled={disabled || loading} aria-busy={loading || undefined} data-variant={variant} data-size={size} className={`${styles.button} ${styles[variant]} ${className}`}>{children}</button>;
+}
+/** Navigation keeps link semantics while sharing the same action sizing and states. */
+export function ActionLink({variant='secondary',size='regular',className='',...props}:ComponentProps<typeof Link> & ActionAppearance):JSX.Element {
+ return <Link {...props} data-variant={variant} data-size={size} className={`${styles.button} ${styles[variant]} ${className}`}/>;
+}
+export function ActionGroup({className='',...props}:HTMLAttributes<HTMLDivElement>):JSX.Element {
+ return <div {...props} className={`${styles.actionGroup} ${className}`}/>;
 }
 
 type PictureOptionCardProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "children"> & { label: string; imageSrc: string; selected?: boolean; feedback?: string; hideLabel?: boolean };

@@ -12,7 +12,7 @@ async function installFailures(page:Page):Promise<void>{
   const transaction=IDBDatabase.prototype.transaction;
   Object.defineProperty(IDBDatabase.prototype,'transaction',{configurable:true,value:function(this:IDBDatabase,stores:string|string[],mode?:IDBTransactionMode,options?:IDBTransactionOptions){
    const names=typeof stores==='string'?[stores]:stores;const failure=document.documentElement.dataset.parentFailure;
-   if(this.name==='language-playground-demo' && ((failure==='plan' && mode==='readwrite' && names.length===1 && names.includes('settings')) || (failure==='observation' && mode==='readwrite' && names.includes('observations')) || (failure==='export' && mode!=='readwrite' && names.includes('sessions') && names.includes('children')) || (failure==='clear' && mode==='readwrite' && names.includes('sessions')) || (failure==='history' && mode!=='readwrite' && names.includes('sessions'))))throw new DOMException('Expected isolated parent fixture failure','UnknownError');
+   if(this.name==='language-playground' && ((failure==='plan' && mode==='readwrite' && names.length===1 && names.includes('settings')) || (failure==='observation' && mode==='readwrite' && names.includes('observations')) || (failure==='export' && mode!=='readwrite' && names.includes('sessions') && names.includes('children')) || (failure==='clear' && mode==='readwrite' && names.includes('sessions')) || (failure==='history' && mode!=='readwrite' && names.includes('sessions'))))throw new DOMException('Expected isolated parent fixture failure','UnknownError');
    return transaction.call(this,stores,mode,options);
   }});
  });
@@ -21,7 +21,7 @@ async function fail(page:Page,kind:string):Promise<void>{await page.evaluate(val
 /** A real concurrent IndexedDB transaction delays the repository without replacing app code. */
 async function holdStorage(page:Page):Promise<void>{
  await page.evaluate(()=>new Promise<void>((resolve,reject)=>{
-  const open=indexedDB.open('language-playground-demo');open.onerror=()=>reject(open.error);open.onsuccess=()=>{
+  const open=indexedDB.open('language-playground');open.onerror=()=>reject(open.error);open.onsuccess=()=>{
    const db=open.result;const tx=db.transaction('settings','readwrite');const store=tx.objectStore('settings');let holding=true;
    document.addEventListener('release-parent-storage',()=>{holding=false;},{once:true});tx.oncomplete=()=>db.close();
    const keepAlive=()=>{const request=store.get('__generation');request.onsuccess=()=>{if(holding)keepAlive();};};keepAlive();resolve();
@@ -40,21 +40,21 @@ async function capture(page:Page,width:number,name:string):Promise<void>{
  mkdirSync(directory,{recursive:true});await page.screenshot({path:`${directory}/${name}.png`,fullPage:true});
 }
 async function enter(page:Page,path:string):Promise<void>{
- await page.goto(`/demo/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+ await page.goto(`/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
  await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
 for(const width of [320,360,375,430,768,1024,1440]){
  test(`家长入口与计划状态逐屏 ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:1024});await installFailures(page);
-  await page.goto('/demo/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
+  await page.goto('/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
   await page.getByLabel('3 + 4 = ?').fill('7');await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
   for(const level of ['1','2','3','4','5']){await chooseParentOption(page,page.locator('#listen-difficulty'),`L${level}`);await capture(page,width,`plan-L${level}`);}
   await holdStorage(page);try{await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await expect(page.getByRole('button',{name:'保存说一说'})).toBeDisabled();await capture(page,width,'plan-saving');}finally{await release(page);}
   await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();await capture(page,width,'plan-saved');
-  await page.goto('/demo/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'module-empty-demo');
-  await page.goto('/demo/parent/plan');const listen=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});await listen.getByLabel('开启此模块').uncheck();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
-  await page.goto('/demo/child/module/listen');await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,width,'module-disabled-demo');
-  await page.goto('/demo/parent/plan');await page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})}).getByLabel('开启此模块').check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
+  await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'module-empty');
+  await page.goto('/parent/plan');const listen=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});await listen.getByLabel('开启此模块').uncheck();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
+  await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,width,'module-disabled');
+  await page.goto('/parent/plan');await page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})}).getByLabel('开启此模块').check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
   await page.getByLabel('每日训练时间（分钟）').fill('15');await page.getByRole('button',{name:'保存时间'}).click();await expect(page.getByText('每日时间已保存',{exact:true})).toBeVisible();await capture(page,width,'daily-saved');
   await chooseParentOption(page,page.locator('#listen-difficulty'),'L4');await fail(page,'plan');await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('保存失败，请重试。')).toBeVisible();await expect(page.locator('#listen-difficulty')).toHaveText('L4　⌄');await capture(page,width,'plan-failed');
   await fail(page,'');await page.getByRole('button',{name:'重试保存'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await capture(page,width,'plan-retried');
@@ -77,7 +77,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await fail(page,'');await page.getByRole('button',{name:'保存设置'}).click();await expect(page.getByText('设置已保存')).toBeVisible();await capture(page,width,'settings-retried');
   await fail(page,'export');await page.getByRole('button',{name:'导出 JSON'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('导出失败');await capture(page,width,'export-failed');await fail(page,'');
   const download=page.waitForEvent('download');await holdStorage(page);try{await page.getByRole('button',{name:'重试导出'}).click();await expect(page.getByRole('button',{name:'正在导出…'})).toBeDisabled();await capture(page,width,'export-pending');}finally{await release(page);}
-  expect((await download).suggestedFilename()).toBe('language-playground-demo-backup.json');await expect(page.getByText('已导出本地数据')).toBeVisible();await capture(page,width,'export-saved');
+  expect((await download).suggestedFilename()).toBe('language-playground-backup.json');await expect(page.getByText('已导出本地数据')).toBeVisible();await capture(page,width,'export-saved');
   await page.getByRole('button',{name:'清除本地数据'}).click();const confirmation=page.getByRole('group',{name:'确认清除本地数据'});await capture(page,width,'clear-confirmation');
   const confirmationBox=await confirmation.boundingBox();const settingsBox=await page.getByRole('button',{name:'保存设置'}).locator('..').boundingBox();
   expect(confirmationBox).toBeTruthy();expect(settingsBox).toBeTruthy();expect(Math.abs(confirmationBox!.width-settingsBox!.width)).toBeLessThan(2);
@@ -85,7 +85,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await page.getByRole('button',{name:'清除本地数据'}).click();
   await fail(page,'clear');await confirmation.getByRole('button',{name:'确认清除',exact:true}).click();await expect(confirmation.getByRole('alert')).toContainText('清除失败');await expect(confirmation.getByRole('button',{name:'重试清除'})).toBeEnabled();await capture(page,width,'clear-failed');
   await fail(page,'');await holdStorage(page);try{await confirmation.getByRole('button',{name:'重试清除'}).click();await expect(confirmation.getByRole('button',{name:'正在清除…'})).toBeDisabled();await expect(confirmation.getByRole('button',{name:'取消'})).toBeDisabled();await capture(page,width,'clear-pending');}finally{await release(page);}
-  await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();await capture(page,width,'clear-completed');await page.goto('/demo/parent');await expect(page.getByRole('heading',{name:'家长确认'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();await capture(page,width,'clear-completed');await page.goto('/parent');await expect(page.getByRole('heading',{name:'家长确认'})).toBeVisible();
  });
  test(`家长历史读取状态逐屏 ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:1024});await installFailures(page);await enter(page,'settings');await expect(page.getByRole('button',{name:'保存设置'})).toBeVisible();
