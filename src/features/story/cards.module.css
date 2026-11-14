@@ -1,0 +1,4 @@
+/* dnd-kit supplies inline transitions; honor the system preference over them. */
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none !important; }
+}

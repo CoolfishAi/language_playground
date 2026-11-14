@@ -13,12 +13,7 @@ export function PictureOptionCard({ label, imageSrc, selected = false, feedback,
   return <button {...props} type={props.type ?? "button"} aria-label={label} aria-pressed={selected} className={`${styles.picture} ${className}`}><Image src={imageSrc} alt={label} width={400} height={400} />{!hideLabel && <span>{label}</span>}{feedback && <span className={styles.feedbackText}>{feedback}</span>}</button>;
 }
 
-export type AudioButtonState = "idle" | "loading" | "playing" | "paused" | "ended" | "error" | "missing";
-const audioLabels: Record<AudioButtonState, string> = { idle: "播放音频", loading: "音频加载中", playing: "暂停音频", paused: "继续播放音频", ended: "重播音频", error: "重试播放音频", missing: "音频资源缺失" };
-type AudioPlayButtonProps = Omit<ButtonHTMLAttributes<HTMLButtonElement>, "children"> & { state: AudioButtonState };
-export function AudioPlayButton({ state, disabled, className = "", ...props }: AudioPlayButtonProps): JSX.Element {
-  return <button {...props} type={props.type ?? "button"} aria-label={audioLabels[state]} aria-busy={state === "loading" || undefined} disabled={disabled || state === "loading" || state === "missing"} className={`${styles.audio} ${className}`}><span aria-hidden="true">{state === "playing" ? "Ⅱ" : state === "loading" ? "…" : state === "missing" || state === "error" ? "!" : "▶"}</span></button>;
-}
+export { AudioPlayButton, type AudioButtonState } from './audio-play-button';
 
 type ExerciseProgressProps = { current: number; total: number; label?: string };
 export function ExerciseProgress({ current, total, label = "训练进度" }: ExerciseProgressProps): JSX.Element {
@@ -28,7 +23,7 @@ export function ExerciseProgress({ current, total, label = "训练进度" }: Exe
 }
 
 export function HintPanel({ title, children }: { title: string; children: ReactNode }): JSX.Element {
-  return <section className={styles.panel} aria-label={title}><strong>{title}</strong><div>{children}</div></section>;
+  return <section className={styles.panel} aria-label={title} tabIndex={-1}><strong>{title}</strong><div>{children}</div></section>;
 }
 export function SuccessFeedback({ children }: { children: ReactNode }): JSX.Element {
   return <div role="status" className={styles.success}><span aria-hidden="true">✓</span> {children}</div>;

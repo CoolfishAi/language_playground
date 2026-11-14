@@ -32,7 +32,10 @@ test('键盘移动故事卡片到两端时焦点留在该卡片', async ({page})
  await up.focus(); await up.press('Enter');
  await expect(items.first().getByRole('img')).toHaveAttribute('alt', name);
  await expect(down).toBeFocused();
- for (let i = 0; i < 3; i++) { await down.press('Enter'); }
+ for (let i = 0; i < 3; i++) {
+  await expect(down).toBeEnabled(); await down.press('Enter');
+  await expect(items.nth(i + 1).getByRole('img')).toHaveAttribute('alt', name);
+ }
  await expect(items.last().getByRole('img')).toHaveAttribute('alt', name);
  await expect(up).toBeFocused();
 });

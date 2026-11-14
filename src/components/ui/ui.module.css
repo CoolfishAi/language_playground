@@ -25,6 +25,7 @@
 .progress > span { display: block; height: 100%; border-radius: inherit; background: var(--color-focus); }
 .panel, .success, .empty { color: var(--color-text); padding: var(--space-4); border-radius: var(--radius-card); line-height: var(--line-height-body); }
 .panel { background: var(--color-primary-light); }
+.panel:focus-visible { outline: var(--focus-ring-width) solid var(--color-focus); outline-offset: var(--focus-ring-offset); }
 .success { background: var(--color-primary-light); }
 .reward { color: var(--color-text); font-weight: 700; }
 .reward > span:first-child { color: var(--color-accent); font-size: 2rem; -webkit-text-stroke: 1px var(--color-text); }

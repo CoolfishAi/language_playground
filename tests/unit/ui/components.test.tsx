@@ -6,6 +6,16 @@ import type { AudioButtonState } from "@/components/ui";
 afterEach(cleanup);
 
 describe("shared UI", () => {
+  it("restores audio focus after temporary loading without overriding another focused control", () => {
+    const content = (state: AudioButtonState) => <><AudioPlayButton state={state} onClick={() => {}} /><button>返回</button></>;
+    const { rerender } = render(content('idle'));
+    const play = screen.getByRole('button', { name: '播放音频' }); play.focus(); fireEvent.click(play);
+    rerender(content('loading')); play.blur();
+    rerender(content('playing')); expect(screen.getByRole('button', { name: '暂停音频' })).toHaveFocus();
+    fireEvent.click(screen.getByRole('button', { name: '暂停音频' })); rerender(content('loading'));
+    screen.getByRole('button', { name: '返回' }).focus(); rerender(content('error'));
+    expect(screen.getByRole('button', { name: '返回' })).toHaveFocus();
+  });
   it("honors disabled and loading button states", () => {
     const onClick = vi.fn();
     const { rerender } = render(<ChildButton onClick={onClick}>开始</ChildButton>);
