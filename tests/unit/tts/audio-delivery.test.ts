@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { makeDelivery, makeFirstBatch, makeUnkeyedHintReview, toCsv } from '../../../scripts/tts/export-delivery';
+import { makeDelivery, makeFirstBatch, makeUnkeyedHintReview, hintReviewCsv, hintReviewMarkdown, toCsv } from '../../../scripts/tts/export-delivery';
 import { collectTasks } from '../../../scripts/tts/core';
 import { validateBank } from '../../../src/lib/content/schema';
 import common from '../../../content/common-audio.json';
@@ -9,6 +9,25 @@ import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
 
 describe('audio delivery inventory', () => {
+  it('separates child text cues from parent examples while preserving all original wording and help semantics', () => {
+    const exercises = validateBank([...listen, ...speak, ...story]);
+    const before = JSON.stringify(exercises);
+    const rows = makeUnkeyedHintReview(exercises, collectTasks(exercises, [common.encouragement]));
+    expect(rows).toHaveLength(204);
+    expect(rows.filter(row => row.category === 'child-text-cue')).toHaveLength(136);
+    expect(rows.filter(row => row.category === 'parent-example')).toHaveLength(68);
+    expect(rows.filter(row => row.category === 'parent-example').every(row => row.audioRecommendation === 'keep-parent-guidance')).toBe(true);
+    const recall = rows.find(row => row.exerciseId === 'STR001' && row.level === 3)!;
+    expect(recall.matchingAudioKeys).toEqual(['story.ST012.model.v1']);
+    expect(recall.category).toBe('parent-example');
+    expect(rows.every(row => row.decision === 'pending' && !('audioKey' in row))).toBe(true);
+    expect(JSON.stringify(exercises)).toBe(before);
+    expect(hintReviewCsv(rows)).toContain('家长可以示范');
+    expect(hintReviewMarkdown(rows)).toContain('136');
+    expect(hintReviewMarkdown(rows)).toContain('68');
+    const changed = [{ ...exercises[0], hints: [{ ...exercises[0].hints[0], type: 'audio' as const }] }];
+    expect(makeUnkeyedHintReview(changed, [])[0].category).toBe('resource-review');
+  });
   it('includes every pilot audio reference alongside the six audition samples exactly once', () => {
     const exercises = validateBank([...listen, ...speak, ...story]);
     const tasks = collectTasks(exercises.map(q => ({ ...q, status: 'draft' as const })), [common.encouragement]);
@@ -46,6 +65,8 @@ describe('audio delivery inventory', () => {
     const tasks = collectTasks(exercises.map(q => ({...q, status:'draft' as const})), [common.encouragement]);
     const review = JSON.parse(readFileSync('content/task-delivery/03-audio/unkeyed-hints-review.json', 'utf8'));
     expect(review.items).toEqual(makeUnkeyedHintReview(exercises, tasks));
+    expect(readFileSync('content/task-delivery/03-audio/unkeyed-hints-review.csv', 'utf8').replace(/\r\n/g, '\n')).toBe(hintReviewCsv(review.items).replace(/\r\n/g, '\n'));
+    expect(readFileSync('content/task-delivery/03-audio/UNKEYED_HINTS.md', 'utf8').replace(/\r\n/g, '\n')).toBe(hintReviewMarkdown(review.items).replace(/\r\n/g, '\n'));
   });
   it('preserves text and version and escapes spreadsheet fields', () => {
     const rows = makeDelivery([{ key: 'listen.L001.prompt.v1', text: '你好,"小猫"\n请来。' }]);

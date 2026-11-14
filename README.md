@@ -29,6 +29,8 @@
 | 09 | [CODEX_TASKS.md](CODEX_TASKS.md) | 可按阶段执行的开发提示词 |
 | 10 | [README.md](README.md) | 当前状态、文档入口和使用说明 |
 
+204 条无音频键提示已整理为 [136 条文字线索和 68 条家长示范](content/task-delivery/03-audio/UNKEYED_HINTS.md)，当前保留文字交互和示范帮助记录。
+
 音频专项制作见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)：包含当前全量语音正文、逐条生成提示词、建议文件名、试听顺序，以及未决定配音的提示和泛化候选。
 
 草稿演示入口为 `/demo`，现已覆盖全部 68 题（听一听 31、说一说 24、讲故事 13），167 个图片引用使用 159 张漫画。另补 5 张家庭互动场景与 5 张全局 UI 插画，默认儿童为 6 岁女孩，可在 `/demo/library` 查看。141 条候选语音已接入手动播放，演示记录单独存储；统一音色已确认，逐条内容听检待完成。角色设定见 [CHARACTERS.md](CHARACTERS.md)，制作提示词、来源与哈希见 [漫画台账](content/illustrations/README.md)，运行说明见 [DEMO.md](DEMO.md)。
