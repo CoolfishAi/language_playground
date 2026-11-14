@@ -1,3 +1,4 @@
+import { createId } from '../id';
 import { z } from "zod";
 import { LocalDatabase } from "./dexie";
 import {
@@ -139,7 +140,7 @@ export function createLocalRepository(
         db.transaction("rw", db.settings, async () => {
           const existing = await db.settings.get("__generation");
           if (existing) return generationSchema.parse(existing).value;
-          const value = crypto.randomUUID();
+          const value = createId();
           await db.settings.put({
             key: "__generation",
             value,
@@ -241,7 +242,7 @@ export function createLocalRepository(
         const now = timestamp();
         const profile = profileSchema.parse({
           ...input,
-          id: input.id ?? crypto.randomUUID(),
+          id: input.id ?? createId(),
           createdAt: now,
           updatedAt: now,
         });
@@ -605,7 +606,7 @@ export function createLocalRepository(
     },
     async clearLocalData() {
       const token = await getEpoch();
-      const next = crypto.randomUUID();
+      const next = createId();
       await db.transaction(
         "rw",
         [

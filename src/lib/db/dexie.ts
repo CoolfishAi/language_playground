@@ -1,3 +1,4 @@
+import { createId } from '../id';
 import Dexie, { type Table } from "dexie";
 import { z } from "zod";
 import { snapshotSchema } from "../../types/training";
@@ -85,7 +86,7 @@ export class LocalDatabase extends Dexie {
           .table("settings")
           .put({
             key: "__generation",
-            value: crypto.randomUUID(),
+            value: createId(),
             updatedAt: new Date().toISOString(),
           });
       });

@@ -1,3 +1,4 @@
+import { createId } from '@/lib/id';
 import type { StoreApi } from 'zustand/vanilla';
 import { createTrainingStore } from '@/stores/training-store';
 import type { TrainingEngine } from '@/features/training/engine';
@@ -20,7 +21,7 @@ export interface ChildSession {
  dispose(): void;
 }
 export async function createChildSession(repo: AppRepository, questions: Exercise[], context: TrainingSessionContext, audio: TrainingAudio, checkpoint?: TrainingSnapshot, sessionId?: string): Promise<ChildSession> {
- const training = createTrainingStore({ repository: repo, audio, id: () => sessionId ?? crypto.randomUUID(), now: () => Date.now() });
+ const training = createTrainingStore({ repository: repo, audio, id: () => sessionId ?? createId(), now: () => Date.now() });
  const {engine, store} = training;
  const restore = (snapshot: TrainingSnapshot): void => {
   if (snapshot.childId !== context.childId || snapshot.moduleId !== context.moduleId || snapshot.difficulty !== context.difficulty || snapshot.mode !== context.mode || (sessionId && snapshot.sessionId !== sessionId)) throw new Error('Session context mismatch');

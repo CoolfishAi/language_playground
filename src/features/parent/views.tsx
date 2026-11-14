@@ -1,4 +1,5 @@
 "use client";
+import { createId } from '@/lib/id';
 import { version as appVersion } from '../../../package.json';
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import Link from 'next/link';
@@ -54,7 +55,7 @@ export function Observation({repository:provided}:{repository?:AppRepository}) {
  const runtime = useAppRuntime(); const repository = provided ?? runtime.getRepository();
  const load=useCallback(async()=>{const p=await repository.getOrCreateProfile();return {profile:p,observations:await repository.listObservations(p.id)};},[repository]); const [state,retry]=useLoad(load); const [category,setCategory]=useState('initiative');const [note,setNote]=useState('');const [busy,setBusy]=useState(false);const [error,setError]=useState('');
  if(state.status!=='ready')return <LoadingError state={state.status} retry={retry}/>;
- async function submit(e:FormEvent) {e.preventDefault();if(!note.trim()){setError('请填写具体观察。');return;}setBusy(true);setError('');try{await repository.saveObservation({id:crypto.randomUUID(),childId:state.status==='ready'?state.data.profile.id:'',category,note:note.trim(),createdAt:new Date().toISOString()});setNote('');retry();}catch{setError('保存失败，请重试。');}finally{setBusy(false);}}
+ async function submit(e:FormEvent) {e.preventDefault();if(!note.trim()){setError('请填写具体观察。');return;}setBusy(true);setError('');try{await repository.saveObservation({id:createId(),childId:state.status==='ready'?state.data.profile.id:'',category,note:note.trim(),createdAt:new Date().toISOString()});setNote('');retry();}catch{setError('保存失败，请重试。');}finally{setBusy(false);}}
  return <><h2>家长观察</h2><p>记录生活中的具体情景，仅保存在本设备，不是标准化测评。</p><form className={styles.card} onSubmit={submit}><div className={styles.formRow}><label htmlFor="category">观察场景</label><select id="category" value={category} onChange={e=>setCategory(e.target.value)}>{Object.entries(categories).map(([key,label])=><option value={key} key={key}>{label}</option>)}</select></div><div className={styles.formRow}><label htmlFor="note">具体表现和补充说明</label><textarea id="note" value={note} onChange={e=>setNote(e.target.value)}/></div>{error&&<p role="alert" className={styles.error}>{error}</p>}<ChildButton type="submit" loading={busy}>保存观察</ChildButton></form><h3>观察记录</h3>{state.data.observations.length===0?<EmptyState title="还没有观察记录" description="可以从一次日常交流开始记录。"/>:[...state.data.observations].sort((a,b)=>b.createdAt.localeCompare(a.createdAt)).map((o:ParentObservation)=><article className={styles.card} key={o.id}><strong>{categories[o.category]??o.category}</strong><p>{date(o.createdAt)}</p><p>{o.note}</p></article>)}</>;
 }
 export function Settings({repository:provided}:{repository?:AppRepository}) {

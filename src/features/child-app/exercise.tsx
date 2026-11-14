@@ -1,4 +1,5 @@
 'use client';
+import { createId } from '@/lib/id';
 import Image from 'next/image';
 import { AppIllustration } from '@/components/illustrations';
 import { useEffect, useRef, useState } from 'react';
@@ -33,7 +34,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
   if (!items.length || (saved?.checkpoint && items.length !== saved.checkpoint.refs.length) || (!saved && exerciseId !== moduleId && items[0]?.id !== exerciseId)) throw new Error('暂时没有可以继续的游戏');
   const player = new AudioPlayer(runtime.demo ? demoAudioSources(bundle) : audioSources(bundle.manifest)); ownedPlayer = player; player.setVolume(settings.volume);
   const context = saved?.checkpoint ?? { childId: profile.id, moduleId, difficulty: items[0].difficulty, mode: items[0].mode };
-  const stableId = sessionId ?? saved?.id ?? crypto.randomUUID();
+  const stableId = sessionId ?? saved?.id ?? createId();
   const session = await createChildSession(repo, items, context, player, saved?.checkpoint, stableId); ownedSession = session;
   if (live) { const snap = session.engine.snapshot(); window.history.replaceState(null, '', runtime.href(`/child/exercise/${encodeURIComponent(snap.refs[snap.index].id)}?module=${moduleId}&session=${encodeURIComponent(stableId)}`)); }
   if (!live) { session.dispose(); player.dispose(); ownedSession = undefined; ownedPlayer = undefined; return; }
