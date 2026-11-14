@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState, type FormEvent, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import { ChildButton, ParentLayout } from '@/components/ui';
 import { safeParentPath } from './model';

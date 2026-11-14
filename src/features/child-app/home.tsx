@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import { ResponsiveContainer } from '@/components/ui';
 import { trainingModules } from '@/config/training-modules';
 import { useAppRuntime } from './runtime';

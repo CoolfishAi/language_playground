@@ -2,7 +2,7 @@
 import { createId } from '@/lib/id';
 import { version as appVersion } from '../../../package.json';
 import { useCallback, useEffect, useRef, useState, type FormEvent } from 'react';
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import { ChildButton, EmptyState } from '@/components/ui';
 import { trainingModules } from '@/config/training-modules';
 import type { AppRepository } from '@/lib/db';

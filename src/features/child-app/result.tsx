@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import { EmptyState, ResponsiveContainer, StarReward } from '@/components/ui';
 import { useAppRuntime } from './runtime';
 import type { ModuleId } from '@/types/exercise';

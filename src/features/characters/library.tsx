@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import rawDemo from '../../../public/content/demo.json';
 import { parseDemoBundle } from '@/lib/content/demo-bundle';
 import { DemoCourseLinks } from '@/features/child-app/demo-courses';

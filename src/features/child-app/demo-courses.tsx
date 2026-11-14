@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import type { Exercise } from '@/types/exercise';
 
 export type DemoCourse = Pick<Exercise, 'id' | 'title' | 'moduleId' | 'difficulty' | 'objective' | 'mode'>;

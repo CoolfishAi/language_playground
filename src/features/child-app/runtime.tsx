@@ -1,6 +1,6 @@
 'use client';
 import { createContext, useContext, type ReactNode } from 'react';
-import Link from 'next/link';
+import Link from '@/components/navigation/link';
 import { getBrowserRepository, type AppRepository } from '@/lib/db';
 import { parsePublishedBundle, type PublishedBundle } from '@/lib/content/published-bundle';
 import { parseDemoBundle } from '@/lib/content/demo-bundle';
