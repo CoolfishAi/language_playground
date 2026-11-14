@@ -2,25 +2,29 @@ import { createHash } from 'node:crypto';
 import { mkdir, open, readFile, realpath, rm, stat, writeFile } from 'node:fs/promises';
 import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { z } from 'zod';
 import { manifestSchema, validateBank } from '../../src/lib/content/schema.ts';
 import { commonAudioSchema } from '../../src/lib/content/common-audio.ts';
-import { collectTasks, taskHash, type Task, type TtsOutput, type TtsRequest } from './core.ts';
+import { collectTasks, taskHash, type AudioAssetIdentity, type Task, type TtsOutput } from './core.ts';
 import type { QualityResult } from './batch.ts';
 import { FileBatchStore } from './file-store.ts';
 import { validateMp3 } from './quality.ts';
+import { audioDeliverySchema, voiceSelectionSchema, type VoiceSelection } from './delivery-schema.ts';
 
-const receiptSchema = z.strictObject({
- schemaVersion:z.literal(1), source:z.literal('GPT'), provider:z.string().trim().min(1), voiceId:z.string().trim().min(1),
- speed:z.number().finite().positive(), generatedAt:z.iso.datetime(),
- items:z.array(z.strictObject({audioKey:z.string().regex(/^(common|listen|speak|story)\.[A-Za-z0-9._-]+\.v[1-9][0-9]*$/),text:z.string().min(1),file:z.string().min(1),sha256:z.string().regex(/^[a-f0-9]{64}$/)})).min(1),
-});
-type Receipt = z.infer<typeof receiptSchema>;
-export interface PreparedAudio { task:Task; request:TtsRequest; output:TtsOutput; quality:QualityResult; hash:string; contentHash:string; provider:string; generatedAt:string }
+const digest = (value: string | Uint8Array): string => createHash('sha256').update(value).digest('hex');
+export interface PreparedAudio { task:Task; request:AudioAssetIdentity; output:TtsOutput; quality:QualityResult; hash:string; contentHash:string; source:string; provider:string; model:string|null; providerVoiceId:string|null; speed:number|null; generatedAt:string|null; generatedDate:string|null; voiceSelection:VoiceSelection|null }
+
+async function deliveryFile(root: string, file: string, extension: string): Promise<Buffer> {
+ if (isAbsolute(file) || /[:?#\0]/.test(file) || file.split(/[\\/]/).some(part => part === '..' || part === '' || part === '.') || !file.toLowerCase().endsWith(extension)) throw new Error(`Unsafe delivery path: ${file}`);
+ const actual = await realpath(join(root, file)); const rel = relative(root, actual);
+ if (!rel || rel === '..' || rel.startsWith(`..${sep}`) || isAbsolute(rel)) throw new Error('Delivery path outside root');
+ const info = await stat(actual);
+ if (!info.isFile() || info.size < 1 || info.size > 20 * 1024 * 1024) throw new Error('Invalid delivery file size');
+ return readFile(actual);
+}
 
 /** Preflight all items before any manifest or asset write. */
 export async function prepareAudioDelivery(raw:unknown, tasks:Task[], directory:string, validate:(output:TtsOutput)=>Promise<QualityResult> = validateMp3):Promise<PreparedAudio[]> {
- const receipt:Receipt=receiptSchema.parse(raw);
+ const receipt=audioDeliverySchema.parse(raw);
  const expected=new Map<string,string>();
  for(const task of tasks) {
   const text=task.text.trim().normalize('NFC');
@@ -28,22 +32,34 @@ export async function prepareAudioDelivery(raw:unknown, tasks:Task[], directory:
   expected.set(task.key,text);
  }
  const root=await realpath(directory); const seen=new Set<string>(); const result:PreparedAudio[]=[];
- for(const item of receipt.items) {
+ let selection:VoiceSelection|null=null;
+ if (receipt.schemaVersion === 2) {
+  const selectionBytes = await deliveryFile(root, receipt.voiceSelection.file, '.json');
+  if (digest(selectionBytes) !== receipt.voiceSelection.sha256) throw new Error('Voice selection checksum mismatch');
+  selection = voiceSelectionSchema.parse(JSON.parse(selectionBytes.toString('utf8')));
+  if (selection.provider !== receipt.provider) throw new Error('Voice selection provider mismatch');
+  if ((selection.providerVoiceId !== null && selection.providerVoiceId !== receipt.voiceId) || (selection.model !== null && selection.model !== receipt.model) || (selection.speed !== null && selection.speed !== receipt.speed)) throw new Error('Selected voice parameters mismatch');
+  for (const sample of selection.referenceSamples) {
+   const item = receipt.items.find(item => item.audioKey === sample.key);
+   if (!item || item.sha256 !== sample.sha256 || item.text.trim().normalize('NFC') !== sample.text.trim().normalize('NFC')) throw new Error(`Selected sample mismatch: ${sample.key}`);
+  }
+ }
+ const projectVoiceId = selection ? `sample-set:${digest(JSON.stringify([selection.provider, selection.referenceSamples.map(sample => [sample.key, sample.text.trim().normalize('NFC'), sample.sha256]).sort((a,b) => a[0].localeCompare(b[0], 'en'))]))}` : receipt.voiceId;
+ if (!projectVoiceId) throw new Error('Missing confirmed voice identity');
+ const prepare = async (item: (typeof receipt.items)[number]): Promise<PreparedAudio> => {
   if(seen.has(item.audioKey)) throw new Error(`Duplicate audio key: ${item.audioKey}`);
   seen.add(item.audioKey);
   const text=item.text.trim().normalize('NFC');
   if(expected.get(item.audioKey)!==text) throw new Error(`Audio text or key mismatch: ${item.audioKey}`);
-  if(isAbsolute(item.file) || item.file.split(/[\\/]/).some(part=>part==='..' || part==='' || part==='.') || !item.file.toLowerCase().endsWith('.mp3')) throw new Error(`Unsafe audio path: ${item.audioKey}`);
-  const actual=await realpath(join(root,item.file)); const rel=relative(root,actual);
-  if(!rel || rel==='..' || rel.startsWith(`..${sep}`) || isAbsolute(rel)) throw new Error(`Audio path outside delivery: ${item.audioKey}`);
-  const info=await stat(actual); if(!info.isFile() || info.size<1 || info.size>20*1024*1024) throw new Error(`Invalid audio size: ${item.audioKey}`);
-  const bytes=await readFile(actual); const contentHash=createHash('sha256').update(bytes).digest('hex');
+  const bytes=await deliveryFile(root,item.file,'.mp3'); const contentHash=digest(bytes);
   if(contentHash!==item.sha256) throw new Error(`Audio checksum mismatch: ${item.audioKey}`);
   const output:TtsOutput={bytes,contentType:'audio/mpeg'}; const quality=await validate(output);
   if(!Number.isSafeInteger(quality.durationMs) || quality.durationMs<1) throw new Error(`Invalid duration: ${item.audioKey}`);
-  const request:TtsRequest={text,locale:'zh-CN',voiceId:receipt.voiceId,speed:receipt.speed,format:'mp3'};
-  result.push({task:{key:item.audioKey,text},request,output,quality,hash:taskHash({...request,provider:receipt.provider}),contentHash,provider:receipt.provider,generatedAt:receipt.generatedAt});
- }
+  const request:AudioAssetIdentity={locale:'zh-CN',voiceId:projectVoiceId};
+  const hash = receipt.schemaVersion === 1 ? taskHash({text,...request,speed:receipt.speed,format:'mp3',provider:receipt.provider}) : digest(JSON.stringify(['file-import-v2',text,request,receipt.source,receipt.provider,receipt.model,receipt.voiceId,receipt.speed,receipt.generatedAt,receipt.generatedDate,selection]));
+  return {task:{key:item.audioKey,text},request,output,quality,hash,contentHash,source:receipt.source,provider:receipt.provider,model:receipt.schemaVersion === 2 ? receipt.model : null,providerVoiceId:receipt.voiceId,speed:receipt.speed,generatedAt:receipt.generatedAt,generatedDate:receipt.schemaVersion === 2 ? receipt.generatedDate : null,voiceSelection:selection};
+ };
+ for (let offset = 0; offset < receipt.items.length; offset += 4) result.push(...await Promise.all(receipt.items.slice(offset, offset + 4).map(prepare)));
  return result;
 }
 
@@ -68,12 +84,12 @@ async function run():Promise<void> {
   for(const item of plan) {
    const latest=manifestSchema.parse(JSON.parse(await readFile(manifestPath,'utf8'))).audio[item.task.key];
    if(latest && latest.status!=='draft') throw new Error(`Non-draft audio cannot be replaced: ${item.task.key}`);
-   const provenance={schemaVersion:1,kind:'source-receipt',audioKey:item.task.key,text:item.task.text,source:'GPT',provider:item.provider,voiceId:item.request.voiceId,speed:item.request.speed,generatedAt:item.generatedAt,sha256:item.contentHash};
+   const provenance={schemaVersion:2,kind:'source-receipt',audioKey:item.task.key,text:item.task.text,source:item.source,provider:item.provider,voiceId:item.request.voiceId,providerVoiceId:item.providerVoiceId,model:item.model,speed:item.speed,generatedAt:item.generatedAt,generatedDate:item.generatedDate,sha256:item.contentHash,voiceSelection:item.voiceSelection,audioReviewStatus:'pending'};
    const serialized=JSON.stringify(provenance,null,2)+'\n';
    const receiptHash=createHash('sha256').update(serialized).digest('hex');
    const path=join(provenanceDir,`${item.hash}-${item.contentHash}-${receiptHash}.json`);
    try { await writeFile(path,serialized,{flag:'wx'}); } catch(error:unknown) {
-    if(!(error instanceof Error && 'code' in error && error.code==='EEXIST') || await readFile(path,'utf8')!==serialized) throw error;
+    if(!(error instanceof Error && 'code' in error && error.code==='EEXIST') || (await readFile(path,'utf8')).replace(/\r\n/g,'\n')!==serialized) throw error;
    }
    const matches=latest && latest.text===item.task.text && latest.locale===item.request.locale && latest.voiceId===item.request.voiceId && latest.provider===item.provider && latest.contentHash===item.contentHash && latest.durationMs===item.quality.durationMs;
    if(matches && await store.isReusable(item.task.key,item.hash)) { console.log(`${item.task.key}: reused`);continue; }

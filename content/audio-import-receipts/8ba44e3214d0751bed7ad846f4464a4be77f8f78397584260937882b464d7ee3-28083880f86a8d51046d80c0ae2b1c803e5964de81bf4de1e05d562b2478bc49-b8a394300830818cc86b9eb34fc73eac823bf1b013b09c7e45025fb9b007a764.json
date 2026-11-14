@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 2,
+  "kind": "source-receipt",
+  "audioKey": "speak.S017.followup2.v1",
+  "text": "朋友想安静一会儿时可以怎么办？",
+  "source": "ai-generated-speech",
+  "provider": "doubao",
+  "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0",
+  "providerVoiceId": null,
+  "model": null,
+  "speed": null,
+  "generatedAt": null,
+  "generatedDate": "2026-11-13",
+  "sha256": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49",
+  "voiceSelection": {
+    "version": 1,
+    "kind": "voice-selection",
+    "status": "selected",
+    "decisionDate": "2026-11-13",
+    "confirmedBy": "user",
+    "decisionText": "采用这套音色",
+    "scope": "本批交付声音作为语言小乐园统一音色基准；确认音色选择，不代表逐条音频内容或正式发布审核通过",
+    "delivery": "2026-11-13",
+    "catalog": "content/demo/audio.json",
+    "voiceDescription": "温和青年女声，以六段已展示样本为音色基准",
+    "provider": "doubao",
+    "model": null,
+    "providerVoiceId": null,
+    "speed": null,
+    "referenceSamples": [
+      {
+        "key": "listen.L001.prompt.v1",
+        "text": "请找到小猫",
+        "src": "/assets/demo-audio/listen.L001.prompt.v1-f9aa855e1fa9-v1.mp3",
+        "sha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1"
+      },
+      {
+        "key": "listen.L019.prompt.v1",
+        "text": "哪组图片和我说的一样？先拿苹果，再把苹果放进盘子。",
+        "src": "/assets/demo-audio/listen.L019.prompt.v1-f4daa3712c04-v1.mp3",
+        "sha256": "7f7464c920218f3be446d8f13d9f73fe90b9603395d4737fec552688f1596a56"
+      },
+      {
+        "key": "speak.S001.prompt.v1",
+        "text": "你看到了什么？",
+        "src": "/assets/demo-audio/speak.S001.prompt.v1-bfc9eb228b8c-v1.mp3",
+        "sha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85"
+      },
+      {
+        "key": "speak.S020.turn3.v1",
+        "text": "我还想玩一会儿，你愿意等一下吗？",
+        "src": "/assets/demo-audio/speak.S020.turn3.v1-f5945d573605-v1.mp3",
+        "sha256": "d34cda2ef28452471c3bf2dafa2b35558a4844911711d5025cfc859159b449c0"
+      },
+      {
+        "key": "story.ST002.model.v1",
+        "text": "小女孩先准备花盆，放入种子，然后浇水。过了一些日子，小芽长出来了。",
+        "src": "/assets/demo-audio/story.ST002.model.v1-357495f54ae2-v1.mp3",
+        "sha256": "f7840e404acc237071213a72a95a1236b74dbe9f90e50d7af0c584c472e61541"
+      },
+      {
+        "key": "common.encourage.v1",
+        "text": "太棒啦！",
+        "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+        "sha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148"
+      }
+    ],
+    "individualAudioReviewStatus": "pending",
+    "deviceReviewStatus": "pending",
+    "contentPublicationStatus": "draft"
+  },
+  "audioReviewStatus": "pending"
+}

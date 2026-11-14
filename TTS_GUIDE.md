@@ -2,7 +2,7 @@
 
 ## 当前方案与边界
 
-2026-11-13 已收到 141 条 WAV，并校验、离线转成 141 条 MP3 接入全部 68 题 `/demo`，无需 API 或密钥。实际 WAV AIGC 来源为豆包，模型/音色 ID/数值语速未知；本批来源按豆包如实登记，不标作 GPT。用户现已明确“采用这套音色”，以已展示的六段样本为统一音色基准；逐条内容仍待听检。接收证据、文件头副本修复、6 段试听和逐条听检表见 [本批接收记录](content/audio-deliveries/2026-11-13/README.md)。正式 manifest 未改，发布题数仍为 0。
+2026-11-13 已收到 141 条 WAV，并校验、离线转成 141 条 MP3 接入全部 68 题 `/demo`，无需 API 或密钥。实际 WAV AIGC 来源为豆包，模型/音色 ID/数值语速未知；本批来源按豆包如实登记，不标作 GPT。用户现已明确“采用这套音色”，以已展示的六段样本为统一音色基准；逐条内容仍待听检。接收证据、文件头副本修复、6 段试听和逐条听检表见 [本批接收记录](content/audio-deliveries/2026-11-13/README.md)。2026-11-14 已将 141 条音频登记到正式资源目录和 manifest，全部为 draft，发布题数仍为 0。
 
 统一音色已确认，依据见 [音色确认记录](content/audio-deliveries/2026-11-13/voice-selection.json)。当前先完成 L001 / S001 / ST001 的逐字听检、图文审核和目标设备实测，按 [小批验收步骤](content/audio-deliveries/2026-11-13/SMALL_BATCH_REVIEW.md) 记录结果。后续补录以六段实物样本比对音色，服务商音色 ID 未知仍保持未知。后续原计划使用 GPT 文件的制作流程保留供参考，不得用该计划覆盖本批真实来源。运行时不调用 TTS，不新增服务商 API。
 
@@ -26,21 +26,29 @@ node --experimental-strip-types scripts/tts/export-delivery.ts
 
 `targetFile` 是交付方在待接收目录下使用的相对文件名建议，不是 manifest 的 src，也不表示文件存在。最终文件由 FileBatchStore 按请求哈希和内容哈希命名。不要通过改名覆盖已发布资源。首批试听覆盖 L001、L019、S001、S020 成人回合、ST002 完整故事和公共鼓励；试听通过后才能确定批量制作参数。
 
-## 正式资源导入流程（本批候选尚未执行）
+## 正式资源导入流程（支持真实来源与未知参数）
 
-本批通过 `pnpm audio:prepare-demo` 接入独立演示候选；下述正式资源导入器要求已确认的真实来源参数，不能为满足格式伪造 `source: GPT`、音色或速度。
+2026-11-14 已实际导入本批 141 条 MP3：`public/assets/audio/zh-CN/` 中 141 个独立文件，合计 7,667,366 字节；`content/manifest.json` 全部为 draft。来源回执保存在 `content/audio-import-receipts/`，68 题审核台账只更新资源快照，人工结论仍为 pending。
 
-1. 按试听清单以精确文案生成并交付 MP3，逐项保留来源、实际使用的模型/音色标识、参数及生成日期；无法确认的参数记录为未知，不编造。确保文件名与键一一对应，并对照清单检查缺失、额外文件和文案版本。
-2. 在隔离的接收目录检查文件完整性、计算 SHA-256；使用 `scripts/tts/quality.ts` 的 `validateMp3` 和本机 ffprobe/ffmpeg 检查 MP3 容器、音轨、时长和完整解码。文件扩展名和 MIME 不足以证明有效。逐项人工听检文字、漏读、停顿、音量、噪声及故事时间顺序，记录听检人、日期和结论。孩子实际理解与设备播放必须分别验证。
-3. 使用离线导入器前，准备 UTF-8 JSON 交付回执：顶层字段为 `schemaVersion: 1`、`source: "GPT"`、实际 `provider`、已确认 `voiceId`、实际数值 `speed`、UTC ISO `generatedAt`，以及非空 `items` 数组。每项包含当前题库的 `audioKey`、精确 `text`、相对回执目录的 MP3 `file` 和实际文件的 64 位小写 `sha256`。未知音色或速度不能编造；先完成试听和确认。文件路径不得指向回执目录之外。
+新版回执 `schemaVersion: 2` 不限定 GPT 来源：`source` 记录生成方式，`provider` 记录实际来源，本批分别为 `ai-generated-speech`、`doubao`；`model`、服务商 `voiceId`、数值 `speed` 和精确 `generatedAt` 未知时为 null，本批已知生成日期记录为 `generatedDate: 2026-11-13`，不补造午夜时间或默认语速。
 
-   ```sh
-   node --experimental-strip-types scripts/tts/import-delivery.ts <回执路径> --dry-run
-   node --experimental-strip-types scripts/tts/import-delivery.ts <回执路径> --apply
-   ```
+每个新版回执必须引用已确认的 `voiceSelection` 文件及实际 SHA-256，并包含其中全部参考样本的音频项。导入器检查确认状态、来源、样本文字和文件哈希。项目 manifest 的 `voiceId` 使用 `sample-set:<样本集合哈希>`，表示已选实物音色基准；它不是服务商音色 ID。服务商 ID 仍在来源回执中记录为 null。旧版 schemaVersion 1 的 GPT 回执继续兼容，但不得用于冒充本批来源。
 
-   默认也是 dry-run：按当前题库核对键和文案、哈希、MP3 容器与完整解码，全部通过才允许显式 `--apply`。导入写为 draft，并在 `content/audio-import-receipts/` 保存不包含本机路径的来源记录；文件和清单元数据均匹配才复用，待审核或已发布资源不可覆盖。导入器的锁仅协调本导入器，**其他 manifest 写入进程仍须提前停止**；中途写入失败可能已有部分草稿，下次按输出核对并重试，不要删除锁文件来绕过正在运行的导入。
-4. 清单与当前题库、文件、manifest 逐项核对；进行实际浏览器和目标设备播放验证。音频和题目只有经人工内容及素材审核后才能按现有发布流程发布；校验通过或生成成功不等于审核通过。文本或音色变更需要重新审核，已发布资源不得静默替换。
+在项目根目录执行：
+
+```sh
+pnpm audio:prepare-import
+node --experimental-strip-types scripts/tts/import-delivery.ts <上一步输出的回执路径> --dry-run
+node --experimental-strip-types scripts/tts/import-delivery.ts <上一步输出的回执路径> --apply
+```
+
+准备命令从当前演示候选清单及已确认样本创建忽略目录 `output/audio-import/` 下的不可变文件包，不修改原 WAV、演示 MP3 或审核状态。默认导入模式也是 dry-run，无项目写入；显式 `--apply` 前，必须逐项完成键/文字、路径范围、实际 SHA-256、MP3 容器及完整解码预检。真实文件检查与人工逐字听检分别记录。
+
+资源按请求身份与内容哈希命名，完整文件及元数据匹配时复用；review/published 资源不可覆盖。模型或未知参数的实际信息变化会影响导入身份，不会把 null 等同于语速 1。来源回执包含音色确认依据及 `audioReviewStatus: pending`，导入不会批准内容或发布题目。
+
+导入器的锁仅协调本 CLI，其他 manifest 写入进程仍须停止；中途写入失败可能已有部分草稿，可按输出核对后重试。导入后按现有审核工具刷新受影响的待审核资源快照，不覆盖人工批准或把检查自动改成 passed。图片、文案、声音与目标设备仍须按正式发布门禁验收。
+
+实际接收、预检、复用与边界见 [本批正式资源登记记录](content/audio-deliveries/2026-11-13/FORMAL_IMPORT_2026-11-14.md)。
 
 ## 音质与播放器
 

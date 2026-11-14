@@ -3,7 +3,7 @@ import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { manifestSchema } from '../../src/lib/content/schema.ts';
 import type { BatchStore, QualityResult } from './batch.ts';
-import type { Task, TtsOutput, TtsRequest } from './core.ts';
+import type { AudioAssetIdentity, Task, TtsOutput } from './core.ts';
 /** Writes immutable hash-named files before atomically replacing the manifest. */
 export class FileBatchStore implements BatchStore {
   private root: string;
@@ -25,7 +25,7 @@ export class FileBatchStore implements BatchStore {
       return createHash('sha256').update(bytes).digest('hex') === entry.contentHash;
     } catch { return false; }
   }
-  async commit(task: Task, hash: string, request: TtsRequest, output: TtsOutput, quality: QualityResult): Promise<void> {
+  async commit(task: Task, hash: string, request: AudioAssetIdentity, output: TtsOutput, quality: QualityResult): Promise<void> {
     if (!/^(common|listen|speak|story)\.[A-Za-z0-9._-]+$/.test(task.key) || !/^[a-f0-9]{64}$/.test(hash)) throw new Error('Invalid audio key');
     const manifestPath = join(this.root, 'content', 'manifest.json');
     const manifest = manifestSchema.parse(JSON.parse(await readFile(manifestPath, 'utf8')));

@@ -8,6 +8,38 @@ import { describe, expect, it } from 'vitest';
 
 const exec = promisify(execFile);
 describe('offline audio import CLI', () => {
+ it('imports real files with a selected sample voice and preserves unknown metadata in version 2 receipts', async () => {
+  const dir = await mkdtemp(join(tmpdir(), 'audio-import-v2-')); const project = process.cwd();
+  try {
+   await mkdir(join(dir, 'content/question-bank'), { recursive: true });
+   for (const name of ['listen', 'speak', 'story']) await cp(join(project, `content/question-bank/${name}.json`), join(dir, `content/question-bank/${name}.json`));
+   await cp(join(project, 'content/common-audio.json'), join(dir, 'content/common-audio.json'));
+   const original = JSON.stringify({ version: 1, images: {}, audio: {} });
+   await writeFile(join(dir, 'content/manifest.json'), original);
+   const audio = await readFile(join(project, 'tests/fixtures/child/test-tone.mp3'));
+   await writeFile(join(dir, 'sample.mp3'), audio);
+   const sha256 = createHash('sha256').update(audio).digest('hex');
+   const item = { audioKey: 'listen.L001.prompt.v1', text: '请找到小猫', file: 'sample.mp3', sha256 };
+   const selection = { version: 1, kind: 'voice-selection', status: 'selected', decisionDate: '2026-11-13', confirmedBy: 'user', decisionText: '采用测试候选', scope: 'test fixture only', delivery: 'fixture', catalog: 'fixture', voiceDescription: 'test tone, not a product voice', provider: 'fixture-doubao', model: null, providerVoiceId: null, speed: null, referenceSamples: [{ key: item.audioKey, text: item.text, src: '/fixture/tone.mp3', sha256 }], individualAudioReviewStatus: 'pending', deviceReviewStatus: 'pending', contentPublicationStatus: 'draft' };
+   const selectionBytes = JSON.stringify(selection); await writeFile(join(dir, 'selection.json'), selectionBytes);
+   const receipt = { schemaVersion: 2, source: 'ai-generated-speech', provider: 'fixture-doubao', model: null, voiceId: null, speed: null, generatedAt: null, generatedDate: '2026-11-13', voiceSelection: { file: 'selection.json', sha256: createHash('sha256').update(selectionBytes).digest('hex') }, items: [item] };
+   await writeFile(join(dir, 'receipt.json'), JSON.stringify(receipt));
+   const command = (...args: string[]) => exec(process.execPath, ['--experimental-strip-types', resolve(project, 'scripts/tts/import-delivery.ts'), join(dir, 'receipt.json'), ...args], { cwd: dir });
+   expect((await command()).stdout).toContain('dry-run');
+   expect(await readFile(join(dir, 'content/manifest.json'), 'utf8')).toBe(original);
+   expect((await command('--apply')).stdout).toContain('imported draft');
+   const imported = JSON.parse(await readFile(join(dir, 'content/manifest.json'), 'utf8')).audio[item.audioKey];
+   expect(imported).toMatchObject({ status: 'draft', provider: 'fixture-doubao', contentHash: sha256 });
+   expect(imported.voiceId).toMatch(/^sample-set:[a-f0-9]{64}$/);
+   const files = await readdir(join(dir, 'content/audio-import-receipts'));
+   const provenance = JSON.parse(await readFile(join(dir, 'content/audio-import-receipts', files[0]), 'utf8'));
+   expect(provenance).toMatchObject({ source: 'ai-generated-speech', providerVoiceId: null, model: null, speed: null, generatedAt: null, generatedDate: '2026-11-13', audioReviewStatus: 'pending' });
+   expect(provenance.voiceSelection.referenceSamples[0].sha256).toBe(sha256);
+   const savedPath = join(dir, 'content/audio-import-receipts', files[0]);
+   await writeFile(savedPath, (await readFile(savedPath, 'utf8')).replace(/\r?\n/g, '\r\n'));
+   expect((await command('--apply')).stdout).toContain('reused');
+  } finally { await rm(dir, { recursive: true, force: true }); }
+ }, 30000);
  it('defaults to read-only, imports as draft, preserves provenance and reuses exact files', async () => {
   const dir=await mkdtemp(join(tmpdir(),'audio-import-test-')); const project=process.cwd();
   try {

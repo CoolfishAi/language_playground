@@ -9,9 +9,9 @@
         {
           "kind": "audio",
           "key": "listen.L001.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "9344f52d0078f7fddbdf75475208cabe610dd9c49d576d0b978e59c19ac161aa",
+          "fileHash": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1"
         },
         {
           "kind": "images",
@@ -62,7 +62,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -74,9 +74,9 @@
         {
           "kind": "audio",
           "key": "listen.L007.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "1d4d8de2a1884101990900106d534aa8d0782eaefd05654a6fb9624632f69f9c",
+          "fileHash": "f0dca7827ba79dadd13d94abe876695dca48ea7b55b564ddf7dbcad75caff3cd"
         },
         {
           "kind": "images",
@@ -127,7 +127,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -139,9 +139,9 @@
         {
           "kind": "audio",
           "key": "listen.L009.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "02a6bace51b9cf387ad4f3b342978020c4838b1a29f5e718fa2a871e002bd8ab",
+          "fileHash": "cbf08d264959b75fb70e810e27920e83bf1b5b3a65209e446cd47a642ff8bcbf"
         },
         {
           "kind": "images",
@@ -192,7 +192,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -204,9 +204,9 @@
         {
           "kind": "audio",
           "key": "listen.L010.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "0f97e66f11b4445f90b386986c1c1b208aa955a00ecee2028bcb0524cfe96caf",
+          "fileHash": "cb035818bd45f73ec58d1affc4af5a3f016d5974db531ccea867c8e98592d301"
         },
         {
           "kind": "images",
@@ -257,7 +257,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -269,9 +269,9 @@
         {
           "kind": "audio",
           "key": "listen.L013.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "06d617b0fd5787301ef51dd7b32f22043a301e5ed6f696c6ae42d24bc0fd17c1",
+          "fileHash": "8939c0c63564d0ed490f1d0a04c533bbe8cf037e73aef80068310d05d87537dc"
         },
         {
           "kind": "images",
@@ -322,7 +322,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -334,9 +334,9 @@
         {
           "kind": "audio",
           "key": "listen.L015.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "9976f9fd0e49eeab63eb030fa1ef6031938e5d07cf934ba92b4fc232a7550f57",
+          "fileHash": "617f53427b89d64a3d6a05d589610ed8cb601df6e91c2fbf83d4fa2d43b03aea"
         },
         {
           "kind": "images",
@@ -387,7 +387,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -399,9 +399,9 @@
         {
           "kind": "audio",
           "key": "listen.L016.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "0b5188685909275f1cdd1368dad34a952a44bd541009f27bd283316e296b62f1",
+          "fileHash": "c533d83c2ab075d55cf4ddb696d2c7eaa00cd34833cc71b367b4657f22fbacad"
         },
         {
           "kind": "images",
@@ -452,7 +452,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -464,9 +464,9 @@
         {
           "kind": "audio",
           "key": "listen.L017.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6c8d7acf0b0d0e26b1d74d72cc8e8200ab3ca19e4f688541b755a2094e109a55",
+          "fileHash": "a7c17d461727aab29cbeaaf26c42f644fd9e3d806ca7a78c7ca0c702275151bc"
         },
         {
           "kind": "images",
@@ -517,7 +517,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -529,9 +529,9 @@
         {
           "kind": "audio",
           "key": "listen.L018.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "da5d020815155b6f649cfed968cc026e4f0385735c2a5de279ac6aad5235121d",
+          "fileHash": "e98ebd1f907013d3e689814292381570e650ddbcd3206e5d031ffeb55e4c6812"
         },
         {
           "kind": "images",
@@ -582,7 +582,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -594,9 +594,9 @@
         {
           "kind": "audio",
           "key": "listen.L028.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "e6a3f87efa7e4db4cf7e01099300e5f46426c8daa4e4fd8aedc651eadfcf9cfa",
+          "fileHash": "53e1871f1298e294484ba4359c6975a4e2bdd378c315eb904025040e8937f5f1"
         },
         {
           "kind": "images",
@@ -647,7 +647,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -659,9 +659,9 @@
         {
           "kind": "audio",
           "key": "listen.L029.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "ba75f1faedfbdcf1edfa78908aea2469ed99f78a9c01a95e0b2ee64ec0c76de1",
+          "fileHash": "407e0347d1694d0c1e7674f9895489c095e2b5dc55081af3f4ca09469d9a9e31"
         },
         {
           "kind": "images",
@@ -712,7 +712,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -724,9 +724,9 @@
         {
           "kind": "audio",
           "key": "listen.L030.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6531fc364a4e455cdbd4ee9349361aae7249df393f2f16524e610c2f3e8b8b3d",
+          "fileHash": "489c36bf780c360805fc94528e3d364a8ce5dbe88f723823686bec51530bbbb4"
         },
         {
           "kind": "images",
@@ -777,7 +777,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -789,23 +789,23 @@
         {
           "kind": "audio",
           "key": "speak.S001.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b87aa5cfa8eb407406c37cd9b8ea808c4a8122b385cd7838e393068aa83601bc",
+          "fileHash": "b10f5c6e40739b1c0df8f3b2840aeb4f68837a0ea0e77a831a5073f16692277a"
         },
         {
           "kind": "audio",
           "key": "speak.S001.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "86a0e2d57a34af2d725624f56a7e9d7f65c650ce60238b2ffe560c255463617f",
+          "fileHash": "09e7d009973ff6bb1cd138d4abce486b1b82d32a82023c3bb1f7d9dc0c564545"
         },
         {
           "kind": "audio",
           "key": "speak.S001.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c0cc3e04bc04ad8363f0f0bedf03dc14617d0327ee5d30948e8656c6fadcd767",
+          "fileHash": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85"
         },
         {
           "kind": "images",
@@ -842,7 +842,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -854,23 +854,23 @@
         {
           "kind": "audio",
           "key": "speak.S006.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "43d9a1909e5e1d57706bd93c265a82c15cd55cdee7aefd299825b1142e767053",
+          "fileHash": "65859da8c84ea2656dbff883abf46f1d3c9bd7e0a22df8b6fd6da0f8526640de"
         },
         {
           "kind": "audio",
           "key": "speak.S006.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6e33f9f1004f51b3e34d4745d5f45af81bf4ae1fd447bdaa10aec6be9d9f8163",
+          "fileHash": "8afecef87a619dba574e958ed87bbaa0eda4d45f89c2ebe439c3f78158d06568"
         },
         {
           "kind": "audio",
           "key": "speak.S006.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "af06771ca6a2bc52feb265feaa2b5cf5fcd736f6ea0e30d5e18d18cdbe6171f3",
+          "fileHash": "d5ea886a4ac2a96d86695927e3cd928b6a7326dbfa219f01a51fb822f84676e5"
         },
         {
           "kind": "images",
@@ -907,7 +907,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -919,23 +919,23 @@
         {
           "kind": "audio",
           "key": "speak.S007.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "fc576efb427aa39dea2e099949591b5cfe56cfc90d0e87f2f1097292c776f8aa",
+          "fileHash": "4bfe8f5205e0311ec6e424f2531d34892bc80eef6502e7e3fd778b950e1c3ecc"
         },
         {
           "kind": "audio",
           "key": "speak.S007.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "fb1c3d41db98665510d237e3c5de18f5dddafa0363227af91313d187b31a122d",
+          "fileHash": "05fdd934640d6c586b30b694cf1ea939aba02b2b1627e44d99cd59215aef3f7c"
         },
         {
           "kind": "audio",
           "key": "speak.S007.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "40a67ddcfee0a75be433bce112a5b8aeebd8580c924d1cf32184bf1fcca61b92",
+          "fileHash": "f4a9fb9374907043efc31b2fdadc3d45726528446f58f00240a55e0680464ae4"
         },
         {
           "kind": "images",
@@ -972,7 +972,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -984,23 +984,23 @@
         {
           "kind": "audio",
           "key": "speak.S008.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "cfd1cd929e00df149f5382e66a092f1fa1bd8db0f2e9bd910a8894918452eda7",
+          "fileHash": "499298862cd3ca8e196ba8a46803996b66f326407fa7d4206772af2d7aea7260"
         },
         {
           "kind": "audio",
           "key": "speak.S008.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "cdeccc097a40aa5b74483780ee4076677980df90f4eadc002beb7ad0fdbbbdee",
+          "fileHash": "51b0b2f01b2a953851c7de67656e33842d57a2b63ef47efa20899807f8ffefb3"
         },
         {
           "kind": "audio",
           "key": "speak.S008.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d2c997d5192ba89c8c0bb6802ddaaefa922faddd967c963972eecf6ea7e58e94",
+          "fileHash": "9c69ab614c9f7cbf09cb1dee98f10611c9ef086441879d3fb9b1b3270275ffb2"
         },
         {
           "kind": "images",
@@ -1037,7 +1037,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1049,23 +1049,23 @@
         {
           "kind": "audio",
           "key": "speak.S010.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d1108e314cbf2f01bd2dea0ae4e0fc6e2b04e09132eaa33bcefa96ac38c0bb9d",
+          "fileHash": "0005be950d848688385069c88e3a39b9bda69c1cc14a74313dd1132bd570a9c5"
         },
         {
           "kind": "audio",
           "key": "speak.S010.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3441b0ba8c1e943e4fefd66a38978bc8fdef8c7c48e8624e2be07587ea908ec4",
+          "fileHash": "44b18e660ec2ec4873144d0d185716b1196b34496ef7ebdde5081b41e5d83dab"
         },
         {
           "kind": "audio",
           "key": "speak.S010.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c785a975faa228259dd90b8a76ca602e3f3ecf152c0635e7a23c08cfc417e7e4",
+          "fileHash": "7c0ac3d2382e36cdf56b68744f5d482e7f181b5d29fb6cb67793b8a6115de32c"
         },
         {
           "kind": "images",
@@ -1102,7 +1102,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1114,23 +1114,23 @@
         {
           "kind": "audio",
           "key": "speak.S013.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "e02e4cc49be49d92cae6671e2b1850a0951aa2b23d09e879677233ee09930442",
+          "fileHash": "0cd292f6c59835115588bea701439af1b68e7ad1dace5f9b4f29a19c77e9d8b7"
         },
         {
           "kind": "audio",
           "key": "speak.S013.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "da5f44310f4bc24318d5907326221d2142633be3a5747945ef04a464929aeb64",
+          "fileHash": "65b4a1513d5f8384ea649c0723be32256dc1ed3cfb60550349dd8c10ad2bc132"
         },
         {
           "kind": "audio",
           "key": "speak.S013.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3aeb077914324bdf9b513205d02ade0e1a2fbaadc7f2f4547ea73cb22af7d58b",
+          "fileHash": "6c922d57ca670668ede2c0d6ae9827d642a7bda5697a53c62e7536a0f2602d43"
         },
         {
           "kind": "images",
@@ -1167,7 +1167,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1179,23 +1179,23 @@
         {
           "kind": "audio",
           "key": "speak.S018.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "87cc00e412ebd344b959f15a2626739b273b6cf5e9cbb4183fafd8ced3ff74b8",
+          "fileHash": "9f0a0ce7fd2bd8776f31414cc8dfbab7e0ab221cdbc3dc50fb21b3d8267bd673"
         },
         {
           "kind": "audio",
           "key": "speak.S018.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c92582f6e9cb7ff1c7e5646e9c53f20f159b677e7568cdfbf1a80c4d84665879",
+          "fileHash": "4059a22936d5e0c407b0a42eb8fb912d3332f3b5462358ca44aa362abb885877"
         },
         {
           "kind": "audio",
           "key": "speak.S018.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "5783a2fc4875786307d5e49da3e10510f89c6f072e6394831a5f419de79b1cc2",
+          "fileHash": "9b90d2243791e87bc6eb8b0c6a89df058bdd15c9601cc39aa69de2db495cf84b"
         },
         {
           "kind": "images",
@@ -1232,7 +1232,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1244,37 +1244,37 @@
         {
           "kind": "audio",
           "key": "speak.S019.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "179462abfdf5492bc6e4f92ee5e1d080faae7eb93589a14fabb1b92268bd6262",
+          "fileHash": "92dd598b916ef07ba8f209ad14cc6e0abcb67f5d81b52c96274120fd234751ec"
         },
         {
           "kind": "audio",
           "key": "speak.S019.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "23031b2f3a3e306bb368d49141479b5ac506af1adda38f76b9790a8c5a8f3387",
+          "fileHash": "18f3f0b2b64f39031c65fe4e42d0d13f5b6406039e8375c90edf4af6dd859b5b"
         },
         {
           "kind": "audio",
           "key": "speak.S019.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b8523be48c0f7bc4f2cb164e406cc59289d6567c1206215e0f11e93ce3e65fe1",
+          "fileHash": "7d8dbd65e50b98c9905260d358f9d030828a51318e23a7df348081c9442fd12b"
         },
         {
           "kind": "audio",
           "key": "speak.S019.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "87ffc716c631337995f604f33fcc9134fb192aff48ed3926db32fb62e13a3107",
+          "fileHash": "d210ffecf8992e4025b7541f7095c15baf2325fd1d94732afaf67b49c30724eb"
         },
         {
           "kind": "audio",
           "key": "speak.S019.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b8b14369655599aeb15af1c9eda9ac6e6e9e493924361e5b35496fa48f057cee",
+          "fileHash": "4993ac573c06efbe8eca28b0d472aa4d5e383f89addaeedf20f69cf72ff21fe9"
         },
         {
           "kind": "images",
@@ -1311,7 +1311,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1323,37 +1323,37 @@
         {
           "kind": "audio",
           "key": "speak.S020.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c55d56fb48c406bb13487ff7877804f1903ff940c851ccffc0096e9abc2220e2",
+          "fileHash": "6031a56e7caba2de33446c9e3ff00790cbbae03d8e4b57452c030cbe3e69658d"
         },
         {
           "kind": "audio",
           "key": "speak.S020.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3e83e342f5fc8b482a7dc8cd8a852771cd4c193b82e72f33bae7207cade385ac",
+          "fileHash": "c14530d8bfd69e8c2463c0b17811856b749967c5086900cf38dfb7172cd04627"
         },
         {
           "kind": "audio",
           "key": "speak.S020.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "dcbe1f29845bf0079195b258a07629fa649049836e51e40b8a7e1bc2047a3835",
+          "fileHash": "d5f625771a827ce324a4218254eecb02042701d9d3376f80c9d5129b89adc546"
         },
         {
           "kind": "audio",
           "key": "speak.S020.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c2dc6ff3a9b472112ebfb37e2d8c493cae5f379f1cbd77b7267c06d02d4c637d",
+          "fileHash": "8a42262eab6ec055c092b11174392f1fe819369f9d016fcd8deee79c966bbfbf"
         },
         {
           "kind": "audio",
           "key": "speak.S020.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "1a528b2a6b40ae4c05a62efcd4bf4147cb692af9aae24a34737bc8069a0a8180",
+          "fileHash": "d34cda2ef28452471c3bf2dafa2b35558a4844911711d5025cfc859159b449c0"
         },
         {
           "kind": "images",
@@ -1390,7 +1390,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1402,37 +1402,37 @@
         {
           "kind": "audio",
           "key": "speak.S021.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "f039a8e9c642874f3e7d4085df8666786b7edf91722f8eacba3e17822beb671d",
+          "fileHash": "9ba59cd377150ca7c0bb042acf941fa278d74fe80727bfd972b433277b59c918"
         },
         {
           "kind": "audio",
           "key": "speak.S021.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6e0b27a677867f2ae1b284bfb25ddf1ca52a323e86c1dda48a11646d7dd1af40",
+          "fileHash": "6a9aea0398604fdc0c936c2a8d36a812ed1f09d23d4752c1b552e597657aa08f"
         },
         {
           "kind": "audio",
           "key": "speak.S021.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "46f22aacd4035a77c10b7b84e15b39ced695d9e7aa7056e7d85e4bc5a82c0a45",
+          "fileHash": "895761808a0af9d329c803e8a45c5b4b8f083dfac06322d958e4db118cd71e2f"
         },
         {
           "kind": "audio",
           "key": "speak.S021.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d0136c5a224450dc91dea010fe4c3949e0089eebb5a6df09b330c5d17075a1c8",
+          "fileHash": "db5650e65d506af149fe730d16dba7d89f609c2afbed72e3cc9dfeaddb0984a5"
         },
         {
           "kind": "audio",
           "key": "speak.S021.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "4998be98c7da4a4e6c8d113a75aeb58137a2df75faa0a3aac7af5efbced09fd2",
+          "fileHash": "d4c7a1da1d00bcb3d7428fcf58cdebbd174f1e1b3e8a43ec3d4e4264d8165fd4"
         },
         {
           "kind": "images",
@@ -1469,7 +1469,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1481,37 +1481,37 @@
         {
           "kind": "audio",
           "key": "speak.S022.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "694427ef4aadabc26e08c4a795e75d53b5352146f1febdb500488f1fa9c398c6",
+          "fileHash": "23b5aafe7ec482916c83f01e9983b8cecaff0aa211a324915d6bcce1a960cbbf"
         },
         {
           "kind": "audio",
           "key": "speak.S022.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "24736b9ac339c6cbd3250f021af49e3f8b6f21bbd35d60218e6e4abddd23cfaf",
+          "fileHash": "099826c3f4ee63afe450ccbc93029b2b8090f19fbdae4a30c693750f6c2d33ec"
         },
         {
           "kind": "audio",
           "key": "speak.S022.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3ef7f6b797ab3388c922b98c5d1004c6e9c6e160a9859716c7daa7c625ff7338",
+          "fileHash": "96f37d220267d3b115fafb430ac2b2a49a234387023f1ec6e5236eee5b469f5a"
         },
         {
           "kind": "audio",
           "key": "speak.S022.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "1d7630d74a79cdc5edfc1107d742cece37de40a1ad5dafcd9c23dcff6628494b",
+          "fileHash": "fad81d5ea152ad2484401d8aab21a2ead2df2ed9a056b83acfdf5de33009bf84"
         },
         {
           "kind": "audio",
           "key": "speak.S022.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "4628604fc0e3bb2df68dc464c316d66bf2d50cc955ee9b12097fc056dc957746",
+          "fileHash": "e07c34641947a3e35484d7b1e7d370490ab2eec514ba2ecb6182b7dab6150370"
         },
         {
           "kind": "images",
@@ -1548,7 +1548,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1560,37 +1560,37 @@
         {
           "kind": "audio",
           "key": "speak.S023.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "18db935eda1cab3623afac324d0ea4fc3f02b985911b9f96d648ff52be9a3ab4",
+          "fileHash": "a14061b74d25cac82ed2cc2640cfbdca7dcba957b56a3dc89ff3e7e041194bfa"
         },
         {
           "kind": "audio",
           "key": "speak.S023.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "f33917cbc243430f13a361b1ada8416a715c70e092d0964a7ef310d1f287a403",
+          "fileHash": "93580d6f22604868f5c3da2d76a338512216f6f6d8064e76900114c22e844d77"
         },
         {
           "kind": "audio",
           "key": "speak.S023.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "2471a44f2667e3ef8973421b7a95b907113c881101ebd2938ed9f6f8315f3b99",
+          "fileHash": "6c49eddd39eff1439b618bbbf893eb7dc2a71c955d64103b2bfb4697b265a3b6"
         },
         {
           "kind": "audio",
           "key": "speak.S023.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "32d4e67825e936424c51de67c0ec0513c6ac526deb178ef7876c50cadd62973f",
+          "fileHash": "d1d9f814207f425106cedf16b2110102f4e55a63d602546ee8453827b3516480"
         },
         {
           "kind": "audio",
           "key": "speak.S023.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3d2ecc18aa866a9f9938fbaaa075832cd21347f8fb1c84a91f6939c0b0ec9b79",
+          "fileHash": "52b50cfb6f2972ece6bc314839cfc63aa45651faf4bbceecacbed09b1e8459df"
         },
         {
           "kind": "images",
@@ -1627,7 +1627,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1639,37 +1639,37 @@
         {
           "kind": "audio",
           "key": "speak.S024.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "be415154be36588d39ed826c9f1bf5578380ef4b8daf98e72a5589fa3a4ea645",
+          "fileHash": "07d70059f0576b08565a45073c5195fdb8b4d72616b09b26b4bbb51a65b9c95f"
         },
         {
           "kind": "audio",
           "key": "speak.S024.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6456df3895353b00247b1bbb959816cb0d8afe2efeb46aeb61f10308414b2270",
+          "fileHash": "6e8a4257ff009ed0bc21cd9eec80617b369a3c9655e61133db6b44e69c58e4db"
         },
         {
           "kind": "audio",
           "key": "speak.S024.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "23c25959e177760a139fc37dde158d4257f9359fbb17000594c939823b90a80f",
+          "fileHash": "aeaf48d09a7d60de90f34d7bfbeb43e4bf70d61bbe511e6cc5703ca2d7b5443c"
         },
         {
           "kind": "audio",
           "key": "speak.S024.turn1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "02b26e6018950c65a3091e03f04f1b56527eb9606a883a94cee3525c5daf9562",
+          "fileHash": "63cd0ad1f06d624bcf9850cddf6f0e07c9f136c82a4b314fcf70191117c77294"
         },
         {
           "kind": "audio",
           "key": "speak.S024.turn3.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "81c3f92df45aea9b0b08262fa43a7bca5b57205e1befc90355f6168275c625fb",
+          "fileHash": "7f65884224c43c1ab2669b7894a5bfe0abe682ed2e99280f2b28042c933bd62c"
         },
         {
           "kind": "images",
@@ -1706,7 +1706,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1718,16 +1718,16 @@
         {
           "kind": "audio",
           "key": "story.ST001.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "197ea600a57de1cb605fbcb63171b7065bf0910a6f95940749d0394f0c925f35",
+          "fileHash": "b25654340b06932a3f057d3fbc2d127be3e3c890d27bc72dc8e8e5571d6d33c3"
         },
         {
           "kind": "audio",
           "key": "story.ST001.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "7dcd62f1b54baf90c15f1a421b1ce0d3e03e883f6b9993ac0288f805c834008f",
+          "fileHash": "1104decac3cc3605c2b496459395d0f553053fbb25d1d7d33df239ac51be1545"
         },
         {
           "kind": "images",
@@ -1785,7 +1785,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1797,16 +1797,16 @@
         {
           "kind": "audio",
           "key": "story.ST002.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "88d09c045ceb575165c911dba90aa7790db44d344d85ffef7911d0cc829ee268",
+          "fileHash": "f7840e404acc237071213a72a95a1236b74dbe9f90e50d7af0c584c472e61541"
         },
         {
           "kind": "audio",
           "key": "story.ST002.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "109980d79e05cd980df23a82b720e66d3aa77c63201bf5728c4689c19afdae0e",
+          "fileHash": "8fd917157b71b0c6eb7037ad2968cbd25765672ef56b9f9dd2e83d4c447825c0"
         },
         {
           "kind": "images",
@@ -1864,7 +1864,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1876,16 +1876,16 @@
         {
           "kind": "audio",
           "key": "story.ST003.model.v2",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "12fd53b5b191367cc00e459a023a8e33b5ae09b9b4ea4cade7a52cd5e96b7775",
+          "fileHash": "a2721a9761849bc099c6ba01572b2dffa735a71d45a2663b69e8f0130b860627"
         },
         {
           "kind": "audio",
           "key": "story.ST003.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "41bd340cf1dbc9a96037fb48c745dcc119f3765157561cdb155d48e910063cf3",
+          "fileHash": "ddc33dc410bf98d8f902cb5b964ce1a9fece57f2cd2027fe8104676262056539"
         },
         {
           "kind": "images",
@@ -1936,7 +1936,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -1948,16 +1948,16 @@
         {
           "kind": "audio",
           "key": "story.ST004.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "8e681012cfc6d3d23745a1b17de09b6354a1601fe4a4457919a5a23e57f7a6b8",
+          "fileHash": "a96ea5c070201ab27b2456fe302953a5b192cf03e0acbb68b5edd79af19e0e7a"
         },
         {
           "kind": "audio",
           "key": "story.ST004.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "311099f968d4280272cfd561d5e398024ba91da14733c23c014cc53d6773a5f1",
+          "fileHash": "6c1a35d33708e5973cb4a1133673d985ef262c99d79faed2fc4ef60bdb692dba"
         },
         {
           "kind": "images",
@@ -2015,7 +2015,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2027,16 +2027,16 @@
         {
           "kind": "audio",
           "key": "story.ST005.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "9289d90f186b622f3c7b11a7347256b04d7e4a5b2f8210bfe1432787922a6774",
+          "fileHash": "9b4ff0e145ab548d4452c7ddf4012c2b656f414e64cfefa40a73028c17fae0fd"
         },
         {
           "kind": "audio",
           "key": "story.ST005.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "78e6ed7741e5ea7425c1f6be714522b521753052982dc8fedf157e58e4010ebe",
+          "fileHash": "b6069a8b185ddba01a39bba6ea4e243b0bfa9f099d8a32ef865e17c7fdab0edd"
         },
         {
           "kind": "images",
@@ -2094,7 +2094,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2106,16 +2106,16 @@
         {
           "kind": "audio",
           "key": "story.ST006.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6005ed68ea03df7a77cc9f35e99399644a21f248cfe5b19cb02e95d57bf929f8",
+          "fileHash": "45c8ffe259cd7fb83a54e6b179f8c800a2c073d155746bda20afa1bd7e6c34f0"
         },
         {
           "kind": "audio",
           "key": "story.ST006.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3e68c36c3122e06aad6df8dc698ff1fc856552db01154d9562d9431c17d8c05c",
+          "fileHash": "015710c41c52100db532becffd5bfd82d54d74e378e1def58fa2dfeb60d0512a"
         },
         {
           "kind": "images",
@@ -2173,7 +2173,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2185,16 +2185,16 @@
         {
           "kind": "audio",
           "key": "story.ST007.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "9d179f5e0d9cd626498ff9cfd98447364f0ba1a7a4e0ef86f46ba9e2573bfcc5",
+          "fileHash": "2da0aa3280a69f8e48018c9fb226202ed31547d1da02275c40087c73731ecb3d"
         },
         {
           "kind": "audio",
           "key": "story.ST007.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "11b589a03636e64443e80a8ab0edebc3cb5b4e66240bd212083fa44c21cf15a2",
+          "fileHash": "11525f6e45c438c4bc97e0dde3fbe18834b87c0b9c1487047ffd88d3dc4504f3"
         },
         {
           "kind": "images",
@@ -2252,7 +2252,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2264,16 +2264,16 @@
         {
           "kind": "audio",
           "key": "story.ST008.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "f7044f67f3e6e9ae8711425076b7b5ee8170304c27c56e2144b5940320bd5763",
+          "fileHash": "831300dc68fd56014340f528f28ace962e91998e428305b92017825c387bd841"
         },
         {
           "kind": "audio",
           "key": "story.ST008.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "1cc05e6eb1d28248d5810c6b907ab0c37688dc050bbd0f19220d35aacfe9f018",
+          "fileHash": "27d4acd0ceebcdb77f85b3a9fe7ea4231bca7e9f603420eb95ac91687614fd18"
         },
         {
           "kind": "images",
@@ -2331,7 +2331,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2343,16 +2343,16 @@
         {
           "kind": "audio",
           "key": "story.ST009.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "766199a76b811a06254f978b987979ccd03811b3cd359741b8c6481091f41eb7",
+          "fileHash": "c5779c5e6b823b1f428da3bc9612424408d5c32f5f8f5dabe0a55104da839333"
         },
         {
           "kind": "audio",
           "key": "story.ST009.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "26b8b0a83139ee6235aef0f196cb807b283af64daf78472d8abcaede6d1ac6ab",
+          "fileHash": "94767f6bc7f0eb46b8ed69efa9fe963ecbf7cd943a4c3882e15f5aeed51480c3"
         },
         {
           "kind": "images",
@@ -2410,7 +2410,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2422,16 +2422,16 @@
         {
           "kind": "audio",
           "key": "story.ST010.model.v2",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "768f187a994821a34d70860f8fb512a5cb0b4faa5979bd9ec2e4c37b9aef28b7",
+          "fileHash": "202876abbb5917a686833606ccfa787fcdab003309a0270878dc33f23ea7a5f8"
         },
         {
           "kind": "audio",
           "key": "story.ST010.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "faac47229c8eef25ce696b97d100c174ab8eb868968e4f95a297d3092fc433b6",
+          "fileHash": "6fef80b86cf72813eeed34ee187ef46ad0ce19ea9531e04e51843d2562cd4e76"
         },
         {
           "kind": "images",
@@ -2489,7 +2489,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2501,16 +2501,16 @@
         {
           "kind": "audio",
           "key": "story.ST011.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "8f073868b31b121ba3cc5d6b44718ba83c32d048b83e131cb3899d499d8adfb6",
+          "fileHash": "44c3309a3db430b1fa0b95de0b1e867e1b4f0aa12bc6cd6d84b09f4f5cf8afb6"
         },
         {
           "kind": "audio",
           "key": "story.ST011.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c1b41c5654bdd267bf0f3f1c74a3dd1d60df1756e43390871322db3e749c19a5",
+          "fileHash": "df2a4d8fde385597abfd409c49dedbb3501d9841edc134513ab027a61d8c53cf"
         },
         {
           "kind": "images",
@@ -2568,7 +2568,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2580,16 +2580,16 @@
         {
           "kind": "audio",
           "key": "story.ST012.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d89cb3317c230a22aaf5c816d61a979f7faa3d6d9207d93f08e7defef7ea9d11",
+          "fileHash": "52255c6b7a23bfeacba01e7308d9d665e4e49f0f15b771cfdb34e1bb1ec42dbd"
         },
         {
           "kind": "audio",
           "key": "story.ST012.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "cf6294e5a1675bbad1ea923de03001472e439969dfcca99b04794d9a5169e3fa",
+          "fileHash": "c537107f177525fd81204f8af6a533fcaa4b570193357874ed997d534d4a1384"
         },
         {
           "kind": "images",
@@ -2640,7 +2640,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2652,9 +2652,9 @@
         {
           "kind": "audio",
           "key": "listen.LA001.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d7391e924046188012874f55488af92d1793340c0d5a8de8253397fac94eeb61",
+          "fileHash": "72df7c6935ede695161754a28ed0745540a48fa2b60a732bb8e8217ad2be2091"
         },
         {
           "kind": "images",
@@ -2691,7 +2691,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2703,16 +2703,16 @@
         {
           "kind": "audio",
           "key": "story.ST012.model.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d89cb3317c230a22aaf5c816d61a979f7faa3d6d9207d93f08e7defef7ea9d11",
+          "fileHash": "52255c6b7a23bfeacba01e7308d9d665e4e49f0f15b771cfdb34e1bb1ec42dbd"
         },
         {
           "kind": "audio",
           "key": "story.STR001.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3622fc9a09e8918282302521f5a3f9de323d659f1743061ae74a9b2f0846280a",
+          "fileHash": "38ee8dad8f489adb8305eac70fa40d5292fe8b3a0fdb74cf2a0c71c8da0588a4"
         },
         {
           "kind": "images",
@@ -2763,7 +2763,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2775,23 +2775,23 @@
         {
           "kind": "audio",
           "key": "speak.S016.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "0199a8eabccd9f9a1d2de89d709aba909770b89e7afdee2f333c27fd45386fd4",
+          "fileHash": "f4443698ad42e48576672a6cf0bd8bcb6b2101a1bf67b00e28e75933b0c63460"
         },
         {
           "kind": "audio",
           "key": "speak.S016.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "4502a723473aa7ca9367a22582aaa65b04133d3687b175f28400cf246ea7a53b",
+          "fileHash": "cad55cfc15f0784aea300b319cb43578070bdedb5b31f3272c08678205c0a865"
         },
         {
           "kind": "audio",
           "key": "speak.S016.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "5f8023ed9ce778137188c51b49ef25b2d48031e818810abbf3384ae2b1181d1a",
+          "fileHash": "dfa6ec2acf191d9b89f060a9575dd12bce941948dd8ca8297521f75cdded0e71"
         },
         {
           "kind": "images",
@@ -2828,7 +2828,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2840,23 +2840,23 @@
         {
           "kind": "audio",
           "key": "speak.S017.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "7673a934d5611db3c1ed04e92452900c5803e84f01f9c020293dccbe157252bd",
+          "fileHash": "ef34a7bd62a0d85b8bce4bacb0013a7babb7e0085ef5b7a0840ae4920f9e704a"
         },
         {
           "kind": "audio",
           "key": "speak.S017.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "4f4281138687a5426f67dc98a01df6d9963d245dbcbbf1a889837d30e988d229",
+          "fileHash": "28083880f86a8d51046d80c0ae2b1c803e5964de81bf4de1e05d562b2478bc49"
         },
         {
           "kind": "audio",
           "key": "speak.S017.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b92d29c54b6b36b273ea054513bf82e49ab21ba9ee793500a31189c6f2da9f02",
+          "fileHash": "debdf013ab340fe51f42ac0322f16abca08ac3fe4701307cf3fb56d3b847af23"
         },
         {
           "kind": "images",
@@ -2893,7 +2893,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2905,9 +2905,9 @@
         {
           "kind": "audio",
           "key": "listen.L002.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "111bf5962c241188f97fe85640b649b348175bebf717c0a95128ed721aa3ed65",
+          "fileHash": "2d555f5fc2212dcd5db52c6f6280f6ec0d5d8db5884896e97cb6e1a0329597ef"
         },
         {
           "kind": "images",
@@ -2958,7 +2958,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -2970,9 +2970,9 @@
         {
           "kind": "audio",
           "key": "listen.L003.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "9eefecca0ab244713ac84c88a54386eae28262b78fc4f526a9780d0ceb32c43d",
+          "fileHash": "ec222bb97e2d1b6a2dc9038c7d24d7ee88f4ba9a17ae5b3c07046155158fb3b2"
         },
         {
           "kind": "images",
@@ -3023,7 +3023,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3035,9 +3035,9 @@
         {
           "kind": "audio",
           "key": "listen.L004.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "321444da4759728fbea494657996815df1cdb6ccbcef190ccb1e75f6a2db34fe",
+          "fileHash": "71fe5e8185df9f271ccfc1b6ccba4ceb5065bba2b7c5469e20e034cdcfc8b580"
         },
         {
           "kind": "images",
@@ -3088,7 +3088,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3100,9 +3100,9 @@
         {
           "kind": "audio",
           "key": "listen.L005.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "334951b045ea71f920dad9032a7b148cc7c58acc67042829e8527f6a30eb40e8",
+          "fileHash": "89ab68714663dbf41130811fcab5b326071c5553315cd3729f071de14ba6ff33"
         },
         {
           "kind": "images",
@@ -3153,7 +3153,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3165,9 +3165,9 @@
         {
           "kind": "audio",
           "key": "listen.L006.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "d2a4b3a1d3b1964002c0a3f3991328499f1ca833595a69acb40588a31d3c59b5",
+          "fileHash": "3f274cfa7621b473fe3e8a3d9214d28d6f480eb2e56caf71e54d161fddb33bb6"
         },
         {
           "kind": "images",
@@ -3218,7 +3218,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3230,9 +3230,9 @@
         {
           "kind": "audio",
           "key": "listen.L008.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "e53d4ddeb050dec6290310248a5a922ba052ca05b00dba822d7e8bd608e6d684",
+          "fileHash": "cc7e4909a65af73f44dcdaaf2c5663eeec8a23547a5b55d8cf46208bba624cf4"
         },
         {
           "kind": "images",
@@ -3283,7 +3283,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3295,9 +3295,9 @@
         {
           "kind": "audio",
           "key": "listen.L011.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "55fc0f2284116af333315b4ea616260fcaf0a3d83cbfa9433d5ae95e3f1da828",
+          "fileHash": "b7ab00c5a6871030acb16c094e30a6f68f4408da35854c1f7aa84f6aaa0c5c1b"
         },
         {
           "kind": "images",
@@ -3348,7 +3348,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3360,9 +3360,9 @@
         {
           "kind": "audio",
           "key": "listen.L014.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c7cd428826c38887705ae69344a413c1fca4db0f3ca55d29baf9f907a91c5b55",
+          "fileHash": "8f504cb11f96ff0f7cd8334da0b11c0a6ac20c528c22eac3cec8822f1c52b2f9"
         },
         {
           "kind": "images",
@@ -3413,7 +3413,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3425,23 +3425,23 @@
         {
           "kind": "audio",
           "key": "speak.S002.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "ca1b44ae9c41cd6e2127d970f40618a0268ad600905bd51f5e2d409e01040288",
+          "fileHash": "46e51a89e598674015b2fdbbbc0648e582f8b93a816bb9f43e8374dc93cf2c46"
         },
         {
           "kind": "audio",
           "key": "speak.S002.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "a9df834804aa459206e6363dcb1d00da89aa618b21eb2325a2b9dca7180a5bb2",
+          "fileHash": "76a8a1c864782d758983eddc6fc4f0cc55219fd95ee6fa8bef9066e14b174d96"
         },
         {
           "kind": "audio",
           "key": "speak.S002.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "a3272cb2721130013d99bec7d6c86590f6faad9e482a4eb90d6697c441f2a572",
+          "fileHash": "f1a60f2ffa26bae398cc86d09e6d6c88003e4fc7d1f8f25ff058c7d432ba9afa"
         },
         {
           "kind": "images",
@@ -3478,7 +3478,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3490,23 +3490,23 @@
         {
           "kind": "audio",
           "key": "speak.S003.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "46b83e8f1cda312fde19c37727c4b11219e1f49c20d1eb13bedc04aecfa9b4bc",
+          "fileHash": "5b2da4c1e2536b9ed6a09b40c059f7f815a541f37d1a09406764917fdc134437"
         },
         {
           "kind": "audio",
           "key": "speak.S003.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "193129c2cb7ae7c04b797eb5607986060f46098d818a246939718f314cb1b3e3",
+          "fileHash": "de3e3b5aea05bc5076ed7e980f1550356b774d72bd3d0d0fa17ce364264f6faa"
         },
         {
           "kind": "audio",
           "key": "speak.S003.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "bfb2642b27b8c11ea66dafbf37b46c7ae671af65ce319ef2612d471ec577c550",
+          "fileHash": "001540c62d47efa59bfa38354854a937fb61e0c90c35f648da55d14f98269b9b"
         },
         {
           "kind": "images",
@@ -3543,7 +3543,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3555,23 +3555,23 @@
         {
           "kind": "audio",
           "key": "speak.S004.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "816e88b505555eab8d5cea5fedd9e37e5942d0811eb6320d57356603c7f1b656",
+          "fileHash": "9db1a9f7d0a61086982cd4d01b334f9c3429fc386e628a570dcf37756748d39b"
         },
         {
           "kind": "audio",
           "key": "speak.S004.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "ccba502d881101e983adb0dd6453518bac67af18313babf356b7395796ac6d6a",
+          "fileHash": "3b99ead6be601dc3d76cf1c7ba8748aeaf048751ac92819fb45a62290b915803"
         },
         {
           "kind": "audio",
           "key": "speak.S004.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "938e3e1cceb19dce63e598b2c2604f5fe8664575ef85d0843fb1db873218032b",
+          "fileHash": "cedc872d20e9f2518e7e60ed139b31036367fb7d0831eaca277914f718d3e1be"
         },
         {
           "kind": "images",
@@ -3608,7 +3608,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3620,23 +3620,23 @@
         {
           "kind": "audio",
           "key": "speak.S005.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "997c8f85ca95f2ddd623a815385a3d3ab3b29faaeb20c28a7b2866fe6368ea02",
+          "fileHash": "de9eb48006c2cfd2acf5df54d79301922fc0b7c78216d684e40f040f8dc245df"
         },
         {
           "kind": "audio",
           "key": "speak.S005.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c72bfc964ad1eec3f05b3693d298ce1490b2099a53471c38d71bcd12d8ebbbb0",
+          "fileHash": "8faaa081ff800f6cb39e4db7594e8d3cea8e0a4bc4adccd680c4c46de5b3309d"
         },
         {
           "kind": "audio",
           "key": "speak.S005.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "ff48f3ba43f2532dda41738697fbfdbe9b9a3cf4401befc11d5759482b910e16",
+          "fileHash": "635a39bab6044596638aeb209ea7207a477168841322a55e475cba3cba2c9358"
         },
         {
           "kind": "images",
@@ -3673,7 +3673,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3685,9 +3685,9 @@
         {
           "kind": "audio",
           "key": "listen.L019.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "c4483b6b21054179d2a7e3a3d2ec2f8dec4143547385fa1880b0b4a0e781b892",
+          "fileHash": "7f7464c920218f3be446d8f13d9f73fe90b9603395d4737fec552688f1596a56"
         },
         {
           "kind": "images",
@@ -3745,7 +3745,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3757,9 +3757,9 @@
         {
           "kind": "audio",
           "key": "listen.L020.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "4dae5adc3df7a0136b8832512696164aa56c1f486f0b25c5566bb5cf45f27feb",
+          "fileHash": "0fb9dbd17fc9ba21c6cde5343a58744f0c54d9cf6d114b094a32c4ff1e9c88ff"
         },
         {
           "kind": "images",
@@ -3824,7 +3824,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3836,9 +3836,9 @@
         {
           "kind": "audio",
           "key": "listen.L021.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b45bd6e5eddba575950a9c607f66c34734f32563ef9512b1927f57bd83c061e0",
+          "fileHash": "64688f7f37f35008a005ddecabac706dbafa9a5b86bbc7374dfa85f9af6641bd"
         },
         {
           "kind": "images",
@@ -3903,7 +3903,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3915,9 +3915,9 @@
         {
           "kind": "audio",
           "key": "listen.L022.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "b52c7ac25003ec3e2929c5678b86f476687e2dffdfdc3d42214dd411c357f89d",
+          "fileHash": "1532b9b3477b4c73603ac10327118c8e6251b9eee351da78aa02abafc8183cc9"
         },
         {
           "kind": "images",
@@ -3975,7 +3975,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -3987,9 +3987,9 @@
         {
           "kind": "audio",
           "key": "listen.L023.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "521d643d4aee4c2ce706be983f21d14cb4c7691324935daec66de6ed67643c1d",
+          "fileHash": "ec298c1eb38d307eab3dcb0b95a64ce3d2221191439b11bdf6e09b7292dddc8e"
         },
         {
           "kind": "images",
@@ -4054,7 +4054,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4066,9 +4066,9 @@
         {
           "kind": "audio",
           "key": "listen.L024.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6b021d31698a165d38f160b8f05ff03cb491a794903b3e40fb1a19697483c34c",
+          "fileHash": "93afa0f3f2e74d6441f239d0a43a4e4b2ec600c09217c9b48cf25ad0aa807fa0"
         },
         {
           "kind": "images",
@@ -4119,7 +4119,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4131,9 +4131,9 @@
         {
           "kind": "audio",
           "key": "listen.L025.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "7374f5a15971c188bd536431d75f75276c7ee89dd08f23d4359e047edb958017",
+          "fileHash": "84d418035546c5a5f06054e1cd9ea2b7dbd1e1df00a804e96ba3d9b76d4fcc25"
         },
         {
           "kind": "images",
@@ -4184,7 +4184,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4196,9 +4196,9 @@
         {
           "kind": "audio",
           "key": "listen.L026.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "6d1b762d579a2cf445980a5f8fbc135f5f957336abfd96c5830d7e64d1305240",
+          "fileHash": "69177997589f95538c98258fb5810e40dfdcc68d99c508188c92481e2a3faa04"
         },
         {
           "kind": "images",
@@ -4249,7 +4249,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4261,9 +4261,9 @@
         {
           "kind": "audio",
           "key": "listen.L027.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "74997469edb94ffcb482278d35037fa25b55e5a6bb5dbf7ed664fde029275c70",
+          "fileHash": "f628ef1062e9e74730bc51adefa88e7167f0bb3bf05bb1a077117bc2fb2d62f6"
         },
         {
           "kind": "images",
@@ -4314,7 +4314,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4326,23 +4326,23 @@
         {
           "kind": "audio",
           "key": "speak.S012.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "77bbf8e415380fc1d19b584049563343996e5c9cba5ebc0acded125df44310ab",
+          "fileHash": "0f0ed392be6d91c20cfcd94be715bd8591415b48dca9f3b9cd20b497c17787e3"
         },
         {
           "kind": "audio",
           "key": "speak.S012.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "40f2d49453ec0e934090d6e3ff34291702583d27430b271a87a73503799806d0",
+          "fileHash": "ce2bb0ddd7816b9b077af33544363aeb5e1b8ca1e86bbb03adb11ca0c28b03a8"
         },
         {
           "kind": "audio",
           "key": "speak.S012.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "11829e9253a2afafc5a69f755db78f77a2819469fe4b5a5feb9a290e19eeed4c",
+          "fileHash": "f8a2006add1005328180c898696c325987ef5479cc8c3b9526f241f5a59d44ff"
         },
         {
           "kind": "images",
@@ -4379,7 +4379,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4391,9 +4391,9 @@
         {
           "kind": "audio",
           "key": "listen.L012.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "400e158d4eb1b6b71bcf9d79986b965ba4497577d48390448181e25f5b9feac3",
+          "fileHash": "8b564721d653f4a3fcb87551c2c947d103b7814c1c68dc708b1b40be83846664"
         },
         {
           "kind": "images",
@@ -4444,7 +4444,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4456,23 +4456,23 @@
         {
           "kind": "audio",
           "key": "speak.S009.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "f15efeb8d1b884a80ca9d6e7ebd6e4d2aac07a593c705fcc1185ddb2b3ca97ee",
+          "fileHash": "353b499947e8eb9ba05a727fbec5f4f64a577d5d4fed71addaf3e88af39499c3"
         },
         {
           "kind": "audio",
           "key": "speak.S009.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "83ed9f5c289ae956f949fa2d715b3b2b30afe59fd60fcab19dee6f2955a4544c",
+          "fileHash": "8dc5492521c4ae6bfa8307829f4ed685d7a4bc3bf17422832ebbfadd3805b0ac"
         },
         {
           "kind": "audio",
           "key": "speak.S009.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "1879e7a5507e9b6e75812c8c00eaaaaff34ab94b41df346779a4a2c7d9ac5ecd",
+          "fileHash": "e61ce6c3e1a8afd8871c641554b438ef200d5df3d4ad06973248bc19c832fbf0"
         },
         {
           "kind": "images",
@@ -4509,7 +4509,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4521,23 +4521,23 @@
         {
           "kind": "audio",
           "key": "speak.S011.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "ab4956f7073c2f5b01293d27a7d55608bc89b43823b0f1e4850e9a90d9c4650f",
+          "fileHash": "2f4f1c360de9ff43e5ab06cda8f81babc7265ebf9cf4ea9047990c9c20401cf2"
         },
         {
           "kind": "audio",
           "key": "speak.S011.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "3038c451850c204843d9e0a135627148443eb7bf080ef172902420729e538856",
+          "fileHash": "19914095a789edeaf5514edc5d7068c2c55ca32ddb056238daa8e94eab6ba1c1"
         },
         {
           "kind": "audio",
           "key": "speak.S011.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "aa61cb013c998aa68f97827f2302bddb65bbefd6c63fd6504cf97cf25d3c2000",
+          "fileHash": "b300b672a5b479c519aadb7c4b6b008b81d1fbc1244ced40ff3a3eb72c7743c9"
         },
         {
           "kind": "images",
@@ -4574,7 +4574,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4586,23 +4586,23 @@
         {
           "kind": "audio",
           "key": "speak.S014.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "e1ce31a751341ce0bb227a743c7a5b7acee9c9b06bb7c217465e84b0f90f00f6",
+          "fileHash": "b323b32c252c1662699c1321b19ab3598ab5cf7ddac00d534d84244437a58bcc"
         },
         {
           "kind": "audio",
           "key": "speak.S014.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "83fb0d71469f509cd1c01b34654a653caa245bb7b67e922b9f65e289c02b2318",
+          "fileHash": "dfbd1c3597951a14136847051290bdd1dd4f39e3c3b72cbfc92f8158dc26f9b0"
         },
         {
           "kind": "audio",
           "key": "speak.S014.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "fbd93f9f556a98596b1737af5e3229bd7453f532fa7abf4f1c05c8e804274998",
+          "fileHash": "e8e8f5ad6cd078a841bd856fd1f2c5b307ed16ada6c378c8785ec4c0c9f3b230"
         },
         {
           "kind": "images",
@@ -4639,7 +4639,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     },
@@ -4651,23 +4651,23 @@
         {
           "kind": "audio",
           "key": "speak.S015.followup1.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "edc443d41d36e5526f84f24d299a6384e8935eeeb3b9043dee9f060e96186efb",
+          "fileHash": "feccca92aa5ac178b5dc22e53a4cb0cee56bc3d742811ed09bcc6ed8319f2818"
         },
         {
           "kind": "audio",
           "key": "speak.S015.followup2.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "56257e20bb54844d0e20bf75234ddbbe19300ab0655e9924155e5ef667b22e29",
+          "fileHash": "1a546b08a6dd29652300167b34fd952de6cd1b615fa8a334238d4d3550361ad4"
         },
         {
           "kind": "audio",
           "key": "speak.S015.prompt.v1",
-          "version": null,
-          "metadataHash": null,
-          "fileHash": null
+          "version": 1,
+          "metadataHash": "533b01f8bfe5400e78f28ceb67ca6570332b969f41f41baf10bccb356253a9ce",
+          "fileHash": "68b668fb920f1c3ad7e8c99da0b161ca4095b4a9d81df3d725d6524d3fdb06e4"
         },
         {
           "kind": "images",
@@ -4704,7 +4704,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "",
+      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
       "conclusion": "pending",
       "review": null
     }
