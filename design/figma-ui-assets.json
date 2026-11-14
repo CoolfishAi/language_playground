@@ -1,0 +1,94 @@
+{
+  "fileKey": "HuIvVh5j9utuhRATgRGOua",
+  "nodes": [
+    "4:2",
+    "4:141",
+    "43:2424",
+    "6:599",
+    "6:512",
+    "21:120"
+  ],
+  "review": "pending",
+  "assets": {
+    "celebration": {
+      "src": "/assets/ui/figma-draft/celebration.jpg",
+      "width": 1448,
+      "height": 1086,
+      "status": "draft",
+      "sha256": "3daf9677320b3947c47d84b5917a53b4238a9a6aee4d79b82bde03b282d1aac2",
+      "format": "JPEG"
+    },
+    "gate": {
+      "src": "/assets/ui/figma-draft/gate.jpg",
+      "width": 1448,
+      "height": 1086,
+      "status": "draft",
+      "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8",
+      "format": "JPEG"
+    },
+    "listen": {
+      "src": "/assets/ui/figma-draft/listen.png",
+      "width": 1254,
+      "height": 1254,
+      "status": "draft",
+      "sha256": "9ca266ba61cea651c3cf46ce9cf71dd59f2fdf33cfa55174c3ca9196dd50ca48",
+      "format": "PNG"
+    },
+    "logo": {
+      "src": "/assets/ui/figma-draft/logo.png",
+      "width": 106,
+      "height": 97,
+      "status": "draft",
+      "sha256": "daff5fb69b2804153e8267636bcc3aacb8b14ff4f3496af260e6177c7edd7bcb",
+      "format": "PNG"
+    },
+    "speak": {
+      "src": "/assets/ui/figma-draft/speak.png",
+      "width": 1254,
+      "height": 1254,
+      "status": "draft",
+      "sha256": "4e5fff9e60371dca5d02740045d3cd26882b81cd3a184418da244e6458189564",
+      "format": "PNG"
+    },
+    "story": {
+      "src": "/assets/ui/figma-draft/story.png",
+      "width": 1254,
+      "height": 1254,
+      "status": "draft",
+      "sha256": "1c84afd0a72cc5e34aac3b1f62d02965adf6d35725b83d3bbfeb768755b83e3a",
+      "format": "PNG"
+    },
+    "welcome": {
+      "src": "/assets/ui/figma-draft/welcome.png",
+      "width": 2172,
+      "height": 724,
+      "status": "draft",
+      "sha256": "265bd796977600def358b2a111664c430985bcbc93fd89e9701f4d98165e5823",
+      "format": "PNG"
+    },
+    "mascot": {
+      "src": "/assets/ui/figma-draft/mascot.jpg",
+      "width": 1448,
+      "height": 1086,
+      "status": "draft",
+      "sha256": "117b4a9dc4632b430cd479cde2e28527f051c61a7b7aacd86a50b207869b9f68",
+      "format": "JPEG"
+    },
+    "empty": {
+      "src": "/assets/ui/figma-draft/empty.jpg",
+      "width": 1448,
+      "height": 1086,
+      "status": "draft",
+      "sha256": "e653c6b590da0eee95cc7dadc2043f0eca0e463ae6ebcb0fd708f904c89134f6",
+      "format": "JPEG"
+    },
+    "preparing": {
+      "src": "/assets/ui/figma-draft/preparing.jpg",
+      "width": 1448,
+      "height": 1086,
+      "status": "draft",
+      "sha256": "b9dc6962d0816ac61439b716a55634fd2d004328ab8303cc36bb24481d3e0aa0",
+      "format": "JPEG"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "fileKey": "HuIvVh5j9utuhRATgRGOua",
+  "node": "43:6861",
+  "kind": "functional-controls",
+  "assets": {
+    "toggle-off": {
+      "src": "/assets/ui/icons/toggle-off.svg",
+      "width": 56,
+      "height": 32,
+      "sha256": "141d3cfe03ead71adcb318667776488a19a758834e7a58a96d93d47ccb6e56e1"
+    },
+    "toggle-on": {
+      "src": "/assets/ui/icons/toggle-on.svg",
+      "width": 56,
+      "height": 32,
+      "sha256": "0142e73c4d8770f43b672336850eec13067a8b9f3e6253752f36b6b62f69cdf3"
+    },
+    "range-thumb": {
+      "src": "/assets/ui/icons/range-thumb.svg",
+      "width": 24,
+      "height": 24,
+      "sha256": "9a849e6275275cfe4f16efde82966397af4733a73b80bb90d5f6f9c850b81746"
+    }
+  }
+}
