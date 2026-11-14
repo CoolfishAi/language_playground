@@ -19,6 +19,21 @@ import { createChildSession, type ChildSession } from './session';
 import styles from './child.module.css';
 
 type Ready = { session: ChildSession; bundle: PublishedBundle; player: AudioPlayer; motionEnabled: boolean };
+function reloadImage(image: HTMLImageElement): void {
+ const retryId = createId();
+ const freshSource = (source: string): string => {
+  const url = new URL(source, window.location.href);
+  url.searchParams.set('lp_image_retry', retryId);
+  return url.href;
+ };
+ const selected = image.currentSrc || image.src;
+ // Next.js encodes source URLs in its generated responsive candidates.
+ if (image.srcset) image.srcset = image.srcset.split(',').map(candidate => {
+  const [url, descriptor] = candidate.trim().split(/\s+/, 2);
+  return freshSource(url) + (descriptor ? ' ' + descriptor : '');
+ }).join(', ');
+ image.src = freshSource(selected);
+}
 export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme = '', startNew = false, singleExercise = false }: { moduleId: ModuleId; exerciseId?: string; sessionId?: string; theme?: string; startNew?: boolean; singleExercise?: boolean }): React.JSX.Element {
  const runtime = useAppRuntime();
  const actionFocus = useRef<HTMLElement | null>(null);
@@ -80,9 +95,8 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const retryImages = (): void => {
   for (const image of failedImages) {
    if (!image.isConnected) continue;
-   // Reassigning the selected URL requests the image again without replacing other images.
-   const source = image.currentSrc || image.src;
-   image.src = source;
+   // Refresh failed candidates while keeping responsive descriptors and optimizer parameters.
+   reloadImage(image);
    // Responsive candidates may decode successfully without another native load event.
    // Keep the failure until this connected image is actually decoded, and never
    // let a late retry remove failures belonging to another training attempt.
@@ -117,8 +131,8 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  {imageBlocked && <div role="alert"><p>图片暂时没显示，图片加载后再作答。</p><ChildButton variant="secondary" onClick={retryImages}>重新加载图片</ChildButton></div>}
  <div data-required-images>
  {q.type === 'picture_select' || q.type === 'sequence_select' ? <ListenChoices question={q} order={attempt.optionOrder} images={images} onSelect={select} disabled={busy || imageBlocked || state.phase === 'reviewing'} /> : null}
- {q.prompt.imageKey && <Image unoptimized src={images[q.prompt.imageKey]} alt={q.title} width={400} height={400} />}
- {'sceneImageKey' in q && <Image unoptimized src={images[q.sceneImageKey]} alt={q.title} width={400} height={400} />}
+ {q.prompt.imageKey && <Image unoptimized src={images[q.prompt.imageKey]} alt={q.title} width={bundle.manifest.images[q.prompt.imageKey].width} height={bundle.manifest.images[q.prompt.imageKey].height} className="w-[400px] max-w-full h-auto" />}
+ {'sceneImageKey' in q && <Image unoptimized src={images[q.sceneImageKey]} alt={q.title} width={bundle.manifest.images[q.sceneImageKey].width} height={bundle.manifest.images[q.sceneImageKey].height} className="w-[400px] max-w-full h-auto" />}
  {q.moduleId === 'story' && <details key={q.id}><summary className="min-h-12 cursor-pointer py-3">家长陪伴提示</summary><p>{q.parentGuide.instruction}</p></details>}
  {q.type === 'instruction_parent_confirm' && state.phase !== 'reviewing' && <ParentConfirm disabled={busy || imageBlocked} onConfirm={confirm} />}
  {q.moduleId === 'speak' && <><SpeakContent textOnly={runtime.demo && !hasPromptAudio} key={q.id} disabled={busy || imageBlocked || state.phase === 'reviewing'} question={q} turn={attempt.dialogueTurn} onTurn={turn => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.dialogueTurn(turn); })} onPlay={key => { void player.play(key); }} onExample={() => change(() => session.engine.showExample())} />{state.phase !== 'reviewing' && (q.type !== 'dialogue' || attempt.dialogueTurn === q.dialogueTurns.length - 1) && <ParentConfirm disabled={busy || imageBlocked} onConfirm={confirm} />}</>}

@@ -29,16 +29,20 @@ it('重试成功但浏览器不再次发送 load 时按真实解码恢复，解�
  let width = 0;
  Object.defineProperty(picture, 'complete', {configurable:true,get:()=>true});
  Object.defineProperty(picture, 'naturalWidth', {configurable:true,get:()=>width});
+ picture.setAttribute('srcset', '/test.svg?w=400 1x, /test.svg?w=800 2x');
  fireEvent.error(picture);
  const retry = screen.getByRole('button', {name:'重新加载图片'});
  await act(async () => { fireEvent.click(retry); });
  expect(choice).toBeDisabled();
- expect(decode).toHaveBeenCalledTimes(1);
+ await waitFor(() => expect(decode).toHaveBeenCalledTimes(1));
+ expect(picture.getAttribute('srcset')).toMatch(/w=400&lp_image_retry=.+ 1x, .+w=800&lp_image_retry=.+ 2x/);
  fireEvent.click(retry);
  expect(choice).toBeDisabled();
+ await waitFor(() => expect(decode).toHaveBeenCalledTimes(2));
  await act(async () => { resolveDecode?.(); });
  expect(choice).toBeDisabled(); // A fulfilled decode promise alone cannot approve a zero-width image.
  fireEvent.click(retry);
+ await waitFor(() => expect(decode).toHaveBeenCalledTimes(3));
  width = 1448;
  await act(async () => { resolveDecode?.(); });
  await waitFor(() => expect(choice).toBeEnabled());
