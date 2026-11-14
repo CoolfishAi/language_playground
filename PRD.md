@@ -27,7 +27,7 @@
 | 泛化内容 | LG001、SG001 v2 已接入；STG001 v2/L3 四图已备，缺两段完整配音，尚未进入运行时 |
 | 审核和设备 | 70 题/420 项人工检查及 141 条逐字听检待完成；手机/iPad 真机和儿童体验待完成 |
 | 操作可达性 | 已补齐中文排序/提示/追问状态、键盘焦点衔接、音频加载后焦点恢复和 48px 记录入口；真实读屏和触屏验收仍待完成 |
-| 最近工程证据 | 69 文件 397 项单元/集成、Chromium/Firefox/Linux WebKit 各 183 项、lint/typecheck/build 通过；Windows WebKit 探针 2 过 1 失败，边界见 [P06 记录](content/reviews/P06_BROWSER_QA_2026-11-14.md)，不等于正式内容或真人辅助技术批准 |
+| 最近工程证据 | 第 1～9 项工程及验收准备已推进；固定基线的浏览器、图片恢复、导航与验收包结果见 [本轮记录](content/reviews/ADVANCE_01_09_RESULTS_2026-11-14.md)；真人/真机及内容批准仍待完成，不能将并行 UI 改动视为已验收 |
 
 后续开发顺序见 [DEVELOPMENT_PLAN.md 第八节](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划)，本轮发现与处理见 [PRD 校对记录](content/reviews/PRD_REVIEW_2026-11-14.md)。
 

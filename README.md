@@ -133,7 +133,7 @@ E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有�
 
 当前为 68 道教学和 2 道泛化草稿，九类题型已实现。170 个使用中的漫画 key/162 张图、141 条独立音频及 210 条文字提示已接入；另备 STG001 四图，尚缺两段完整音源。302 项图片清单包含 128 项历史 SVG，人工审批仍 pending。L5 和自动升降级留后续。
 
-最近工程证据为 397 项单元/集成、lint/typecheck/build 通过；本轮补齐 WebKit 禁用提示焦点与故事复述慢图占位，并复验浏览器矩阵，分平台结果和 Windows WebKit/快速硬导航限制见 [P06 记录](content/reviews/P06_BROWSER_QA_2026-11-14.md)。真人辅助技术、真机与内容审核仍待完成。当前下一步、前置和完成条件以 [开发计划第八节](DEVELOPMENT_PLAN.md#8-后续开发与内容交付计划) 为准。
+最新第 1～9 项固定基线、Windows WebKit 真实 HTTP 供音、快速导航、图片恢复和人工验收准备见 [本轮记录](content/reviews/ADVANCE_01_09_RESULTS_2026-11-14.md)；141 条听检、70 题/420 项人工结论、真机和家庭体验仍待完成。[验收包使用说明](content/reviews/ACCEPTANCE_PREPARATION.md) 和 [开发计划](DEVELOPMENT_PLAN.md) 提供接下来的步骤；不将固定基线等同共享工作区并行 UI 的全量验收。
 
 部署前运行 `pnpm release:inventory`，可核对当前应用需要的 325 个 public 文件和另外 574 个原件/制作文件/未引用素材。报告保留实际哈希和来源清单指纹，只写入 output/release，不修改原件或批准内容。完整范围和后续发布步骤见 [部署说明](DEPLOYMENT.md)。
 

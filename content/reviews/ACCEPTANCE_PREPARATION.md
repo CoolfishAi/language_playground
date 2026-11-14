@@ -5,7 +5,7 @@
 ```powershell
 pnpm qa:prepare-review http://127.0.0.1:3100 output/qa/acceptance
 # 已有局域网预览时，改用该预览的实际根地址：
-pnpm qa:prepare-review http://192.168.110.199:3300 output/qa/acceptance
+pnpm qa:prepare-review http://192.168.110.199:3310 output/qa/acceptance
 ```
 
 先构建并启动所需版本，再对同一份工作区生成包。脚本会校验真实源题、演示题、正式台账的版本关系，以及当前图片/音频的实际 SHA-256。包指纹包含题库、媒体、源码、配置、工具、构建 ID 和预览地址；重新构建或任何来源变化后须重新生成。同一指纹目录已存在时拒绝覆盖，以保留可能填写的人工结果。输出在 Git 忽略的 `output/qa/acceptance/<指纹前16位>/`，不要将人工结果当作代码提交。

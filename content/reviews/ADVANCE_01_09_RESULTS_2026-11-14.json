@@ -1,0 +1,678 @@
+{
+  "date": "2026-11-14",
+  "sourceCommit": "fd0ca21",
+  "buildId": "HaqIGEs4Vy9h_Yylatkxd",
+  "scope": "fixed acceptance baseline; concurrent UI changes excluded",
+  "state": "passed-after-explicit-serial-rechecks",
+  "rawFailuresPreserved": true,
+  "concurrencyBoundary": "Keep configured single-worker remote WebKit; do not run corpus hashing alongside browser matrices. Startup/resource timeouts during high concurrency were rechecked without raising limits.",
+  "latestPerCaseCoverage": {
+    "chromium": 191,
+    "firefox": 191,
+    "linux-webkit": 191,
+    "webkit": 20
+  },
+  "unitIntegration": {
+    "total": 405,
+    "passed": 405,
+    "failed": 0,
+    "workers": 4,
+    "files": 74
+  },
+  "environments": {
+    "firefox": {
+      "project": "firefox",
+      "browserType": "firefox",
+      "browserVersion": "159.0",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+        "platform": "Win32",
+        "mp3CanPlayType": "maybe"
+      },
+      "responses": [
+        {
+          "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "audio/mpeg",
+          "contentRange": "bytes 0-15/16128",
+          "cacheControl": "public, max-age=0"
+        },
+        {
+          "src": "/assets/demo/l001-cat-gpt-v1.png",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "image/png",
+          "contentRange": "bytes 0-15/2070048",
+          "cacheControl": "public, max-age=0"
+        }
+      ]
+    },
+    "chromium": {
+      "project": "chromium",
+      "browserType": "chromium",
+      "browserVersion": "158.0.8127.18",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.18 Safari/537.36",
+        "platform": "Win32",
+        "mp3CanPlayType": "probably"
+      },
+      "responses": [
+        {
+          "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "audio/mpeg",
+          "contentRange": "bytes 0-15/16128",
+          "cacheControl": "public, max-age=0"
+        },
+        {
+          "src": "/assets/demo/l001-cat-gpt-v1.png",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "image/png",
+          "contentRange": "bytes 0-15/2070048",
+          "cacheControl": "public, max-age=0"
+        }
+      ]
+    },
+    "linux-webkit": {
+      "project": "linux-webkit",
+      "browserType": "webkit",
+      "browserVersion": "27.2",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "platform": "Linux x86_64",
+        "mp3CanPlayType": "maybe"
+      },
+      "responses": [
+        {
+          "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "audio/mpeg",
+          "contentRange": "bytes 0-15/16128",
+          "cacheControl": "public, max-age=0"
+        },
+        {
+          "src": "/assets/demo/l001-cat-gpt-v1.png",
+          "status": 200,
+          "rangeStatus": 206,
+          "contentType": "image/png",
+          "contentRange": "bytes 0-15/2070048",
+          "cacheControl": "public, max-age=0"
+        }
+      ]
+    }
+  },
+  "reports": [
+    {
+      "file": "output/qa/advance-01-09/final/unit-serial-final.json",
+      "sha256": "5d5797c1c9142e638325d1622b8c79cfb5574e668cb8e9486b3f94284a4ee30a",
+      "kind": "unit-integration",
+      "total": 405,
+      "passed": 405,
+      "failed": 0
+    },
+    {
+      "file": "output/qa/advance-01-09/final/chromium-firefox-accepted.json",
+      "sha256": "3ddf0439a00312a588f4c42730073e74ae31003c62d83deead4c6181a02f64b6",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:37:04.558Z",
+        "duration": 513299.734,
+        "expected": 381,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      },
+      "caseCount": 382,
+      "failedCases": [
+        {
+          "project": "chromium",
+          "file": "browser-environment.spec.ts",
+          "title": "记录实际浏览器环境并验证真实媒体 Range 响应",
+          "status": "timedOut"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/linux-webkit-accepted.json",
+      "sha256": "6bb07cf42297451b4b63c6b1f19daf61a0f8fa06ba0168a2029fc9592dbd796a",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:37:10.679Z",
+        "duration": 393472.38,
+        "expected": 188,
+        "skipped": 0,
+        "unexpected": 3,
+        "flaky": 0
+      },
+      "caseCount": 191,
+      "failedCases": [
+        {
+          "project": "linux-webkit",
+          "file": "browser-environment.spec.ts",
+          "title": "记录实际浏览器环境并验证真实媒体 Range 响应",
+          "status": "timedOut"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-audio.spec.ts",
+          "title": "点击播放可触发原生音频事件，刷新不自动播放",
+          "status": "timedOut"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-layout.spec.ts",
+          "title": "手机首页和模块不横向溢出",
+          "status": "timedOut"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/windows-accepted.json",
+      "sha256": "33fcd76e5708518141320b6dff549ffaec30b5bf94ce9b296122cb063b9d7e0d",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:39:10.254Z",
+        "duration": 348692.67,
+        "expected": 17,
+        "skipped": 0,
+        "unexpected": 3,
+        "flaky": 0
+      },
+      "caseCount": 20,
+      "failedCases": [
+        {
+          "project": "webkit",
+          "file": "child-audio.spec.ts",
+          "title": "点击播放可触发原生音频事件，刷新不自动播放",
+          "status": "timedOut"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "音频加载结束后键盘焦点回到同一播放按钮，可直接暂停",
+          "status": "timedOut"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "核心页面与九题型的触摸目标、名称和布局 375px 100%",
+          "status": "timedOut"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/windows-serial-final.json",
+      "sha256": "a12ad0307c916acf0c907a671fd76f0c563114a13fa992395e28f48e62af6994",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:51:39.970Z",
+        "duration": 89075.404,
+        "expected": 20,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "caseCount": 20,
+      "cases": [
+        {
+          "project": "webkit",
+          "file": "child-audio.spec.ts",
+          "title": "点击播放可触发原生音频事件，刷新不自动播放",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "child-audio.spec.ts",
+          "title": "音频失败时仍可作答",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "navigation-lifecycle.spec.ts",
+          "title": "页面等待与快速切换不启动未选择页面的自动预取",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "音频加载结束后键盘焦点回到同一播放按钮，可直接暂停",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "新提示与重试反馈有稳定播报区，帮助展开不抢焦点",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "核心页面与九题型的触摸目标、名称和布局 375px 100%",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "核心页面与九题型的触摸目标、名称和布局 320px 200%",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "核心页面与九题型的触摸目标、名称和布局 768px 100%",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "system减少动态效果时排序仍可用且取消过渡",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "parent减少动态效果时排序仍可用且取消过渡",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "确认、结算和下一题的键盘焦点沿当前训练流程前进",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "故事按钮移动只播报当前位置并保留焦点，拖动说明和播报使用中文",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "取消清除后返回原按钮，不清除记录也不丢失键盘位置",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "参考表达展开状态可查询，追问文本可播报",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "p02-accessibility.spec.ts",
+          "title": "家长概览的全部记录入口至少48px且键盘焦点可见",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "qa-encouragement.spec.ts",
+          "title": "独立完成落库后播放鼓励语，刷新不重播",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "qa-encouragement.spec.ts",
+          "title": "音量为零时独立完成不播放鼓励语",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "scene-layout.spec.ts",
+          "title": "看图表达慢图加载前后参考按钮不移位且可正常展开 375px",
+          "status": "passed"
+        },
+        {
+          "project": "webkit",
+          "file": "scene-layout.spec.ts",
+          "title": "看图表达慢图加载前后参考按钮不移位且可正常展开 768px",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/chromium-env-serial.json",
+      "sha256": "913e9864951aeb28be943654c3ebe88adbfecce980ad366e0dc3d093e6259d61",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:53:10.514Z",
+        "duration": 5216.675,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "caseCount": 1,
+      "cases": [
+        {
+          "project": "chromium",
+          "file": "browser-environment.spec.ts",
+          "title": "记录实际浏览器环境并验证真实媒体 Range 响应",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/linux-startup-serial.json",
+      "sha256": "bc8b5880bdf6e648e9758861e26cf79a2d676f7860feafd7be83c7fc6edd999b",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:53:17.293Z",
+        "duration": 10414.971,
+        "expected": 5,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "caseCount": 5,
+      "cases": [
+        {
+          "project": "linux-webkit",
+          "file": "browser-environment.spec.ts",
+          "title": "记录实际浏览器环境并验证真实媒体 Range 响应",
+          "status": "passed"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-audio.spec.ts",
+          "title": "点击播放可触发原生音频事件，刷新不自动播放",
+          "status": "passed"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-audio.spec.ts",
+          "title": "音频失败时仍可作答",
+          "status": "passed"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-layout.spec.ts",
+          "title": "手机首页和模块不横向溢出",
+          "status": "passed"
+        },
+        {
+          "project": "linux-webkit",
+          "file": "child-layout.spec.ts",
+          "title": "平板首页和模块不横向溢出",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "file": "output/qa/advance-01-09/final/firefox-native-listener.json",
+      "sha256": "49daed004a5a75bb75c036b61507c4636ec11dc523ceb10ae9c23dabc48958c5",
+      "kind": "playwright",
+      "stats": {
+        "startTime": "2026-11-14T07:33:50.191Z",
+        "duration": 63208.704000000005,
+        "expected": 5,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "caseCount": 5,
+      "cases": [
+        {
+          "project": "firefox",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        },
+        {
+          "project": "firefox",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        },
+        {
+          "project": "firefox",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        },
+        {
+          "project": "firefox",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        },
+        {
+          "project": "firefox",
+          "file": "image-recovery.spec.ts",
+          "title": "教学图片失败后持续阻止作答，重试失败可再次重试并在恢复后作答",
+          "status": "passed"
+        }
+      ]
+    }
+  ],
+  "reviewKit": {
+    "directory": "E:\\project\\language-playground\\output\\qa\\acceptance\\a8ee1b1439d1d320",
+    "fingerprint": "a8ee1b1439d1d320878e875c0a2205c192352cb4d8864cebe90e1973b3a967c2",
+    "buildId": "HaqIGEs4Vy9h_Yylatkxd",
+    "audio": 141,
+    "questions": 70,
+    "humanApproval": "pending",
+    "files": [
+      {
+        "name": "audio-checks.csv",
+        "sha256": "a6b693e95fb4ea72bcf6fb48f4c046ad69be4d9e4ad126aaf68b4e353ea3e30e",
+        "bytes": 46241
+      },
+      {
+        "name": "content-checks.csv",
+        "sha256": "c52587283885c08662e60bdcf1fa2ea260e39fe8d207798220f5fe56e142abbc",
+        "bytes": 118761
+      },
+      {
+        "name": "device-accessibility-family.csv",
+        "sha256": "a2246c87a6b552f6304bbb44c2710c530667e29bcc286a3062379552537b4886",
+        "bytes": 1963
+      },
+      {
+        "name": "index.html",
+        "sha256": "ae8d86c6871f6de6e4ac802f2df0a0516fcd8403c94d44a25d7747277a6bb8f3",
+        "bytes": 290248
+      },
+      {
+        "name": "README.md",
+        "sha256": "eea23c402a7a02c38f6720ba712e49ffbbfa71c887bc24d810bf7b671d297664",
+        "bytes": 1213
+      },
+      {
+        "name": "snapshot.json",
+        "sha256": "f20a157d68268adde66e26e87161158453436cef05d8a2ffb621b5f144c1bdd0",
+        "bytes": 288585
+      }
+    ]
+  },
+  "humanApproval": "pending",
+  "publishedQuestions": 0,
+  "figma": {
+    "comparisonPage": "72:2",
+    "auditReport": "84:3",
+    "sampledScreens": 6,
+    "structurePages": 17,
+    "topFrames": 211,
+    "navigationActions": 487,
+    "variantActions": 455,
+    "invalidTargets": 0,
+    "actualPrototypeClicking": "not-performed-in-this-snapshot",
+    "finalApproval": "pending",
+    "thisSnapshotScope": "earlier six static samples and seven existing candidates; later parallel D10 review is outside this snapshot"
+  },
+  "previewHealth": {
+    "origin": "http://192.168.110.199:3310",
+    "sourceCommit": "fd0ca21",
+    "sourceMatch": true,
+    "buildId": "HaqIGEs4Vy9h_Yylatkxd",
+    "computerHttpCheck": "passed",
+    "realDeviceCheck": "pending",
+    "demoBundleSha256": "b33755b028fce57787c49a51abcdddb2075f3dc589d812a276cccc0089208970",
+    "range": "bytes 0-15/24906",
+    "reviewIndexSha256": "ae8d86c6871f6de6e4ac802f2df0a0516fcd8403c94d44a25d7747277a6bb8f3",
+    "resources": [
+      {
+        "kind": "page",
+        "path": "/demo/child/exercise/L001?module=listen&new=1&single=1",
+        "status": 200
+      },
+      {
+        "kind": "page",
+        "path": "/demo/child/exercise/S001?module=speak&new=1&single=1",
+        "status": 200
+      },
+      {
+        "kind": "page",
+        "path": "/demo/child/exercise/ST001?module=story&new=1&single=1",
+        "status": 200
+      },
+      {
+        "kind": "audio",
+        "key": "common.encourage.v1",
+        "path": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+        "status": 200,
+        "sha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148"
+      },
+      {
+        "kind": "audio",
+        "key": "listen.L001.prompt.v1",
+        "path": "/assets/demo-audio/listen.L001.prompt.v1-f9aa855e1fa9-v1.mp3",
+        "status": 200,
+        "sha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1"
+      },
+      {
+        "kind": "audio",
+        "key": "speak.S001.prompt.v1",
+        "path": "/assets/demo-audio/speak.S001.prompt.v1-bfc9eb228b8c-v1.mp3",
+        "status": 200,
+        "sha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85"
+      },
+      {
+        "kind": "audio",
+        "key": "speak.S001.followup1.v1",
+        "path": "/assets/demo-audio/speak.S001.followup1.v1-2f668cb81818-v1.mp3",
+        "status": 200,
+        "sha256": "b10f5c6e40739b1c0df8f3b2840aeb4f68837a0ea0e77a831a5073f16692277a"
+      },
+      {
+        "kind": "audio",
+        "key": "speak.S001.followup2.v1",
+        "path": "/assets/demo-audio/speak.S001.followup2.v1-69c16b7949c6-v1.mp3",
+        "status": 200,
+        "sha256": "09e7d009973ff6bb1cd138d4abce486b1b82d32a82023c3bb1f7d9dc0c564545"
+      },
+      {
+        "kind": "audio",
+        "key": "story.ST001.prompt.v1",
+        "path": "/assets/demo-audio/story.ST001.prompt.v1-759ca45486ae-v1.mp3",
+        "status": 200,
+        "sha256": "1104decac3cc3605c2b496459395d0f553053fbb25d1d7d33df239ac51be1545"
+      },
+      {
+        "kind": "audio",
+        "key": "story.ST001.model.v1",
+        "path": "/assets/demo-audio/story.ST001.model.v1-be0968457500-v1.mp3",
+        "status": 200,
+        "sha256": "b25654340b06932a3f057d3fbc2d127be3e3c890d27bc72dc8e8e5571d6d33c3"
+      },
+      {
+        "kind": "image",
+        "key": "listen.L001.option1.v1",
+        "path": "/assets/demo/l001-cat-gpt-v1.png",
+        "status": 200,
+        "sha256": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
+      },
+      {
+        "kind": "image",
+        "key": "listen.L001.option2.v1",
+        "path": "/assets/demo/l001-dog-gpt-v1.png",
+        "status": 200,
+        "sha256": "d67c585a7891dcc686485d62e1d7bfe57560958fa198033b3cc24c633c897bd7"
+      },
+      {
+        "kind": "image",
+        "key": "listen.L001.option3.v1",
+        "path": "/assets/demo/l001-rabbit-gpt-v1.png",
+        "status": 200,
+        "sha256": "702e5faa6ef415f19d18adeca2a6dac68bd81c90760d81f2e73a2f254ef2836a"
+      },
+      {
+        "kind": "image",
+        "key": "speak.S001.scene.v1",
+        "path": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
+        "status": 200,
+        "sha256": "c379887df98f76a9324b74b556b23c1d9555b2a9258627f4104842800c2a91c3"
+      },
+      {
+        "kind": "image",
+        "key": "story.ST001.card1.v2",
+        "path": "/assets/demo/st001-girl-card1-gpt-v1.png",
+        "status": 200,
+        "sha256": "89d0366cf130f8b53bd394262468650728b5f6f68d326389296944f80161b282"
+      },
+      {
+        "kind": "image",
+        "key": "story.ST001.card2.v2",
+        "path": "/assets/demo/st001-girl-card2-gpt-v1.png",
+        "status": 200,
+        "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
+      },
+      {
+        "kind": "image",
+        "key": "story.ST001.card3.v2",
+        "path": "/assets/demo/st001-girl-card3-gpt-v1.png",
+        "status": 200,
+        "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
+      },
+      {
+        "kind": "image",
+        "key": "story.ST001.card4.v2",
+        "path": "/assets/demo/st001-girl-card4-gpt-v1.png",
+        "status": 200,
+        "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
+      }
+    ]
+  },
+  "reviewDocumentProbe": {
+    "fingerprint": "a8ee1b1439d1d320878e875c0a2205c192352cb4d8864cebe90e1973b3a967c2",
+    "buildId": "HaqIGEs4Vy9h_Yylatkxd",
+    "audioControls": 141,
+    "questions": 70,
+    "ST001images": 4,
+    "nativePlaying": true,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "overflow": false,
+    "errors": [],
+    "humanListening": "pending",
+    "file": "output/qa/advance-01-09/review-browser.json",
+    "sha256": "6f2f10c179dd72741fe652217b7e617cf482bb36bf9d0dda3498ccb070be5bca"
+  }
+}

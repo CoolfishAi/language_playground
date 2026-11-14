@@ -22,3 +22,5 @@ node --experimental-strip-types scripts/content-review/ledger.ts check
 插画须按 DESIGN 第13节核对实际来源并审核，未返回的精确模型版本如实保留 null，不能因工程校验通过推断已满足指定模型要求。音频按实际豆包来源和用户已确认的六段样本音色核对，141 条逐字听检仍 pending；不因旧计划写过 GPT 就改写真实来源。文件存在和哈希本身不能证明来源、品质或儿童理解已通过。当前 70 题/420 项人工检查待完成，正式发布为 0 题。
 
 部署前可运行 `pnpm release:inventory` 盘点当前应用引用的实际文件与制作归档，见 [部署说明](../../DEPLOYMENT.md)。它只输出报告，不替代本台账或发布门禁。
+
+第 1～9 项最新工程与人工/真机准备见 [推进记录](ADVANCE_01_09_RESULTS_2026-11-14.md)、[机器快照](ADVANCE_01_09_RESULTS_2026-11-14.json) 和 [验收包说明](ACCEPTANCE_PREPARATION.md)。模板及静态抽查不自动批准内容。
