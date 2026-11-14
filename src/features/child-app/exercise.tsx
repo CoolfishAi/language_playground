@@ -83,6 +83,17 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
    // Reassigning the selected URL requests the image again without replacing other images.
    const source = image.currentSrc || image.src;
    image.src = source;
+   // Responsive candidates may decode successfully without another native load event.
+   // Keep the failure until this connected image is actually decoded, and never
+   // let a late retry remove failures belonging to another training attempt.
+   if (typeof image.decode === 'function') {
+    void image.decode().then(() => {
+     if (!image.isConnected || !image.complete || image.naturalWidth === 0) return;
+     setImageFailures(current => current.attemptId === attempt.id
+      ? { ...current, images: current.images.filter(item => item !== image) }
+      : current);
+    }, () => {});
+   }
   }
  };
  const images = Object.fromEntries(Object.entries(bundle.manifest.images).map(([key, value]) => [key, value.src]));
