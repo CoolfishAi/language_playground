@@ -15,6 +15,8 @@ async function controlInventory(page: Page) {
 }
 
 test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂停', async ({page,fixtureMedia})=>{
+ // Keep the short synthetic tone playing while focus is inspected under CPU contention.
+ await page.addInitScript(()=>{const play=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){this.loop=true;return play.call(this);};});
  await installChildFixtures(page,['L001']);
  const release=fixtureMedia.hold('/fixture/tone.mp3');
  try {

@@ -1,63 +1,19 @@
 import {test,expect,type Page,type TestInfo} from '@playwright/test';
-import {readFileSync,mkdirSync} from 'node:fs';
-import {parsePublishedBundle} from '../../src/lib/content/published-bundle';
+import {mkdirSync} from 'node:fs';
 import type {Exercise} from '../../src/types/exercise';
 import {trainingModules} from '../../src/config/training-modules';
-import {recordCompletion} from '../fixtures/child/completion';
 import {chooseParentOption} from '../fixtures/parent-select';
+import {startRealUseHttp} from '../fixtures/real-use-http';
 
-const bank=parsePublishedBundle(JSON.parse(readFileSync('public/content/published.json','utf8')));
+import {bank,gate,configure,ready,complete,exportData} from '../fixtures/real-use-course';
 const kinds:Exercise['type'][]=['picture_select','sequence_select','instruction_parent_confirm','picture_description','sentence_expansion','question_answer','dialogue','picture_order','story_recall'];
 const errors=new WeakMap<Page,string[]>();
 const networkFaults=new WeakSet<Page>();
 test.beforeEach(({page})=>{const entries:string[]=[];errors.set(page,entries);page.on('pageerror',error=>entries.push(error.message));page.on('console',message=>{if(message.type()==='error')entries.push(message.text());});});
-test.afterEach(({page})=>expect((errors.get(page)??[]).filter(message=>!networkFaults.has(page) || !message.includes('net::ERR_FAILED'))).toEqual([]));
+test.afterEach(({page})=>expect((errors.get(page)??[]).filter(message=>!networkFaults.has(page) || (!message.includes('net::ERR_FAILED') && !message.includes('503')))).toEqual([]));
 async function capture(page:Page,info:TestInfo,name:string):Promise<void>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  const folder=`output/functional/screens/${info.project.name}`;mkdirSync(folder,{recursive:true});await page.screenshot({path:`${folder}/${name}.png`,fullPage:true});
-}
-async function gate(page:Page,next='/parent/plan'):Promise<void>{
- await page.goto(`/parent/gate?next=${next}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
-}
-async function configure(page:Page,q:Exercise):Promise<Exercise[]>{
- await gate(page);await chooseParentOption(page,page.locator(`#${q.moduleId}-difficulty`),`L${q.difficulty}`);
- await chooseParentOption(page,page.locator(`#${q.moduleId}-mode`),q.mode==='teaching'?'教学模式':'泛化模式');
- const section=page.locator('section').filter({has:page.getByRole('heading',{name:trainingModules[q.moduleId].title,exact:true})});
- const skill=trainingModules[q.moduleId].skills.find(skill=>skill.id===q.skillId);if(!skill)throw new Error('Missing actual theme');
- await section.getByRole('checkbox',{name:skill.title,exact:true}).check();await page.getByRole('button',{name:`保存${trainingModules[q.moduleId].title}`,exact:true}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
- await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:new RegExp(trainingModules[q.moduleId].title)}).click();await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
- return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.mode===q.mode && item.skillId===q.skillId);
-}
-async function ready(page:Page,q:Exercise):Promise<void>{
- await expect(page.getByRole('heading',{level:1,name:q.prompt.text,exact:true})).toBeVisible();
- for(const image of await page.locator('[data-required-images] img').all()){
-  await image.scrollIntoViewIfNeeded();await expect.poll(()=>image.evaluate(el=>el instanceof HTMLImageElement && el.complete && el.naturalWidth>0)).toBe(true);
- }
- await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();
-}
-async function complete(page:Page,q:Exercise):Promise<void>{
- await ready(page,q);
- if(q.type==='picture_select' || q.type==='sequence_select'){
-  const option=q.options.find(item=>item.id===q.acceptedOptionIds[0]);if(!option)throw new Error('Missing answer');
-  const name='frames' in option?option.frames.map((frame,i)=>`第${i+1}张：${frame.description}`).join('；'):option.label;await page.getByRole('button',{name,exact:true}).click();
- }else if(q.type==='picture_order'){
-  if(q.orderRule.kind==='accepted_sequences')for(const [index,id] of q.orderRule.sequences[0].entries()){
-   const card=q.cards.find(card=>card.id===id);if(!card)throw new Error('Missing actual card');
-   for(let n=0;n<q.cards.length;n++){
-    const order=await page.locator('[data-card-id]').evaluateAll(items=>items.map(item=>item.getAttribute('data-card-id')));const position=order.indexOf(id);if(position===index)break;expect(position).toBeGreaterThan(index);
-    await page.getByRole('button',{name:`将${card.description}上移`,exact:true}).click();await expect(page.locator('[data-card-id]').nth(position-1)).toHaveAttribute('data-card-id',id);
-   }
-  }
-  await page.getByRole('button',{name:'排好了',exact:true}).click();if(q.orderRule.kind==='parent_review')await recordCompletion(page,'独立完成');await recordCompletion(page,'独立完成');
- }else{
-  if(q.type==='dialogue')for(let turn=1;turn<q.dialogueTurns.length;turn++)await page.getByRole('button',{name:'下一回合',exact:true}).click();
-  await recordCompletion(page,'独立完成');
- }
- await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('status').filter({hasText:'你完成了这一题！'})).toBeVisible();
- await page.getByRole('button',{name:'下一题',exact:true}).click();
-}
-async function exportData(page:Page):Promise<unknown>{
- await gate(page,'/parent/settings');const event=page.waitForEvent('download');await page.getByRole('button',{name:'导出 JSON',exact:true}).click();const file=await (await event).path();if(!file)throw new Error('Missing exported file');return JSON.parse(readFileSync(file,'utf8'));
 }
 for(const kind of kinds)test(`真人路线：${kind}从计划到整场结算和历史`,async({page},info)=>{
  test.setTimeout(90_000);const representative=bank.questions.find(q=>q.type===kind);if(!representative)throw new Error(`No production exercise for ${kind}`);
@@ -92,9 +48,12 @@ test('真人路线：无题与关闭模块能经家长计划恢复',async({page}
  await page.getByRole('link',{name:'请家长开启'}).click();await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await section.getByRole('checkbox',{name:'开启此模块'}).check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:/听一听/}).click();await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();
 });
 
-test('真人路线：真实音频开始暂停重播，网络失败仍能答题',async({page},info)=>{
- test.setTimeout(60_000);await page.goto('/');await page.getByRole('link',{name:/听一听/}).click();await page.getByRole('button',{name:'开始新游戏 →'}).click();await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'暂停音频',exact:true}).click();await expect(page.getByRole('button',{name:'继续播放音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'继续播放音频',exact:true}).click();await expect(page.getByRole('button',{name:'重播音频',exact:true})).toBeVisible();await capture(page,info,'real-audio-ended');
- networkFaults.add(page);await page.route('**/*.mp3*',route=>route.abort());await page.getByRole('button',{name:'小猫',exact:true}).click();await page.getByRole('button',{name:'完成',exact:true}).click();await page.getByRole('button',{name:'下一题',exact:true}).click();await expect(page.getByRole('heading',{name:'请找到小狗',exact:true})).toBeVisible();await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByText('可以重试，或请大人读题。')).toBeVisible();await capture(page,info,'audio-failed');await page.getByRole('button',{name:'小狗',exact:true}).click();await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('button',{name:'下一题'})).toBeVisible();
+test('真人路线：真实音频开始暂停重播，网络失败仍能答题',async({page,baseURL},info)=>{
+ test.setTimeout(60_000);if(!baseURL)throw new Error('Missing production origin');const proxy=await startRealUseHttp(baseURL);
+ try{
+  await page.goto(proxy.origin+'/');await page.getByRole('link',{name:/听一听/}).click();await page.getByRole('button',{name:'开始新游戏 →'}).click();await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'暂停音频',exact:true}).click();await expect(page.getByRole('button',{name:'继续播放音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'继续播放音频',exact:true}).click();await expect(page.getByRole('button',{name:'重播音频',exact:true})).toBeVisible();await capture(page,info,'real-audio-ended');
+  const next=bank.questions.find(q=>q.id==='L002');if(!next)throw new Error('Missing next prompt');networkFaults.add(page);proxy.failAudio(bank.manifest.audio[next.prompt.audioKey].src);await page.getByRole('button',{name:'小猫',exact:true}).click();await page.getByRole('button',{name:'完成',exact:true}).click();await page.getByRole('button',{name:'下一题',exact:true}).click();await expect(page.getByRole('heading',{name:'请找到小狗',exact:true})).toBeVisible();await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect.poll(()=>proxy.failures.length).toBeGreaterThan(0);await expect(page.getByText('可以重试，或请大人读题。')).toBeVisible({timeout:15_000});await capture(page,info,'audio-failed');await page.getByRole('button',{name:'小狗',exact:true}).click();await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('button',{name:'下一题'})).toBeVisible();
+ }finally{await page.close();await proxy.close();}
 });
 
 test('真人路线：题库断网后可以重试原入口',async({page},info)=>{
@@ -132,7 +91,9 @@ test('真人路线：必需图片失败阻止误答，恢复后可以继续',asy
 
 
 test('真人路线：选择、结算与退出弹窗均保持可用宽度',async({page},info)=>{
- await page.goto('/');await page.getByRole('link',{name:/听一听/}).click();await page.getByRole('button',{name:'开始新游戏 →'}).click();await page.getByRole('button',{name:'小猫',exact:true}).click();
- const root=page.locator('[data-required-images]');expect((await root.boundingBox())?.width).toBeGreaterThan(280);await capture(page,info,'choice-layout');await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('button',{name:'下一题'})).toBeVisible();expect((await root.boundingBox())?.width).toBeGreaterThan(280);await capture(page,info,'settled-layout');
- await page.getByRole('link',{name:'← 返回',exact:true}).click();const dialog=page.getByRole('dialog',{name:'要休息一下吗？'});await expect(dialog).toBeVisible();expect((await root.boundingBox())?.width).toBeGreaterThan(280);expect((await dialog.boundingBox())?.width).toBeGreaterThan(280);await capture(page,info,'exit-layout');await dialog.getByRole('button',{name:'继续玩',exact:true}).click();await expect(dialog).toHaveCount(0);await expect(page.getByRole('link',{name:'← 返回',exact:true})).toBeFocused();
+ await page.goto('/');await page.getByRole('link',{name:/听一听/}).click();await page.getByRole('button',{name:'开始新游戏 →'}).click();const question=bank.questions.find(q=>q.id==='L001');if(!question)throw new Error('Missing L001');await ready(page,question);
+ const root=page.locator('[data-required-images]');const measure=()=>root.evaluate(el=>{const r=el.getBoundingClientRect();return {x:r.x+scrollX,y:r.y+scrollY,width:r.width};});const before=await measure();expect(before.width).toBeGreaterThan(280);
+ await page.getByRole('button',{name:'小猫',exact:true}).click();const selected=await measure();expect(selected.x).toBeCloseTo(before.x,1);expect(selected.y).toBeCloseTo(before.y,1);expect(selected.width).toBeCloseTo(before.width,1);await capture(page,info,'choice-layout');
+ await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('button',{name:'下一题'})).toBeVisible();const settled=await measure();expect(settled.x).toBeCloseTo(before.x,1);expect(settled.y).toBeCloseTo(before.y,1);expect(settled.width).toBeCloseTo(before.width,1);await capture(page,info,'settled-layout');
+ await page.getByRole('link',{name:'← 返回',exact:true}).press('Enter');const dialog=page.getByRole('dialog',{name:'要休息一下吗？'});await expect(dialog).toBeVisible();expect((await root.boundingBox())?.width).toBeGreaterThan(280);expect((await dialog.boundingBox())?.width).toBeGreaterThan(280);await capture(page,info,'exit-layout');await dialog.getByRole('button',{name:'继续玩',exact:true}).click();await expect(dialog).toHaveCount(0);await expect(page.getByRole('link',{name:'← 返回',exact:true})).toBeFocused();
 });
