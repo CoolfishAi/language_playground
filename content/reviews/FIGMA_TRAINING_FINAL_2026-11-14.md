@@ -1,12 +1,12 @@
 # Figma 训练页、排序与共享组件最终复验
 
-日期：2026-11-14。设计文件：HuIvVh5j9utuhRATgRGOua。本记录取代此前 427/227、437/255 及 WebKit 9/10 的旧轮结论。代码还原、自动化验证和人工设计批准分别记录。
+日期：2026-11-14。设计文件：HuIvVh5j9utuhRATgRGOua。本记录及家长控件收尾记录取代此前439/257/42等旧轮结论；对应固定快照，不代表并行修改后的当前工作区。代码还原、自动化验证和人工设计批准分别记录。
 
 ## 当前结果
 
 九题型、家长确认、选择与保存后的反馈、音频七态、提示/退出/保存失败、准备/无题/关闭模块及图片失败恢复已按对应 Figma 节点实现并截图。故事快速键盘操作及 WebKit 跨列指针拖动均通过回归。保留训练引擎、Repository、真实数据和审核门槛。
 
-发现另一个会话在构建同一工作区后，本会话停止了争用 `.next` 的测试，改用独立目录安装原锁文件依赖、构建和验证；没有重置或覆盖该会话的家长端改动。最终快照的产品源码、测试、配置和构建内容与工作区SHA-256一致；验收文档在运行后更新并同步登记。没有改变验证过的产品源码。
+发现另一个会话在构建同一工作区后，本会话停止了争用 `.next` 的测试，改用独立目录安装原锁文件依赖、构建和验证；没有重置或覆盖该会话的家长端改动。本轮测试的产品源码保持冻结。随后其他会话继续修改发布规则、demo入口及公共组件/CSS，当前工作区已不等同该快照；哈希报告逐文件记录差异。没有覆盖其他会话，也没有把快照结果外推为当前合并工作区通过。
 
 ## 设计来源与覆盖
 
@@ -34,25 +34,26 @@
 - 已核实准备、无题、吉祥物三幅图与现有 `illustrationLibrary` 的 `ui-preparing`、`ui-empty`、`ui-mascot` 字节相同；正式状态页直接引用现有库，没有把新草稿登记为已批准。
 - 图标登记为 `design/figma-audio-assets.json`、`figma-form-assets.json`；10 个 UI 草稿、7 个播放器图标和3个表单功能 SVG 的非空文件、尺寸登记和 SHA-256 已核对。代码没有临时 Figma URL。
 
-新增的排序落点单元用例先验证旧行为失败，再验证修复通过；实际跨列鼠标用例保持原断言，未加入等待以掩盖问题。三内核各额外重复5次跨列指针测试曾通过 15/15；最终兼容轮仍再次覆盖真实拖动。新增Space/Enter自动重复的两个单元用例先复现失败，再验证修复；两类真实按键序列在三种内核中均通过，并纳入最终42项专项。相关文件为`tests/unit/child/story-accessibility.test.tsx`和`tests/e2e/story-keyboard-race.spec.ts`。
+新增的排序落点单元用例先验证旧行为失败，再验证修复通过；实际跨列鼠标用例保持原断言，未加入等待以掩盖问题。三内核各额外重复5次跨列指针测试曾通过 15/15；最终兼容轮仍再次覆盖真实拖动。新增Space/Enter自动重复的两个单元用例先复现失败，再验证修复；两类真实按键序列在三种内核中均通过，纳入旧轮42项专项，当前完整及兼容轮继续覆盖。相关文件为`tests/unit/child/story-accessibility.test.tsx`和`tests/e2e/story-keyboard-race.spec.ts`。
 
-## 最终验证终态
+## 固定版本最终验证
 
 | 检查 | 结果 |
 |---|---|
-| lint / 独立 typecheck | 通过 |
-| production build | 通过，21 个静态页面；Build ID `5lRQapfdUyLyEfZKn4fUa` |
-| 单元 | 62 文件，330/330 |
-| 集成 | 21 文件，109/109 |
-| Chromium 完整 E2E | 257/257，0 skipped / flaky / unexpected，4.0 分钟 |
-| Chromium / Firefox / Windows Playwright WebKit 专项 | 各 14/14，共 42/42，0 skipped / flaky / unexpected |
-| 内容 / 资源校验 | 70 题通过；正式资源引用有效 |
+| lint / 独立typecheck | 通过 |
+| production build | 通过，21个静态页面；Build ID 2uLq9u-kxCUme4KSBx8WK |
+| 单元 | 63文件，345/345 |
+| 集成 | 22文件，112/112 |
+| Chromium完整E2E | 285/285，0 skipped / flaky / unexpected，6.8分钟 |
+| Firefox / Windows Playwright WebKit | 各70/70，共140/140，0 skipped / flaky / unexpected |
+| 悬停L1不改变已存L5专项 | Chromium / Firefox / WebKit共3/3 |
+| 内容 / 资源 | 固定快照70题及资源通过 |
 | git diff --check | 通过 |
-| 图稿/状态截图 | 基础与训练 239 张 + 家长细分 245 张，共 484 张 PNG |
+| 截图 | 基础训练239张 + 家长状态735张 + 新控件189张 = 1163张PNG |
 
 独立环境：`C:/Users/C5/AppData/Local/Temp/language-playground-final-verified-20261114`。只按原 `pnpm-lock.yaml` 离线安装，不新增或升级依赖。验证期间该目录不重建。原工作区的构建争用失败轮不作为最终结果，也没有放宽断言。
 
-证据保存在 `output/qa/figma-isolated-final/`：`final-unit.json`、`final-e2e.json`、`final-compat.json`、`snapshot-source-hashes.json`、`figma/{width}/` 和 `parent-states/chromium/{width}/`。JSON 兼容报告记录实际内核；Windows Playwright WebKit 不等于 iOS/iPad 真机。
+证据保存在 `output/qa/figma-isolated-final/`：`final-unit.json`、`final-e2e.json`、`final-compat.json`、`hover-fixed.json`、`snapshot-source-hashes.json`、`figma/{width}/`、`parent-states/{engine}/{width}/` 和 `parent-controls/{engine}/{width}/`。JSON 兼容报告记录实际内核；Windows Playwright WebKit 不等于 iOS/iPad 真机。
 
 复验命令（在上述快照目录执行，配置副本随证据保存）：
 
@@ -64,20 +65,24 @@ pnpm lint
 pnpm typecheck
 pnpm validate:content
 pnpm validate:assets
-pnpm exec playwright test --config qa-final.config.ts
-pnpm exec playwright test --config qa-compat.config.ts
+pnpm start --hostname 127.0.0.1 --port 3198
+# 生产服务保持运行，在另一终端依次执行：
+pnpm exec playwright test --config qa-full-shared.config.ts
+pnpm exec playwright test --config qa-parent-compat.config.ts
 ```
 
-最终实际兼容轮使用 `qa-compat-shared.config.ts` 与全量测试共用快照内 3198 生产服务；单独复验时使用带独立服务器配置的 `qa-compat.config.ts`。产品配置和其他会话服务未为此改写。
+完整轮使用 qa-full-shared.config.ts，兼容轮使用 qa-parent-compat.config.ts，固定快照生产服务端口3198。兼容最终轮为单worker且在完整轮之后执行，30秒超时、产品源码和原断言未放宽。此前并发轮135通过/5超时的JSON和trace保留，不计入最终通过。产品配置和其他会话服务未为此改写。
+
+四处家长控件已经用户授权接手并补齐，详情见[家长控件最终记录](FIGMA_PARENT_CONTROLS_FINAL_2026-11-14.md)：难度/模式的浅绿勾选面板、观察普通面板及开关“开启/关闭”文字均落实。保留显式保存、键盘/触摸、持久化及观察草稿；L5选中标记被鼠标悬停误移的问题已按真实失败回归修复。
 
 ## 保留的差异与未验事项
 
 1. 题文、题图、故事图数、主题数量、训练题数、历史记录与星数来自真实题库及 Repository，内容和页面高度不同于画板示例。不能为对齐示例伪造数据。
-2. 显式 demo 保留草稿说明横幅、课程快速入口与独立数据库；正式入口不启用尚待批准的新 logo、模块图标、欢迎/庆祝/家长入口插画。三幅与既有库完全相同的状态图已复用；其余正式视觉差异等待既有人工审核流程，不自动晋级。
+2. 固定快照的显式 demo 保留草稿说明横幅、课程快速入口与独立数据库；正式入口不启用尚待批准的新 logo、模块图标、欢迎/庆祝/家长入口插画。三幅与既有库完全相同的状态图已复用；其余正式视觉差异等待既有人工审核流程，不自动晋级。
 3. 原有音频“重听”、缺失时跳过、题目保存/退出恢复和家长按模块保存继续保留。它们可能增加画板样例以外的按钮或真实文案，未删掉现有能力以追求相同高度。
-4. **尚未完成的控件还原**：难度、模式和观察场景展开菜单仍为原生select，与Figma `32:56`、`32:83`、`48:134` 的面板不同；动画开关缺少`43:6861`的“开启/关闭”辅助文字。这不是仅凭平台差异即可关闭的项目。家长文件由并行会话负责，遵守用户“不修改其他会话文件”的约束，已询问收尾归属，尚未获得接手决定。浏览器字体光栅化另外如实保留为平台差异。
+4. 家长四处已知控件缺口已关闭。浏览器字体光栅化仍是平台差异。其他会话在测试期间新增了发布、正式素材和公共按钮/表单样式改动；它们与本轮快照不同，当前合并工作区需由所属任务继续验证，不能使用本轮结果代替。
 5. 人工题图/内容审核、141 条语音逐字听检、真实读屏和儿童体验、iOS/Android/iPad 真机尚未验收。自动化模拟与桌面 WebKit 结果不能替代这些结论。
 
-正式发布包仍为 **0 题**；演示仍为 **70 道草稿题、170 图片引用、141 条待听检音频**。没有变更发布审核、录音上传、隐私或演示/正式数据隔离规则。未提交 Git；保留共享工作区全部原有改动。
+固定快照的正式发布包为 **0题**；演示为 **70草稿题、170图片引用、141待听检音频**。本会话没有变更发布审核、录音上传、隐私或数据隔离规则；后续共享工作区已经被其他会话调整，不能把上述数字当作当前文件状态。本会话未创建提交，其他会话既有提交和工作区改动保留。
 
-整体完成性见[逐项审计](FIGMA_COMPLETION_AUDIT_2026-11-14.md)。上述四处家长控件落实前，不将“全部设计稿还原”标为完成。
+整体完成性见[逐项审计](FIGMA_COMPLETION_AUDIT_2026-11-14.md)。四处家长控件工程缺口已关闭；人工批准及后续合并工作区的验证仍单独记录。
