@@ -4,6 +4,7 @@ import { demoAudioCatalogSchema } from '../src/lib/content/demo-audio.ts';
 import { buildDemoBundle, demoCourseSelectionSchema } from '../src/lib/content/demo-bundle.ts';
 import { isValidPublicAsset } from '../src/lib/content/file-validation.ts';
 import { artworkCatalogSchema } from '../src/lib/content/artwork.ts';
+import { correctAudioBindings } from './tts/audio-corrections.ts';
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 try {
  const questions = ['listen', 'speak', 'story'].flatMap(name => {
@@ -12,7 +13,7 @@ try {
   return input as unknown[];
  });
  const selection = demoCourseSelectionSchema.parse(read('content/demo/courses.json'));
- const catalog = demoAudioCatalogSchema.parse(read('content/demo/audio.json'));
+ const catalog = correctAudioBindings(demoAudioCatalogSchema.parse(read('content/demo/audio.json')), read('content/audio-corrections.json'));
  for (const item of catalog.items) {
   if (!isValidPublicAsset(item.src, 'audio') || createHash('sha256').update(readFileSync(`public${item.src}`)).digest('hex') !== item.sha256) throw new Error(`Invalid candidate audio file: ${item.key}`);
  }

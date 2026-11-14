@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "corrections": [
+    {
+      "key": "listen.L002.prompt.v1",
+      "text": "请找到小狗",
+      "sourceKey": "listen.L007.prompt.v1",
+      "sourceSha256": "f0dca7827ba79dadd13d94abe876695dca48ea7b55b564ddf7dbcad75caff3cd"
+    },
+    {
+      "key": "listen.L003.prompt.v1",
+      "text": "请找到小兔",
+      "sourceKey": "listen.L002.prompt.v1",
+      "sourceSha256": "2d555f5fc2212dcd5db52c6f6280f6ec0d5d8db5884896e97cb6e1a0329597ef"
+    },
+    {
+      "key": "listen.L004.prompt.v1",
+      "text": "请找到苹果",
+      "sourceKey": "listen.L003.prompt.v1",
+      "sourceSha256": "ec222bb97e2d1b6a2dc9038c7d24d7ee88f4ba9a17ae5b3c07046155158fb3b2"
+    },
+    {
+      "key": "listen.L005.prompt.v1",
+      "text": "请找到香蕉",
+      "sourceKey": "listen.L004.prompt.v1",
+      "sourceSha256": "71fe5e8185df9f271ccfc1b6ccba4ceb5065bba2b7c5469e20e034cdcfc8b580"
+    },
+    {
+      "key": "listen.L006.prompt.v1",
+      "text": "请找到杯子",
+      "sourceKey": "listen.L005.prompt.v1",
+      "sourceSha256": "89ab68714663dbf41130811fcab5b326071c5553315cd3729f071de14ba6ff33"
+    },
+    {
+      "key": "listen.L007.prompt.v1",
+      "text": "找出正在刷牙的小朋友",
+      "sourceKey": "listen.L006.prompt.v1",
+      "sourceSha256": "3f274cfa7621b473fe3e8a3d9214d28d6f480eb2e56caf71e54d161fddb33bb6"
+    }
+  ]
+}
