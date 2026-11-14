@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "kind": "production-specification",
+  "createdDate": "2026-11-15",
+  "runtimeIncluded": false,
+  "reason": "本轮用户决定先完成现有素材可用部分，新增配音后补；这里是完整生产输入，不是第二体验版本或审批流程。缺少真实媒体时不向正式题池写入虚构路径。",
+  "scope": {
+    "target": "三模块各L1-L5教学/泛化至少一题基础可玩；不要求每个主题覆盖所有难度",
+    "existingQuestionCount": 73,
+    "proposedNewQuestions": 14,
+    "existingCandidateQuestion": "STG001",
+    "plannedCells": [
+      {
+        "moduleId": "listen",
+        "mode": "teaching",
+        "difficulty": 5,
+        "questionId": "LX501",
+        "skillId": "two_step_sequence"
+      },
+      {
+        "moduleId": "listen",
+        "mode": "generalization",
+        "difficulty": 5,
+        "questionId": "LG501",
+        "skillId": "two_step_sequence"
+      },
+      {
+        "moduleId": "speak",
+        "mode": "teaching",
+        "difficulty": 5,
+        "questionId": "SX501",
+        "skillId": "turn_taking"
+      },
+      {
+        "moduleId": "speak",
+        "mode": "generalization",
+        "difficulty": 5,
+        "questionId": "SG501",
+        "skillId": "turn_taking"
+      },
+      {
+        "moduleId": "story",
+        "mode": "teaching",
+        "difficulty": 5,
+        "questionId": "STX501",
+        "skillId": "problem_solution"
+      },
+      {
+        "moduleId": "story",
+        "mode": "generalization",
+        "difficulty": 5,
+        "questionId": "STG501",
+        "skillId": "problem_solution"
+      },
+      {
+        "moduleId": "story",
+        "mode": "teaching",
+        "difficulty": 1,
+        "questionId": "STX101",
+        "skillId": "daily_sequence"
+      },
+      {
+        "moduleId": "story",
+        "mode": "generalization",
+        "difficulty": 1,
+        "questionId": "STG101",
+        "skillId": "daily_sequence"
+      },
+      {
+        "moduleId": "story",
+        "mode": "generalization",
+        "difficulty": 2,
+        "questionId": "STG201",
+        "skillId": "daily_sequence"
+      },
+      {
+        "moduleId": "story",
+        "mode": "generalization",
+        "difficulty": 4,
+        "questionId": "STG401",
+        "skillId": "social_narrative"
+      },
+      {
+        "moduleId": "listen",
+        "mode": "generalization",
+        "difficulty": 3,
+        "questionId": "LG301",
+        "skillId": "two_step_sequence"
+      },
+      {
+        "moduleId": "listen",
+        "mode": "generalization",
+        "difficulty": 4,
+        "questionId": "LG401",
+        "skillId": "cause_effect"
+      },
+      {
+        "moduleId": "speak",
+        "mode": "generalization",
+        "difficulty": 3,
+        "questionId": "SG301",
+        "skillId": "turn_taking"
+      },
+      {
+        "moduleId": "speak",
+        "mode": "generalization",
+        "difficulty": 4,
+        "questionId": "SG401",
+        "skillId": "reason_and_repair"
+      },
+      {
+        "moduleId": "story",
+        "mode": "generalization",
+        "difficulty": 3,
+        "questionId": "STG001",
+        "skillId": "cause_sequence"
+      }
+    ]
+  },
+  "voice": {
+    "selection": "content/audio-deliveries/2026-11-13/voice-selection.json",
+    "selectionSha256": "3f6ad9299bec3d97b9bedf58265d5af04f3c089a10037467c7c22690fb698912",
+    "provider": "doubao",
+    "model": null,
+    "providerVoiceId": null,
+    "speed": null,
+    "instructions": "使用项目已选温和青年女声、标准普通话、自然清晰稍慢，逐字朗读text；不加编号、文件名、开场白、音乐或音效。targetFile只是建议交付名，没有生成音频，不允许用换后缀或旧语音凑数。",
+    "generationChannel": null,
+    "channelRequirement": "能继续使用这套已选音色的豆包生成入口或完整音频文件交付"
+  },
+  "artwork": {
+    "requestedModel": "GPT-image2.6",
+    "actualModel": null,
+    "generated": false,
+    "characterReference": "CHARACTERS.md",
+    "styleReference": "DESIGN.md#13-漫画图片生成与替换规范",
+    "instructions": "使用既有标准人物参考；默认6岁女孩，同一故事的人物服装道具空间保持一致，暖色儿童漫画，4:3构图；图片无文字、编号、对错标记，关键动作和物品完整可见。精确模型不能核实时如实记录，不虚称。",
+    "source": "planned-not-generated"
+  },
+  "cost": {
+    "providerRequests": 0,
+    "actualSpend": 0,
+    "currency": "USD",
+    "estimate": null,
+    "note": "本轮未调用生成服务；未知单价和复生成次数，不填虚构估价。正式制作前先按可用渠道估价，避免重复生成已有STG001四图。"
+  },
+  "validation": {
+    "questionSchema": "src/lib/content/schema.ts",
+    "mediaRequirements": [
+      "全部audioKey文本逐字对齐",
+      "真实文件存在、容器与完整解码",
+      "SHA-256与尺寸或时长登记",
+      "统一音色引用真实基准、来源未知参数保持null",
+      "图意、选项、顺序、因果与分镜连续性检查",
+      "家长确认只记录实际表现，不用作发布审核"
+    ],
+    "parentReviewRequiredForPublication": false
+  },
+  "audioTasks": [
+    {
+      "key": "listen.LX501.prompt.v1",
+      "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+      "role": "prompt",
+      "questionId": "LX501",
+      "availability": "missing",
+      "targetFile": "listen.LX501.prompt.v1.mp3"
+    },
+    {
+      "key": "listen.LG501.prompt.v1",
+      "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+      "role": "prompt",
+      "questionId": "LG501",
+      "availability": "missing",
+      "targetFile": "listen.LG501.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SX501.prompt.v1",
+      "text": "我们来商量怎样一起画画。",
+      "role": "prompt",
+      "questionId": "SX501",
+      "availability": "missing",
+      "targetFile": "speak.SX501.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SX501.turn1.v1",
+      "text": "这里只有一盒彩笔，我们都想用。",
+      "role": "dialogue-system",
+      "questionId": "SX501",
+      "availability": "missing",
+      "targetFile": "speak.SX501.turn1.v1.mp3"
+    },
+    {
+      "key": "speak.SX501.turn3.v1",
+      "text": "我想先用红色，你还想用什么颜色？",
+      "role": "dialogue-system",
+      "questionId": "SX501",
+      "availability": "missing",
+      "targetFile": "speak.SX501.turn3.v1.mp3"
+    },
+    {
+      "key": "speak.SX501.turn5.v1",
+      "text": "如果我们想用同一种颜色，可以怎么安排？",
+      "role": "dialogue-system",
+      "questionId": "SX501",
+      "availability": "missing",
+      "targetFile": "speak.SX501.turn5.v1.mp3"
+    },
+    {
+      "key": "speak.SG501.prompt.v1",
+      "text": "我们来商量怎样一起玩橡皮泥。",
+      "role": "prompt",
+      "questionId": "SG501",
+      "availability": "missing",
+      "targetFile": "speak.SG501.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SG501.turn1.v1",
+      "text": "这里只有一盒橡皮泥，我们都想用。",
+      "role": "dialogue-system",
+      "questionId": "SG501",
+      "availability": "missing",
+      "targetFile": "speak.SG501.turn1.v1.mp3"
+    },
+    {
+      "key": "speak.SG501.turn3.v1",
+      "text": "我想先用小兔模具，你还想用哪个？",
+      "role": "dialogue-system",
+      "questionId": "SG501",
+      "availability": "missing",
+      "targetFile": "speak.SG501.turn3.v1.mp3"
+    },
+    {
+      "key": "speak.SG501.turn5.v1",
+      "text": "如果我们想用同一个模具，可以怎么安排？",
+      "role": "dialogue-system",
+      "questionId": "SG501",
+      "availability": "missing",
+      "targetFile": "speak.SG501.turn5.v1.mp3"
+    },
+    {
+      "key": "story.STX501.prompt.v1",
+      "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+      "role": "prompt",
+      "questionId": "STX501",
+      "availability": "missing",
+      "targetFile": "story.STX501.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STX501.model.v1",
+      "text": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+      "role": "model",
+      "questionId": "STX501",
+      "availability": "missing",
+      "targetFile": "story.STX501.model.v1.mp3"
+    },
+    {
+      "key": "story.STG501.prompt.v1",
+      "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+      "role": "prompt",
+      "questionId": "STG501",
+      "availability": "missing",
+      "targetFile": "story.STG501.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STG501.model.v1",
+      "text": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+      "role": "model",
+      "questionId": "STG501",
+      "availability": "missing",
+      "targetFile": "story.STG501.model.v1.mp3"
+    },
+    {
+      "key": "story.STX101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿杯子喝水。",
+      "role": "prompt",
+      "questionId": "STX101",
+      "availability": "missing",
+      "targetFile": "story.STX101.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STX101.model.v1",
+      "text": "小朋友拿起杯子，喝了一口水。",
+      "role": "model",
+      "questionId": "STX101",
+      "availability": "missing",
+      "targetFile": "story.STX101.model.v1.mp3"
+    },
+    {
+      "key": "story.STG101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+      "role": "prompt",
+      "questionId": "STG101",
+      "availability": "missing",
+      "targetFile": "story.STG101.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STG101.model.v1",
+      "text": "小朋友拿起毛巾，擦干双手。",
+      "role": "model",
+      "questionId": "STG101",
+      "availability": "missing",
+      "targetFile": "story.STG101.model.v1.mp3"
+    },
+    {
+      "key": "story.STG201.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理玩具。",
+      "role": "prompt",
+      "questionId": "STG201",
+      "availability": "missing",
+      "targetFile": "story.STG201.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STG201.model.v1",
+      "text": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+      "role": "model",
+      "questionId": "STG201",
+      "availability": "missing",
+      "targetFile": "story.STG201.model.v1.mp3"
+    },
+    {
+      "key": "story.STG401.prompt.v1",
+      "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+      "role": "prompt",
+      "questionId": "STG401",
+      "availability": "missing",
+      "targetFile": "story.STG401.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STG401.model.v1",
+      "text": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+      "role": "model",
+      "questionId": "STG401",
+      "availability": "missing",
+      "targetFile": "story.STG401.model.v1.mp3"
+    },
+    {
+      "key": "listen.LG301.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+      "role": "prompt",
+      "questionId": "LG301",
+      "availability": "missing",
+      "targetFile": "listen.LG301.prompt.v1.mp3"
+    },
+    {
+      "key": "listen.LG401.prompt.v1",
+      "text": "小狗口渴了，它可能会做什么？",
+      "role": "prompt",
+      "questionId": "LG401",
+      "availability": "missing",
+      "targetFile": "listen.LG401.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SG301.prompt.v1",
+      "text": "我们来聊一聊：想借别人的积木。",
+      "role": "prompt",
+      "questionId": "SG301",
+      "availability": "missing",
+      "targetFile": "speak.SG301.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SG301.turn1.v1",
+      "text": "我正在玩这些积木。",
+      "role": "dialogue-system",
+      "questionId": "SG301",
+      "availability": "missing",
+      "targetFile": "speak.SG301.turn1.v1.mp3"
+    },
+    {
+      "key": "speak.SG301.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "role": "dialogue-system",
+      "questionId": "SG301",
+      "availability": "missing",
+      "targetFile": "speak.SG301.turn3.v1.mp3"
+    },
+    {
+      "key": "speak.SG401.prompt.v1",
+      "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+      "role": "prompt",
+      "questionId": "SG401",
+      "availability": "missing",
+      "targetFile": "speak.SG401.prompt.v1.mp3"
+    },
+    {
+      "key": "speak.SG401.followup1.v1",
+      "text": "对方再说清楚以后，你可以怎么回应？",
+      "role": "optional-followup",
+      "questionId": "SG401",
+      "availability": "missing",
+      "targetFile": "speak.SG401.followup1.v1.mp3"
+    },
+    {
+      "key": "story.STG001.prompt.v1",
+      "text": "请把图片排好，再讲一讲种菜苗。",
+      "role": "prompt",
+      "questionId": "STG001",
+      "availability": "missing",
+      "targetFile": "story.STG001.prompt.v1.mp3"
+    },
+    {
+      "key": "story.STG001.model.v1",
+      "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+      "role": "model",
+      "questionId": "STG001",
+      "availability": "missing",
+      "targetFile": "story.STG001.model.v1.mp3"
+    }
+  ],
+  "imageTasks": [
+    {
+      "key": "listen.LX501.scene.v1",
+      "questionId": "LX501",
+      "availability": "missing",
+      "scene": "家中低桌边，默认女孩、小兔芽芽只作辅助。桌上有蓝、红两块大小相近积木、一个空盒；妈妈在旁，画面是任务准备状态，两块积木尚未放到目标位置，不画完成答案。"
+    },
+    {
+      "key": "listen.LG501.scene.v1",
+      "questionId": "LG501",
+      "availability": "missing",
+      "scene": "另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。"
+    },
+    {
+      "key": "speak.SX501.scene.v1",
+      "questionId": "SX501",
+      "availability": "missing",
+      "scene": "家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。"
+    },
+    {
+      "key": "speak.SG501.scene.v1",
+      "questionId": "SG501",
+      "availability": "missing",
+      "scene": "不同的家庭活动桌，两名相同角色准备玩一盒橡皮泥；盒内有小兔和小鱼两种圆角模具，各一个；都还没有拿起模具，不画争抢或完成的分配。"
+    },
+    {
+      "key": "story.STX501.card1.v1",
+      "questionId": "STX501",
+      "availability": "missing",
+      "scene": "野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX501.card2.v1",
+      "questionId": "STX501",
+      "availability": "missing",
+      "scene": "野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX501.card3.v1",
+      "questionId": "STX501",
+      "availability": "missing",
+      "scene": "野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX501.card4.v1",
+      "questionId": "STX501",
+      "availability": "missing",
+      "scene": "野餐遇到小雨；第4幅：全家把物品带进凉亭，在屋顶下休息。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX501.card5.v1",
+      "questionId": "STX501",
+      "availability": "missing",
+      "scene": "野餐遇到小雨；第5幅：雨停后全家收好物品，和家长一起回家。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG501.card1.v1",
+      "questionId": "STG501",
+      "availability": "missing",
+      "scene": "出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG501.card2.v1",
+      "questionId": "STG501",
+      "availability": "missing",
+      "scene": "出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG501.card3.v1",
+      "questionId": "STG501",
+      "availability": "missing",
+      "scene": "出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG501.card4.v1",
+      "questionId": "STG501",
+      "availability": "missing",
+      "scene": "出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG501.card5.v1",
+      "questionId": "STG501",
+      "availability": "missing",
+      "scene": "出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX101.card1.v1",
+      "questionId": "STX101",
+      "availability": "missing",
+      "scene": "拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STX101.card2.v1",
+      "questionId": "STX101",
+      "availability": "missing",
+      "scene": "拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG101.card1.v1",
+      "questionId": "STG101",
+      "availability": "missing",
+      "scene": "拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG101.card2.v1",
+      "questionId": "STG101",
+      "availability": "missing",
+      "scene": "拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG201.card1.v1",
+      "questionId": "STG201",
+      "availability": "missing",
+      "scene": "整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG201.card2.v1",
+      "questionId": "STG201",
+      "availability": "missing",
+      "scene": "整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG201.card3.v1",
+      "questionId": "STG201",
+      "availability": "missing",
+      "scene": "整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG401.card1.v1",
+      "questionId": "STG401",
+      "availability": "missing",
+      "scene": "画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG401.card2.v1",
+      "questionId": "STG401",
+      "availability": "missing",
+      "scene": "画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG401.card3.v1",
+      "questionId": "STG401",
+      "availability": "missing",
+      "scene": "画纸破了以后；第3幅：小朋友听朋友说完，指向一旁的新纸，询问是否想换一张。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "story.STG401.card4.v1",
+      "questionId": "STG401",
+      "availability": "missing",
+      "scene": "画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+    },
+    {
+      "key": "listen.LG301.take.v1",
+      "questionId": "LG301",
+      "availability": "missing",
+      "scene": "拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。"
+    },
+    {
+      "key": "listen.LG301.chair.v1",
+      "questionId": "LG301",
+      "availability": "missing",
+      "scene": "小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。"
+    },
+    {
+      "key": "listen.LG301.takeChair.v1",
+      "questionId": "LG301",
+      "availability": "missing",
+      "scene": "女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。"
+    },
+    {
+      "key": "listen.LG301.hold.v1",
+      "questionId": "LG301",
+      "availability": "missing",
+      "scene": "女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。"
+    },
+    {
+      "key": "listen.LG401.option1.v1",
+      "questionId": "LG401",
+      "availability": "missing",
+      "scene": "小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+    },
+    {
+      "key": "listen.LG401.option2.v1",
+      "questionId": "LG401",
+      "availability": "missing",
+      "scene": "小狗睡觉；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+    },
+    {
+      "key": "listen.LG401.option3.v1",
+      "questionId": "LG401",
+      "availability": "missing",
+      "scene": "小狗玩球；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+    },
+    {
+      "key": "speak.SG301.scene.v1",
+      "questionId": "SG301",
+      "availability": "missing",
+      "scene": "室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。"
+    },
+    {
+      "key": "speak.SG401.scene.v1",
+      "questionId": "SG401",
+      "availability": "missing",
+      "scene": "家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。"
+    },
+    {
+      "key": "story.STG001.card1.v1",
+      "questionId": "STG001",
+      "availability": "existing",
+      "existingSrc": "/assets/demo/stg001-garden-1-comic-v1.jpg",
+      "scene": "准备菜地"
+    },
+    {
+      "key": "story.STG001.card2.v1",
+      "questionId": "STG001",
+      "availability": "existing",
+      "existingSrc": "/assets/demo/stg001-garden-2-comic-v1.jpg",
+      "scene": "播下种子"
+    },
+    {
+      "key": "story.STG001.card3.v1",
+      "questionId": "STG001",
+      "availability": "existing",
+      "existingSrc": "/assets/demo/stg001-garden-3-comic-v1.jpg",
+      "scene": "给菜地浇水"
+    },
+    {
+      "key": "story.STG001.card4.v1",
+      "questionId": "STG001",
+      "availability": "existing",
+      "existingSrc": "/assets/demo/stg001-garden-4-comic-v1.jpg",
+      "scene": "许多天后长出菜苗"
+    }
+  ],
+  "existingCandidateSource": "content/task-delivery/05-generalization/story.json"
+}

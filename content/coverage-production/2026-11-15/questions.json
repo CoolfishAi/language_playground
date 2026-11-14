@@ -1,0 +1,1011 @@
+[
+  {
+    "id": "LX501",
+    "title": "整理积木再交给妈妈",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 5,
+    "mode": "teaching",
+    "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+    "prompt": {
+      "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+      "audioKey": "listen.LX501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先听一听有哪两个动作。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "留意第一个物品放在哪里，第二个交给谁。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需分别示范：把蓝色积木放在盒子旁边；把红色积木交给妈妈。然后请孩子再试；示范后不记独立完成。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "两个动作是否包含要求的对象和位置或接收者",
+        "重听或请求重述不自动算提示",
+        "不额外要求主动请求重述或固定句式"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "instruction_parent_confirm",
+    "steps": [
+      "把蓝色积木放在盒子旁边",
+      "把红色积木交给妈妈"
+    ],
+    "sceneImageKey": "listen.LX501.scene.v1"
+  },
+  {
+    "id": "LG501",
+    "title": "整理小熊再交给爸爸",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 5,
+    "mode": "generalization",
+    "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+    "prompt": {
+      "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+      "audioKey": "listen.LG501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先听一听有哪两个动作。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "留意第一个物品放在哪里，第二个交给谁。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需分别示范：把小熊放在椅子旁边；把杯子交给爸爸。然后请孩子再试；示范后不记独立完成。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "两个动作是否包含要求的对象和位置或接收者",
+        "重听或请求重述不自动算提示",
+        "不额外要求主动请求重述或固定句式"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "LX501",
+    "type": "instruction_parent_confirm",
+    "steps": [
+      "把小熊放在椅子旁边",
+      "把杯子交给爸爸"
+    ],
+    "sceneImageKey": "listen.LG501.scene.v1"
+  },
+  {
+    "id": "SX501",
+    "title": "商量一起画画",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 5,
+    "mode": "teaching",
+    "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+    "prompt": {
+      "text": "我们来商量怎样一起画画。",
+      "audioKey": "speak.SX501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：我们可以先各选一支，用完再换。。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "我们可以先各选一支，用完再换。",
+        "你先用红色，我等一下，也可以先用别的颜色。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "dialogue",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "这里只有一盒彩笔，我们都想用。",
+        "audioKey": "speak.SX501.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "表达自己想怎样使用彩笔",
+        "exampleAnswers": [
+          "我们可以先各选一支，用完再换。"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我想先用红色，你还想用什么颜色？",
+        "audioKey": "speak.SX501.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应对方选色并表达自己的选择",
+        "exampleAnswers": []
+      },
+      {
+        "role": "system",
+        "text": "如果我们想用同一种颜色，可以怎么安排？",
+        "audioKey": "speak.SX501.turn5.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "针对同色需求提出安排",
+        "exampleAnswers": []
+      }
+    ],
+    "sceneImageKey": "speak.SX501.scene.v1"
+  },
+  {
+    "id": "SG501",
+    "title": "商量一起玩橡皮泥",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 5,
+    "mode": "generalization",
+    "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+    "prompt": {
+      "text": "我们来商量怎样一起玩橡皮泥。",
+      "audioKey": "speak.SG501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：我们可以先各用一个模具，用完再交换。。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "我们可以先各用一个模具，用完再交换。",
+        "你先用小兔的，我先用小鱼的。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "SX501",
+    "type": "dialogue",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "这里只有一盒橡皮泥，我们都想用。",
+        "audioKey": "speak.SG501.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "表达自己想怎样一起使用材料",
+        "exampleAnswers": [
+          "我们可以先各用一个模具，用完再交换。"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我想先用小兔模具，你还想用哪个？",
+        "audioKey": "speak.SG501.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应同伴并表达选择",
+        "exampleAnswers": []
+      },
+      {
+        "role": "system",
+        "text": "如果我们想用同一个模具，可以怎么安排？",
+        "audioKey": "speak.SG501.turn5.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "针对同一模具的需求提出安排",
+        "exampleAnswers": []
+      }
+    ],
+    "sceneImageKey": "speak.SG501.scene.v1"
+  },
+  {
+    "id": "STX501",
+    "title": "野餐遇到小雨",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 5,
+    "mode": "teaching",
+    "objective": "联系起因、遇到的问题、办法和结果讲述完整事件",
+    "prompt": {
+      "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+      "audioKey": "story.STX501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 不做真实淋雨或雷雨模拟；图中家长始终同行。讲出问题、一个合理办法和结果即可，允许讨论其他安全办法，示范不是唯一方案。",
+      "exampleAnswers": [
+        "他们想野餐，可是下雨了，就一起去亭子里等雨停，最后回家了。"
+      ],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STX501.card1.v1",
+        "description": "家长和小朋友铺好野餐垫准备野餐"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STX501.card2.v1",
+        "description": "开始落小雨，大家看到野餐垫被淋湿"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STX501.card3.v1",
+        "description": "小朋友指向近旁的有顶凉亭，和家长商量去避雨"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.STX501.card4.v1",
+        "description": "全家把物品带进凉亭，在屋顶下休息"
+      },
+      {
+        "id": "card5",
+        "imageKey": "story.STX501.card5.v1",
+        "description": "雨停后全家收好物品，和家长一起回家"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4",
+          "card5"
+        ]
+      ]
+    },
+    "modelStory": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+    "modelAudioKey": "story.STX501.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STG501",
+    "title": "出门发现忘带水杯",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 5,
+    "mode": "generalization",
+    "objective": "在不同生活场景中联系问题、表达求助、解决办法和结果",
+    "prompt": {
+      "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+      "audioKey": "story.STG501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 不要求孩子独自外出或折返；爸爸全程陪伴。可以说忘了杯子、回去拿、检查后再走，不要求复述所有细节。",
+      "exampleAnswers": [
+        "忘带水杯了，先告诉爸爸，一起回家拿，再检查书包出门。"
+      ],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "STX501",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STG501.card1.v1",
+        "description": "小朋友和爸爸背好书包走到家门口"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STG501.card2.v1",
+        "description": "小朋友查看书包里空着的水杯位置，发现没带水杯"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STG501.card3.v1",
+        "description": "小朋友告诉爸爸忘带水杯，爸爸蹲下来听"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.STG501.card4.v1",
+        "description": "小朋友和爸爸一起回家，把空塑料水杯放进书包"
+      },
+      {
+        "id": "card5",
+        "imageKey": "story.STG501.card5.v1",
+        "description": "小朋友检查书包，和爸爸再次出门"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4",
+          "card5"
+        ]
+      ]
+    },
+    "modelStory": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+    "modelAudioKey": "story.STG501.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STX101",
+    "title": "拿杯子喝水",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 1,
+    "mode": "teaching",
+    "objective": "用两个直观事件练习先后，可用词组表达，不要求完整长句",
+    "prompt": {
+      "text": "请把两张图片排好，讲讲拿杯子喝水。",
+      "audioKey": "story.STX101.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STX101.card1.v1",
+        "description": "小朋友在桌边拿起装少量常温水的杯子"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STX101.card2.v1",
+        "description": "同一小朋友用同一杯子喝一小口水"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2"
+        ]
+      ]
+    },
+    "modelStory": "小朋友拿起杯子，喝了一口水。",
+    "modelAudioKey": "story.STX101.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STG101",
+    "title": "拿毛巾擦手",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 1,
+    "mode": "generalization",
+    "objective": "在新的两步生活场景中表达先拿取、后使用的顺序",
+    "prompt": {
+      "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+      "audioKey": "story.STG101.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "STX101",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STG101.card1.v1",
+        "description": "小朋友洗完手，在毛巾架旁拿起一条小毛巾"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STG101.card2.v1",
+        "description": "同一小朋友用同一条毛巾擦干双手"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2"
+        ]
+      ]
+    },
+    "modelStory": "小朋友拿起毛巾，擦干双手。",
+    "modelAudioKey": "story.STG101.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STG201",
+    "title": "整理玩具",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "generalization",
+    "objective": "在新的三步日常场景中排列准备、整理、完成的事件并讲述",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲整理玩具。",
+      "audioKey": "story.STG201.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "ST003",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STG201.card1.v1",
+        "description": "小朋友把空玩具篮放到散落的安全大颗粒积木旁"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STG201.card2.v1",
+        "description": "小朋友把积木逐个放进同一玩具篮"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STG201.card3.v1",
+        "description": "小朋友把装好积木的篮子放回低矮收纳格"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "modelStory": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+    "modelAudioKey": "story.STG201.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "STG401",
+    "title": "画纸破了以后",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 4,
+    "mode": "generalization",
+    "objective": "在新的情绪场景中讲出发生的事情、倾听和尊重对方选择",
+    "prompt": {
+      "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+      "audioKey": "story.STG401.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看开始发生了什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来发生了什么，和前面的事情有什么关系？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 朋友可以暂时难过、想休息或拒绝一起画，不以马上开心作为完成条件；不要求孩子负责改变朋友情绪。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "排序和讲述分别需要什么帮助",
+        "是否讲出本题主要事件；不以句子长短或速度判断能力"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "ST010",
+    "type": "picture_order",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STG401.card1.v1",
+        "description": "朋友发现画纸破了，有些难过，小朋友走过来关心"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STG401.card2.v1",
+        "description": "小朋友先问朋友怎么了，朋友指着破纸说明"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STG401.card3.v1",
+        "description": "小朋友听朋友说完，指向一旁的新纸，询问是否想换一张"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.STG401.card4.v1",
+        "description": "朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑"
+      }
+    ],
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "modelStory": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+    "modelAudioKey": "story.STG401.model.v1",
+    "recallPrompt": "请用自己的话讲讲这个故事。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "LG301",
+    "title": "先拿小熊再放到椅上",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "generalization",
+    "objective": "听懂两个连续动作及其先后，在另一套熟悉玩具场景中选择完整顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+      "audioKey": "listen.LG301.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听先做哪件事。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看小熊先在哪里，后来放在哪里。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：先从桌上拿小熊，再放在椅子上。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否区分两个动作的先后",
+        "选整组图不代表已经执行真实动作"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "L019",
+    "type": "sequence_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "先拿小熊再放到椅上",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.take.v1",
+            "description": "从低桌上拿起小熊"
+          },
+          {
+            "imageKey": "listen.LG301.chair.v1",
+            "description": "把小熊放在椅子上"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先放到椅上再拿起",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.chair.v1",
+            "description": "把小熊放在椅子上"
+          },
+          {
+            "imageKey": "listen.LG301.takeChair.v1",
+            "description": "从椅子上拿起小熊"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "拿起小熊后一直抱着",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.take.v1",
+            "description": "从低桌上拿起小熊"
+          },
+          {
+            "imageKey": "listen.LG301.hold.v1",
+            "description": "拿着小熊没有放到椅子上"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "LG401",
+    "title": "小狗口渴了",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 4,
+    "mode": "generalization",
+    "objective": "联系口渴与喝水，在新的动物和需求场景中选择合理行为",
+    "prompt": {
+      "text": "小狗口渴了，它可能会做什么？",
+      "audioKey": "listen.LG401.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "想一想口渴的时候需要什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪张图能帮助小狗解渴。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需指着喝水图说：小狗口渴了，可以喝水。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否联系口渴与喝水",
+        "其他合理做法可讨论，机器只反馈预设图片选择"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "L026",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小狗喝水",
+        "imageKey": "listen.LG401.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小狗睡觉",
+        "imageKey": "listen.LG401.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小狗玩球",
+        "imageKey": "listen.LG401.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "SG301",
+    "title": "借用朋友的积木",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 3,
+    "mode": "generalization",
+    "objective": "在新玩具场景中提出借用并回应对方",
+    "prompt": {
+      "text": "我们来聊一聊：想借别人的积木。",
+      "audioKey": "speak.SG301.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：你玩完以后可以借给我吗？。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "你玩完以后可以借给我吗？",
+        "那我先玩别的。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "S020",
+    "type": "dialogue",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "我正在玩这些积木。",
+        "audioKey": "speak.SG301.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "提出借用的想法",
+        "exampleAnswers": [
+          "你玩完以后可以借给我吗？"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我还想玩一会儿，你愿意等一下吗？",
+        "audioKey": "speak.SG301.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应对方，表达愿意等待或其他合理安排",
+        "exampleAnswers": []
+      }
+    ],
+    "sceneImageKey": "speak.SG301.scene.v1"
+  },
+  {
+    "id": "SG401",
+    "title": "没听清要拿哪支画笔",
+    "moduleId": "speak",
+    "skillId": "reason_and_repair",
+    "difficulty": 4,
+    "mode": "generalization",
+    "objective": "在新的画画场景中表达没有听清并请求对方补充或重说",
+    "prompt": {
+      "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+      "audioKey": "speak.SG401.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "你还需要知道什么才好拿画笔？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "可以请对方说清颜色，或者再说一遍。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：我没听清，请再说一遍要哪支画笔。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [
+        "你要哪种颜色的？",
+        "我没有听清，可以再说一遍吗？"
+      ],
+      "observationPoints": [
+        "是否表达未听清或请求澄清",
+        "不强制固定句式，不故意制造刺耳或含混声音"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "S018",
+    "type": "question_answer",
+    "followUpQuestions": [
+      {
+        "text": "对方再说清楚以后，你可以怎么回应？",
+        "audioKey": "speak.SG401.followup1.v1"
+      }
+    ],
+    "assessmentMode": "parent_review",
+    "sceneImageKey": "speak.SG401.scene.v1"
+  }
+]
