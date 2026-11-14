@@ -1,0 +1,176 @@
+{
+  "date": "2026-11-14",
+  "questions": [
+    {
+      "id": "L001",
+      "version": 2,
+      "status": "draft"
+    },
+    {
+      "id": "S001",
+      "version": 2,
+      "status": "draft"
+    },
+    {
+      "id": "ST001",
+      "version": 3,
+      "status": "draft"
+    }
+  ],
+  "audio": [
+    {
+      "key": "common.encourage.v1",
+      "text": "太棒啦！",
+      "src": "/assets/demo-audio/common.encourage.v1-d49f013227f2-v1.mp3",
+      "sha256": "5d71938465134a0baed941e901f31ac52682288a68e3ff8edc70c501dd508148",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 1.28,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "listen.L001.prompt.v1",
+      "text": "请找到小猫",
+      "src": "/assets/demo-audio/listen.L001.prompt.v1-f9aa855e1fa9-v1.mp3",
+      "sha256": "a36d0a1579facc243e63f88a90214f85af68df5bee49c1bbd1b061f1c8fe2cc1",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 2.0,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "speak.S001.prompt.v1",
+      "text": "你看到了什么？",
+      "src": "/assets/demo-audio/speak.S001.prompt.v1-bfc9eb228b8c-v1.mp3",
+      "sha256": "4bb197057ce7c1bf1f036f0bdadf693ab109493c19a932912f6495b5022d6e85",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 2.0,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "speak.S001.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "src": "/assets/demo-audio/speak.S001.followup1.v1-2f668cb81818-v1.mp3",
+      "sha256": "b10f5c6e40739b1c0df8f3b2840aeb4f68837a0ea0e77a831a5073f16692277a",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 3.0,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "speak.S001.followup2.v1",
+      "text": "小猫为什么可能想休息？",
+      "src": "/assets/demo-audio/speak.S001.followup2.v1-69c16b7949c6-v1.mp3",
+      "sha256": "09e7d009973ff6bb1cd138d4abce486b1b82d32a82023c3bb1f7d9dc0c564545",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 3.28,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "story.ST001.prompt.v1",
+      "text": "请把图片排好，再讲一讲洗手。",
+      "src": "/assets/demo-audio/story.ST001.prompt.v1-759ca45486ae-v1.mp3",
+      "sha256": "1104decac3cc3605c2b496459395d0f553053fbb25d1d7d33df239ac51be1545",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 4.5,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    },
+    {
+      "key": "story.ST001.model.v1",
+      "text": "小朋友先打开水龙头，打湿双手，然后用洗手液搓手，最后冲洗、关水、擦干。",
+      "src": "/assets/demo-audio/story.ST001.model.v1-be0968457500-v1.mp3",
+      "sha256": "b25654340b06932a3f057d3fbc2d127be3e3c890d27bc72dc8e8e5571d6d33c3",
+      "stream": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "durationSeconds": 10.5,
+      "fullDecode": "passed",
+      "spokenTextReview": "pending"
+    }
+  ],
+  "images": [
+    {
+      "key": "listen.L001.option1.v1",
+      "src": "/assets/demo/l001-cat-gpt-v1.png",
+      "sha256": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
+    },
+    {
+      "key": "listen.L001.option2.v1",
+      "src": "/assets/demo/l001-dog-gpt-v1.png",
+      "sha256": "d67c585a7891dcc686485d62e1d7bfe57560958fa198033b3cc24c633c897bd7"
+    },
+    {
+      "key": "listen.L001.option3.v1",
+      "src": "/assets/demo/l001-rabbit-gpt-v1.png",
+      "sha256": "702e5faa6ef415f19d18adeca2a6dac68bd81c90760d81f2e73a2f254ef2836a"
+    },
+    {
+      "key": "speak.S001.scene.v1",
+      "src": "/assets/demo/s001-sleeping-cat-gpt-v1.png",
+      "sha256": "c379887df98f76a9324b74b556b23c1d9555b2a9258627f4104842800c2a91c3"
+    },
+    {
+      "key": "story.ST001.card1.v2",
+      "src": "/assets/demo/st001-girl-card1-gpt-v1.png",
+      "sha256": "89d0366cf130f8b53bd394262468650728b5f6f68d326389296944f80161b282"
+    },
+    {
+      "key": "story.ST001.card2.v2",
+      "src": "/assets/demo/st001-girl-card2-gpt-v1.png",
+      "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
+    },
+    {
+      "key": "story.ST001.card3.v2",
+      "src": "/assets/demo/st001-girl-card3-gpt-v1.png",
+      "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
+    },
+    {
+      "key": "story.ST001.card4.v2",
+      "src": "/assets/demo/st001-girl-card4-gpt-v1.png",
+      "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
+    }
+  ],
+  "scope": "Machine file and decode checks only; no human listening approval",
+  "voiceSelectionStatus": "selected-by-user-2026-11-13",
+  "visualInspection": {
+    "method": "assistant visual inspection of eight original images, not human publication approval",
+    "L001": "Cat/dog/rabbit distinct; similar drawing style and centered framing.",
+    "S001": "Sleeping cat on a blue sofa; two follow-up questions remain open-ended.",
+    "ST001": "Same girl and clothing across opening tap, wetting hands, soaping, rinsing/closing/drying; final card contains three sequential panels."
+  },
+  "pending": [
+    "逐条实际朗读内容和音色一致性听检",
+    "家长图文最终审核",
+    "手机与 iPad 真机播放",
+    "真实儿童陪伴体验"
+  ]
+}

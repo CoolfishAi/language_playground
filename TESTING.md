@@ -221,3 +221,9 @@ T09 初轮三引擎独立检查：六档布局 18/18、跨标签一致性 6/6 �
 用户明确“采用这套音色”，新增 `voice-selection.json` 将确认范围绑定到已展示的六段样本和实际 SHA-256；141 条逐条听检、图文审核、设备/儿童试用仍待完成。新增 L001 / S001 / ST001 三题的验收步骤和七条音频试听链接，同步 PRD、语音指南和当前计划。原始交付文件、运行时代码、MP3、候选清单、正式 manifest 与题库均未修改。
 
 六段文件哈希与现有清单逐项一致；确认逐条听检 CSV 仍为 141 条待听检、正式 audio 清单仍为空。定向运行 `tests/unit/content/demo-bundle.test.ts`、`tests/unit/tts/demo-audio-delivery.test.ts`、`tests/unit/tts/core.test.ts`、`tests/integration/child/demo-flow.test.tsx`：4 文件 13 项通过；`pnpm lint` 与 `pnpm typecheck` 通过。此次只更新确认记录和文档，未重新执行 production build 或浏览器 E2E；前次完整语音接入结果见上节。
+
+## 2026-11-14 三模块小批回归
+
+针对 L001 / S001 / ST001 新增 375/768px 真实 MP3 闭环，先复现两项“暂停追问后继续误播题干”的失败，修复后通过；再模拟缺少原生 UUID，先复现模块加载失败，统一安全随机 UUID 生成后通过。最终 63 文件 372 项单元/集成、163 项 Chromium E2E、lint、typecheck、内容/资源校验和 production build 全部通过，BUILD_ID `3fievmpHt5N7P3-6OJUg-`。E2E 含原有未跟踪的无障碍 4 项，本轮不提交该文件。
+
+资源清单、图片观察、初次失败、缺失 API 模拟和真机/人工审核缺口见 [小批工程验收](content/audio-deliveries/2026-11-13/SMALL_BATCH_QA_2026-11-14.md)。未实际完成逐字人耳听检、手机/iPad 真机或真实儿童试用，正式发布维持 0 题。
