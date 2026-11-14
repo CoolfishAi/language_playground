@@ -1,0 +1,237 @@
+{
+  "fileKey": "HuIvVh5j9utuhRATgRGOua",
+  "date": "2026-11-14",
+  "pageId": "72:2",
+  "createdNodeIds": [
+    "72:2",
+    "72:3",
+    "72:4",
+    "72:5",
+    "72:6",
+    "72:7",
+    "72:8",
+    "72:9",
+    "72:10",
+    "72:11",
+    "72:12",
+    "72:13",
+    "72:14",
+    "72:15",
+    "72:16",
+    "72:17",
+    "72:18",
+    "72:19",
+    "72:20",
+    "72:21",
+    "72:22",
+    "72:23",
+    "72:24",
+    "72:25",
+    "72:26",
+    "72:27",
+    "72:28",
+    "72:29",
+    "72:30",
+    "72:31",
+    "72:32",
+    "72:33",
+    "72:34",
+    "72:35",
+    "72:36",
+    "72:37",
+    "72:38",
+    "72:39",
+    "72:40",
+    "72:41",
+    "72:42",
+    "72:43",
+    "72:44",
+    "72:45",
+    "72:46",
+    "72:47",
+    "72:48",
+    "72:49",
+    "72:50",
+    "72:51",
+    "72:52",
+    "72:53",
+    "72:54",
+    "72:55",
+    "72:56",
+    "72:57",
+    "72:58",
+    "72:59",
+    "72:60",
+    "72:61",
+    "72:62",
+    "72:63",
+    "72:64",
+    "72:65",
+    "72:66",
+    "72:67",
+    "72:68",
+    "72:69",
+    "72:70",
+    "72:71",
+    "72:72",
+    "72:73",
+    "72:74",
+    "72:75",
+    "72:76",
+    "72:77",
+    "72:78",
+    "72:79",
+    "72:80",
+    "72:81",
+    "72:82",
+    "72:83",
+    "72:84",
+    "72:85",
+    "72:86"
+  ],
+  "targets": [
+    {
+      "key": "header",
+      "frameId": "72:3",
+      "currentNodeId": "72:9",
+      "candidateNodeId": "72:12",
+      "current": {
+        "path": "design/reference-extracts/v1/header.png",
+        "width": 600,
+        "height": 155,
+        "sha256": "57e6aa3b402e75171684f5f6e392638ef4255e91cbf26c50df492c0ddd67d876",
+        "figmaImageHash": "9e4de2a2c70466ed1295fdf09fa84bb5275d3a6b"
+      },
+      "candidate": {
+        "path": "public/assets/ui/welcome-v1.jpg",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8",
+        "figmaImageHash": "ad2a8c1799ecf0d0558f290cf6087c3e5061756a"
+      }
+    },
+    {
+      "key": "jump",
+      "frameId": "72:15",
+      "currentNodeId": "72:21",
+      "candidateNodeId": "72:24",
+      "current": {
+        "path": "design/reference-extracts/v1/jump.png",
+        "width": 200,
+        "height": 172,
+        "sha256": "bf5868809ebc33ea94bc3cb65a7c2f500c7a1dcad31322881b556fee949e9825",
+        "figmaImageHash": "c7b0cb25a9be8aedba2688819a6a2cfdc887fdfb"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-jump-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "6296a9d0e91257b20987f735394a42833f072bb295a0f26c5bfd95d455262fcb",
+        "figmaImageHash": "c0a86adbfd4645419b51310729fd774106e81e12"
+      }
+    },
+    {
+      "key": "read",
+      "frameId": "72:27",
+      "currentNodeId": "72:33",
+      "candidateNodeId": "72:36",
+      "current": {
+        "path": "design/reference-extracts/v1/read.png",
+        "width": 200,
+        "height": 171,
+        "sha256": "dd200c5d0fc3a0dd802fd75b643bb56c60a470177d0a76cde39d357b4ed7fcc7",
+        "figmaImageHash": "f48a0fba7762040dfa5f6a69e0c0cd5d77ca781e"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-read-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "8223ee60a9ab04b1047993c142a3b967a3476c70cae29f9ab0bf04a76ab7adc5",
+        "figmaImageHash": "22f96c16182543791de3334e810a5cb7f2357d43"
+      }
+    },
+    {
+      "key": "draw",
+      "frameId": "72:39",
+      "currentNodeId": "72:45",
+      "candidateNodeId": "72:48",
+      "current": {
+        "path": "design/reference-extracts/v1/draw.png",
+        "width": 199,
+        "height": 171,
+        "sha256": "9e89fa91742ab795f607e028f0560971e8e156b9d244a0da0b84d9283d13174d",
+        "figmaImageHash": "33a21335015ff561329e6f8fb6abfe082a00814a"
+      },
+      "candidate": {
+        "path": "public/assets/demo/l009-girl-draw-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "442c752e4e4e97785c85611cec3b2ac67596b9d0a5446f0d0a2c61ee2904f962",
+        "figmaImageHash": "353c37ff284332bdad2e28fe7802440194db207b"
+      }
+    },
+    {
+      "key": "wet",
+      "frameId": "72:51",
+      "currentNodeId": "72:57",
+      "candidateNodeId": "72:60",
+      "current": {
+        "path": "design/reference-extracts/v1/wet.png",
+        "width": 200,
+        "height": 142,
+        "sha256": "d4636b99f558e1bdd4e1204d13b66b00fd6efad736625681f4dd46f02eaccf1a",
+        "figmaImageHash": "ed36b848761fac3bba6837d6f6a797220dead2fc"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card2-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416",
+        "figmaImageHash": "2c65af9fa518b5f5eadb3a27e9feade6637154a6"
+      }
+    },
+    {
+      "key": "soap",
+      "frameId": "72:63",
+      "currentNodeId": "72:69",
+      "candidateNodeId": "72:72",
+      "current": {
+        "path": "design/reference-extracts/v1/soap.png",
+        "width": 199,
+        "height": 142,
+        "sha256": "1c366a5a5b00639629f406d0d900756ee32838d4520ade78bde4e4318a43af8d",
+        "figmaImageHash": "f19b907f6bb162b22ab77b99479a17bee16e00a6"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card3-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d",
+        "figmaImageHash": "677d2f61ac8cab7e6ad62dcae482271b0b2b3725"
+      }
+    },
+    {
+      "key": "dry",
+      "frameId": "72:75",
+      "currentNodeId": "72:81",
+      "candidateNodeId": "72:84",
+      "current": {
+        "path": "design/reference-extracts/v1/dry.png",
+        "width": 200,
+        "height": 142,
+        "sha256": "176118ba5c0ee970f420379b5d52090da7ad072f941c154303d8df35d63d3d87",
+        "figmaImageHash": "5a6711d05836c38533515e3a3e8cb8e1435964bd"
+      },
+      "candidate": {
+        "path": "public/assets/demo/st001-girl-card4-gpt-v1.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3",
+        "figmaImageHash": "a2d820e3a85c03251a1d4131825ec82c5a2c64f1"
+      }
+    }
+  ],
+  "scope": "seven-existing-candidates-only",
+  "approval": "pending",
+  "verifiedModel": null
+}
