@@ -26,6 +26,7 @@
     "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
     "audio:prepare-demo": "node --experimental-strip-types scripts/tts/prepare-demo-audio.ts",
     "audio:prepare-import": "node --experimental-strip-types scripts/tts/prepare-import.ts",
+    "images:register": "node --experimental-strip-types scripts/illustrations/register-comics.ts",
     "test:e2e:compat": "playwright test --config playwright.compat.config.ts",
     "test:e2e:webkit:remote": "playwright test --config playwright.webkit-remote.config.ts"
   },

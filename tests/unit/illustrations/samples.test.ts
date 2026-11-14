@@ -1,14 +1,22 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import manifest from '../../../content/manifest.json';
+import rawManifest from '../../../content/manifest.json';
 import listen from '../../../content/question-bank/listen.json';
 import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
-import { validateBank } from '../../../src/lib/content/schema';
+import { validateBank, manifestSchema, type Manifest } from '../../../src/lib/content/schema';
 import { collectReferences } from '../../../src/lib/content/assets';
 
-describe('draft illustration samples', () => {
+const manifest = manifestSchema.parse(rawManifest);
+// These assertions protect SVG production sources; runtime comics have separate contract tests.
+function sourceSvg(entry: Manifest['images'][string]): string {
+  const src = entry.artwork?.sourceSvg ?? entry.src;
+  expect(src).toMatch(/^\/assets\/images\/[^/]+\.svg$/);
+  return src;
+}
+
+describe('retained draft SVG production sources', () => {
   it('keeps L018 blind review copies free of identity labels', () => {
     for (const n of [1, 2, 3]) {
       const source = readFileSync(`content/course-production/L018/option${n}-blind.svg`, 'utf8').replace(/\r\n/g, '\n');
@@ -29,7 +37,7 @@ describe('draft illustration samples', () => {
     expect(q.sceneImageKey).toBe('speak.S015.scene.v2');
     expect(q.parentGuide.instruction).toContain('不限定积木');
     const entry = manifest.images['speak.S015.scene.v2' as keyof typeof manifest.images];
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(svg).toEqual(readFileSync('content/course-production/S015/scene-activities-draft.svg', 'utf8'));
     for (const id of ['blocks', 'ball', 'puzzle']) expect(svg).toContain(`id="${id}"`);
     expect(Object.keys(manifest.images)).toContain('speak.S015.scene.v1');
@@ -41,7 +49,7 @@ describe('draft illustration samples', () => {
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S011.scene.v2');
     const entry = manifest.images['speak.S011.scene.v2' as keyof typeof manifest.images];
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(svg).toEqual(readFileSync('content/course-production/S011/scene-drinking-draft.svg', 'utf8'));
     expect(svg).toContain('id="water-surface"');
     expect(svg).toContain('id="tongue"');
@@ -54,7 +62,7 @@ describe('draft illustration samples', () => {
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S009.scene.v2');
     const entry = manifest.images['speak.S009.scene.v2' as keyof typeof manifest.images];
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(svg).toEqual(readFileSync('content/course-production/S009/scene-drawing-draft.svg', 'utf8'));
     expect(svg).toContain('id="crayon"');
     expect(svg).toContain('id="flower"');
@@ -67,7 +75,7 @@ describe('draft illustration samples', () => {
     expect(q.status).toBe('draft');
     expect(q.sceneImageKey).toBe('speak.S012.scene.v2');
     const entry = manifest.images['speak.S012.scene.v2' as keyof typeof manifest.images];
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(svg).toEqual(readFileSync('content/course-production/S012/scene-search-draft.svg', 'utf8'));
     expect(svg).toContain('id="thought-ball"');
     expect(svg).toContain('id="empty-under-table"');
@@ -80,7 +88,7 @@ describe('draft illustration samples', () => {
     expect(q.options[2].imageKey).toBe('listen.L008.eating.v2');
     const entry = manifest.images['listen.L008.eating.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/L008/option3-eating-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/L008/option3-eating-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('listen.L008.option3.v1');
   });
   it('uses the S017 emotion scene and respects the friend’s wishes', () => {
@@ -93,7 +101,7 @@ describe('draft illustration samples', () => {
     expect(q.parentGuide.instruction).toContain('不强迫');
     const entry = manifest.images['speak.S017.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S017/scene-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S017/scene-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S017.scene.v1');
   });
   it('uses the S016 rainy-day scene and open-ended guidance', () => {
@@ -106,7 +114,7 @@ describe('draft illustration samples', () => {
     expect(q.parentGuide.instruction).toContain('独自玩');
     const entry = manifest.images['speak.S016.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S016/scene-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S016/scene-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S016.scene.v1');
   });
   it('uses the S014 shared-play scene and keeps the original image', () => {
@@ -118,7 +126,7 @@ describe('draft illustration samples', () => {
     expect(q.hints[1].text).toContain('其他人');
     expect(q.parentGuide.instruction).toContain('自己玩');
     const entry = manifest.images['speak.S014.scene.v3' as keyof typeof manifest.images];
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S014/candidate-scene-v3.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S014/candidate-scene-v3.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S014.scene.v2');
     expect(Object.keys(manifest.images)).toContain('speak.S014.scene.v1');
   });
@@ -130,7 +138,7 @@ describe('draft illustration samples', () => {
     expect(q.sceneImageKey).toBe('speak.S004.scene.v2');
     const entry = manifest.images['speak.S004.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S004/scene-candidate-draft.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S004/scene-candidate-draft.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S004.scene.v1');
   });
   it('uses the S005 dog-and-ball candidate and retains the previous scene', () => {
@@ -141,7 +149,7 @@ describe('draft illustration samples', () => {
     expect(q.sceneImageKey).toBe('speak.S005.scene.v2');
     const entry = manifest.images['speak.S005.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S005/scene-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S005/scene-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S005.scene.v1');
   });
   it('uses the S003 handwashing candidate and retains the previous scene', () => {
@@ -152,7 +160,7 @@ describe('draft illustration samples', () => {
     expect(q.sceneImageKey).toBe('speak.S003.scene.v2');
     const entry = manifest.images['speak.S003.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S003/scene-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S003/scene-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S003.scene.v1');
   });
   it('uses the S002 skipping-rope candidate and retains the previous scene', () => {
@@ -163,7 +171,7 @@ describe('draft illustration samples', () => {
     expect(q.sceneImageKey).toBe('speak.S002.scene.v2');
     const entry = manifest.images['speak.S002.scene.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/S002/scene-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/S002/scene-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('speak.S002.scene.v1');
   });
   it('uses the L027 spill-action candidates while preserving earlier drafts', () => {
@@ -176,7 +184,7 @@ describe('draft illustration samples', () => {
     for (const i of [1, 2, 3]) {
       const entry = manifest.images[`listen.L027.option${i}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L027/option${i}.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L027/option${i}.svg`));
       expect(Object.keys(manifest.images)).toContain(`listen.L027.option${i}.v1`);
     }
   });
@@ -190,7 +198,7 @@ describe('draft illustration samples', () => {
     for (const i of [1,2,3]) {
       const entry = manifest.images[`listen.L025.option${i}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L025/option${i}-candidate.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L025/option${i}-candidate.svg`));
       expect(Object.keys(manifest.images)).toContain(`listen.L025.option${i}.v1`);
     }
   });
@@ -203,7 +211,7 @@ describe('draft illustration samples', () => {
     expect(q.options[2].imageKey).toBe('listen.L026.swimming.v2');
     const entry = manifest.images['listen.L026.swimming.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync('content/course-production/L026/option3-candidate.svg'));
+    expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync('content/course-production/L026/option3-candidate.svg'));
     expect(Object.keys(manifest.images)).toContain('listen.L026.option3.v1');
   });
   it('uses a single drying-hands draft for the last L023 distractor frame', () => {
@@ -217,7 +225,7 @@ describe('draft illustration samples', () => {
     expect(q.options[1].frames[0].imageKey).toBe('story.ST005.card3.v2');
     const entry = manifest.images['listen.L023.dry-hands.v2' as keyof typeof manifest.images];
     expect(entry.status).toBe('draft');
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(svg).toEqual(readFileSync('content/course-production/L023/dry-hands-v2.svg', 'utf8'));
     expect(svg).toContain('id="towel-folds"');
     expect(Object.keys(manifest.images)).toContain('listen.L023.option3.frame2.v1');
@@ -234,7 +242,7 @@ describe('draft illustration samples', () => {
       ['listen.L019.take-table.v2','listen.L019.hold.v2'],
     ]);
     const entry = manifest.images['listen.L019.place-plate.v2' as keyof typeof manifest.images];
-    const svg = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+    const svg = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
     expect(entry.status).toBe('draft');
     expect(svg).toContain('translate(322 215)');
     expect(svg).toEqual(readFileSync('content/course-production/L019/place-plate-v2.svg', 'utf8'));
@@ -254,7 +262,7 @@ describe('draft illustration samples', () => {
     for (const name of ['shoe','door']) {
       const entry = manifest.images[`listen.L022.${name}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L022/${name}.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L022/${name}.svg`));
     }
     expect(Object.keys(manifest.images)).toContain('listen.L022.option1.frame1.v1');
   });
@@ -272,7 +280,7 @@ describe('draft illustration samples', () => {
     for (const name of ['place-book','pick-ball-after-book','pick-ball-first','place-book-after-ball','book-stays']) {
       const entry = manifest.images[`listen.L021.${name}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L021/${name}.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L021/${name}.svg`));
     }
     expect(Object.keys(manifest.images)).toContain('listen.L021.option1.frame1.v1');
   });
@@ -290,7 +298,7 @@ describe('draft illustration samples', () => {
     for (const name of ['blue-pick','red-in-box','blue-after-red','red-pick','red-hold']) {
       const entry = manifest.images[`listen.L020.${name}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L020/${name}.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L020/${name}.svg`));
     }
     expect(Object.keys(manifest.images)).toContain('listen.L020.option1.frame1.v1');
   });
@@ -309,23 +317,23 @@ describe('draft illustration samples', () => {
     for (const name of ['pour','ground','hold']) {
       const entry = manifest.images[`listen.L024.${name}.v2` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      expect(readFileSync(resolve('public', `.${entry.src}`))).toEqual(readFileSync(`content/course-production/L024/${name}.svg`));
+      expect(readFileSync(resolve('public', `.${sourceSvg(entry)}`))).toEqual(readFileSync(`content/course-production/L024/${name}.svg`));
     }
     expect(Object.keys(manifest.images)).toContain('listen.L024.option1.frame1.v1');
   });
-  it('shows current listening and speaking image references in the review index', () => {
+  it('keeps the historical listening and speaking review index aligned with source SVGs', () => {
     const html = readFileSync('content/course-production/listen-speak-review.html', 'utf8');
     const doc = new DOMParser().parseFromString(html, 'text/html');
     for (const q of validateBank([...listen, ...speak])) {
       const section = doc.getElementById(q.id);
       expect(section, q.id).not.toBeNull();
       const keys = [...new Set(collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key))];
-      const expected = keys.map(key => `../../public${manifest.images[key as keyof typeof manifest.images].src}`);
+      const expected = keys.map(key => `../../public${sourceSvg(manifest.images[key as keyof typeof manifest.images])}`);
       const current = [...section!.querySelectorAll('.grid:first-of-type img')].map(img => img.getAttribute('src'));
       expect(current, q.id).toEqual(expected);
     }
   });
-  it('keeps each story review image aligned with the current question-bank asset', () => {
+  it('keeps each story production SVG aligned with its retained source', () => {
     const source = (id: string, index: number): string => {
       if (id === 'ST011') return `public/assets/images/ST011-proposal/card${index}.svg`;
       if (id === 'ST012') return `content/course-production/ST012/st012-${['morning', 'day', 'evening'][index - 1]}.svg`;
@@ -334,28 +342,30 @@ describe('draft illustration samples', () => {
     for (const q of validateBank(story).filter(item => item.type === 'picture_order')) {
       q.cards.forEach((card, index) => {
         const asset = manifest.images[card.imageKey as keyof typeof manifest.images];
-        expect(readFileSync(source(q.id, index + 1)), `${q.id} card ${index + 1}`).toEqual(readFileSync(resolve('public', `.${asset.src}`)));
+        expect(readFileSync(source(q.id, index + 1)), `${q.id} card ${index + 1}`).toEqual(readFileSync(resolve('public', `.${sourceSvg(asset)}`)));
       });
     }
   });
-  it('registers every referenced illustration as a local draft SVG', () => {
+  it('retains a local draft SVG source for every referenced illustration', () => {
     const keys = validateBank([...listen, ...speak, ...story]).flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
     expect(new Set(keys).size).toBe(167);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
-    const files = new Set(Object.values(manifest.images).map(entry => entry.src.replace('/assets/images/', '')));
+    const files = new Set(Object.values(manifest.images).map(entry => sourceSvg(entry).replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());
     for (const key of keys) {
       const entry = manifest.images[key as keyof typeof manifest.images];
       expect(entry, key).toBeDefined();
       expect(entry.status).toBe('draft');
       expect(entry.alt).toBeTruthy();
-      expect(entry.width).toBe(480);
-      expect(entry.height).toBe(360);
-      const xml = readFileSync(resolve('public', `.${entry.src}`), 'utf8');
+      expect(entry.width).toBeGreaterThan(0);
+      expect(entry.height).toBeGreaterThan(0);
+      const xml = readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8');
       const doc = new DOMParser().parseFromString(xml, 'image/svg+xml');
       expect(doc.querySelector('parsererror')).toBeNull();
       expect(doc.documentElement.tagName.toLowerCase()).toBe('svg');
       expect(doc.documentElement.getAttribute('viewBox')).toBe('0 0 480 360');
+      expect(doc.documentElement.getAttribute('width')).toBe('480');
+      expect(doc.documentElement.getAttribute('height')).toBe('360');
       expect(doc.querySelector('text')).toBeNull();
     }
   });
@@ -384,7 +394,7 @@ describe('draft illustration samples', () => {
     for (const i of [1, 2, 3]) {
       const entry = manifest.images[`listen.L012.option${i}.v3` as keyof typeof manifest.images];
       expect(entry.status).toBe('draft');
-      const doc = new DOMParser().parseFromString(readFileSync(resolve('public', `.${entry.src}`), 'utf8'), 'image/svg+xml');
+      const doc = new DOMParser().parseFromString(readFileSync(resolve('public', `.${sourceSvg(entry)}`), 'utf8'), 'image/svg+xml');
       expect(doc.querySelector('g')?.getAttribute('transform')).toBe('translate(-120 -141) scale(1.5)');
       expect(Object.keys(manifest.images)).toContain(`listen.L012.option${i}.v2`);
     }

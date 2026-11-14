@@ -151,7 +151,7 @@ test('S003 展示洗手草稿并由家长确认', async ({page}) => {
 test('S002 展示跳绳场景草稿并由家长确认', async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,['S002'],true); await page.goto('/child/exercise/speak');
- const image=page.locator('img[src*="s002-scene-draft-v2"]');
+ const image=page.getByRole('img', { name: '小女孩在公园跳绳', exact: true });
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

@@ -4,11 +4,8 @@ import { exerciseSchema, manifestSchema, validateBank } from './schema.ts';
 import { audioTextEntries } from './audio-text.ts';
 import { commonAudioSchema, ENCOURAGEMENT_AUDIO_KEY } from './common-audio.ts';
 import { demoAudioCatalogSchema } from './demo-audio.ts';
+import { artworkCatalogSchema, matchesRegisteredArtwork } from './artwork.ts';
 
-const artworkSchema = z.strictObject({
-  version: z.literal(1), generator: z.literal('built-in-image_gen'), model: z.string().nullable(),
-  images: z.array(z.strictObject({ key: z.string().min(1), src: z.string().regex(/^\/assets\/demo\/[A-Za-z0-9._-]+\.(png|jpe?g)$/), width: z.number().int().positive(), height: z.number().int().positive(), sourceSvg: z.string().min(1), prompt: z.string().min(1), sha256: z.string().regex(/^[a-f0-9]{64}$/) })),
-});
 export const demoCourseSelectionSchema = z.strictObject({ version: z.literal(1), exerciseIds: z.array(z.string().min(1)).min(1).refine(ids => new Set(ids).size === ids.length, 'Duplicate demo exercise IDs') });
 export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.literal('draft-demo'), questions: z.array(exerciseSchema).min(1), manifest: manifestSchema }).superRefine((bundle, ctx) => {
   const fail = (message: string): void => { ctx.addIssue({ code: 'custom', message }); };
@@ -35,7 +32,7 @@ export function parseDemoBundle(input: unknown): DemoBundle { return demoBundleS
 export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean, exerciseIds: readonly string[] = ['L001', 'S001', 'ST001'], audio?: { catalog: unknown; common: unknown }): DemoBundle {
   const all = validateBank(input);
   const source = manifestSchema.parse(manifestInput);
-  const artwork = artworkSchema.parse(artworkInput);
+  const artwork = artworkCatalogSchema.parse(artworkInput);
   if (new Set(artwork.images.map(image => image.key)).size !== artwork.images.length) throw new Error('Duplicate demo image keys');
   const selection = demoCourseSelectionSchema.parse({ version: 1, exerciseIds });
   const questions = selection.exerciseIds.map(id => {
@@ -47,7 +44,7 @@ export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkI
   for (const q of questions) for (const ref of collectReferences(q)) if (ref.kind === 'images') {
     const generated = artwork.images.find(image => image.key === ref.key);
     const original = source.images[ref.key];
-    if (!generated || !original || generated.sourceSvg !== original.src || !fileExists(generated.src, 'images')) throw new Error(`Missing or invalid generated artwork: ${ref.key}`);
+    if (!generated || !original || !(original.src === generated.sourceSvg && !original.artwork || matchesRegisteredArtwork(original, generated, artwork)) || !fileExists(generated.src, 'images')) throw new Error(`Missing or invalid generated artwork: ${ref.key}`);
     manifest.images[ref.key] = { ...original, src: generated.src, width: generated.width, height: generated.height, status: 'draft' };
   }
   if (audio) {

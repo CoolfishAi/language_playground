@@ -6,11 +6,18 @@ import { validateBank } from '../../../src/lib/content/schema';
 import listen from '../../../content/question-bank/listen.json';
 import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
-import manifest from '../../../content/manifest.json';
+import rawManifest from '../../../content/manifest.json';
+import realArtwork from '../../../content/demo/illustrations.json';
+import { manifestSchema } from '../../../src/lib/content/schema';
 import { audioTextEntries } from '../../../src/lib/content/audio-text';
 import { audioSources, demoAudioSources } from '../../../src/lib/audio';
 import common from '../../../content/common-audio.json';
 
+const manifest = manifestSchema.parse(rawManifest);
+for (const image of realArtwork.images) {
+  const { artwork: _artwork, ...original } = manifest.images[image.key]; void _artwork;
+  manifest.images[image.key] = { ...original, src: image.sourceSvg };
+}
 const questions = validateBank([...listen, ...speak, ...story]);
 const pilot = questions.filter(q => ['L001', 'S001', 'ST001'].includes(q.id));
 const references = pilot.flatMap(collectReferences).filter(ref => ref.kind === 'images');

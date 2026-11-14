@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { artworkProvenanceSchema } from './artwork.ts';
 
 const text = z.string().trim().min(1);
 const status = z.enum(['draft', 'review', 'published']);
@@ -57,7 +58,7 @@ export const exerciseSchema = exerciseUnion.superRefine((q, ctx) => {
 const resource = { src: text, version: z.number().int().positive(), status };
 export const manifestSchema = z.strictObject({
   version: z.number().int().positive(),
-  images: z.record(text, z.strictObject({ ...resource, alt: text, width: z.number().int().positive(), height: z.number().int().positive() })),
+  images: z.record(text, z.strictObject({ ...resource, alt: text, width: z.number().int().positive(), height: z.number().int().positive(), artwork: artworkProvenanceSchema.optional() })),
   audio: z.record(text, z.strictObject({ ...resource, text, locale: z.literal('zh-CN'), voiceId: text, provider: text, durationMs: z.number().int().positive(), contentHash: text })),
   animations: z.record(text, z.strictObject(resource)).optional(),
 });

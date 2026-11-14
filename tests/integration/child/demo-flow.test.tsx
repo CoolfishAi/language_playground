@@ -11,10 +11,15 @@ import listen from '../../../content/question-bank/listen.json';
 import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
 import rawManifest from '../../../content/manifest.json';
+import realArtwork from '../../../content/demo/illustrations.json';
 const router = vi.hoisted(() => ({ push: vi.fn(), replace: vi.fn() }));
 vi.mock('next/navigation', () => ({ useRouter: () => router }));
 const bank = validateBank([...listen, ...speak, ...story]);
 const manifest = manifestSchema.parse(rawManifest);
+for (const image of realArtwork.images) {
+ const { artwork: _artwork, ...original } = manifest.images[image.key]; void _artwork;
+ manifest.images[image.key] = { ...original, src: image.sourceSvg };
+}
 const artwork = { version: 1, generator: 'built-in-image_gen', model: null, images: bank.filter(q => ['L001','L009','S001','S002','ST001','ST003'].includes(q.id)).flatMap(collectReferences).filter(ref => ref.kind === 'images').map(ref => ({ key: ref.key, src: `/assets/demo/${ref.key}.png`, width: 800, height: 600, sourceSvg: manifest.images[ref.key].src, prompt: 'isolated test fixture', sha256: '0'.repeat(64) })) };
 const bundle = buildDemoBundle(bank, manifest, artwork, () => true);
 

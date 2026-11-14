@@ -16,23 +16,23 @@
         {
           "kind": "images",
           "key": "listen.L001.option1.v1",
-          "version": 1,
-          "metadataHash": "84197a86f69085e402053c42247843d91fb2dff2c17047e1e4f310bfd25c390e",
-          "fileHash": "4488037749ff6ddbdad95c2f98e5a0479f700a0cbe03a062390e0d777626e544"
+          "version": 2,
+          "metadataHash": "a63f4831b48506e14674d56da8b4fdb505a0b08fb0002ae5903af37171c70d94",
+          "fileHash": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
         },
         {
           "kind": "images",
           "key": "listen.L001.option2.v1",
-          "version": 1,
-          "metadataHash": "0a91b0f02c1fd8a73df7b9ef63ca08242e4c5ff71c274c476c87828defa7f021",
-          "fileHash": "084cb08af73084cc48def3ad29e6177b59758e479b05c40768752e3dcf8d0da6"
+          "version": 2,
+          "metadataHash": "a1835382da5597bd59aa1e96365e2c0b9cdc4b09beb37107bf2ad85bb923b5bb",
+          "fileHash": "d67c585a7891dcc686485d62e1d7bfe57560958fa198033b3cc24c633c897bd7"
         },
         {
           "kind": "images",
           "key": "listen.L001.option3.v1",
-          "version": 1,
-          "metadataHash": "fbc0ef6998030e96c58163e42fc750dd045fb0655d8831aa7408e651f65d4bbf",
-          "fileHash": "72b41219581ce9110ece1717aeb04f31fad8af242b3e79a5cf57888204d30d12"
+          "version": 2,
+          "metadataHash": "bf7fc83f24719836adfc4ad260cb7c2ea7d731f71f14cd1d4095da6762c6430e",
+          "fileHash": "702e5faa6ef415f19d18adeca2a6dac68bd81c90760d81f2e73a2f254ef2836a"
         }
       ],
       "machineStructure": "passed",
@@ -62,7 +62,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -81,23 +81,23 @@
         {
           "kind": "images",
           "key": "listen.L007.option1.v2",
-          "version": 2,
-          "metadataHash": "ac245496dc75f7551a4a7d3b857adeca8c94a24820edc6372355ef89e01bd257",
-          "fileHash": "588f09e28d611aec50f5002147fd988babd505b854d98dbca129b19f2390a941"
+          "version": 3,
+          "metadataHash": "43bb5e3ec5e6139cea92f9b422e8185bb4afcfdeb515307ee849a6bb5891b46c",
+          "fileHash": "a693e9b68382ffed7ff7f429496999247a6863b2e5572780086d962f12c2b443"
         },
         {
           "kind": "images",
           "key": "listen.L007.option2.v2",
-          "version": 2,
-          "metadataHash": "1f7c669c56f1ab8ade72631980d71aa911462d0134f029ecde55a95d8b967e6d",
-          "fileHash": "6167cdb5855966cb0a75e4f921754dfb5d15249fe78c099afc8a6590bc7c5716"
+          "version": 3,
+          "metadataHash": "080b3e9bbd3e7a19a1d92554e9862748e3e450a5c9b56a12c79692b3b1b63c2b",
+          "fileHash": "4830e574cb97d7ae675cf1307abf79c9fa244bb8d7f9c1e7fe474c5463faec9c"
         },
         {
           "kind": "images",
           "key": "listen.L007.option3.v2",
-          "version": 2,
-          "metadataHash": "e729a426ed2582fe2c415e72b474eec514b5958b8fc97f55da40755146b0bb92",
-          "fileHash": "ec635c698a17d624d1e7c416445310441db76a15ed3c128305821794ea477b68"
+          "version": 3,
+          "metadataHash": "4952ca70fae5d3079d8176a57b7ac8c95be75c269d7eea9f304b2a146b4cac84",
+          "fileHash": "8aa8b8341f6f4641a107709eca9bcba9a356a0c0f81637692bd40d17a1432922"
         }
       ],
       "machineStructure": "passed",
@@ -127,7 +127,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -146,23 +146,23 @@
         {
           "kind": "images",
           "key": "listen.L009.option1.v2",
-          "version": 2,
-          "metadataHash": "675573be2ef0d42c6e0107fce361b0efce1e5341a549f4645eadb97820ed2552",
-          "fileHash": "e9756b3256f4297d36f63ba274220670f7cea9efed97c498eb4a7f5f0fee9c1c"
+          "version": 3,
+          "metadataHash": "3e8dae3859410aa3383d845a8462abd1e809683da24fb63e9b990aacd9d26750",
+          "fileHash": "6296a9d0e91257b20987f735394a42833f072bb295a0f26c5bfd95d455262fcb"
         },
         {
           "kind": "images",
           "key": "listen.L009.option2.v2",
-          "version": 2,
-          "metadataHash": "2a2dd2fa799b3cd1ea55ce90998d9f55241ce1b9f17ed65b6581c956b4486bab",
-          "fileHash": "0b88f6076736b6ce7f6ae0c9925bbd6af3361471d52f86ba2d3f9c232e249f4b"
+          "version": 3,
+          "metadataHash": "fd988ba420d4df2d69645c63326890ed71eb205e274339d4c6c46e93ba7f1e9e",
+          "fileHash": "8223ee60a9ab04b1047993c142a3b967a3476c70cae29f9ab0bf04a76ab7adc5"
         },
         {
           "kind": "images",
           "key": "listen.L009.option3.v2",
-          "version": 2,
-          "metadataHash": "06b4436dca75bc68efd8e6939514159f2bb21757297fdd5a29108fa1a5503ac9",
-          "fileHash": "a9801fe5b97cbe2df26241e925a2664e55a903ca1cecfbab8b3053acfd65138a"
+          "version": 3,
+          "metadataHash": "28bfb6c27b0350a0cb2906c0a91b88192601f3599442dae9040b5089403ec675",
+          "fileHash": "442c752e4e4e97785c85611cec3b2ac67596b9d0a5446f0d0a2c61ee2904f962"
         }
       ],
       "machineStructure": "passed",
@@ -192,7 +192,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -211,23 +211,23 @@
         {
           "kind": "images",
           "key": "listen.L010.option1.v2",
-          "version": 2,
-          "metadataHash": "80bfe56ccc7f82914c9c58ccc6b912cbf9bb9371e223cf27be1c372233c8f784",
-          "fileHash": "0b74b22d9e9d3ee362a0081f2a4ee4810f2725eae727a40433cb25d1bad73518"
+          "version": 3,
+          "metadataHash": "b6eabde8a8fa28c7b2821c21c26fdb8c2ce8fdad4aa4f1539eb701881a4c3903",
+          "fileHash": "0c13a09305a6a9bcb6773110191f1d9e27a80dc5926b2be495a56d10e17dd028"
         },
         {
           "kind": "images",
           "key": "listen.L010.option2.v2",
-          "version": 2,
-          "metadataHash": "d7567212b78f7ea539d83f1869c055f9ac6c17706b107c50098daced79f25dba",
-          "fileHash": "71687fe17497ea5c552ad2ce5704c162d9c6e49d1ace6f4b032bb933731caf04"
+          "version": 3,
+          "metadataHash": "4a16a8f0e222995355c29c765b3dfcda8639800f8c58e22be198438443f699f2",
+          "fileHash": "132a7c704d8ba45617e94e4e2f7874b5a1c33022f3c69832f0a5d0d394a21b64"
         },
         {
           "kind": "images",
           "key": "listen.L010.option3.v2",
-          "version": 2,
-          "metadataHash": "d729b38130af7bf3438a6c71c734064c9ebe66da97b593741814cc530d16b91d",
-          "fileHash": "a80a833cba267d09e0d9ec264a5f1033857bd13688c1a042787e67d858d083da"
+          "version": 3,
+          "metadataHash": "cf1c5d1ea75c31b849ffb71f6c0888841985357f5669f08e75fb249074bedceb",
+          "fileHash": "f5eea58af2e75543d203284c35b0706162225f13b7c96eec8c89f4d2f94878ee"
         }
       ],
       "machineStructure": "passed",
@@ -257,7 +257,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -276,23 +276,23 @@
         {
           "kind": "images",
           "key": "listen.L013.option1.v2",
-          "version": 2,
-          "metadataHash": "13dc2b3e4d06de7debbf68f4038fef74d0136b20df901326dd0171fc0a835d65",
-          "fileHash": "635e38c7d7b0f2a658ec4ef73874f44c7ee49af7c4da0e3903872aa433fa763d"
+          "version": 3,
+          "metadataHash": "33b591e21614b4e12964bd612e8de91d7aba7d278445a0c5ac8a72d76fe262a8",
+          "fileHash": "bf1c792d6bb2ace8cb5a07f94774abf1cc0ff963d097dacac7f4be3b2902488b"
         },
         {
           "kind": "images",
           "key": "listen.L013.option2.v2",
-          "version": 2,
-          "metadataHash": "9b6fcd647f8a7139ca58e45010cd47f04f28cdb893888d538e5b303e316f8774",
-          "fileHash": "78af23daf46ded78f55e4f014ce4783c29f270a52b36a77a4acb772207626809"
+          "version": 3,
+          "metadataHash": "5f4a093ebe0b7a56f971f61ef6e9a1c66bb295850cd57d63c8c2532086b35ded",
+          "fileHash": "3703d11ad9db413e283ad11e7a947e6454ae6fdc471236e7c5126056861c75e6"
         },
         {
           "kind": "images",
           "key": "listen.L013.option3.v2",
-          "version": 2,
-          "metadataHash": "2c641cb16847daee02da46f759036403633cbb2b7fcc0269ec0fe2b16586c621",
-          "fileHash": "45c497c4597242668ab009f36f2c7312213b18459c89c00e9edcd25d846b8d29"
+          "version": 3,
+          "metadataHash": "d7519c987cbdeccf91700de464c3f4a0656e2f10e732e2b495680b5f8f3e0ec0",
+          "fileHash": "69f45c74a93f0a99f4403e469faa701c751dd49f1fe83d68fc702854635931f4"
         }
       ],
       "machineStructure": "passed",
@@ -322,7 +322,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -341,23 +341,23 @@
         {
           "kind": "images",
           "key": "listen.L015.option1.v2",
-          "version": 2,
-          "metadataHash": "8e31291f1bd31dbc675e9735b75e0319171265e90402c077ff841c7a0e1ce957",
-          "fileHash": "fa3dfabe66521a0956c91953f301e334c75f38ab798d2a6476346e657268d6ae"
+          "version": 3,
+          "metadataHash": "53c7bcfdc2ee28172fe276103767d0ca36dc0f1ac874935e95b8eb7ce7d17079",
+          "fileHash": "3ac8daee560828c32cb09d599dd1bcf71107291ac824b4e3c662d7bba16cc99a"
         },
         {
           "kind": "images",
           "key": "listen.L015.option2.v2",
-          "version": 2,
-          "metadataHash": "53e92d3dcf1f12f147f523e85cc0d0db30f5c6f3f9b4f777b909ed82e8accadb",
-          "fileHash": "b9b6ed38b2425823bcd36ce449906469a5ea2a049011d15c35b1caf024f116e1"
+          "version": 3,
+          "metadataHash": "d7617dbd934c6fe0aba78c4dc0de5e720d9df31f2c0eaefe5d744b9634963876",
+          "fileHash": "0090893a0b5ad351f72b598f2d4cc1ef67f43080d7aea43f0742d63cf234fece"
         },
         {
           "kind": "images",
           "key": "listen.L015.option3.v2",
-          "version": 2,
-          "metadataHash": "dd33858458239b112b5f60d641cdfa7486342f8c3e80a9602dc3e6afb8ce6370",
-          "fileHash": "cb841ef560c04955be82089e384f7ed310b86ccc426bd277b67700149b4f743a"
+          "version": 3,
+          "metadataHash": "56111d54942b953411e326301212d1d5bee535c461508eccade2b03b96d121f0",
+          "fileHash": "3e6e6bf9c621484481ef60992bc556963afd83f9856ea07fa9fc8e573edab71c"
         }
       ],
       "machineStructure": "passed",
@@ -387,7 +387,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -406,23 +406,23 @@
         {
           "kind": "images",
           "key": "listen.L016.option1.v2",
-          "version": 2,
-          "metadataHash": "fdf17717ceb249a8fb3c0e318acdbe7e520f7853e539e6945b1b6c68b9b0fae0",
-          "fileHash": "f03d1758220c67cf0f7f648d6b982f569ac68b28b2cedbbdb891a9770825ad8e"
+          "version": 3,
+          "metadataHash": "3c9536a2571853a0fdb6fec6f6b287900be3e3de5d0a5c37e5d1d0f81eeb03b4",
+          "fileHash": "d9a73b94d63d367b78fcfcac22c3d236662a158bf0058bc211cf7dd9d5c23ade"
         },
         {
           "kind": "images",
           "key": "listen.L016.option2.v2",
-          "version": 2,
-          "metadataHash": "196dbdfc1ed9983c1e9d8023768fc737937d65a8f507eba1aa3d1c3a3d470bdc",
-          "fileHash": "a63659e9204cfb121385d74a224a2d7f3bf3e5159df4880031a2ac7a068132bd"
+          "version": 3,
+          "metadataHash": "a2da84ea4d4e518572d0b563cdd9e99c3f6013f52a0fc7e134a9c8da9ac585d9",
+          "fileHash": "52ba87aab4a91778ac9c93576f6b7935792b3be6c688f060e62f4636958f0ead"
         },
         {
           "kind": "images",
           "key": "listen.L016.option3.v2",
-          "version": 2,
-          "metadataHash": "193d218be0d5118bbb67089a064e395c391dc3226f2c25326b3ede28b3253fe9",
-          "fileHash": "23f02d5a354132c77423bb1675befc946718125a2bac3d9198a6aa0f8cb0f463"
+          "version": 3,
+          "metadataHash": "f4f1a2e64fdfc5b83fe8a8eb6bc6755bffe7bc9c6b6503010d8f03617b1c0ba3",
+          "fileHash": "02215601e7997e06879bcc689e378e8c2329f14176e97707a67bd0daf847f419"
         }
       ],
       "machineStructure": "passed",
@@ -452,7 +452,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -471,23 +471,23 @@
         {
           "kind": "images",
           "key": "listen.L017.option1.v2",
-          "version": 2,
-          "metadataHash": "43f9c26cb324b17394966e470341d925bd1a599e3a500d5b25b3d5c7e9540bb8",
-          "fileHash": "d8459bcd7be1110637e4bdd7e22f063ba90c245871851ba200a363228ca1248e"
+          "version": 3,
+          "metadataHash": "6c22f58321d47ff5694f68a5f68a63fb80c2b166c081a18ecbb0707f6c877960",
+          "fileHash": "140ebe0693034ddef3731f67bb90837424da47983ffea5817bfba432724f1cfb"
         },
         {
           "kind": "images",
           "key": "listen.L017.option2.v2",
-          "version": 2,
-          "metadataHash": "5c383f6f3df28a8eaa2be6393b0a1ab095151934e844d676e2741446e63fb19b",
-          "fileHash": "6c1024bf8f4a54677d2ffc0e5c5c298c018d2b177b4f9915741101b91009cdc8"
+          "version": 3,
+          "metadataHash": "cccaeee6c3a79706305f1b5209825629c49e03c9332f917423bbc076394e083d",
+          "fileHash": "cdcc5f4282351af6c72a3d58523dae65f9d397483b8212425d03a0cce572cdb8"
         },
         {
           "kind": "images",
           "key": "listen.L017.option3.v2",
-          "version": 2,
-          "metadataHash": "562bc27d37357232660f29e62d7b73a1082f372195fff2a5f192ca807ad42104",
-          "fileHash": "35b8567bbd094059518911c96927debc2334de916656ed50cee0a91ed110bf9b"
+          "version": 3,
+          "metadataHash": "c62a018fdf43a9b73e4b32e0d41685ce152cd12d87c9a0bc10955b21619162d5",
+          "fileHash": "cdae04f52df7e2675eebdb62e37075063e0eed3fde35ebd0e40457ab47998bb9"
         }
       ],
       "machineStructure": "passed",
@@ -517,7 +517,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -536,23 +536,23 @@
         {
           "kind": "images",
           "key": "listen.L018.option1.v1",
-          "version": 1,
-          "metadataHash": "0b29e4738106680bc444b3aaaf002d8b8440160b5237ca273e58b207348e2205",
-          "fileHash": "f35217251b76e16e84e1eb7f9d3a21bed40b89cab1cb7b66cb0105358b6cc66c"
+          "version": 2,
+          "metadataHash": "8c67e15c03222cc57a1ad95e7a91859fb6419572e20b7c9562c27c9dd6dfd9c9",
+          "fileHash": "77d316e4ad0fb38241850b3bdd507c69f469ca18c94ea3af7763fb623bb6f46f"
         },
         {
           "kind": "images",
           "key": "listen.L018.option2.v1",
-          "version": 1,
-          "metadataHash": "dfeabb39e018136cbb90b0e4ddd065123b759350f78950dc9b66300eab3fbced",
-          "fileHash": "e902186d64bc39d8b9c43aa306f6987e8a7903a3ad1d763959d528f0cc7846c0"
+          "version": 2,
+          "metadataHash": "d0f0145df4d513073d47ec486fbb6782780a0972b7ed06057a47ee47ec2824e0",
+          "fileHash": "e8726c5393e19a63d0a4721e3518f133d993b552f669e0bfb1ce4b1217fbef3c"
         },
         {
           "kind": "images",
           "key": "listen.L018.option3.v1",
-          "version": 1,
-          "metadataHash": "5f3feada796a067770c417a692795907cd244b554ebda8452a2472abd581a345",
-          "fileHash": "928fa28f27344b0e01515ac91d73bc2045bf672f7fe652a6498ce00b4666e1e8"
+          "version": 2,
+          "metadataHash": "8c1a20f224385fb91c49325de7d4c1f0b63e6fdb5ae7e620bd89c266ab63df93",
+          "fileHash": "86ead6b9d610f7e4d5e0cc82d4f674a2cf9a3ac375421edd80a09373c7fc0db6"
         }
       ],
       "machineStructure": "passed",
@@ -582,7 +582,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -601,23 +601,23 @@
         {
           "kind": "images",
           "key": "listen.L028.option1.v1",
-          "version": 1,
-          "metadataHash": "b32547bddabeebb20c57f70b67c27bc8ce48aef9c237b3a1f53f096ce4bd0206",
-          "fileHash": "a7a6cdeb9f8a4ff852f44ba48798d4092affc3a8c6bdf87d4458cb9a8c46ee49"
+          "version": 2,
+          "metadataHash": "177f7d0486887478cce19f648060152a8869fcf87e1c414ea5d7fc8eca950a1b",
+          "fileHash": "ba1d934e914b6863294dd9a017169311b701238c3334251642943169618d9b6d"
         },
         {
           "kind": "images",
           "key": "listen.L028.option2.v1",
-          "version": 1,
-          "metadataHash": "ac52530180c1b257d9a1b792f88ce1cce1b9c303c44bf7ca80a8ef1ff74eae78",
-          "fileHash": "44b5ca69cc39d8c428a16bf44fc0c2894470f3d8f3637ce0a04ee48991553ec5"
+          "version": 2,
+          "metadataHash": "1b5359488bb9707c8c7f226e6f83af4f8bd398760897da54bb030f417e475b06",
+          "fileHash": "91e2e045d58f9a237bcfcb90b20c23d45086d98bd411d5416ca7999c5579ad36"
         },
         {
           "kind": "images",
           "key": "listen.L028.option3.v1",
-          "version": 1,
-          "metadataHash": "9b16737286a6842266442aff313721e8e54cb9e6a0cc3d4a67e4e257e2defc19",
-          "fileHash": "1af1eb12cda2d423ade13f8f1051d7b5c87d9581b2519a4773978560ccc731a1"
+          "version": 2,
+          "metadataHash": "3d0d278649c8fbbb8346980ab95aaf5ed874a5b655e5551753713c48bc733796",
+          "fileHash": "6b405afa618546296722da8fde944efcdf3661b5297d29b7dfe45d1e1136f0cf"
         }
       ],
       "machineStructure": "passed",
@@ -647,7 +647,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -666,23 +666,23 @@
         {
           "kind": "images",
           "key": "listen.L029.option1.v1",
-          "version": 1,
-          "metadataHash": "9dd4f40f9f25972fec43aefb907453a6280d0b089a56db8cb4c8a410568dd188",
-          "fileHash": "9125282efbfc4adf44d8bd1cc885859014236ab719e9afb35bbae887544e092e"
+          "version": 2,
+          "metadataHash": "581aee4df0287c46f90325ca15cc052112eb3defa7304f233879a39c8663a88c",
+          "fileHash": "276e11d3b6c4ddbf37079822d6c3f907ebe87e61c952cf13737a7a78cf0c5f72"
         },
         {
           "kind": "images",
           "key": "listen.L029.option2.v1",
-          "version": 1,
-          "metadataHash": "690769bba13d278e116bc13bdb4da9e5600963467f599e1dc39fd84a117d01bc",
-          "fileHash": "d28dc35b1ab45d0e249dcd7d42f363890124dd8b992ae4101572eea263cc618a"
+          "version": 2,
+          "metadataHash": "d111e5e9b3be9c4ead4f5bed7eb742b4d053e864a2e02454bbf09f274932b5aa",
+          "fileHash": "12488e096eb4d104a346212de6b737845363f17bf8d7a6e1fd51213cbfe48440"
         },
         {
           "kind": "images",
           "key": "listen.L029.option3.v1",
-          "version": 1,
-          "metadataHash": "60ed7d2cc7b0715cb9ab671b884040237c19e8aa0fead280a057ab13e47283ed",
-          "fileHash": "66fb06fd5502afc1f4c4ac55e54d31d758171a2b6d1184a0e20466b1d7711701"
+          "version": 2,
+          "metadataHash": "c0c63f312fd0bdcba7f6227e4d75b35cb4cad01806612d19994cd780dc6bfd56",
+          "fileHash": "756b16235f482b89d3f2c1b3f700ae538478635bfb37da466eeea1dd80660843"
         }
       ],
       "machineStructure": "passed",
@@ -712,7 +712,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -731,23 +731,23 @@
         {
           "kind": "images",
           "key": "listen.L030.option1.v1",
-          "version": 1,
-          "metadataHash": "d4e8777c2f8c371f896e79b55ed78b90b3837cd08d17e5ac50d30f3b9baa2f07",
-          "fileHash": "7d2c74d8e56f20baf5d0dfc6d75690336ffff1503552315674fdf6f932d59a98"
+          "version": 2,
+          "metadataHash": "12a8ed89bd1b854e3fc7297990305b9db1fc7394c3816070b7439a8419c65fc2",
+          "fileHash": "68c54a0798be9f394ac6280b57f2683152f5f509f678f3547213b1933ae5d9c3"
         },
         {
           "kind": "images",
           "key": "listen.L030.option2.v1",
-          "version": 1,
-          "metadataHash": "56398f0a1a57885804e8becddc73834e95e0d27b0f728e60cb6fb96feb985e2a",
-          "fileHash": "0deba6ff01b6aff506e3681283b65b09d1de9764818d0807f69e24a181cc93f8"
+          "version": 2,
+          "metadataHash": "abbc40dfc9a66e415e21a2bf5ad30bae2c6494d3e2d8ac2074397b2ee4f355bc",
+          "fileHash": "b97cb45156027cf11e9d252615d474d9c1fa05444cc81b4adc053462586f3abe"
         },
         {
           "kind": "images",
           "key": "listen.L030.option3.v1",
-          "version": 1,
-          "metadataHash": "030aad7ee4356ed942ba7dcc5baca25aca403264967ca1e80342784e726c3bc1",
-          "fileHash": "1d67a78e7c714a0fbaeafc109e25899eed6b830185d8cd0e548769ffc68b0b17"
+          "version": 2,
+          "metadataHash": "c86932b7b2a82d91d3e4a1644a18acff9ba2712d2b54923a0d6a6608e0840b1d",
+          "fileHash": "a424648031b8e041c86a426e1d2edf6701b2884966046b001e682772d5cd0d26"
         }
       ],
       "machineStructure": "passed",
@@ -777,7 +777,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -810,9 +810,9 @@
         {
           "kind": "images",
           "key": "speak.S001.scene.v1",
-          "version": 1,
-          "metadataHash": "72ffc5f4975eb478eb455ed09cc12f1a671bce2a37bb67737bb307ca76ba9010",
-          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
+          "version": 2,
+          "metadataHash": "a03401362c636aaff5587415625156715ed021897613770da5026a3632f193ab",
+          "fileHash": "c379887df98f76a9324b74b556b23c1d9555b2a9258627f4104842800c2a91c3"
         }
       ],
       "machineStructure": "passed",
@@ -842,7 +842,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -875,9 +875,9 @@
         {
           "kind": "images",
           "key": "speak.S006.scene.v2",
-          "version": 2,
-          "metadataHash": "f9670db7ac3e9a0b92f6238dad8b982e2db4741eefb29a8b481e5104c72e522b",
-          "fileHash": "892174dc32213d1761f03f0c71ac09149a63d029fa39bff9438579f3a4a2c041"
+          "version": 3,
+          "metadataHash": "67d84dfa02eec6410588a5781a47f879536383238d17b0656627f1a044852d2b",
+          "fileHash": "54507356c8134379af316750071965261840636c0e86346b5999327837b4ba8e"
         }
       ],
       "machineStructure": "passed",
@@ -907,7 +907,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -940,9 +940,9 @@
         {
           "kind": "images",
           "key": "speak.S007.scene.v2",
-          "version": 2,
-          "metadataHash": "a1ad2258568a8cf6e5cf9cda0ae08ab83d2c749d1d4315f3ceddf40aaf066ce3",
-          "fileHash": "1d60708e8fe190290f83f8cb02130e439d0fe2b54e7333edcd6982d0521ab626"
+          "version": 3,
+          "metadataHash": "e412ba5c7bdd1da7357224442df3791b0004fb95b45be96aed78cf5835c4915d",
+          "fileHash": "c224932439c41c04522d54132a822db58ee84d5ef92201f751425325b6c730dc"
         }
       ],
       "machineStructure": "passed",
@@ -972,7 +972,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1005,9 +1005,9 @@
         {
           "kind": "images",
           "key": "speak.S008.scene.v2",
-          "version": 2,
-          "metadataHash": "17cdc36097cb67e85cf99c2cc736118f5316716ab1bf7e2224cfcd74b25c466d",
-          "fileHash": "1edf532669d2d08b90e00a4678e02e95d13a86fa4660835f3cfed79af931b187"
+          "version": 3,
+          "metadataHash": "9ea0dce5b712a1c66f31aa1ad17f4bffb42a2925e9006a5bf057c9f77d862298",
+          "fileHash": "9efb5a2e9031da6b6bfb6fa43bdf59f368818eb326c7bee59c8e60d959b7e1a7"
         }
       ],
       "machineStructure": "passed",
@@ -1037,7 +1037,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1070,9 +1070,9 @@
         {
           "kind": "images",
           "key": "speak.S010.scene.v2",
-          "version": 2,
-          "metadataHash": "f9fbd1315585b501badcbbee62be3aff0a426ecc08962b990cd86e46e21fc95b",
-          "fileHash": "bcaac03c19f8085b9cdf77bdb5f73c2c5cc2c469b089bc89051c0afb2196dfd0"
+          "version": 3,
+          "metadataHash": "6045228a5fea5de31fcb1ec1ff39aae3cc7f0f77b270a6beac92d837adaaabbc",
+          "fileHash": "d4448b9a07fd7c733e94d7f02c8e6e35bab0fdeeef44fe610ce381ccb8a96985"
         }
       ],
       "machineStructure": "passed",
@@ -1102,7 +1102,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1135,9 +1135,9 @@
         {
           "kind": "images",
           "key": "speak.S013.scene.v1",
-          "version": 1,
-          "metadataHash": "e728a17f2c54541fc6bf97211de42e62a1da8f6e43bdfb49633bf05208ba08b8",
-          "fileHash": "e2ef8f51d4a28a6d7d059cb1979b0b9ad013506aab1216732c22c4525e7254b5"
+          "version": 2,
+          "metadataHash": "2c4592fb56eb4fe57a9e2eba55cb739c8377d02ca2c6b1497d399ebee89af289",
+          "fileHash": "b3c73ddb098a4677bc8e5fcbb12584a70bf7185e3f7ab22169aaa0c4dc9862c4"
         }
       ],
       "machineStructure": "passed",
@@ -1167,7 +1167,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1200,9 +1200,9 @@
         {
           "kind": "images",
           "key": "speak.S018.scene.v1",
-          "version": 1,
-          "metadataHash": "ebc816f46de7c2c8be9421567ff2105af171c59a3091e33508d7fbdeea2bdf5b",
-          "fileHash": "0f409340466c8e6bcbd0d867ff6aed49a59412a6387d9107d6a73000334d079e"
+          "version": 2,
+          "metadataHash": "a205e5391872c8985f9daa0f847c2e174886b02f727e3b04a9b5dab93383447a",
+          "fileHash": "870efb1ad0fb40f4a7822dd795754189bea13d089c5e4596027a2ec80f2be094"
         }
       ],
       "machineStructure": "passed",
@@ -1232,7 +1232,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1279,9 +1279,9 @@
         {
           "kind": "images",
           "key": "speak.S019.scene.v1",
-          "version": 1,
-          "metadataHash": "489d194f58dd4456ccadf2619077f6a66e262fb2014e19472a3750e2fc805065",
-          "fileHash": "dd69bee7d11ed5e5f6cbec5eef705283b0d3395a7d70b05347b738d590c718cd"
+          "version": 2,
+          "metadataHash": "5731de3bd85b0d900883fcd7645d11c599bc78627041d284599a19f18eb8cca0",
+          "fileHash": "8df34a8b95a6db3752c49f91662adbb0fcead14835e8837359c8cf682994557c"
         }
       ],
       "machineStructure": "passed",
@@ -1311,7 +1311,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1358,9 +1358,9 @@
         {
           "kind": "images",
           "key": "speak.S020.scene.v1",
-          "version": 1,
-          "metadataHash": "71b6cdcfd5490cc035158c0f4383988883934a1cfa47c9e559236808950bd8a6",
-          "fileHash": "7de8795cded45b05b8046139fbcb7058b3d8bfde1f39bb48f2c15a6154a70612"
+          "version": 2,
+          "metadataHash": "1c3670a4e78ac6ce81aa1db9202af24f8152299b655e4a137ada39d20603b245",
+          "fileHash": "894fa3df7ad396f178bd2c537adc90ae935252ddccf0626ae965625e76782506"
         }
       ],
       "machineStructure": "passed",
@@ -1390,7 +1390,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1437,9 +1437,9 @@
         {
           "kind": "images",
           "key": "speak.S021.scene.v1",
-          "version": 1,
-          "metadataHash": "d0f80ac96af40d964e4e172250ea58cc5e55ecf8d45ff9754680090fe3bb4da9",
-          "fileHash": "817d8bd26de76b588a3f43f54f68569bec7760980be857404801bba18ad1d41a"
+          "version": 2,
+          "metadataHash": "3ba708b08e8b1dae765505ecadd8f0f23d24467455881d0ecad4ca03f6837eb0",
+          "fileHash": "201d2d0f8bab9a1c8c8f0e42927509d1edb875307fffa31cda4108b7ac8924e7"
         }
       ],
       "machineStructure": "passed",
@@ -1469,7 +1469,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1516,9 +1516,9 @@
         {
           "kind": "images",
           "key": "speak.S022.scene.v1",
-          "version": 1,
-          "metadataHash": "95dc8fa07f96a73f98e61d4de2ad5cf7950159e3481871f625ee5bd68c4fdff5",
-          "fileHash": "32c753462df78766779ef24d41932d5d04e0dc9ff279f395a88926353e113fcd"
+          "version": 2,
+          "metadataHash": "737a24ecaf5df888a8d03103bec62a0e4a98155db48731ed094fdc1a4e549f40",
+          "fileHash": "0492010f9cdeb7ba8a4d2d1d2400a644d016360e1c70b769f4205fb34007e736"
         }
       ],
       "machineStructure": "passed",
@@ -1548,7 +1548,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1595,9 +1595,9 @@
         {
           "kind": "images",
           "key": "speak.S023.scene.v1",
-          "version": 1,
-          "metadataHash": "6873be0cdc29f7dd8d5e6a790a2640c4c97e4a2cf257a5c4b39e6a4717b60310",
-          "fileHash": "6ba665383b857b412bb697d4493fd20798a25bd7d85b6355aabdebaf1cd27bc1"
+          "version": 2,
+          "metadataHash": "4407cccbd15aa0ba922cb0ec9b09d0c0ec842fb850822c14564c20c6953ab727",
+          "fileHash": "eed70e2b78eec937e0cae37699eeea1f3ba14d5eec08197a2f6eb30517527ba8"
         }
       ],
       "machineStructure": "passed",
@@ -1627,7 +1627,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1674,9 +1674,9 @@
         {
           "kind": "images",
           "key": "speak.S024.scene.v1",
-          "version": 1,
-          "metadataHash": "32cd7d12df38c2246dc7493ac37fb3726aa0586c085ca6643a3c97d14f282f11",
-          "fileHash": "0f409340466c8e6bcbd0d867ff6aed49a59412a6387d9107d6a73000334d079e"
+          "version": 2,
+          "metadataHash": "3ac6dc7a30d5c33e3a7dec7003d98df5e2e045792f3b05f913501a3a1367b74e",
+          "fileHash": "15d6e814ccea8df9f4f2e49cc0fcdbe4f44737380fa06267d963e7bfc247b3a3"
         }
       ],
       "machineStructure": "passed",
@@ -1706,7 +1706,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1732,30 +1732,30 @@
         {
           "kind": "images",
           "key": "story.ST001.card1.v2",
-          "version": 2,
-          "metadataHash": "d9088b79526f2aed271c8fba26fcc27ae0ac15ba6b62fb6ddf95918934f4317b",
-          "fileHash": "841fb584ef0cac8b0ad8e7e83bb6ae9cf08dde4a2032d1f8359070b6b8ef7db2"
+          "version": 3,
+          "metadataHash": "17e0efc9a40ea3060fe0dba7ebb745df4728fdb304fb57a0a2608939ecfeb857",
+          "fileHash": "89d0366cf130f8b53bd394262468650728b5f6f68d326389296944f80161b282"
         },
         {
           "kind": "images",
           "key": "story.ST001.card2.v2",
-          "version": 2,
-          "metadataHash": "f7d0cfff3443a32098a62d0319fbb0b7a758af8792e1f9897b5cef4f2b1b749f",
-          "fileHash": "9c08d57d97a1db79883c5cc72c1d950e0dfb468155848023b0c0a82ee412df0c"
+          "version": 3,
+          "metadataHash": "42ef35c36f500045a9f88e65fa40597cbed22f5d17a025ad73e2dc31b5a690c2",
+          "fileHash": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
         },
         {
           "kind": "images",
           "key": "story.ST001.card3.v2",
-          "version": 2,
-          "metadataHash": "243b79ac962c30d3222afdf336f10696c47b1def25bf8d2ef8a51d43f9825be5",
-          "fileHash": "25a1d0605f339178d367655d278ed763b130c84c2cfe77b44fba79938810c50a"
+          "version": 3,
+          "metadataHash": "5b1358a079f1ed2ed50e8eaac73066edea920fe6111fd5cd4b9286f66bd32c3f",
+          "fileHash": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
         },
         {
           "kind": "images",
           "key": "story.ST001.card4.v2",
-          "version": 2,
-          "metadataHash": "3585c76bda77a52a560e3704233cadd79bc0f50dee0acf281ee43e534073ce5c",
-          "fileHash": "3baca28f85cb2b31fb414cb8f04686f640d93219ed4cf14f7b9949fea65189a8"
+          "version": 3,
+          "metadataHash": "901469bde23df0c3a0c8eba0709f4dca94af6cf4405816536b68ccceb66a5557",
+          "fileHash": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
         }
       ],
       "machineStructure": "passed",
@@ -1785,7 +1785,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1811,30 +1811,30 @@
         {
           "kind": "images",
           "key": "story.ST002.card1.v2",
-          "version": 2,
-          "metadataHash": "a6fcddc82b0b4b52793f899f8fbd2e1b0c34cd4d965cb6bf4d8d2b78b38be9a9",
-          "fileHash": "0ca681a08627e9299ddce15d1a83f9591ad6f20940688f685d506414b5aae6ab"
+          "version": 3,
+          "metadataHash": "6d8283ea53788fa755d20b8f3f4b135769ffa488eb6e97bafebb0ed9b114de05",
+          "fileHash": "55aad27f885de8029c41151e26d5b108b92b28f90f2283754f8d15efffd89e69"
         },
         {
           "kind": "images",
           "key": "story.ST002.card2.v2",
-          "version": 2,
-          "metadataHash": "7198399be89eaf209f1e8446d8fd724e321070e31372bdc7073d459cd49fddb6",
-          "fileHash": "255484b028b8453431a4d079df6297c26ed9b850ffb272c563e848505322244a"
+          "version": 3,
+          "metadataHash": "472dd37c14748714ea00cf140994654e26e076da5047c47ce46feb9121bc2e7a",
+          "fileHash": "9de09a182bf0197eb754ab889273a1d4b45a5cbec2fafff96b9363b4fe9a1368"
         },
         {
           "kind": "images",
           "key": "story.ST002.card3.v2",
-          "version": 2,
-          "metadataHash": "02758cb9215a7d500ed51afac31f95cafcffd329864432daecaaf5de92bc40a6",
-          "fileHash": "6f3f9bc634ba7f0639004b5a3a8034b9626c83d0168d7040ce2ed6b488819b07"
+          "version": 3,
+          "metadataHash": "cd6a117254a9e8dbd5c3768a5f32058f28e21fa9f5c03a640e8b84b8569b7351",
+          "fileHash": "8ddcb57a4cd844c27487e91ec5750cf0c503b771843cf27a6208fd18505e94ee"
         },
         {
           "kind": "images",
           "key": "story.ST002.card4.v2",
-          "version": 2,
-          "metadataHash": "a6f71c5dabbd36d2a4ed3b932c64a7587476b733ff77d39222ce862d0b9853b0",
-          "fileHash": "361581a93d1a4f3a8e802a86b4de4830005c5b9febecd49a700d4a2a96dbd264"
+          "version": 3,
+          "metadataHash": "12a3e9787451e3dfa0fdea73cea0afaf3a85b4f0290b0d06807600394c0d2e09",
+          "fileHash": "7073e0c7125f42d1ad3fa1d35c748bdb2fa5bd2919cc2be1c81d1632f3ee3b1d"
         }
       ],
       "machineStructure": "passed",
@@ -1864,7 +1864,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1890,23 +1890,23 @@
         {
           "kind": "images",
           "key": "story.ST003.card1.v2",
-          "version": 2,
-          "metadataHash": "697276f54b0c540cebbbd38b10dac82a0b63e00610fe10808c6ab1f1154a2b0b",
-          "fileHash": "16fcb31c5b58b613efc3fae0799a3c33394354f2bc973caa91c9b2476afd9fdb"
+          "version": 3,
+          "metadataHash": "191546f9ce2f1c5b6bbc6f72ea58fd537b6516f969e6511286c1afce0422a6fc",
+          "fileHash": "2bdb58b3cdcf895f3470776cecf173167efed4f7d8d88be5387e16132ccc2edc"
         },
         {
           "kind": "images",
           "key": "story.ST003.card2.v2",
-          "version": 2,
-          "metadataHash": "1f01890273cf994e22676fd0559a8aac262c693e713dd9cd5fb0bdc04d4a7629",
-          "fileHash": "c5704ce84cd637982da8f4e30e1f84de150718bb2a955bff0fe83517e8b85d96"
+          "version": 3,
+          "metadataHash": "4b17cf89cf57a32ab003d95227f296feda409a8d64b7c461d00fa8811fab0fe8",
+          "fileHash": "ff5779da7b31c773326a145ca7927ac8df0fc1551865d096f75f7e50ea4b2125"
         },
         {
           "kind": "images",
           "key": "story.ST003.card3.v2",
-          "version": 2,
-          "metadataHash": "5b3796d8c83f1ef419e06942d36b09411b75c6782027e1bf9a32ea9e67b1a6d7",
-          "fileHash": "76754af9e3e6529220bb3ea7df5470fa55499d24cf40f1579ab8895e7dcc7061"
+          "version": 3,
+          "metadataHash": "22c5ea2b668e52500c9795379921022cf5fec53abc2d618452cdc0ee42820742",
+          "fileHash": "1904a9e9cd2e511bbd29247fcfe744b04c8a6cc2407b4d5aeeeae6ecb30e8f5f"
         }
       ],
       "machineStructure": "passed",
@@ -1936,7 +1936,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -1962,30 +1962,30 @@
         {
           "kind": "images",
           "key": "story.ST004.card1.v2",
-          "version": 2,
-          "metadataHash": "164cd5cdd0ac5a5844f23cdf20039f51a86fcbbb6d8159a8037734db5efa603f",
-          "fileHash": "44f57a138c9fb088ac76041a877874bb315eeb61e36e3432b7c19e789c1ae0f1"
+          "version": 3,
+          "metadataHash": "e0faf5e4ee2acd91d4ecc8db8c2faa49252118378f53936e2eec3c693aa3deeb",
+          "fileHash": "caa4c05be859f80a4d1539e6ce12ef523c8a276f02a116ec4b261b71f7e75cf1"
         },
         {
           "kind": "images",
           "key": "story.ST004.card2.v2",
-          "version": 2,
-          "metadataHash": "d67e6ab21e1fae88ac0a741ef52f89f02d6ec94d17af1362065008e359c4c636",
-          "fileHash": "cc256090308af0ab6c58f60c43e404763369dfe354d3dc25aa9778dc39f0f81a"
+          "version": 3,
+          "metadataHash": "90ccdeb85c9e655adab3d544257948d1928ed9529782dd98e16ebf4d2f9e934a",
+          "fileHash": "96a423c2feee75031d12f0529359732535204885df13c399fba8331db36680d5"
         },
         {
           "kind": "images",
           "key": "story.ST004.card3.v2",
-          "version": 2,
-          "metadataHash": "e0130a22b8379e699f6e5763088485da766fc9e12c683bb516869954f083a1b0",
-          "fileHash": "0fcecc9347bed4998005e2b75705de2ff928403573a65dba4122431b2af49954"
+          "version": 3,
+          "metadataHash": "8dcef79fe61828ffbca6c1b31d1c4f48f7eb93e460555f8e29c367f5b520c670",
+          "fileHash": "f394e9ffdbb56c18704257a63b71a32685cb50c4574f48207717ce5c80f67595"
         },
         {
           "kind": "images",
           "key": "story.ST004.card4.v2",
-          "version": 2,
-          "metadataHash": "e5cd09a96a1914baae0f642ae233a14769b47b947ad84b14d88823b82ac494c6",
-          "fileHash": "08c1391ba61ae4a8f8c9767a5f43272a27af6b2c516e63c4b017c886c2316fb9"
+          "version": 3,
+          "metadataHash": "59b9c33c5db07ac538cfd7bde92185e61907bd92658cec2e37b5964d86123352",
+          "fileHash": "8b5f9b5167e5a7134728d5acac9bb04bc6f1bcb1357bb2b60237654c1ce1279f"
         }
       ],
       "machineStructure": "passed",
@@ -2015,7 +2015,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2041,30 +2041,30 @@
         {
           "kind": "images",
           "key": "story.ST005.card1.v2",
-          "version": 2,
-          "metadataHash": "2303c9a1b3c559a6215fe0dfd89829ea2d93c0d565ba68490b1de5677f26da2e",
-          "fileHash": "e5cdc3ec7d9bd938b8cecef5256c793978b859eaf57c8bb850de741320dc11cb"
+          "version": 3,
+          "metadataHash": "710268dfd5f52300688798ff0a7295a0bf143d6fdc9b41ad8feb1d3d35f01c33",
+          "fileHash": "1f7064dd3460595fb78703a37b762153ad66c52748ab610bc95aa44c556d2191"
         },
         {
           "kind": "images",
           "key": "story.ST005.card2.v2",
-          "version": 2,
-          "metadataHash": "61704fe1ababe9f345e795f83b616c48afc8b2789d819c2589d33527a45696f1",
-          "fileHash": "e101c1b91916ec701c4f652d45bdf3217432c70fc4c3266fbeb42fa23acfdbd8"
+          "version": 3,
+          "metadataHash": "f67c05a50053daa9b8151eeebaf0edd6a89be72f4434e8d5615aa504b6771fa4",
+          "fileHash": "438ae32f453c53d8419c4835f5bd3414116505af7e29f284d926b4c46257de45"
         },
         {
           "kind": "images",
           "key": "story.ST005.card3.v2",
-          "version": 2,
-          "metadataHash": "68f9b19470c4561fef7db04ac6380cf81e3d5c0d0650146a0206e275d3073f7a",
-          "fileHash": "9e33fa592cb333d4e5353166897af6d82238f96082b1f3259337aa1396c484b5"
+          "version": 3,
+          "metadataHash": "d886432d639f747a09562ecebcb4b42326a527fcfae734192690be61b1a80ef5",
+          "fileHash": "5a437f09fe5ecf53c0fd82fa3862b7a3cfc61a688fadad5c7af89d784bcb0eca"
         },
         {
           "kind": "images",
           "key": "story.ST005.card4.v2",
-          "version": 2,
-          "metadataHash": "effbfab60c63b3cb2bc8dcd5dd63e96513a284f58abac2331dd730ed1d6a9be5",
-          "fileHash": "a4624a9c5531c91531881946c4b29dc3bc0c9cd4fd3086f52f0e11606fd35c17"
+          "version": 3,
+          "metadataHash": "b26a4a9e4c15212d57acc4d310956b68764d20a6de6cfa6c21cceb0d79dabdbe",
+          "fileHash": "196bf7e96875f491732d4d83e9b9c5875b2a67e5d954b6860017bb53db7ecfc9"
         }
       ],
       "machineStructure": "passed",
@@ -2094,7 +2094,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2120,30 +2120,30 @@
         {
           "kind": "images",
           "key": "story.ST006.card1.v2",
-          "version": 2,
-          "metadataHash": "d96395a5cbbdf9501e324c820fe4929a144c7638ad578a0a12e5711f23ece705",
-          "fileHash": "f7a80dbd400d6abeead687f38387bf128abf5c05c0a18b3903c524b4d6865a78"
+          "version": 3,
+          "metadataHash": "91bec822e974f833b8c52d907702ef8ebc8dd5b25054fe3bb987a5c27086de02",
+          "fileHash": "6d82604a6f0c6163fcfff786478192eaf97900de5b4e85303f2aeb003d18ab94"
         },
         {
           "kind": "images",
           "key": "story.ST006.card2.v2",
-          "version": 2,
-          "metadataHash": "88bce249a511752561865e97fa407ad9122c45662c627c88230dc37caf0ae75f",
-          "fileHash": "f61c109ad513da0a5f17bd41343ab3ff969396927f4f021e7e7af947b483531c"
+          "version": 3,
+          "metadataHash": "ed9178b1064255640c23adb604a68f093b39fca1f28c29ad1aa85139cfc3d9e9",
+          "fileHash": "61cd7fc4fedda8f8f99fb84450e66c066be9807a0608606d7f006941d0d0678b"
         },
         {
           "kind": "images",
           "key": "story.ST006.card3.v2",
-          "version": 2,
-          "metadataHash": "cd158bae292682295c75b88bbc90fdd6b9855dcac561de74437f97aba8633ed8",
-          "fileHash": "2f480edc67a210076df048ab79934199a554dd8579d8bcc12ad6fd52d570468f"
+          "version": 3,
+          "metadataHash": "0596eec72a9f8117fa3e6f1d4ca91f79bd9061012b3b78a0bc136313906761a9",
+          "fileHash": "ea5d883b8a9f27f45f04edccaa353b8d485a52d861c707fee053b7c4e6f05757"
         },
         {
           "kind": "images",
           "key": "story.ST006.card4.v2",
-          "version": 2,
-          "metadataHash": "3c8fbcaf5e9ab822d83af690f0a67d85da00ec39363f999023d90ebb7f5b9a3b",
-          "fileHash": "8e24ea023eb293aaada6829a1cb2e501f606d364afba9c33db253195e9b3a1c2"
+          "version": 3,
+          "metadataHash": "39c43edf8ea12f1bd642dfd4d883a28cbfbfad305488cbcc504d6b1a42ad5abe",
+          "fileHash": "eebeb8e9c2f63f6b025fcda3419e9604df4bffacadc10351e346bb30c597145f"
         }
       ],
       "machineStructure": "passed",
@@ -2173,7 +2173,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2199,30 +2199,30 @@
         {
           "kind": "images",
           "key": "story.ST007.card1.v2",
-          "version": 2,
-          "metadataHash": "21c4406900aac34756dc24a8bbe7f4c8f32e382a35100f541549c94306c5bbe2",
-          "fileHash": "6c1a18652046765b3068cb674b81910fdf9405d6138a363079e13c87f9e1a73e"
+          "version": 3,
+          "metadataHash": "efd1a2403daeb9de9013572450bdd0430711e58fb8bac7c618b82a628629781d",
+          "fileHash": "e52afb94567acc2e457b5a859043ad13e5836a6e4da925e974bc59218488d4e0"
         },
         {
           "kind": "images",
           "key": "story.ST007.card2.v2",
-          "version": 2,
-          "metadataHash": "8ede80d2d6e1fd8fe310c0af4d2297cf7ca8a67e5fe29c73db9940684fa48d2c",
-          "fileHash": "e4681bae49213a93365850b5d4631d00f871e4831600c4d39c1b6828f83b8922"
+          "version": 3,
+          "metadataHash": "2d475c7239295286fb39e985fddcb7dc6596931eb0415000ce0707a8e2cae412",
+          "fileHash": "0bf06605487a329e2d01e6d0da2e7c134c02a07092f6b18f3028ba665f21e004"
         },
         {
           "kind": "images",
           "key": "story.ST007.card3.v2",
-          "version": 2,
-          "metadataHash": "395ed41d540b795d1b1c9b2630f0f99722812f3a02b6f4e5ca7eeed6a0d87480",
-          "fileHash": "99ae7b48e6b8f83b3c98050553bdd17e0d78e80f89fe9aa0e3903e046ee74cdd"
+          "version": 3,
+          "metadataHash": "d830186ad25df3b351374aad20f6e1f7224336ce73b8206bf850a031a51ad6ea",
+          "fileHash": "5abde2ed87c40bf1003e0749e789f0e0f609313ac18a3acfe81277c8bbdc63f3"
         },
         {
           "kind": "images",
           "key": "story.ST007.card4.v2",
-          "version": 2,
-          "metadataHash": "e52174c2fafd84d523f092ca5e0742e9d1d341b75297da69d1c8d2c0e506042f",
-          "fileHash": "0e89b7ddb401b8b94a7383e354809c8878473d81545a491eb27f3ca3ed131f86"
+          "version": 3,
+          "metadataHash": "bca43d414ddf5bcdcf316927a3be777b894165fa9fa7aa7309ca86411b997eaf",
+          "fileHash": "6f26bd01d246ff8696783a2d4d7d0ffabc6ee326c919650627a39b3c16755fe6"
         }
       ],
       "machineStructure": "passed",
@@ -2252,7 +2252,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2278,30 +2278,30 @@
         {
           "kind": "images",
           "key": "story.ST008.card1.v2",
-          "version": 2,
-          "metadataHash": "79b000b855cad3fcbe93a6db378edc656375cf24e4845c0078cd86d37cb29212",
-          "fileHash": "f5241791957738e887c56bd6c64865062e7be991514d497507491def0631346f"
+          "version": 3,
+          "metadataHash": "e994a355332660a5278ad45a3b0e9c1f2aa3841ccce18a1d36e5617135549f4b",
+          "fileHash": "8a280deca9795c683f147cb628464c313840d1be79055b540de50b0d138ba767"
         },
         {
           "kind": "images",
           "key": "story.ST008.card2.v2",
-          "version": 2,
-          "metadataHash": "a4d65e564686678868f4e15c098ae7d36b3a62e3c89127576057bd4a3b8a5a7c",
-          "fileHash": "79b3ed8b477f890c4a8d2fc6308fc12fa62b3233591ee2579a4f22f6c50af48f"
+          "version": 3,
+          "metadataHash": "067a65cd211901192995e30e63c6e4a99f2cfc2ef20ce15a6dc98d534dc26119",
+          "fileHash": "4ed612141410588b6da9414d837e2aa5ea3d168bcbd01af7dcdf6501d2303a76"
         },
         {
           "kind": "images",
           "key": "story.ST008.card3.v2",
-          "version": 2,
-          "metadataHash": "b8b20f64cb8fee71f3fbac8f643a98af13aec5a25450e1a1f46af8c1d5a6561f",
-          "fileHash": "38e17370a9b28d6afbc3b7d6719857fa3761d5418a6bec6627890a29f636bb91"
+          "version": 3,
+          "metadataHash": "663dde78789242c7ce091c120aa153d88d68b8e9d021f618a270ed45a55d35fe",
+          "fileHash": "0e560e528e24c907e832b16c5247730df133b6ab3001404ff817206602c8d903"
         },
         {
           "kind": "images",
           "key": "story.ST008.card4.v2",
-          "version": 2,
-          "metadataHash": "a52693d1f5e6e064d48dfc2f826a780dfd882a002f95ba23621fb6e13b7d6b03",
-          "fileHash": "d3783ed18075bca231b98aa29c7afb625249f2055da128b26f4371961ffd124e"
+          "version": 3,
+          "metadataHash": "54560135b09ad8763102a817b3a9e7546da71e854355bb2c8c7fb4bd407e85b4",
+          "fileHash": "806cb2caeab2aab8456bb5155aed40412874cfa7b9820e8ac7774892ca3126af"
         }
       ],
       "machineStructure": "passed",
@@ -2331,7 +2331,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2357,30 +2357,30 @@
         {
           "kind": "images",
           "key": "story.ST009.card1.v2",
-          "version": 2,
-          "metadataHash": "c6e3b972ad364f6fb2a552b87c8782ebbf0e0ed6f4c8883f7cfcf12cb7a7cd3c",
-          "fileHash": "d880c8a6931132c04d9912d2b930a31bf08b07b63709d9caca9c17430b87ca95"
+          "version": 3,
+          "metadataHash": "46c1bd0a2c8751d3257e043ea327320f9730cf5327a6692782e9781adc4a6ef9",
+          "fileHash": "c3aa534fa1393910e73a4ed0d5ed11d95dbe46cfd03aacf110c02b8cc3ed1de2"
         },
         {
           "kind": "images",
           "key": "story.ST009.card2.v2",
-          "version": 2,
-          "metadataHash": "5daa1d9cefa317ff1846472c9b5b98d75d15a588dbb5bf633b77985f1d8ad909",
-          "fileHash": "e6853a8fbf206228919bd7c0eca502ea5df4bf6770af235967bcfa6df227db7b"
+          "version": 3,
+          "metadataHash": "3ef9ebe2ba7f6a5177a35c5cb9a259855cc08df91b84ec8ce8fab93528ea179f",
+          "fileHash": "51fb49a16e5b9449d7f07942d43392145e45ad1c2cfa6d2661e318da93a7f508"
         },
         {
           "kind": "images",
           "key": "story.ST009.card3.v2",
-          "version": 2,
-          "metadataHash": "71a81ab1639b7fd6774c385f07a20669e44f5f791fb69c55229e1b1f00eadc98",
-          "fileHash": "c9ee8dfb889e5eb6dcc9af8458bb08f5246b4637211a85654d2502ef7c958ae7"
+          "version": 3,
+          "metadataHash": "c4518c3758b1d750ac0694b45e756ce8a024f1b8e1cfc1eefe267b9febb49221",
+          "fileHash": "4ab841c5e1795d0eae5bde5d6cd88cf02eb731869639c1c1d03b39aa56444361"
         },
         {
           "kind": "images",
           "key": "story.ST009.card4.v2",
-          "version": 2,
-          "metadataHash": "42ccdf80b4ea6d405924c0fd7bb39456ea08756d9d99fbb30249a478ab39bad7",
-          "fileHash": "be60c52fb9e0f6821d83fb4f85882c6774d7efe1b8441a2bbe9652faba08c19a"
+          "version": 3,
+          "metadataHash": "e8e7c6940076ed90adde9334fa8a185ddfe59bc543cf9b1b61c0b74eeb556e1c",
+          "fileHash": "49202cc39f754e3b8565cca1fa2f8da5c191bd79f85ce1dfaa5b071daf7bd466"
         }
       ],
       "machineStructure": "passed",
@@ -2410,7 +2410,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2436,30 +2436,30 @@
         {
           "kind": "images",
           "key": "story.ST010.card1.v2",
-          "version": 2,
-          "metadataHash": "0755c923e2d22c9a24d2d210727611cc329ca501af072d901638f81cb352d034",
-          "fileHash": "29e55d559b48c5a9315df2f1015515ac3c91e7cd041c39d6b88c981336c72e45"
+          "version": 3,
+          "metadataHash": "447d00e71392c9447aee8e856b111273b80d8da23eac9e8a71d86ea8a3b283fc",
+          "fileHash": "eb7ea99c7d41f414c1c116c35d2d785fa21974daf658daeedea8726fff63f391"
         },
         {
           "kind": "images",
           "key": "story.ST010.card2.v2",
-          "version": 2,
-          "metadataHash": "e445c67cf6079100d779bc2f395fa0bb6d270f130ee825a0c3d619ad587b2ae9",
-          "fileHash": "0745439e724857c114dc226d7587d8c29b4088d56db3d6febb2e26c970bf95d5"
+          "version": 3,
+          "metadataHash": "0d3135fe6582b02186572c31358c3eb013ac81344d729f2db215acc070367e88",
+          "fileHash": "5827f69f494a1de7205e6c5ce925846191d2d6b79758295386b3931988a42222"
         },
         {
           "kind": "images",
           "key": "story.ST010.card3.v2",
-          "version": 2,
-          "metadataHash": "e8c858a1313ca7f6005b4e021c4cf4c79cd32951609bffaabcaaf44d7fa7482b",
-          "fileHash": "33c8098f0134f3b935b5fc562a3e8a6194025222a9f815a64e4f2a0c1678fa8a"
+          "version": 3,
+          "metadataHash": "5a232830661f9b5120532d6006ccc8d188c67ce6911b652ed297744cd8b2fdde",
+          "fileHash": "9528fb20bc031ba0feffd534721cf4924aa86df16ce0ce1d7004fa5a9c5feb7c"
         },
         {
           "kind": "images",
           "key": "story.ST010.card4.v2",
-          "version": 2,
-          "metadataHash": "5a63c51fe89dc6e41ec90edaa83008f4d33f1d07a4cc8c65dc4a8612bdeae9a3",
-          "fileHash": "9c3675f2617ab2cbcb4321b28c206ed8a839857b339d00c41328224df55005ac"
+          "version": 3,
+          "metadataHash": "b2cb49e163075c89d856b98e59dbeac4ce481138eeef996bace1bd616e86e4bd",
+          "fileHash": "fdd564367bd82f71e720c95fe6835985a9a41103aa659a1223116d959a9282b9"
         }
       ],
       "machineStructure": "passed",
@@ -2489,7 +2489,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2515,30 +2515,30 @@
         {
           "kind": "images",
           "key": "story.ST011.card1.v2",
-          "version": 2,
-          "metadataHash": "2d6a79303f241149cd93a450d89a4b8b47818971111249387b5b76555e3cb323",
-          "fileHash": "4e10492b24e49fbb497f32d1d91edb653b669f79af7030fcf0213415c279c684"
+          "version": 3,
+          "metadataHash": "81012e333ee05268bef9021aab301a7c025581ef174b09230de74147ca301a65",
+          "fileHash": "83fc6f04fc4cab23ebd41446c7684550493c9e45ec62f9eeaafa992b732257d3"
         },
         {
           "kind": "images",
           "key": "story.ST011.card2.v2",
-          "version": 2,
-          "metadataHash": "a39191fa6dcf83e17e639efa0daaa6c008555b6fea5fda59df7b1e84ca4cd0e2",
-          "fileHash": "1c5ae7f6d9b1a2c65d8f37fc4654d271bc613e157a7232003bc5e2e8bf425900"
+          "version": 3,
+          "metadataHash": "0b15b1025df24f1caf875c3248c4ecf8fc5554b6f2182fa035d1eb09c9d72171",
+          "fileHash": "1bed57669f13a5657904d59036ff270ca08a6c0d721a70d518ea54f64dc872fb"
         },
         {
           "kind": "images",
           "key": "story.ST011.card3.v2",
-          "version": 2,
-          "metadataHash": "e60ac8412003eb3be55ff944d9ca17afa8ea4d97a6bf26ee4fbbf736e25ae2c8",
-          "fileHash": "e9f644c69e174f183fbb0eb5dc13267a9ec1aa1cdcea6ad24489d2f6bc5bbccd"
+          "version": 3,
+          "metadataHash": "48480dd14ab9e131d7e5bab9c46f2a357b11e2c124c95a9fce25882cbe73b5af",
+          "fileHash": "b5a0f5d17ad42470e1fba03e7185b96298382f89bb199459c550f246bd64d10b"
         },
         {
           "kind": "images",
           "key": "story.ST011.card4.v2",
-          "version": 2,
-          "metadataHash": "9a53d108c8f3efba8e41e636e23ecdea5ab121c82e466eb62f0d74cd4c0cb3d7",
-          "fileHash": "b12b6f8ada94ea8f3ac3669df734f6b648abdef44991b4154082b1ce2c5c22e6"
+          "version": 3,
+          "metadataHash": "0df93d01d84a6872f967bcb3205ff1535fac0365712d43f7edf9e68e7baf1dcc",
+          "fileHash": "69f4df4528a92f85300a4f4a11101fb5228235d3434b1e9cb12c437800941f53"
         }
       ],
       "machineStructure": "passed",
@@ -2568,7 +2568,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2594,23 +2594,23 @@
         {
           "kind": "images",
           "key": "story.ST012.card1.v2",
-          "version": 2,
-          "metadataHash": "b55353228f043b6db812e3038a0e4df68de976f15222b7122872e88a7010afc5",
-          "fileHash": "cce12e6f4b6d960e3c262b11472290e364bff028a146ff87349066797382b64b"
+          "version": 3,
+          "metadataHash": "04fe02d10b0732038d471bd2846312056a46488a8c0a6eadf4a8f82329742257",
+          "fileHash": "e3b982c752ae278edaf73ff21da4a6c7b1989b4aff8b21034123dbfc50ca6462"
         },
         {
           "kind": "images",
           "key": "story.ST012.card2.v2",
-          "version": 2,
-          "metadataHash": "18a46845d361a7c2d4d569f67725d292f9bb3ea83a1008b765e0e723fbfabd1b",
-          "fileHash": "c7bda640fd6d071ddb036a0d850c7c49b2ae541678d78012eb3e1e7542f5be91"
+          "version": 3,
+          "metadataHash": "191d425d4578fa18676c3be5500dd3d55ebbfb6ab390c2db54eb279fe40ded6d",
+          "fileHash": "07681172a7e1e7a94b5035cd21a4580d0a4eddaf245b976dbc2ee4d430e892bf"
         },
         {
           "kind": "images",
           "key": "story.ST012.card3.v2",
-          "version": 2,
-          "metadataHash": "4da3fff8eba8eb2f458fb487a3719b1246b0b19dc427ea927a3f82013277c751",
-          "fileHash": "73e38ae853469d6f4d90d6b06ba7cc270c8461478155a94a84f98ed7f8691911"
+          "version": 3,
+          "metadataHash": "8e84ec005d49544b73c6f0d4f1dbe90d1908a64c6652063db18ce890dff0d9ef",
+          "fileHash": "31f507136ed9416e9644be01693a2d1059a081acc1d655cb678db3a5640df82d"
         }
       ],
       "machineStructure": "passed",
@@ -2640,7 +2640,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2659,9 +2659,9 @@
         {
           "kind": "images",
           "key": "listen.L015.option1.v2",
-          "version": 2,
-          "metadataHash": "8e31291f1bd31dbc675e9735b75e0319171265e90402c077ff841c7a0e1ce957",
-          "fileHash": "fa3dfabe66521a0956c91953f301e334c75f38ab798d2a6476346e657268d6ae"
+          "version": 3,
+          "metadataHash": "53c7bcfdc2ee28172fe276103767d0ca36dc0f1ac874935e95b8eb7ce7d17079",
+          "fileHash": "3ac8daee560828c32cb09d599dd1bcf71107291ac824b4e3c662d7bba16cc99a"
         }
       ],
       "machineStructure": "passed",
@@ -2691,7 +2691,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2717,23 +2717,23 @@
         {
           "kind": "images",
           "key": "story.ST012.card1.v2",
-          "version": 2,
-          "metadataHash": "b55353228f043b6db812e3038a0e4df68de976f15222b7122872e88a7010afc5",
-          "fileHash": "cce12e6f4b6d960e3c262b11472290e364bff028a146ff87349066797382b64b"
+          "version": 3,
+          "metadataHash": "04fe02d10b0732038d471bd2846312056a46488a8c0a6eadf4a8f82329742257",
+          "fileHash": "e3b982c752ae278edaf73ff21da4a6c7b1989b4aff8b21034123dbfc50ca6462"
         },
         {
           "kind": "images",
           "key": "story.ST012.card2.v2",
-          "version": 2,
-          "metadataHash": "18a46845d361a7c2d4d569f67725d292f9bb3ea83a1008b765e0e723fbfabd1b",
-          "fileHash": "c7bda640fd6d071ddb036a0d850c7c49b2ae541678d78012eb3e1e7542f5be91"
+          "version": 3,
+          "metadataHash": "191d425d4578fa18676c3be5500dd3d55ebbfb6ab390c2db54eb279fe40ded6d",
+          "fileHash": "07681172a7e1e7a94b5035cd21a4580d0a4eddaf245b976dbc2ee4d430e892bf"
         },
         {
           "kind": "images",
           "key": "story.ST012.card3.v2",
-          "version": 2,
-          "metadataHash": "4da3fff8eba8eb2f458fb487a3719b1246b0b19dc427ea927a3f82013277c751",
-          "fileHash": "73e38ae853469d6f4d90d6b06ba7cc270c8461478155a94a84f98ed7f8691911"
+          "version": 3,
+          "metadataHash": "8e84ec005d49544b73c6f0d4f1dbe90d1908a64c6652063db18ce890dff0d9ef",
+          "fileHash": "31f507136ed9416e9644be01693a2d1059a081acc1d655cb678db3a5640df82d"
         }
       ],
       "machineStructure": "passed",
@@ -2763,7 +2763,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2796,9 +2796,9 @@
         {
           "kind": "images",
           "key": "speak.S016.scene.v2",
-          "version": 2,
-          "metadataHash": "5d51713f1fdc904ffbc4ffb33f14dd301616feb2e7827ee420a67c5db22a702b",
-          "fileHash": "672fdea1cdac45b82da806a9002a32c092f5be81666c563c34d459dc5d433838"
+          "version": 3,
+          "metadataHash": "ff34d766664341914f1677039ed14130a2c1e926992b6243f0365f5a4b20a757",
+          "fileHash": "3e9dd3ca2f39243d1db0a7e0e99e49010bdabc92b170a6f5746c689f9a7ddadf"
         }
       ],
       "machineStructure": "passed",
@@ -2828,7 +2828,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2861,9 +2861,9 @@
         {
           "kind": "images",
           "key": "speak.S017.scene.v2",
-          "version": 2,
-          "metadataHash": "11a4f377e7bba8d0a14a849f0d3317b68e9329f92d2cc2b78d76a2e2af1c0fb2",
-          "fileHash": "4608c8b12b0ceb99f9eb525107f52902c261f91784f76b70d07c25e76f9cd8f0"
+          "version": 3,
+          "metadataHash": "a45d084a18bb803507027b989fb28b984da7a0a9f361ba79b7f06f1e058b3824",
+          "fileHash": "2a6da94c8550a0d3475cb078318cc6d609a88194b1fae41cc55745a1cffe0dbc"
         }
       ],
       "machineStructure": "passed",
@@ -2893,7 +2893,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2912,23 +2912,23 @@
         {
           "kind": "images",
           "key": "listen.L002.option1.v1",
-          "version": 1,
-          "metadataHash": "c1665a7d50f0f5f1ce096a920e6d95cf5f941fe3da3ffd8f494116d18f5d9591",
-          "fileHash": "084cb08af73084cc48def3ad29e6177b59758e479b05c40768752e3dcf8d0da6"
+          "version": 2,
+          "metadataHash": "36dabd1c8725af4d4d66bf67f3b7b8f2b5b2f2104bfc2cfd021370cd8d790690",
+          "fileHash": "d67c585a7891dcc686485d62e1d7bfe57560958fa198033b3cc24c633c897bd7"
         },
         {
           "kind": "images",
           "key": "listen.L002.option2.v1",
-          "version": 1,
-          "metadataHash": "23ca6a3e43d88076779fa94d116c2b932743129d2739e26094a780b2296d71b1",
-          "fileHash": "4488037749ff6ddbdad95c2f98e5a0479f700a0cbe03a062390e0d777626e544"
+          "version": 2,
+          "metadataHash": "99b4c5ae214a656ab61be44b3ffcc7455c4470bf232f6dee732b50bc2d31f756",
+          "fileHash": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
         },
         {
           "kind": "images",
           "key": "listen.L002.option3.v1",
-          "version": 1,
-          "metadataHash": "4cd032396d92483bd100ba19fdb8cb263f93d0adf4fb0ce1f60424f94fe382e7",
-          "fileHash": "a68b050a4a3b5a2f9d3742f8f803c553e811aabe5193fe4d60e412832eab9c19"
+          "version": 2,
+          "metadataHash": "2ed64b0d86033a11b303b16c9a61300b3b1eac77f9caa737c17e3a9686a14316",
+          "fileHash": "49d15bbef18657133cd40ff5cb991044c1e4615c346a8b9ae06c5738d4a8e6fe"
         }
       ],
       "machineStructure": "passed",
@@ -2958,7 +2958,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -2977,23 +2977,23 @@
         {
           "kind": "images",
           "key": "listen.L003.option1.v1",
-          "version": 1,
-          "metadataHash": "36455ac0f4051522738dd899d9b7f32fde4ac698e72675d9f8ed02b6288d6820",
-          "fileHash": "72b41219581ce9110ece1717aeb04f31fad8af242b3e79a5cf57888204d30d12"
+          "version": 2,
+          "metadataHash": "0525b90d2ba18aaa82514d529c22450f06c68ee86e77d2f54d3382eb7d0c718c",
+          "fileHash": "702e5faa6ef415f19d18adeca2a6dac68bd81c90760d81f2e73a2f254ef2836a"
         },
         {
           "kind": "images",
           "key": "listen.L003.option2.v1",
-          "version": 1,
-          "metadataHash": "e5fdd9bbc98b65a54869eef3948b051bd683809eccc3c4fe168ed9b84ccc572f",
-          "fileHash": "3818633bc2a09c7d60c45155913a29aac08b8d75feb8bb534f44fde6a2d57183"
+          "version": 2,
+          "metadataHash": "d6ff7a7dc0f4894e3d9eb6641af1c92da0752b3a02252f1039ed761ad744ff64",
+          "fileHash": "302cf657e1a9a610567550044555ca86fe547a935ac70aef65e775a0c2b874af"
         },
         {
           "kind": "images",
           "key": "listen.L003.option3.v1",
-          "version": 1,
-          "metadataHash": "23ca6a3e43d88076779fa94d116c2b932743129d2739e26094a780b2296d71b1",
-          "fileHash": "4488037749ff6ddbdad95c2f98e5a0479f700a0cbe03a062390e0d777626e544"
+          "version": 2,
+          "metadataHash": "99b4c5ae214a656ab61be44b3ffcc7455c4470bf232f6dee732b50bc2d31f756",
+          "fileHash": "024e32fc507709d304165465f987712a5ccdab72c29585071deedfe01ffe14c6"
         }
       ],
       "machineStructure": "passed",
@@ -3023,7 +3023,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3042,23 +3042,23 @@
         {
           "kind": "images",
           "key": "listen.L004.option1.v1",
-          "version": 1,
-          "metadataHash": "3e9d803dd608f1099547e876956750fd7466617641f7cef48c750889373d4598",
-          "fileHash": "c72f727964b367699e33bbe5b7b4914bc3a09ff466f6848fe860d78ed6a11919"
+          "version": 2,
+          "metadataHash": "77686fc6bbfc04ea5c2a43e0b37d8907b768691c8068cd226f8caee68c07befe",
+          "fileHash": "9ce1621058c5d64a05fdfe8a28c97cf21aa55d1981dc88245ef7baee40a6ac88"
         },
         {
           "kind": "images",
           "key": "listen.L004.option2.v1",
-          "version": 1,
-          "metadataHash": "f2c4863cd1705d50cf81bb4e558a5efac49510b39cdfa9b3ca7b6121a5dae381",
-          "fileHash": "639f4f279f21b3ff71da5c163c55f330bf7c2a84448b1de9b7342686341bd765"
+          "version": 2,
+          "metadataHash": "71904b26b93689969a3e063e467078dc326f6a7c1e32933d4ca35b59323eb6de",
+          "fileHash": "7175681992de33783da6f3c134101c07771800287eb373a5c0904f54aa09d1e8"
         },
         {
           "kind": "images",
           "key": "listen.L004.option3.v1",
-          "version": 1,
-          "metadataHash": "a318720fb7cc265b1d8ffc96206c21f3012d4fa08b5f717fbd9a2db76bc521f0",
-          "fileHash": "a19dfc82b5151c744e215b3270439093f749726d0fe31d82cef4dd2db5e769cb"
+          "version": 2,
+          "metadataHash": "d0864340df574cd10213e4a33263d117fa6226a2f6903eaf96b42612ea04e09a",
+          "fileHash": "d5c77065d5729d53ce75408acf5e810d7b1c5b173532de5f9f91e02dae8f07f6"
         }
       ],
       "machineStructure": "passed",
@@ -3088,7 +3088,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3107,23 +3107,23 @@
         {
           "kind": "images",
           "key": "listen.L005.option1.v1",
-          "version": 1,
-          "metadataHash": "f2c4863cd1705d50cf81bb4e558a5efac49510b39cdfa9b3ca7b6121a5dae381",
-          "fileHash": "639f4f279f21b3ff71da5c163c55f330bf7c2a84448b1de9b7342686341bd765"
+          "version": 2,
+          "metadataHash": "71904b26b93689969a3e063e467078dc326f6a7c1e32933d4ca35b59323eb6de",
+          "fileHash": "7175681992de33783da6f3c134101c07771800287eb373a5c0904f54aa09d1e8"
         },
         {
           "kind": "images",
           "key": "listen.L005.option2.v1",
-          "version": 1,
-          "metadataHash": "d9b024a99b722d3f3997e216a4cb3cbdc9a87ad575add32f85a61fb039f93da9",
-          "fileHash": "8e0f7f5d7248475c305827ace3d02cc92b77260fd3cd216ae8667dbb8f095b6b"
+          "version": 2,
+          "metadataHash": "6e8fc222fbee53d51e9682f4ada4576dc28105b7e2f23a29ecb548d21d6aada7",
+          "fileHash": "4d4f1436aaabf3b1933d9ce2fc584116b2db3121aa087a771809647533afd5b0"
         },
         {
           "kind": "images",
           "key": "listen.L005.option3.v1",
-          "version": 1,
-          "metadataHash": "a1877fd54c90ff65e4fcc012e27863275dfa697a522f3857fc4866525654aff5",
-          "fileHash": "0511ae8e5c64d166f15931a1b6208ba2ae3f8dedf9d25e2bdc4fbd27583e4520"
+          "version": 2,
+          "metadataHash": "1f33c752b0bf3b3fc32178394e8a8282bc02c18d39807d45d95ebe72a9630834",
+          "fileHash": "fead0a8b8f628928c66b8aeb680c900099ecaf22f7c6421d7d478db1da54f11d"
         }
       ],
       "machineStructure": "passed",
@@ -3153,7 +3153,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3172,23 +3172,23 @@
         {
           "kind": "images",
           "key": "listen.L006.option1.v1",
-          "version": 1,
-          "metadataHash": "c17deaa665db780487d4b61b91ab58f710f0f2b298d28e86d0b7374e4a52dfe3",
-          "fileHash": "75e5ff51b91a37e5c364f214252e0b61aa7acef00ec7fe39b9563a60eed3b3b1"
+          "version": 2,
+          "metadataHash": "8ee5f6ad9a148eb91fe97bdfd3df6443cac2ed8bbe02d6cf42f62976bc94c11e",
+          "fileHash": "e819afe67dcc945a7d8b3729130ca48b62c1e7d70ebdefb7ba4955437d042547"
         },
         {
           "kind": "images",
           "key": "listen.L006.option2.v1",
-          "version": 1,
-          "metadataHash": "eb88724b8f1a66d723b0007d06b2df61d1c32ed00116a0da8c6be250da559ff4",
-          "fileHash": "12c3c7075cf4ae977d03c320bda6d653c5214916503546bf4c5870d5234619af"
+          "version": 2,
+          "metadataHash": "09dad40d6981f3d8674ddc0d333c7e3ce66ba9111589f8337b0f1cb1cb31450f",
+          "fileHash": "46c8ac06a8d01b5f83640f79a2ceec9e852c23274877b42a8fc750118ee55953"
         },
         {
           "kind": "images",
           "key": "listen.L006.option3.v1",
-          "version": 1,
-          "metadataHash": "2dd7ad1abb6567721ff3893f2de10d77f0a7105b00815657c6e39efc1f6211b3",
-          "fileHash": "b8a67b2f9c77c62877c3d1210277570a4b497ef82278b5f007ae0f6ee4e38aca"
+          "version": 2,
+          "metadataHash": "b02f47515606930c5a4c38aaacac1a252c2de3b32c78e4034d8ec6fe93139a98",
+          "fileHash": "6699f4331c2f1e9e36e89eca80c35c58f5d7c4778a6251e9c649909d32202a8a"
         }
       ],
       "machineStructure": "passed",
@@ -3218,7 +3218,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3237,23 +3237,23 @@
         {
           "kind": "images",
           "key": "listen.L008.eating.v2",
-          "version": 2,
-          "metadataHash": "3b316351d199d7587303affedb9c3d1a4790c312288a18d23beddb6fd1ea544b",
-          "fileHash": "efd9bb443ff41bbca7b396d6612af9e785f520795476ed49ad4f4c3cc19f4226"
+          "version": 3,
+          "metadataHash": "e30fccfeb7225dc56f4127316452af0a8ea72b4a495ef4236e967679c4f176ab",
+          "fileHash": "856a3f6f4b1a4c86b8aeb80fd59fc7414bd06d0a5be86f9dbbaacc7e70cd8858"
         },
         {
           "kind": "images",
           "key": "listen.L008.option1.v1",
-          "version": 1,
-          "metadataHash": "22c52a4bddc90778573bbdc2905bfa071e16a9b8b8f8392d9021b0250f34e851",
-          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
+          "version": 2,
+          "metadataHash": "70c4fa477e16371f09b3f59d2e71ed61a8e71d256ccd43eeb0525c55978a7bc9",
+          "fileHash": "763f813b9fde33ec5fb0b01991d90290063fdb7404e9a72618e56cccc2fa3b61"
         },
         {
           "kind": "images",
           "key": "listen.L008.option2.v1",
-          "version": 1,
-          "metadataHash": "800766944d326a64c29283b2e5ec7cf62b73d150d2afa12b66e102e4de1aa287",
-          "fileHash": "f1699b1240867fe71ebf4761c72566506f5830ccc6a0004f9caf463ea48b73ba"
+          "version": 2,
+          "metadataHash": "0dcd7dc8d35488e8a83259bd3229f4300cddb1c1aa6f776a7ddd56ae9dda1e13",
+          "fileHash": "e053da0ab3ece50c6c8d8c26f1ff4bcd1bcaf0ebf9b83780a2b99050e7ae2986"
         }
       ],
       "machineStructure": "passed",
@@ -3283,7 +3283,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3302,23 +3302,23 @@
         {
           "kind": "images",
           "key": "listen.L011.option1.v1",
-          "version": 1,
-          "metadataHash": "a89da05acac6f77886e5286cc9a2033d345cfcad8c25853296c1c44542083d64",
-          "fileHash": "4230655283f1d824ec510cf13cd011ceb43a7bd98a035e29ed66f490b2e81067"
+          "version": 2,
+          "metadataHash": "20f458fa5cfeef5f510c91a73a46021bff801c40f86e156dbda125c34e275a25",
+          "fileHash": "ae3380d3f0db3ec3de815e1e4b5c3e61d4a5e740d932953002b539953a4de9cb"
         },
         {
           "kind": "images",
           "key": "listen.L011.option2.v1",
-          "version": 1,
-          "metadataHash": "df57000e5ce4feaba9f2e0eb3f88a362588bbd3a4ea9d4055e3256b96fefdff9",
-          "fileHash": "7e083c6a12fb7e1dfc8355319eda2e1dc1f1fac003c919e134cfcd2be1178ad8"
+          "version": 2,
+          "metadataHash": "d76a07e85801dc142fb6e5a0ffc4d2668304cf3f4e81882a61a819c61df44a71",
+          "fileHash": "b41da1645f3fb8318d400fabf24e8af39195fd7b1650f8c1af6795aa8f47de0a"
         },
         {
           "kind": "images",
           "key": "listen.L011.option3.v1",
-          "version": 1,
-          "metadataHash": "1699b1d9124517afa425fa85631a9f0c8466ad5e94016f845fdb4934608bd7aa",
-          "fileHash": "5c796ba98fac2d0404e1edc749f2ff4c7d8aae15894ce9aa4c5020c184d79a0d"
+          "version": 2,
+          "metadataHash": "c946279574f8a5ba0dc6cc50da0892c2a8c4a4f28f98398264b930e1dbb16257",
+          "fileHash": "fe0dc66f83471a70afb1a4f593f1bae0a2c3828f7c68ac48f7c3f78cb05dc8ac"
         }
       ],
       "machineStructure": "passed",
@@ -3348,7 +3348,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3367,23 +3367,23 @@
         {
           "kind": "images",
           "key": "listen.L014.option1.v1",
-          "version": 1,
-          "metadataHash": "64b0f5c78114321a49b2331a71e6ed22d0b24a5b9a6b5ad2a4862a09a42755d9",
-          "fileHash": "ec9696f9fbb68d6e482aed5a49692a6c2a346247dc25c1006570cfa1b310bcf2"
+          "version": 2,
+          "metadataHash": "77c50597b9d5f23f2068cf4d91ae4ef8b28a2e483a06835fe482dfbdfb66d7a0",
+          "fileHash": "07211442c4caa0d6eee83cf43f6db49cffb0a24cd8d2dc8410be1df132bcc2ed"
         },
         {
           "kind": "images",
           "key": "listen.L014.option2.v1",
-          "version": 1,
-          "metadataHash": "69839f38c7ab0e29e02a8f03b70303223f62ec486d52bb21cc22c0138427a394",
-          "fileHash": "391019f1f97f89cda85ae881b852d9f9384ee2d7958cff3e77d34d26c2e02e34"
+          "version": 2,
+          "metadataHash": "342029062b3450934de1ff858bb768cbe5b915b7e57db7cfdf09dc667356f6f6",
+          "fileHash": "6c585d55b2db982ac744ed9d4d9a1dc7d5cb0c2ee628480ffaddadc2f212dfa7"
         },
         {
           "kind": "images",
           "key": "listen.L014.option3.v1",
-          "version": 1,
-          "metadataHash": "ea96194b9daa0eaf4295832868473807d7b2531ea051dc8c565d6de232e6dd14",
-          "fileHash": "5c75d844945b3b35eecbb70fc5a02045dca2b2ad5575e05b9e299e7c81779166"
+          "version": 2,
+          "metadataHash": "c4e6916d4542c75c1db6cd8e22dde6f36708968c60025200fea800663649f86d",
+          "fileHash": "76dc095bb2223a267094f5a9fa9507caeac1586bf4a3a2c548e10d021e996c31"
         }
       ],
       "machineStructure": "passed",
@@ -3413,7 +3413,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3446,9 +3446,9 @@
         {
           "kind": "images",
           "key": "speak.S002.scene.v2",
-          "version": 2,
-          "metadataHash": "4faf05a37b5b9bf1092fc47fb72f448ad94aae2b49749e508e80e380d9dcf8c7",
-          "fileHash": "797cb7dd81eb5f4fce5e4bbc00df1415f4cf14182a0f42e41fcff7ad9ac4cf83"
+          "version": 3,
+          "metadataHash": "c3e5452e114b925b10c8142692216ddc16c0996981d0820edd629b9399f6f5cf",
+          "fileHash": "6296a9d0e91257b20987f735394a42833f072bb295a0f26c5bfd95d455262fcb"
         }
       ],
       "machineStructure": "passed",
@@ -3478,7 +3478,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3511,9 +3511,9 @@
         {
           "kind": "images",
           "key": "speak.S003.scene.v2",
-          "version": 2,
-          "metadataHash": "4bda1723614e52b868f2de010dd8076a25653f0cacd14d25466707a00aa3abb5",
-          "fileHash": "0ab87eb5ebf8d50a0c767c8a1fec98121b68d3fac8c751013cecc4f82994269a"
+          "version": 3,
+          "metadataHash": "ae835076821dca7c68e63acf2ff6a5975fe56bd254b90510f31fb8b8a95c620a",
+          "fileHash": "e9fd03ac9d8166d5141849b306531d411bfd73d74c25947a2165c5efe000da3f"
         }
       ],
       "machineStructure": "passed",
@@ -3543,7 +3543,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3576,9 +3576,9 @@
         {
           "kind": "images",
           "key": "speak.S004.scene.v2",
-          "version": 2,
-          "metadataHash": "ad0413e065456555fb12d119a08422cc0ea64d40668281cb366af403683d742f",
-          "fileHash": "e1ccc9c85342c3d931ccbe9db6c4921675b2e2969d3dc1159ab6cb0076ee8c4a"
+          "version": 3,
+          "metadataHash": "23270a33da1db81bd00b25190bb9e611ca152fd4f82b7af8fe9c884a312d695a",
+          "fileHash": "68b9a6f29000e44e036c484af34dddfb108f6ec4fe94bf8241606b8d53827dbb"
         }
       ],
       "machineStructure": "passed",
@@ -3608,7 +3608,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3641,9 +3641,9 @@
         {
           "kind": "images",
           "key": "speak.S005.scene.v2",
-          "version": 2,
-          "metadataHash": "f72def34d01815febf4c0e8d2c81613ee24bfee0fbe2f6e975ac25e9135c8d29",
-          "fileHash": "c942b5de464f85382e8a38d9769fbfe6d1cb2ca1822b0cdb0536c020fd3ff8f2"
+          "version": 3,
+          "metadataHash": "4e361a51ffc2c58325f641c68a006a9f67e556c68938c16c6fffdad80d9744d4",
+          "fileHash": "da9749a5170eb53b003c52d37220871a5281f3e3dd639ee440ab7c6ea7679e96"
         }
       ],
       "machineStructure": "passed",
@@ -3673,7 +3673,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3692,30 +3692,30 @@
         {
           "kind": "images",
           "key": "listen.L019.hold.v2",
-          "version": 2,
-          "metadataHash": "0b98c68a871ddf0d2f12e181a09db5347d5ffea510b618e9afa60840275a3c3f",
-          "fileHash": "75dfbadf372fd695386f8138fc85e069157c1142caa54bccea17167370330bbe"
+          "version": 3,
+          "metadataHash": "ee21453401179817d2e941d6ea676b6a03cf0023e57bf7e188e87f0167dee5b3",
+          "fileHash": "7be0e7c0fce49289cae9f075aa325a085315de6ad896ddbcf5da54de252c099a"
         },
         {
           "kind": "images",
           "key": "listen.L019.place-plate.v2",
-          "version": 2,
-          "metadataHash": "c3887fe79eff5fc21188d4e6039c7197bece7a94895566ff651c9da117c289d8",
-          "fileHash": "47b33bdbb3ca9dbeb269f5e9d44f428bfe33b938ecb35c5c4ef5150f14b660ae"
+          "version": 3,
+          "metadataHash": "15758f7bbcd1c593029b0d59f526a87555d9ba4ab0673fc970f6b62a016f778c",
+          "fileHash": "2c192571f3d7b282b3eef3bb79222980eedef1811d0f6ee68146392b33c50a70"
         },
         {
           "kind": "images",
           "key": "listen.L019.take-plate.v2",
-          "version": 2,
-          "metadataHash": "18feac1fcb9e4a744f902db45d0631d6c774f23e3982a498ce673532902efdee",
-          "fileHash": "122ffa98d2fa9f390d8aadafc202e73bdae1e109fe7dfb37c4fc379ba895aa3c"
+          "version": 3,
+          "metadataHash": "4eff74c0fcf32128c93f2876fb3b9ae945daa0479f5404e32361234a6b49a918",
+          "fileHash": "5d0d23f7c30e70c475346f9db6acc908f058d5b62a5e1f31230e483311dd047d"
         },
         {
           "kind": "images",
           "key": "listen.L019.take-table.v2",
-          "version": 2,
-          "metadataHash": "03b5685885995ea4f2e4549ec5b7058d4d3f2e37cabe99c5d26f9984ba236e32",
-          "fileHash": "1593229c9957adec41b0d6e63081f9c4336bb710e9a3fe33d2ef57320cba9e45"
+          "version": 3,
+          "metadataHash": "cd5fd1976e3179b5f2a204af4257d2e55ca0cf1131045b579792797b7257a7a3",
+          "fileHash": "be22087028e28a9ca6076c2cffffffcfc69bbfb181b1a1432c290735ebc5afcf"
         }
       ],
       "machineStructure": "passed",
@@ -3745,7 +3745,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3764,37 +3764,37 @@
         {
           "kind": "images",
           "key": "listen.L020.blue-after-red.v2",
-          "version": 2,
-          "metadataHash": "988eef638ec4cfb2bcdc466cd9deb563d66aa6d877cc1c068f1f0c5056b30cd2",
-          "fileHash": "8d28e8867321c8188166acb01cf31f31477ecd1445f01bf51cb4194378211b91"
+          "version": 3,
+          "metadataHash": "25dd328e4ab2e661b75e15ee7befbf14ed4486e6563504f71df538f195c5f9b6",
+          "fileHash": "ac504320be835a8f5aa9fc644da48b20719f94961c6d3b06cafcf496d09d0667"
         },
         {
           "kind": "images",
           "key": "listen.L020.blue-pick.v2",
-          "version": 2,
-          "metadataHash": "1c4715bdf32145015713be29b82f78e8eb1839a32ce53d306b2f500ce19752a2",
-          "fileHash": "439a95ee295b52ca5dc2d732b7e39b34f8c03060d58a6b860b1f50e5d08cfcb1"
+          "version": 3,
+          "metadataHash": "58a4050ad7b233fe2d0669830b51858e6bd849fbe6e39bcb2b6ca282e22bcd6d",
+          "fileHash": "444286875109d427cfc0516fc902d3eec5e0cf9e6c6ed9cacf2f1b58d8461fe9"
         },
         {
           "kind": "images",
           "key": "listen.L020.red-hold.v2",
-          "version": 2,
-          "metadataHash": "bd1c86644bc0168e84d9167be461cfa88ff66ee0d26e7e2ffc6e9482b9c79d0b",
-          "fileHash": "dc11444e5ebdf5354beccf6f8ed20894fbf659915e2e87a2692249f7b4b7be8b"
+          "version": 3,
+          "metadataHash": "4ef0fc87a005df2833a3e076da0bbb542e940747d03959f63a69bb97859dd5d2",
+          "fileHash": "32e17f0a67173dfcc5b6a23f4adef81f513ffe34d254fd6774636eaeddec050c"
         },
         {
           "kind": "images",
           "key": "listen.L020.red-in-box.v2",
-          "version": 2,
-          "metadataHash": "2eecb03accd10def2d0ee0ac8aad75ffa7baa3d74a6a9cd89375d98c2b9924b3",
-          "fileHash": "cfc7ae9d6fac07b4aaf8058ac9d090ca96f0c45af44e44767c07ae03cfb36d2a"
+          "version": 3,
+          "metadataHash": "3fc5fb93c7eb7ef5a58d80a24bc33c7154cc085dc6d14d6e6a6dad59d49c0bf5",
+          "fileHash": "6a6b0f404406212ce1c0e2d0e678439970463108e2bbd7b8e02d1d31cfb2c2e9"
         },
         {
           "kind": "images",
           "key": "listen.L020.red-pick.v2",
-          "version": 2,
-          "metadataHash": "53a965a9fd61d9de51241c0560b9e07d00829142657ea588cd867336858d9085",
-          "fileHash": "9b6ce343449ac366a91f117f4ad690925fa2fd6e59eb344077d0e3e8f9c446cf"
+          "version": 3,
+          "metadataHash": "a1a4d2e0a27c06505b2a24ff8facf30623eaa3e3515b53fa4b3276c5dac09872",
+          "fileHash": "1bcfc2d111aef6a9b5c573c68b108e3d8745dd86068838e65a250a45c5c1a681"
         }
       ],
       "machineStructure": "passed",
@@ -3824,7 +3824,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3843,37 +3843,37 @@
         {
           "kind": "images",
           "key": "listen.L021.book-stays.v2",
-          "version": 2,
-          "metadataHash": "39ab60eb9026bd60a45f2ae679a106125721c1dffcbc0903be92bd11022f66c7",
-          "fileHash": "a16889fc69a02a566cdf3b48acb69e5a7dba2343939c97c99abc866ae41b4ca0"
+          "version": 3,
+          "metadataHash": "90dc6c4a9df1c58b7816bad39d457516c859e0c2ce29b5399914c3c64490e6a9",
+          "fileHash": "a5c64f8536ae7db266e7c9aa842690e9949fe18a16fdfc14a0c51e61144ce5dc"
         },
         {
           "kind": "images",
           "key": "listen.L021.pick-ball-after-book.v2",
-          "version": 2,
-          "metadataHash": "4a8c8710fe4baf139eae1da4346033fb0d8658938aa4f6f4113f67d17ae7650b",
-          "fileHash": "1fc66409daafbd9ee476da973e5fe2c3c546c74e392e899474b6b39529feac39"
+          "version": 3,
+          "metadataHash": "9e2b413093c2aebd0f2c0d8fb3cabeb4244bfd6d75b9c3ce46f74479aff29513",
+          "fileHash": "a51c392e5fcb27708bcd425b661c37701a4a246d9d27e3b3fd46aafecd96590b"
         },
         {
           "kind": "images",
           "key": "listen.L021.pick-ball-first.v2",
-          "version": 2,
-          "metadataHash": "4972f56922eb356419046a670c9771f9e8f577849082e957fa8f8ca78936a331",
-          "fileHash": "50e471fc7cbefe5747d8e898efbdc482d991dd120daedbac484099288dcd3936"
+          "version": 3,
+          "metadataHash": "0d74e12862170cfb2bf7566b1af97b0e381624263d6861ca7f232494cbac90fc",
+          "fileHash": "4625fc605d9030dfe284a401c56908e0be3a31e37fab382f1b93e6ff6106f0db"
         },
         {
           "kind": "images",
           "key": "listen.L021.place-book-after-ball.v2",
-          "version": 2,
-          "metadataHash": "75d2c46c813c31196b630b11bb16a6a8a12e9a90b6fe13e58d820dad17dfda8c",
-          "fileHash": "194e2a6fd1258a340e37f4b7d64602373386c1edebcf49b580c0145125459586"
+          "version": 3,
+          "metadataHash": "ace5aa1d5336db44f97d25635b9fadde54751eb47661aa79d70c57b5b16e9497",
+          "fileHash": "477b58329a593b63112676b9a83cff11c40570bdd8730e02fa39311465c29fc6"
         },
         {
           "kind": "images",
           "key": "listen.L021.place-book.v2",
-          "version": 2,
-          "metadataHash": "24137330ec4b24e0a95eb0a74d23d8d4e0dc23e4863c0b300cb3672ff752e4a8",
-          "fileHash": "ce7fbe4d48fe93b9c6913218e3f74e8d8e1f7e357ba2bcc287d3dabcb0d31344"
+          "version": 3,
+          "metadataHash": "984fe419015c8a31223075a4e031030a5019f7d4738dcc5ac08d329d8733eba8",
+          "fileHash": "dd998a4f6c2a05f7bd3b3df9b1b6db1254d1621a8ad01c9a2727d3a48d01a499"
         }
       ],
       "machineStructure": "passed",
@@ -3903,7 +3903,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3922,30 +3922,30 @@
         {
           "kind": "images",
           "key": "listen.L022.door.v2",
-          "version": 2,
-          "metadataHash": "6ce5eb7244cf99032505a555816fc65ee33caedceb46deddbd2e0509077beb90",
-          "fileHash": "5d7584ed4866dcac7b8217f0f4636a312a1667a93806b82416278460c7198163"
+          "version": 3,
+          "metadataHash": "6d9729ab0f70e3643cce092b3340712329596ffc5c575619d44f7a65158fc253",
+          "fileHash": "5e773975a6398b2c455677f30b7d8c664e3e654151dd160f2190ddab9868dbc7"
         },
         {
           "kind": "images",
           "key": "listen.L022.option3.frame1.v1",
-          "version": 1,
-          "metadataHash": "81bc0e43da7ca8b7139570b58faabe5c4031706bb3828e10ff4cddc4d28ddf85",
-          "fileHash": "1441dbd6228bceaf6efba70432da5c718153bed3e5c451714a09d992748bf144"
+          "version": 2,
+          "metadataHash": "03c79f53c9570a4769a18acc6f4adad32eaafa2e989fe36dfd08e6aced15382a",
+          "fileHash": "da1cdc1da142f89cc546edae0a4b4e258fc1f6c60f7857f63c0e3712f87b6a94"
         },
         {
           "kind": "images",
           "key": "listen.L022.option3.frame2.v1",
-          "version": 1,
-          "metadataHash": "50e9528efe8cc0225b2c830da5675587a34b2b01a93be85b4e76b559c5cb6c9d",
-          "fileHash": "1441dbd6228bceaf6efba70432da5c718153bed3e5c451714a09d992748bf144"
+          "version": 2,
+          "metadataHash": "1284f67515add8e8d35c44d49434ffa853ebf549e034f682da5452c2c4735500",
+          "fileHash": "77e03f68e0c304b31efb3ad2464cbcc844f5114942ffaf045421dc1ef3755ac5"
         },
         {
           "kind": "images",
           "key": "listen.L022.shoe.v2",
-          "version": 2,
-          "metadataHash": "c6984b0418b3e5752906a0a79a63e84f18903e9356829b4b4a3c491964f8a798",
-          "fileHash": "43d995e4fc73fd846eaa17976cbc46578b3918a1bede0083bb5e01ff2921819d"
+          "version": 3,
+          "metadataHash": "cc4be162e31b469768fd21163116389eff6bd1eb4222963759a317c2497bc38e",
+          "fileHash": "383e437b70794e15406a07a76d917299dedce795a78080226a9f5d27f3c51326"
         }
       ],
       "machineStructure": "passed",
@@ -3975,7 +3975,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -3994,37 +3994,37 @@
         {
           "kind": "images",
           "key": "listen.L023.dry-hands.v2",
-          "version": 2,
-          "metadataHash": "afbfcdf82ca9f5a1e62cd7335b6836e451f08e8ac71cab6344522618c0437fe4",
-          "fileHash": "c3d12570f1aff1e7dcee09aabd9a841916b09c334b0303cf629c622c2a98d659"
+          "version": 3,
+          "metadataHash": "85a6415e1d073c226bb96ac55ca91bf68f093a8040e47d85018970563b9cca03",
+          "fileHash": "0b7af5ee1fa57ab23af60b45e24e659b72b549631a152d041ef16b68b640465a"
         },
         {
           "kind": "images",
           "key": "listen.L023.option1.frame1.v1",
-          "version": 1,
-          "metadataHash": "0baf2cdb3b01d27c6de86efa3917db2ddd24ed0e0ea8a10b752af2f69568fa68",
-          "fileHash": "b11c3704de0c20707001a231c8af8f3e93fdccfdcbfc7ec974e96f1bb1fd8dc6"
+          "version": 2,
+          "metadataHash": "7d1d00141007d4a0049d27abcaa79e5c06fdddba3d098c2f9425c93f9297b768",
+          "fileHash": "62b1feba6d7d6902bc626cd862d7b98149ff98b96dacbd6bc1a9c96172a4ff0e"
         },
         {
           "kind": "images",
           "key": "listen.L023.option2.frame2.v1",
-          "version": 1,
-          "metadataHash": "0baf2cdb3b01d27c6de86efa3917db2ddd24ed0e0ea8a10b752af2f69568fa68",
-          "fileHash": "b11c3704de0c20707001a231c8af8f3e93fdccfdcbfc7ec974e96f1bb1fd8dc6"
+          "version": 2,
+          "metadataHash": "7d1d00141007d4a0049d27abcaa79e5c06fdddba3d098c2f9425c93f9297b768",
+          "fileHash": "62b1feba6d7d6902bc626cd862d7b98149ff98b96dacbd6bc1a9c96172a4ff0e"
         },
         {
           "kind": "images",
           "key": "listen.L023.option3.frame1.v1",
-          "version": 1,
-          "metadataHash": "0baf2cdb3b01d27c6de86efa3917db2ddd24ed0e0ea8a10b752af2f69568fa68",
-          "fileHash": "b11c3704de0c20707001a231c8af8f3e93fdccfdcbfc7ec974e96f1bb1fd8dc6"
+          "version": 2,
+          "metadataHash": "7d1d00141007d4a0049d27abcaa79e5c06fdddba3d098c2f9425c93f9297b768",
+          "fileHash": "62b1feba6d7d6902bc626cd862d7b98149ff98b96dacbd6bc1a9c96172a4ff0e"
         },
         {
           "kind": "images",
           "key": "story.ST005.card3.v2",
-          "version": 2,
-          "metadataHash": "68f9b19470c4561fef7db04ac6380cf81e3d5c0d0650146a0206e275d3073f7a",
-          "fileHash": "9e33fa592cb333d4e5353166897af6d82238f96082b1f3259337aa1396c484b5"
+          "version": 3,
+          "metadataHash": "d886432d639f747a09562ecebcb4b42326a527fcfae734192690be61b1a80ef5",
+          "fileHash": "5a437f09fe5ecf53c0fd82fa3862b7a3cfc61a688fadad5c7af89d784bcb0eca"
         }
       ],
       "machineStructure": "passed",
@@ -4054,7 +4054,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4073,23 +4073,23 @@
         {
           "kind": "images",
           "key": "listen.L024.ground.v2",
-          "version": 2,
-          "metadataHash": "8466874bee6df175680b53c18ef831518f8240787a03a8c4cdb226364a003170",
-          "fileHash": "a4f15d688e73a6ff56d4d21195e47836d178a4b396ee96be905837bf6faacbc4"
+          "version": 3,
+          "metadataHash": "593d980b1f9336dc90c53e6ac909b88bed154c06d583dc848993a77d48ef6eee",
+          "fileHash": "6f8a7e85cc46d5629c28264037bc1328af5001a8eb46d40f82025cf9fb0534d1"
         },
         {
           "kind": "images",
           "key": "listen.L024.hold.v2",
-          "version": 2,
-          "metadataHash": "076180ee7e9141665059aaca8e199eb7f3b13942305368585c7c50d217d49f64",
-          "fileHash": "f0f0f686f49a08839e188129b4e5f8df44bbd3af914291c7d0d5096e064abcdb"
+          "version": 3,
+          "metadataHash": "db3b08eaf1cbfe14e4f6eda1be07f0fc83e9e19a445e44e2461b9d88da2a6b90",
+          "fileHash": "eff0157e68732842dda4a2532aaf0d79fa10c332287f4645f4026097bf371c67"
         },
         {
           "kind": "images",
           "key": "listen.L024.pour.v2",
-          "version": 2,
-          "metadataHash": "d98aed5e8192aa29140e601c5dc6ad557e49495e5192062623511a15ec7a37a5",
-          "fileHash": "8a55ad51da571c5791866e2a3866d0b11198bdaefb982eab6d029bf21d3c390f"
+          "version": 3,
+          "metadataHash": "165ca6bf6ad7c4eeb93c466ab594d0c2a6f53f8fd110890f7572de9acba7aad8",
+          "fileHash": "9e294d4d2e49cecd3fd290fa011dfc6d536811033a8013273efd4611875916a3"
         }
       ],
       "machineStructure": "passed",
@@ -4119,7 +4119,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4138,23 +4138,23 @@
         {
           "kind": "images",
           "key": "listen.L025.option1.v2",
-          "version": 2,
-          "metadataHash": "b8ae904569f720f373cf09f38a4fe0292d07f3872ca06e2d01aef5ad5fb1e00c",
-          "fileHash": "ad34b1fe40e476c49bc3181edf784b55c50476e0a64c7b5b70239ae1201dbab0"
+          "version": 3,
+          "metadataHash": "e14fd22397142faea4ecd35cb5041e625171a0ef929401485bc8b434869812f1",
+          "fileHash": "c5f0e78528ee9a561e5bef2661eb04e5469fc2bca887a2acfd6e426c404a523b"
         },
         {
           "kind": "images",
           "key": "listen.L025.option2.v2",
-          "version": 2,
-          "metadataHash": "f81cf474da4fc0a1262338dfbae20e98a54cea9cd6e9fe04a7ff9ea126b0a5e7",
-          "fileHash": "da137a105d2bba73681557e6e88082dfcc2f66d3cbb7d39105608d4572861dfe"
+          "version": 3,
+          "metadataHash": "c5fdcaceae14021dde842280dd7fe58e39b6b641755093b1278a7f890beca9ca",
+          "fileHash": "33c22796b745983b237d13cf2a437f29919d178d36d7c8a4d890fcc23e7e9a78"
         },
         {
           "kind": "images",
           "key": "listen.L025.option3.v2",
-          "version": 2,
-          "metadataHash": "d53fc9c27f29237892b829b6f6c09bb4acb628e5cc33c12526ec3f555c9fc14c",
-          "fileHash": "287ff0670ea880b71f869070194017fd48cf4be43275932cfd151cff36bac4df"
+          "version": 3,
+          "metadataHash": "a64d5a551ec8ca793d4e720f9a2bcfcbf81b01468bd4c3660c026ffb7410a36d",
+          "fileHash": "b22a9749b6dfad064da7bd2c4132fed9e62eed406561b6c907391ba38b1ec7be"
         }
       ],
       "machineStructure": "passed",
@@ -4184,7 +4184,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4203,23 +4203,23 @@
         {
           "kind": "images",
           "key": "listen.L026.option1.v1",
-          "version": 1,
-          "metadataHash": "2aaff460c614affdb7985ad646139577fbb07474d4235b3c91cd9548b0a214b1",
-          "fileHash": "836e74999168eef0f1102591c9aa242931e8285bed93d12fbb52a60ec4140448"
+          "version": 2,
+          "metadataHash": "6178bb685d27d8725ee0c2d84e40810a894d99f7c41793c89e4183c35890a63a",
+          "fileHash": "84f2df2e94c64d6c408c6471a0cecff6b4bff735a12cc8b27daceb749b25e71b"
         },
         {
           "kind": "images",
           "key": "listen.L026.option2.v1",
-          "version": 1,
-          "metadataHash": "f35acc04f31e91c8794c04f75bdbe3ad566b5004dc8bd9573077f08089816374",
-          "fileHash": "3d2fcc7bfe3ee36c3da760e2099de44bb987462e4f76f6b9685d350190cb505e"
+          "version": 2,
+          "metadataHash": "00e36280077d5b405dc085366b91b472fc97332db481567a8037202b5a5e2b29",
+          "fileHash": "a3b9e5dd11af3b894831e7b5df783e668c184dc7c403aa8ab22a83fa44967b14"
         },
         {
           "kind": "images",
           "key": "listen.L026.swimming.v2",
-          "version": 2,
-          "metadataHash": "6f34be7b726f0be38254b1293521c5e63774a230220a1660aa36480c23eb8309",
-          "fileHash": "eacdf7871d07d79746159dc590da9abea53da4e707b43e5b603f63a034e357e6"
+          "version": 3,
+          "metadataHash": "2cd38194224c3e1eda24812efe65b58b9d95e5eade151d9384ce04a686d71dd4",
+          "fileHash": "d4a093743183f81c0019bcdf9a81949bc5d21e96a8bba7fe75f5f5021088cdf6"
         }
       ],
       "machineStructure": "passed",
@@ -4249,7 +4249,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4268,23 +4268,23 @@
         {
           "kind": "images",
           "key": "listen.L027.option1.v2",
-          "version": 2,
-          "metadataHash": "34828fe2a7a01b1c96b68be99fe579531cfd08bcbc69d3f034c115758a16dc6e",
-          "fileHash": "e10f74de3f1ef9d97a2006c5359beffbb57344b2b6ed76960842c1abfaae6b30"
+          "version": 3,
+          "metadataHash": "943b0754e83a325771e847892278a9eb3ecb3b19cb98110fb9c02a58309561c1",
+          "fileHash": "ea3611554b5bc8316855a93b3014dce3c9b4f140d43b26f189eed6738abe9f30"
         },
         {
           "kind": "images",
           "key": "listen.L027.option2.v2",
-          "version": 2,
-          "metadataHash": "4aee6063a1001a0b55d1d4487517eb736685e6f19cdf3f05377ac7e80ecfc3bf",
-          "fileHash": "7bae1253a858a44012a5d3445e8f4c848f6440b3d0e0b2377910499ec96e5be1"
+          "version": 3,
+          "metadataHash": "c6ae0b164d8b179bff75143bb340b2f83004b14094b76af58247a37f1c4181f7",
+          "fileHash": "11347c9738bdc9548c1092347bcf84cc9f757d90815cbac7ecf66f0c754fdb87"
         },
         {
           "kind": "images",
           "key": "listen.L027.option3.v2",
-          "version": 2,
-          "metadataHash": "5e0cbbb4003be97f820027203f439f22f5a1ab52b4d70348a291181aa2e4d250",
-          "fileHash": "889761ba05fe3a9a2c710f53b9d67945811221f0ed8ed1c8ca3f29e4af3fe34c"
+          "version": 3,
+          "metadataHash": "e9ae0ae56bb9279df103cd9c61e96853a7363f4ffa71e61d792ae39b85e916e5",
+          "fileHash": "f860d20d040ee0d4d5848fec80df9005dd0f8804e373cc6fb1f5af53a529f531"
         }
       ],
       "machineStructure": "passed",
@@ -4314,7 +4314,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4347,9 +4347,9 @@
         {
           "kind": "images",
           "key": "speak.S012.scene.v2",
-          "version": 2,
-          "metadataHash": "5e2bfd7ffafacb0287752f7abd76d32a1ca0d9d5a5f4926b955c76cb20df090a",
-          "fileHash": "8b72c60b209fef84e18ea09601f31f4743c4809619991b4c97734da373a1fc4c"
+          "version": 3,
+          "metadataHash": "9e27f041d72d1e172c8da22c63405806fa377876331b2a6bbe1d40d4ff831c6a",
+          "fileHash": "fc0cfd249e8f0aa6b72289cc12aa062de754d1299dfa794d2b3fb13dbaa739c2"
         }
       ],
       "machineStructure": "passed",
@@ -4379,7 +4379,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4398,23 +4398,23 @@
         {
           "kind": "images",
           "key": "listen.L012.option1.v3",
-          "version": 3,
-          "metadataHash": "b3b4c45dd07a925edf8954a75a157acab7296eb8adc4e55611f4a60fff39224d",
-          "fileHash": "9c44d0ceab427dde3efc88def914c452a231fa3d29343a83b68562224f1b63a4"
+          "version": 4,
+          "metadataHash": "721721ee5c1954b92a798f11f7ae9b2daf496e4e7d432c4789d2aa8d5142420a",
+          "fileHash": "173d5900e4e887fdc5343787f39244498cfafeb53d7d5c15cc32c1f1ca3d57ef"
         },
         {
           "kind": "images",
           "key": "listen.L012.option2.v3",
-          "version": 3,
-          "metadataHash": "fe284729552a31cf81304d1a88e64fa88ccd6b59c4b598f72bc9d59bbd3c822b",
-          "fileHash": "d6b51258f5c58f9e80c27ec6e0312eda5f61b8a9041e50b03ab8d67a8ebfff6e"
+          "version": 4,
+          "metadataHash": "4c49790ab91c3dd7143a32c05182f36dc23c8f8cdf72d99bbcd1a0f3f9725976",
+          "fileHash": "cd02dddaa0acb4b64dd61389fd8701a8e15c8426dd6125ad61a66460af6f377c"
         },
         {
           "kind": "images",
           "key": "listen.L012.option3.v3",
-          "version": 3,
-          "metadataHash": "f4e859eeddd3039850705d6c5ac46ee4e86982e3f5a297bdb86955475e8c9f60",
-          "fileHash": "a9ef2f9cd52c37d54e6fe37b856af0d245c96c45ee2a384d67481a7562c0c47e"
+          "version": 4,
+          "metadataHash": "198f6f43084838a22a0e0546a0c550597c3e6d957d2329732abf38813ed53c5e",
+          "fileHash": "7004380615fa5d04066b398e1dbc2aa2ab7c88fe2cb25cf4d80d6ee8b993185b"
         }
       ],
       "machineStructure": "passed",
@@ -4444,7 +4444,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4477,9 +4477,9 @@
         {
           "kind": "images",
           "key": "speak.S009.scene.v2",
-          "version": 2,
-          "metadataHash": "c0f327e2a32c5d6f15c6c0ac8149d032e3bc1e526ffbe47f5b620e8989ba746c",
-          "fileHash": "8deb16b23ac2ca918a046693b04da73c45e37f01cd25cc58a38a194b78baa527"
+          "version": 3,
+          "metadataHash": "7bc45c9b2e558ecbf2dce630bd88b1c7f94698be32c3256a99a30a76a2c4548d",
+          "fileHash": "1f68e47d326e43d517b10fe56d8651ae3b5caaa431752d3e6c67fdd9aa66ade7"
         }
       ],
       "machineStructure": "passed",
@@ -4509,7 +4509,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4542,9 +4542,9 @@
         {
           "kind": "images",
           "key": "speak.S011.scene.v2",
-          "version": 2,
-          "metadataHash": "60a7516781d820931c2851dada85e1530a4840e8417499b400622aca45692608",
-          "fileHash": "65482bd80c011a564cc6d179b8a9a42631dba9288e4693f0dca7e98338121369"
+          "version": 3,
+          "metadataHash": "9203249884292107cf9da7c8cd6c84c13338a88189febcdfbd0a36a6affae212",
+          "fileHash": "8d8fae53c6eed45e4710da7e2ca63af2d5208906a72316a24e8b81b4bf259f15"
         }
       ],
       "machineStructure": "passed",
@@ -4574,7 +4574,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4607,9 +4607,9 @@
         {
           "kind": "images",
           "key": "speak.S014.scene.v3",
-          "version": 3,
-          "metadataHash": "585e7f7ef5acd1144d80a440cf7fdcdea0a025f396126577b7c44221796735b0",
-          "fileHash": "090a7bda346902fc966b56cd18ac4855f86822441c62aa935e9758aec3094f02"
+          "version": 4,
+          "metadataHash": "45542511ced697a2420739f02788621a6f278444467eb61abc0e04ca9bcdfd23",
+          "fileHash": "0e8c3213a412d5ace55248a842637a9af472a5100694dfa369e8a662ab4f4184"
         }
       ],
       "machineStructure": "passed",
@@ -4639,7 +4639,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     },
@@ -4672,9 +4672,9 @@
         {
           "kind": "images",
           "key": "speak.S015.scene.v2",
-          "version": 2,
-          "metadataHash": "70344a81b5fa6163bc8c8fbca06c19c44c09460e7c11439ee53e6256310cad69",
-          "fileHash": "62ff1b98be0550b076c13afb5fd8de703e86a472b73712a8591f5c539a4c28fe"
+          "version": 3,
+          "metadataHash": "d20f17743670a64dc00983db30c4e58eb4cb2952b37f8379457c0d7a16e6dd67",
+          "fileHash": "107e1925379fbf4705daf7c34df392269095322f9fef824cfd33c35826327ebb"
         }
       ],
       "machineStructure": "passed",
@@ -4704,7 +4704,7 @@
           "evidence": ""
         }
       },
-      "changeReason": "2026-11-14：登记实际交付语音草稿，刷新资源快照；人工检查仍待完成。",
+      "changeReason": "登记已有漫画草稿，刷新资源快照；人工审核仍待完成",
       "conclusion": "pending",
       "review": null
     }
