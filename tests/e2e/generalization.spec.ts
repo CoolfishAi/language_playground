@@ -1,52 +1,18 @@
-import {chooseParentOption} from '../fixtures/parent-select';
-import { recordCompletion } from '../fixtures/child/completion';
-import { gotoAfterSettling, reloadAfterSettling } from '../fixtures/settled-navigation';
-import { expect, test } from '../fixtures/child/test';
-import { readFileSync } from 'node:fs';
-import { z } from 'zod';
-import { sessionSchema, settingRecordSchema } from '../../src/types/database';
-
-for(const width of [375,768]) {
- test(`两道泛化草稿可手动播放、刷新恢复与结算，记录模式独立 ${width}px`,async({page},info)=>{
-  await page.setViewportSize({width,height:1024});
-  for(const [id,moduleId] of [['LG001','listen'],['SG001','speak']]) {
-   await gotoAfterSettling(page, `/demo/child/module/${moduleId}`);
-   const course=page.locator(`a[data-demo-exercise="${id}"]`); await expect(course).toContainText('换个场景'); await course.click();
-   await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();
-   for(const image of await page.locator('main img').all()) await image.evaluate(async node=>{if(node instanceof HTMLImageElement)await node.decode();});
-   await page.getByRole('button',{name:'播放音频',exact:true}).click();
-   await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible(); await page.getByRole('button',{name:'暂停音频',exact:true}).click();
-   await reloadAfterSettling(page); await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();
-   await page.screenshot({path:info.outputPath(`${id}.png`),fullPage:true});
-   if(id==='LG001') await page.getByRole('button',{name:'小猫',exact:true}).click();
-   else {
-    await page.getByRole('button',{name:'下一个问题',exact:true}).click();
-    await expect(page.getByRole('status').filter({hasText:'小狗在做什么？'})).toBeVisible();
-    await page.getByRole('button',{name:'播放',exact:true}).click(); await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();
-    await page.getByRole('button',{name:'暂停音频',exact:true}).click(); await recordCompletion(page, '独立完成');
-   }
-   await page.getByRole('button',{name:'完成',exact:true}).click(); await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
-   await page.getByRole('button',{name:'下一题',exact:true}).click(); await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
-  }
-  await gotoAfterSettling(page, '/demo/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
-  await page.getByRole('button',{name:'保存设置',exact:true}).click(); await expect(page.getByText('设置已保存',{exact:true})).toBeVisible();
-  const pending=page.waitForEvent('download'); await page.getByRole('button',{name:'导出 JSON'}).click();
-  const file=info.outputPath('backup.json'); await(await pending).saveAs(file);
-  const backup=z.object({sessions:z.array(sessionSchema),settings:z.array(settingRecordSchema)}).parse(JSON.parse(readFileSync(file,'utf8')));
-  expect(backup.sessions).toHaveLength(2);
-  expect(backup.sessions.every(s=>s.mode==='generalization' && s.questionRefs.every(ref=>['LG001','SG001'].includes(ref.id)))).toBe(true);
-  expect(backup.settings.find(s=>s.key==='preferences')?.value).toMatchObject({modules:{listen:{mode:'teaching'},speak:{mode:'teaching'}}});
-  const formal=await(await page.request.get('/content/published.json')).json(); expect(formal.questions).toEqual([]);
- });
-}
-
-test('家长切换泛化模式只启动泛化题；缺语音的种菜故事未进入训练',async({page})=>{
- await gotoAfterSettling(page, '/demo/parent/plan'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
- await chooseParentOption(page,page.locator('#listen-mode'),'泛化模式'); await page.getByRole('button',{name:'保存听一听',exact:true}).click(); await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();
- await gotoAfterSettling(page, '/demo/child/module/listen'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
- await expect(page).toHaveURL(/exercise\/LG001/); await expect(page.getByLabel('训练进度')).toHaveAttribute('aria-valuemax','1');
- const bundle=await(await page.request.get('/content/demo.json')).json(); expect(bundle.questions.some((q:{id:string})=>q.id==='STG001')).toBe(false);
- for(let i=1;i<=4;i++){
-  const response=await page.request.get(`/assets/demo/stg001-garden-${i}-comic-v1.jpg`);expect(response.ok()).toBe(true);expect(response.headers()['content-type']).toContain('image/jpeg');
- }
+import {expect,test} from '../fixtures/official-test';
+import {question,startAt,finishRemainder,bank,configure,complete} from '../fixtures/official-course';
+import {recordCompletion} from '../fixtures/child/completion';
+import {gate,exportData} from '../fixtures/real-use-course';
+import {z} from 'zod';
+import {sessionSchema,settingRecordSchema} from '../../src/types/database';
+for(const width of [375,768])test(`正式泛化课程可播放、刷新恢复和结算，记录模式独立 ${width}px`,async({page},info)=>{
+ test.setTimeout(180000);await page.setViewportSize({width,height:1024});
+ for(const id of ['LG001','SG001']){const q=question(id);const course=await startAt(page,q);await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'暂停音频',exact:true}).click();await page.reload();await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();await page.screenshot({path:info.outputPath(`${id}.png`),fullPage:true});
+ if(id==='LG001')await page.getByRole('button',{name:'小猫',exact:true}).click();else{await page.getByRole('button',{name:'下一个问题',exact:true}).click();await page.getByRole('button',{name:'播放',exact:true}).click();await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();await page.getByRole('button',{name:'暂停音频',exact:true}).click();await recordCompletion(page,'独立完成');}await finishRemainder(page,course,q);}
+ const backup=z.object({sessions:z.array(sessionSchema),settings:z.array(settingRecordSchema)}).parse(await exportData(page));expect(backup.sessions).toHaveLength(2);expect(backup.sessions.every(s=>s.mode==='generalization')).toBe(true);for(const id of ['LG001','SG001'])expect(backup.sessions.some(s=>s.questionRefs.some(ref=>ref.id===id))).toBe(true);expect(backup.settings.find(s=>s.key==='preferences')?.value).toMatchObject({modules:{listen:{mode:'generalization'},speak:{mode:'generalization'}}});
+ const formal=await(await page.request.get('/content/published.json')).json();expect(formal.questions.length).toBe(bank.questions.length);
+});
+test('家长泛化模式仅启动当前难度真实泛化课程，已交付种菜分镜可解码',async({page})=>{
+ const q=question('LG001');const course=await configure(page,q);expect(course.every(item=>item.mode==='generalization')).toBe(true);await expect(page.getByLabel('训练进度')).toHaveAttribute('aria-valuemax',String(course.length));for(const item of course)await complete(page,item);await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
+ await gate(page,'/parent/history');await expect(page.getByText('题目 LG001',{exact:true})).toBeVisible();
+ for(let i=1;i<=4;i++){const src=`/assets/demo/stg001-garden-${i}-comic-v1.jpg`;const response=await page.request.get(src);expect(response.ok()).toBe(true);expect(response.headers()['content-type']).toContain('image/jpeg');await page.evaluate(async src=>{const image=new Image();image.src=src;await image.decode();},src);}
 });

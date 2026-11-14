@@ -5,7 +5,7 @@ import { exerciseSchema, manifestSchema } from '../../../src/lib/content/schema'
 import {fixtureMediaFor} from './media-server';
 const readQuestions = (module: string) => exerciseSchema.array().parse(JSON.parse(readFileSync(`content/question-bank/${module}.json`, 'utf8')));
 
-/** Test-only reviewed fixtures and synthetic tone, never production content. */
+/** Test-only isolated engine fixtures and synthetic tone, never production content. */
 export async function installChildFixtures(page: Page, ids: string[] = ['L001', 'S001', 'ST001'], realDraftImages = false): Promise<void> {
  const media=fixtureMediaFor(page);
  const all = ['listen','speak','story'].flatMap(readQuestions);
@@ -15,7 +15,7 @@ export async function installChildFixtures(page: Page, ids: string[] = ['L001', 
  const {orderRule: _orderRule, recallPrompt: _recallPrompt, ...storyBase} = story;
  void _options; void _accepted; void _orderRule; void _recallPrompt;
  const synthetic = [exerciseSchema.parse({...listenBase,id:'TEST-INSTRUCTION',type:'instruction_parent_confirm',sceneImageKey:listen.options[0].imageKey,steps:['请完成动作']}),exerciseSchema.parse({...storyBase,id:'TEST-RECALL',type:'story_recall',assessmentMode:'parent_review'})];
- const questions = [...all,...synthetic].filter(q => ids.includes(q.id)).map(q => exerciseSchema.parse({...q,difficulty:q.moduleId === 'story' ? 2 : 1,status:'published',review:{reviewedAt:'2026-01-01T00:00:00Z',reviewer:'测试夹具'}}));
+ const questions = [...all,...synthetic].filter(q => ids.includes(q.id)).map(q => exerciseSchema.parse({...q,difficulty:q.moduleId === 'story' ? 2 : 1,status:'published'}));
  const images:Record<string,unknown> = {}; const audio:Record<string,unknown> = {};
  const draftManifest = realDraftImages ? manifestSchema.parse(JSON.parse(readFileSync('content/manifest.json', 'utf8'))) : null;
  for (const q of questions) for (const ref of collectReferences(q)) {

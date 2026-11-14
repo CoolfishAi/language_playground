@@ -17,6 +17,8 @@ export default defineConfig({
   ],
   projects: [{
     name: 'linux-webkit',
+    // Full corpus runs in desktop Chromium; this project retains representative flows.
+    testIgnore: '**/content-playthrough.spec.ts',
     use: {
       ...devices['Desktop Safari'],
       browserName: 'webkit',

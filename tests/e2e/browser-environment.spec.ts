@@ -1,11 +1,11 @@
-import { expect, test } from '../fixtures/child/test';
-import { parseDemoBundle } from '../../src/lib/content/demo-bundle';
+import { expect, test } from '../fixtures/official-test';
+import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
 import { writeFileSync } from 'node:fs';
 import { release } from 'node:os';
 
 test('记录实际浏览器环境并验证真实媒体 Range 响应', async ({ page, browser }, info) => {
- await page.goto('/demo');
- const bundle = parseDemoBundle(await (await page.request.get('/content/demo.json')).json());
+ await page.goto('/child');
+ const bundle = parsePublishedBundle(await (await page.request.get('/content/published.json')).json());
  const audio = Object.values(bundle.manifest.audio)[0];
  const image = Object.values(bundle.manifest.images)[0];
  const responses = [];

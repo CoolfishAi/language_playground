@@ -1,14 +1,18 @@
-import { expect, test } from '../fixtures/child/test';
+import { expect, test } from '../fixtures/official-test';
 import { manifestSchema } from '../../src/lib/content/schema';
+import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
 import { readFileSync } from 'node:fs';
 
-test('正式目录真实 MP3 可解码，未审核内容仍不进入正式训练入口', async ({ page }) => {
- const manifest = manifestSchema.parse(JSON.parse(readFileSync('content/manifest.json', 'utf8')));
+test('正式目录真实 MP3 可解码，正式训练入口可用且保留真实来源', async ({ page }) => {
+ const sourceManifest = manifestSchema.parse(JSON.parse(readFileSync('content/manifest.json', 'utf8')));
+ const bundle = parsePublishedBundle(await (await page.request.get('/content/published.json')).json());
+ const manifest=bundle.manifest;
  const entries = ['common.encourage.v1', 'listen.L001.prompt.v1', 'speak.S001.prompt.v1', 'story.ST001.model.v1'].map(key => manifest.audio[key]);
- expect(entries.every(item => item.status === 'draft' && item.provider === 'doubao')).toBe(true);
+ expect(entries.every(item => item.status === 'published' && item.provider === 'doubao')).toBe(true);
+ for(const key of ['common.encourage.v1','listen.L001.prompt.v1','speak.S001.prompt.v1','story.ST001.model.v1'])expect(manifest.audio[key].provider).toBe(sourceManifest.audio[key].provider);
  await page.goto('/child/module/listen');
- await expect(page.getByRole('heading', { name: '这里的游戏还在准备中', exact: true })).toBeVisible();
- expect((await (await page.request.get('/content/published.json')).json()).questions).toEqual([]);
+ await expect(page.getByRole('button', { name: '开始新游戏 →', exact: true })).toBeVisible();
+ expect(bundle.questions.some((q: {id:string}) => q.id === 'L001')).toBe(true);
  const decoded = await page.evaluate(async items => {
   const context = new AudioContext();
   try {
