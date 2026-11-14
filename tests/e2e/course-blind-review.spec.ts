@@ -1,13 +1,11 @@
 import { expect, test } from '../fixtures/child/test';
-import { pathToFileURL } from 'node:url';
-import { resolve } from 'node:path';
 import { mkdirSync } from 'node:fs';
-
-const url = pathToFileURL(resolve('content/course-production/blind-review.html')).href;
+import { installCourseReviewFiles } from '../fixtures/course-review';
 
 for (const id of ['L018', 'L028', 'L029', 'L030']) test(`${id} 盲看页展示三幅候选图且不显示答案`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
- await page.goto(`${url}#${id}`);
+ const base = await installCourseReviewFiles(page);
+ await page.goto(`${base}blind-review.html#${id}`);
  await expect(page.getByRole('heading',{name:new RegExp(id)})).toBeVisible();
  const images=page.locator('main figure img');
  await expect(images).toHaveCount(3);

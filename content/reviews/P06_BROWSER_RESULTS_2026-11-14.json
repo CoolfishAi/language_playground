@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-14",
+  "timezone": "Asia/Shanghai",
+  "buildId": "rRAWEdYb_ZBKmujdU3Zaf",
+  "unitIntegration": {
+    "files": 69,
+    "passed": 397
+  },
+  "runs": [
+    {
+      "scope": "full-linux-webkit",
+      "report": "output/qa/p06/linux-webkit-final.json",
+      "reportSha256": "b2cdd7cc48765bba3ff4371f29a76e22bb8ac7683a705387b199343046c4abce",
+      "stats": {
+        "startTime": "2026-11-14T04:38:11.093Z",
+        "duration": 383268.347,
+        "expected": 183,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "scope": "full-chromium-and-firefox",
+      "report": "output/qa/p06/chromium-firefox-final.json",
+      "reportSha256": "c0e315ae5f28e0663bafb0fe2e9e70ddb77b48285a45122ea7533ea4a8cad887",
+      "stats": {
+        "startTime": "2026-11-14T04:46:37.400Z",
+        "duration": 266433.716,
+        "expected": 366,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "scope": "limited-windows-webkit-media-probe",
+      "report": "output/qa/p06/windows-webkit-final-probe.json",
+      "reportSha256": "c474cb9b13b4948581057aea687589f02233a1d5efddda7999f1f6cb30fe4ffa",
+      "stats": {
+        "startTime": "2026-11-14T04:45:19.624Z",
+        "duration": 14046.388,
+        "expected": 2,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      }
+    }
+  ],
+  "fullProjectCounts": {
+    "chromium": 183,
+    "firefox": 183,
+    "linux-webkit": 183
+  },
+  "browserEnvironments": {
+    "webkit": {
+      "browserType": "webkit",
+      "browserVersion": "27.2",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "platform": "Win32",
+        "mp3CanPlayType": "probably"
+      }
+    },
+    "linux-webkit": {
+      "browserType": "webkit",
+      "browserVersion": "27.2",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Safari/605.1.15",
+        "platform": "Linux x86_64",
+        "mp3CanPlayType": "maybe"
+      }
+    },
+    "chromium": {
+      "browserType": "chromium",
+      "browserVersion": "158.0.8127.18",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.18 Safari/537.36",
+        "platform": "Win32",
+        "mp3CanPlayType": "probably"
+      }
+    },
+    "firefox": {
+      "browserType": "firefox",
+      "browserVersion": "159.0",
+      "runner": {
+        "platform": "win32",
+        "release": "10.0.19045",
+        "node": "v22.23.4"
+      },
+      "browser": {
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:159.0) Gecko/20100101 Firefox/159.0",
+        "platform": "Win32",
+        "mp3CanPlayType": "maybe"
+      }
+    }
+  },
+  "inventory": {
+    "report": "output/release/public-inventory.json",
+    "sha256": "bf408abe5362e63730d48710c7be34b0062863ae1720b2170c7bdd7badd52c47",
+    "summary": {
+      "demoQuestions": 70,
+      "publishedQuestions": 0,
+      "publicFiles": 899,
+      "publicBytes": 215376608,
+      "runtimeFiles": 325,
+      "runtimeBytes": 105080067,
+      "excludedFiles": 574,
+      "excludedBytes": 110296541
+    },
+    "sources": [
+      {
+        "path": "public/content/demo.json",
+        "sha256": "b33755b028fce57787c49a51abcdddb2075f3dc589d812a276cccc0089208970"
+      },
+      {
+        "path": "public/content/published.json",
+        "sha256": "552022243f7cbe8464de5b50316afc3a845756d148851d1dd1f70ea77c7a4313"
+      },
+      {
+        "path": "content/characters/catalog.json",
+        "sha256": "0cd8b90c702f5fc7a065a5e4a058c76ee4007a3b87125069572758f166cfd11c"
+      },
+      {
+        "path": "content/illustrations/library.json",
+        "sha256": "546687d6ea46f5666f9dcc07e73c1824648494f42254ffd501d58c719e03d202"
+      },
+      {
+        "path": "content/manifest.json",
+        "sha256": "dc741bb19a9da25632eb5b4a9553eacf48d3fb5558458add13dbbcd9a423e70a"
+      }
+    ]
+  },
+  "humanApprovals": "unchanged-pending",
+  "publishedQuestions": 0,
+  "limitations": [
+    "Windows WebKit native playing failure retained",
+    "Rapid document replacement not covered by settled navigation cases",
+    "Real devices, assistive technology, listening and family review pending"
+  ]
+}

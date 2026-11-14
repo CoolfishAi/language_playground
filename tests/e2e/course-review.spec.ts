@@ -1,9 +1,9 @@
 import { expect, test } from '../fixtures/child/test';
-import { pathToFileURL } from 'node:url';
-import { resolve } from 'node:path';
+import { installCourseReviewFiles } from '../fixtures/course-review';
 
 test('听说审阅页使用积木题当前素材并链接各课程制作稿', async ({page}) => {
- await page.goto(pathToFileURL(resolve('content/course-production/listen-speak-review.html')).href);
+ const base = await installCourseReviewFiles(page);
+ await page.goto(`${base}listen-speak-review.html`);
  const course = page.locator('#L012');
  const current = course.locator('.grid').first().locator('img');
  await expect(current).toHaveCount(3);

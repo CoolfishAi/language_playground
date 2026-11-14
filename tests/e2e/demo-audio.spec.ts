@@ -1,3 +1,4 @@
+import { gotoAfterSettling, reloadAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { parseDemoBundle } from '../../src/lib/content/demo-bundle';
 import type { Page } from '@playwright/test';
@@ -17,7 +18,7 @@ async function observePlayback(page: Page): Promise<void> {
 
 test('141 条真实候选 MP3 均可浏览器解码且未进入正式发布包', async ({ page }) => {
  test.setTimeout(90000);
- await page.goto('/demo');
+ await gotoAfterSettling(page, '/demo');
  const bundle = parseDemoBundle(await (await page.request.get('/content/demo.json')).json());
  const audio = Object.values(bundle.manifest.audio);
  expect(audio).toHaveLength(141);
@@ -43,7 +44,7 @@ test('三个模块真实语音可手动播放、暂停、重听与刷新恢复',
  const bundle = parseDemoBundle(await (await page.request.get('/content/demo.json')).json());
  const requests: string[] = [];
  page.on('request', request => { if (request.url().includes('/assets/demo-audio/')) requests.push(request.url()); });
- await page.goto('/demo/child/exercise/L001?module=listen&new=1&single=1');
+ await gotoAfterSettling(page, '/demo/child/exercise/L001?module=listen&new=1&single=1');
  await expect(page.getByRole('button', { name: '播放音频', exact: true })).toBeVisible();
  expect(requests).toEqual([]);
  await page.getByRole('button', { name: '播放音频', exact: true }).click();
@@ -52,11 +53,11 @@ test('三个模块真实语音可手动播放、暂停、重听与刷新恢复',
  await expect(page.getByRole('button', { name: '继续播放音频', exact: true })).toBeVisible();
  await page.getByRole('button', { name: '重听', exact: true }).click();
  await expect(page.getByRole('button', { name: '暂停音频', exact: true })).toBeVisible();
- await page.reload();
+ await reloadAfterSettling(page);
  await expect(page.getByRole('button', { name: '播放音频', exact: true })).toBeVisible();
  await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
 
- await page.goto('/demo/child/exercise/S001?module=speak&new=1&single=1');
+ await gotoAfterSettling(page, '/demo/child/exercise/S001?module=speak&new=1&single=1');
  await page.getByRole('button', { name: '下一个问题', exact: true }).click();
  await page.getByRole('button', { name: '播放', exact: true }).click();
  const speak = bundle.questions.find(q => q.id === 'S001');
@@ -65,24 +66,24 @@ test('三个模块真实语音可手动播放、暂停、重听与刷新恢复',
 
  const dialogue = bundle.questions.find(q => q.type === 'dialogue' && q.dialogueTurns[0].role !== 'child');
  if (!dialogue || dialogue.type !== 'dialogue' || dialogue.dialogueTurns[0].role === 'child') throw new Error('Missing adult dialogue');
- await page.goto(`/demo/child/exercise/${dialogue.id}?module=speak&new=1&single=1`);
+ await gotoAfterSettling(page, `/demo/child/exercise/${dialogue.id}?module=speak&new=1&single=1`);
  await page.getByRole('button', { name: '播放这一句', exact: true }).click();
  await expect(page.locator('html')).toHaveAttribute('data-played-src', new RegExp(dialogue.dialogueTurns[0].audioKey));
 
  const story = bundle.questions.find(q => q.type === 'story_recall');
  if (!story || story.type !== 'story_recall') throw new Error('Missing story recall');
- await page.goto(`/demo/child/exercise/${story.id}?module=story&new=1&single=1`);
+ await gotoAfterSettling(page, `/demo/child/exercise/${story.id}?module=story&new=1&single=1`);
  await page.getByRole('button', { name: '听示范故事', exact: true }).click();
  await expect(page.locator('html')).toHaveAttribute('data-played-src', new RegExp(story.modelAudioKey));
  await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
- await page.reload();
+ await reloadAfterSettling(page);
  await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
  await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
  await page.getByRole('button', { name: '独立完成', exact: true }).click();
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题', exact: true }).click();
  await expect(page.getByRole('heading', { name: '玩得真棒！', exact: true })).toBeVisible();
- await page.goto('/demo/parent/gate');
+ await gotoAfterSettling(page, '/demo/parent/gate');
  await page.getByLabel('3 + 4 = ?').fill('7');
  await page.getByRole('button', { name: '进入家长模式', exact: true }).click();
  await page.getByRole('link', { name: '训练历史', exact: true }).click();
@@ -96,7 +97,7 @@ test('音频失败时仍可作答', async ({ page }) => {
   if (reject) { reject = false; return route.abort(); }
   return route.continue();
  });
- await page.goto('/demo/child/exercise/L001?module=listen&new=1&single=1');
+ await gotoAfterSettling(page, '/demo/child/exercise/L001?module=listen&new=1&single=1');
  await page.getByRole('button', { name: '播放音频', exact: true }).click();
  await expect(page.getByText('音频暂时无法播放，请再试一次。', { exact: true })).toBeVisible();
  await expect(page.getByRole('button', { name: '小猫', exact: true })).toBeEnabled();
@@ -121,29 +122,30 @@ async function finishSingleDemo(page: Page): Promise<void> {
 }
 
 for (const width of [375, 768]) {
- test(`三题真实语音小批在 ${width}px 完成，追问与故事暂停后继续原音频`, async ({ page }) => {
+ test(`三题真实语音小批在 ${width}px 完成，追问与故事暂停后继续原音频`, async ({ page },info) => {
   await page.setViewportSize({ width, height: 1024 });
   await observePlayback(page);
   const bundle = parseDemoBundle(await (await page.request.get('/content/demo.json')).json());
   const speak = bundle.questions.find(q => q.id === 'S001');
   const story = bundle.questions.find(q => q.id === 'ST001');
   if (!speak || !('followUpQuestions' in speak) || !story || story.type !== 'picture_order' || story.orderRule.kind !== 'accepted_sequences') throw new Error('Missing small-batch content');
-  mkdirSync('output/qa/small-batch', { recursive: true });
+  const captures=`output/qa/small-batch/${info.project.name}`;
+  mkdirSync(captures, { recursive: true });
   const capture = async (name: string): Promise<void> => {
    for (const picture of await page.locator('main img').all()) {
     await picture.scrollIntoViewIfNeeded();
     await picture.evaluate(async element => { if (element instanceof HTMLImageElement) await element.decode(); });
    }
    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-   await page.screenshot({ path: `output/qa/small-batch/${name}-${width}.png`, fullPage: true });
+   await page.screenshot({ path: `${captures}/${name}-${width}.png`, fullPage: true });
   };
-  await page.goto('/demo/child/exercise/L001?module=listen&new=1&single=1');
+  await gotoAfterSettling(page, '/demo/child/exercise/L001?module=listen&new=1&single=1');
   await playAndCheck(page, '播放音频', 'listen.L001.prompt.v1');
   await capture('L001');
   await page.getByRole('button', { name: '小猫', exact: true }).click();
   await finishSingleDemo(page);
 
-  await page.goto('/demo/child/exercise/S001?module=speak&new=1&single=1');
+  await gotoAfterSettling(page, '/demo/child/exercise/S001?module=speak&new=1&single=1');
   await playAndCheck(page, '播放音频', speak.prompt.audioKey);
   await page.getByRole('button', { name: '下一个问题', exact: true }).click();
   await playAndCheck(page, '播放', speak.followUpQuestions[0].audioKey);
@@ -155,7 +157,7 @@ for (const width of [375, 768]) {
   await page.getByRole('button', { name: '独立完成', exact: true }).click();
   await finishSingleDemo(page);
 
-  await page.goto('/demo/child/exercise/ST001?module=story&new=1&single=1');
+  await gotoAfterSettling(page, '/demo/child/exercise/ST001?module=story&new=1&single=1');
   await playAndCheck(page, '播放音频', story.prompt.audioKey);
   const cards = page.getByRole('listitem');
   const sequence = story.orderRule.sequences[0];
@@ -172,15 +174,15 @@ for (const width of [375, 768]) {
   await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
   await page.getByRole('button', { name: '暂停音频', exact: true }).click();
   await playAndCheck(page, '继续播放音频', story.modelAudioKey);
-  await page.reload();
+  await reloadAfterSettling(page);
   await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
   await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
   await capture('ST001');
   await page.getByRole('button', { name: '独立完成', exact: true }).click();
   await finishSingleDemo(page);
-  await page.goto('/demo/child');
+  await gotoAfterSettling(page, '/demo/child');
   await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();
-  await page.goto('/demo/parent/gate');
+  await gotoAfterSettling(page, '/demo/parent/gate');
   await page.getByLabel('3 + 4 = ?').fill('7');
   await page.getByRole('button', { name: '进入家长模式', exact: true }).click();
   await page.getByRole('link', { name: '训练历史', exact: true }).click();

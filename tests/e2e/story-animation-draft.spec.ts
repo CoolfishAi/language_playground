@@ -1,21 +1,22 @@
 import { expect, test } from '../fixtures/child/test';
-import { pathToFileURL } from 'node:url';
-import { resolve } from 'node:path';
+import { courseReviewUrl, installCourseReviewFiles } from '../fixtures/course-review';
 
-const preview=pathToFileURL(resolve('content/course-production/ST002/story-preview.html')).href;
-const animation=pathToFileURL(resolve('content/course-production/ST002/card4-animated.svg')).href;
-const shoeAnimation=pathToFileURL(resolve('content/course-production/ST003/card2-animated.svg')).href;
-const paintingAnimation=pathToFileURL(resolve('content/course-production/ST004/card3-animated.svg')).href;
-const cleaningAnimation=pathToFileURL(resolve('content/course-production/ST005/card4-animated.svg')).href;
-const rainAnimation=pathToFileURL(resolve('content/course-production/ST006/card1-animated.svg')).href;
-const findingAnimation=pathToFileURL(resolve('content/course-production/ST007/card3-animated.svg')).href;
-const sharingAnimation=pathToFileURL(resolve('content/course-production/ST009/card4-animated.svg')).href;
-const washingAnimation=pathToFileURL(resolve('content/course-production/ST001/card2-animated.svg')).href;
-const buildingAnimation=pathToFileURL(resolve('content/course-production/ST008/card3-animated.svg')).href;
-const feelingsAnimation=pathToFileURL(resolve('content/course-production/ST010/card4-animated.svg')).href;
-const packingAnimation=pathToFileURL(resolve('content/course-production/ST011/card4-animated.svg')).href;
-const sharingDayAnimation=pathToFileURL(resolve('content/course-production/ST012/st012-evening-animated.svg')).href;
-const generalPreview=pathToFileURL(resolve('content/course-production/story-preview.html')).href;
+test.beforeEach(async ({page})=>{await installCourseReviewFiles(page);});
+
+const preview=courseReviewUrl('ST002/story-preview.html');
+const animation=courseReviewUrl('ST002/card4-animated.svg');
+const shoeAnimation=courseReviewUrl('ST003/card2-animated.svg');
+const paintingAnimation=courseReviewUrl('ST004/card3-animated.svg');
+const cleaningAnimation=courseReviewUrl('ST005/card4-animated.svg');
+const rainAnimation=courseReviewUrl('ST006/card1-animated.svg');
+const findingAnimation=courseReviewUrl('ST007/card3-animated.svg');
+const sharingAnimation=courseReviewUrl('ST009/card4-animated.svg');
+const washingAnimation=courseReviewUrl('ST001/card2-animated.svg');
+const buildingAnimation=courseReviewUrl('ST008/card3-animated.svg');
+const feelingsAnimation=courseReviewUrl('ST010/card4-animated.svg');
+const packingAnimation=courseReviewUrl('ST011/card4-animated.svg');
+const sharingDayAnimation=courseReviewUrl('ST012/st012-evening-animated.svg');
+const generalPreview=courseReviewUrl('story-preview.html');
 for (const [course, original, animated] of [
  ['ST001', 'ST001/card2.svg', 'ST001/card2-animated.svg'],
  ['ST002', 'ST002/card4.svg', 'ST002/card4-animated.svg'],
@@ -32,9 +33,9 @@ for (const [course, original, animated] of [
 ] as const) {
  test(`${course} 减少动态效果时与静态分镜一致`, async ({page}) => {
   await page.setViewportSize({width:480,height:360}); await page.emulateMedia({reducedMotion:'reduce'});
-  await page.goto(pathToFileURL(resolve('content/course-production',original)).href);
+  await page.goto(courseReviewUrl(original));
   const staticFrame=await page.screenshot();
-  await page.goto(pathToFileURL(resolve('content/course-production',animated)).href);
+  await page.goto(courseReviewUrl(animated));
   expect((await page.screenshot()).equals(staticFrame)).toBe(true);
  });
 }
@@ -153,7 +154,7 @@ test('普通动效只播放一次并停在完整小芽', async ({page}) => {
  await expect.poll(()=>sprout.evaluate(el=>getComputedStyle(el).opacity)).toBe('1');
 });
 test('独立复述课程在审阅页显示固定三幅图片', async ({page}) => {
- await page.goto(pathToFileURL(resolve('content/course-production/index.html')).href);
+ await page.goto(courseReviewUrl('index.html'));
  const course=page.locator('#STR001');
  await expect(course.getByRole('heading',{name:/STR001/})).toBeVisible();
  await expect(course.getByText('按固定顺序讲述，无需排序')).toBeVisible();

@@ -1,3 +1,4 @@
+import { gotoAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import type { Page } from '@playwright/test';
@@ -18,7 +19,7 @@ test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂�
  const hold=new Promise<void>(resolve=>{release=resolve;});
  await page.route('**/fixture/tone.mp3',async route=>{await hold;await route.fulfill({contentType:'audio/mpeg',body:readFileSync('tests/fixtures/child/test-tone.mp3')});});
  try {
-  await page.goto('/child/exercise/listen'); const play=page.getByRole('button',{name:'播放音频',exact:true});
+  await gotoAfterSettling(page, '/child/exercise/listen'); const play=page.getByRole('button',{name:'播放音频',exact:true});
   await play.focus(); await play.press('Enter'); await expect(page.getByRole('button',{name:'音频加载中',exact:true})).toBeDisabled(); release();
   const pause=page.getByRole('button',{name:'暂停音频',exact:true}); await expect(pause).toBeVisible(); expect(await pause.evaluate(el=>el===document.activeElement)).toBe(true);
   await pause.press('Enter'); await expect(page.getByRole('button',{name:'继续播放音频',exact:true})).toBeFocused();
@@ -26,7 +27,7 @@ test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂�
 });
 
 test('新提示与重试反馈有稳定播报区，帮助展开不抢焦点', async ({ page }) => {
- await installChildFixtures(page, ['L001']); await page.goto('/child/exercise/listen');
+ await installChildFixtures(page, ['L001']); await gotoAfterSettling(page, '/child/exercise/listen');
  const hint = page.getByRole('button', {name:'提示',exact:true});
  await hint.focus(); await hint.press('Enter');
  const status = page.getByRole('status').filter({hasText:'小提示'});
@@ -50,7 +51,7 @@ for (const settings of [{width:375,height:812,font:100},{width:320,height:812,fo
    inventory.push({label,controls});
   };
   const visit=async(path:string)=>{
-   await page.goto(path); await page.getByRole('heading').first().waitFor();
+   await gotoAfterSettling(page, path); await page.getByRole('heading').first().waitFor();
    if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   };
   await visit('/demo/child'); await inspect('儿童首页');
@@ -84,10 +85,10 @@ for (const preference of ['system','parent'] as const) {
   await installChildFixtures(page,['ST001']);
   if(preference==='system') await page.emulateMedia({reducedMotion:'reduce'});
   else {
-   await page.goto('/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+   await gotoAfterSettling(page, '/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
    await page.getByLabel('开启动画').uncheck(); await page.getByRole('button',{name:'保存设置'}).click(); await expect(page.getByText('设置已保存')).toBeVisible();
   }
-  await page.goto('/child/exercise/story'); const items=page.getByRole('listitem'); await expect(items).toHaveCount(4);
+  await gotoAfterSettling(page, '/child/exercise/story'); const items=page.getByRole('listitem'); await expect(items).toHaveCount(4);
   const description=await items.nth(1).getByRole('img').getAttribute('alt');
   await items.nth(1).getByRole('button',{name:/上移/}).click(); await expect(items.first().getByRole('img')).toHaveAttribute('alt',description!);
   expect(await items.evaluateAll(elements=>elements.every(el=>getComputedStyle(el).transitionDuration==='0s'))).toBe(true);
@@ -95,7 +96,7 @@ for (const preference of ['system','parent'] as const) {
 }
 
 test('确认、结算和下一题的键盘焦点沿当前训练流程前进', async ({ page }) => {
- await installChildFixtures(page, ['S001','S002']); await page.goto('/child/exercise/speak');
+ await installChildFixtures(page, ['S001','S002']); await gotoAfterSettling(page, '/child/exercise/speak');
  const confirm = page.getByRole('button',{name:'独立完成',exact:true}); await confirm.focus(); await confirm.press('Enter');
  const finish = page.getByRole('button',{name:'完成',exact:true}); await expect(finish).toBeFocused(); await finish.press('Enter');
  const next = page.getByRole('button',{name:'下一题',exact:true}); await expect(next).toBeFocused(); await next.press('Enter');
@@ -104,7 +105,7 @@ test('确认、结算和下一题的键盘焦点沿当前训练流程前进', as
 
 test('故事按钮移动只播报当前位置并保留焦点，拖动说明和播报使用中文', async ({ page }) => {
  await page.setViewportSize({width:375,height:900});
- await installChildFixtures(page, ['ST001']); await page.goto('/child/exercise/story');
+ await installChildFixtures(page, ['ST001']); await gotoAfterSettling(page, '/child/exercise/story');
  const items = page.getByRole('listitem'); await expect(items).toHaveCount(4);
  const card = items.nth(1); const description = await card.getByRole('img').getAttribute('alt');
  const up = card.getByRole('button',{name:/上移/}); await up.focus(); await up.press('Enter');
@@ -126,7 +127,7 @@ test('故事按钮移动只播报当前位置并保留焦点，拖动说明和�
 });
 
 test('取消清除后返回原按钮，不清除记录也不丢失键盘位置', async ({page})=>{
- await page.goto('/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+ await gotoAfterSettling(page, '/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
  const trigger=page.getByRole('button',{name:'清除本地数据',exact:true}); await trigger.focus(); await trigger.press('Enter');
  const cancel=page.getByRole('button',{name:'取消',exact:true}); await cancel.focus(); await cancel.press('Enter');
  await expect(trigger).toBeFocused(); await expect(page.getByRole('group',{name:'确认清除本地数据'})).toHaveCount(0);
@@ -134,7 +135,7 @@ test('取消清除后返回原按钮，不清除记录也不丢失键盘位置',
 });
 
 test('参考表达展开状态可查询，追问文本可播报', async ({ page }) => {
- await installChildFixtures(page, ['S001']); await page.goto('/child/exercise/speak');
+ await installChildFixtures(page, ['S001']); await gotoAfterSettling(page, '/child/exercise/speak');
  const example = page.getByRole('button',{name:'参考表达',exact:true});
  await expect(example).toHaveAttribute('aria-expanded','false');
  await example.click(); await expect(example).toHaveAttribute('aria-expanded','true');
@@ -145,7 +146,7 @@ test('参考表达展开状态可查询，追问文本可播报', async ({ page 
 });
 
 test('家长概览的全部记录入口至少48px且键盘焦点可见', async ({ page }) => {
- await page.goto('/parent'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+ await gotoAfterSettling(page, '/parent'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
  const link = page.getByRole('link',{name:'查看全部记录'}); await expect(link).toBeVisible();
  const box = await link.boundingBox(); expect(box!.height).toBeGreaterThanOrEqual(48); expect(box!.width).toBeGreaterThanOrEqual(48);
  await page.keyboard.press('Tab'); await link.focus(); await expect(link).toBeFocused();
