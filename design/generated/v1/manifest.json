@@ -1,0 +1,470 @@
+{
+  "version": 1,
+  "status": "draft",
+  "date": "2026-11-14",
+  "records": [
+    {
+      "key": "header",
+      "transparent": true,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/header.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 is the composition/style reference; Image 2 is the girl's identity reference. Create a very wide, shallow welcoming banner: girl rests her chin on one hand beside a cheerful cream baby rabbit mascot with peach inner ears and two small green sprout leaves between the ears. Rabbit raises one paw. Include low soft mint-green bushes stretching horizontally, with girl and rabbit centered. Preserve the art's low horizontal silhouette and unobstructed faces. The girl's torso and bunny are shown above the foliage just like Image 1. Genuine transparent background outside characters and foliage, no opaque rectangle or painted backdrop, no ground panel. Aim for a wide horizontal 4:1 banner and crisp high-resolution detail suitable for a 960px-wide desktop hero. No typography.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 2172,
+      "height": 724,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "path": "design/generated/v1/header.png",
+      "sha256": "265bd796977600def358b2a111664c430985bcbc93fd89e9701f4d98165e5823",
+      "sizeBytes": 1568311,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "dda75045c62feeceaa95323a8d7af5e749b8cf2e"
+    },
+    {
+      "key": "headphones",
+      "transparent": true,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/headphones.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. Image 1 is the exact icon composition and palette reference. Redraw a SINGLE friendly dimensional mint-green over-ear headphone icon, rounded cream ear cushions, one golden five-point star on each green ear cup, curved soft green headband, subtle golden accent rays beside it. Match the original warm illustrated appearance. Center the complete headphones with generous clean margins. Square high-resolution asset, genuine transparent background; no floor, frame, title or surrounding symbols beyond the small accent rays.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-0c2f3e19-c363-46bd-a465-9cb4768f3992.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "path": "design/generated/v1/headphones.png",
+      "sha256": "9ca266ba61cea651c3cf46ce9cf71dd59f2fdf33cfa55174c3ca9196dd50ca48",
+      "sizeBytes": 1158067,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "d1e794fc6020cb566901e951695ca27aa281097f"
+    },
+    {
+      "key": "speech",
+      "transparent": true,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/speech.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-0c2f3e19-c363-46bd-a465-9cb4768f3992.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. Image 1 is the exact icon composition; Image 2 is the companion icon's rendering/material reference. Redraw one compact icon composed of TWO overlapping rounded sky-blue conversation bubbles, one upper-left and one lower-right. Each bubble contains exactly THREE small white dots. Preserve their cheerful rounded silhouette, softly dimensional painted blue surface, clean darker blue outline, and two or three small golden emphasis rays above. No characters or extra objects. A crisp square high-resolution transparent-background asset with generous margin, no opaque backdrop, no ground, no lettering.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-57a4bade-f1ed-4abe-bd05-83b1c4bab468.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "path": "design/generated/v1/speech.png",
+      "sha256": "4e5fff9e60371dca5d02740045d3cd26882b81cd3a184418da244e6458189564",
+      "sizeBytes": 1018326,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "77421b11519889b97b5490430ffb1efc87f5deae"
+    },
+    {
+      "key": "book",
+      "transparent": true,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/book.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-0c2f3e19-c363-46bd-a465-9cb4768f3992.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. Image 1 is the exact icon composition; Image 2 is the companion icon's rendering/material reference. Redraw ONE friendly open picture-storybook icon. Rounded green cover, thick warm cream/golden page edges, central page fold. The open spread shows a simple sunny countryside illustration: pale blue sky, small white cloud, soft green rolling hills, golden sun with modest rays on the right page. Add the same restrained golden emphasis rays above the book as the source. The sun and hills are pictorial ONLY, no letters or page numbers. Keep the complete book large and centered, same warm painted quality as the mint headphones. Square high-resolution asset with genuine transparent background, no backdrop or floor.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-4e64e1bb-51f0-43e0-9930-9abef7ea5f71.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGBA",
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "path": "design/generated/v1/book.png",
+      "sha256": "1c84afd0a72cc5e34aac3b1f62d02965adf6d35725b83d3bbfeb768755b83e3a",
+      "sizeBytes": 1287105,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "f8e07c22de88ec7597fb9322269896172077a746"
+    },
+    {
+      "key": "jump",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/jump.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 is the exact action/composition reference; Image 2 fixes the child's identity; Image 3 is the new same-project rendering-quality and color reference only, do NOT add its rabbit. Create a landscape 4:3 full-bleed illustration with rounded visual composition, softly detailed unobtrusive background and clear equal subject prominence across the option set. Exactly ONE canonical girl joyfully JUMPING ROPE in a quiet park. Full body, entire head, both hands holding rope handles, both cream sneakers and the complete continuous rope loop visible. One foot lightly lifted, happy eyes softly closed, healthy natural child proportions. Soft green shrubs, a small distant tree and pale peach path; no other people. Rope shape physically coherent and not intersecting face or limbs. Redraw cleanly with high-resolution lines and brushwork, not pixel interpolation. Do not crop head, hair, important hands or action objects. No decorations that imply which answer is correct.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-b4111607-ae24-4c4e-91e6-38f004db4d09.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/jump.png",
+      "sha256": "0100939ac8f9da81c9d179739a44a48742cd18c6581c52726fe1da85a73266cb",
+      "sizeBytes": 2452160,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "5b6b8545f7735b9a746696eada500f94d312c47f"
+    },
+    {
+      "key": "read",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/read.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 is the exact action/composition reference; Image 2 fixes the child's identity; Image 3 is the new same-project rendering-quality and color reference only, do NOT add its rabbit. Create a landscape 4:3 full-bleed illustration with rounded visual composition, softly detailed unobtrusive background and clear equal subject prominence across the option set. Exactly ONE canonical girl sitting cross-legged on a small grassy patch in a quiet park, READING an open golden-yellow picture book held naturally with both hands. Her gaze is directed at the pages. Cover may have a small white flower motif without text. Full head, pigtails, hands, book, seated legs and cream shoes remain visible. Soft green shrubs and simple distant park tree, equal visual prominence to jumping and drawing companion cards. Redraw cleanly with high-resolution lines and brushwork, not pixel interpolation. Do not crop head, hair, important hands or action objects. No decorations that imply which answer is correct.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-360de404-6250-472b-a767-ec151e46ac51.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "selected": true,
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/read.png",
+      "sha256": "f23ebd1deda7273c5c713e241d6356b554b03eb11a74d0f4290a715b3dab1cf6",
+      "sizeBytes": 2672050,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "3e52adb4f34c2dbabd9a2f470201343cb07d459b"
+    },
+    {
+      "key": "draw",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/draw.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 is the exact action/composition reference; Image 2 fixes the child's identity; Image 3 is the new same-project rendering-quality and color reference only, do NOT add its rabbit. Create a landscape 4:3 full-bleed illustration with rounded visual composition, softly detailed unobtrusive background and clear equal subject prominence across the option set. Exactly ONE canonical girl DRAWING a simple golden sun on a white paper at a low wooden table in a quiet park. Three-quarter upper-body view like the source: large full head, both pigtails visible; right hand holds a yellow pencil contacting the paper; left hand steadies the sheet. Two separate small blue and orange crayons on the left of the table. Her focused gaze follows the pencil. Clear sun drawing with circle and rays but NO letters, numbers or answer markers. Gentle green shrubs behind; no other people. Redraw cleanly with high-resolution lines and brushwork, not pixel interpolation. Do not crop head, hair, important hands or action objects. No decorations that imply which answer is correct.",
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-0552b2bb-16e4-49d7-9510-5f1cbbea7c31.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "superseded-framing-check",
+      "selected": false,
+      "reviewIssues": [
+        "头顶贴边，需重构图保留完整头部"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/draw.png",
+      "sha256": "179967290e04bf14cb1a5e3cd364725f3199a451a1abb27321a5e2cfbd768c50",
+      "sizeBytes": 2505926,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
+    },
+    {
+      "key": "draw",
+      "fileName": "draw-v2.png",
+      "transparent": false,
+      "refs": [
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-0552b2bb-16e4-49d7-9510-5f1cbbea7c31.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png"
+      ],
+      "prompt": "Use case: identity-preserve. Image 1 is the edit target. Image 2 is the canonical identity reference. Make ONE precise correction to Image 1: reframe the entire scene slightly wider so the girl's COMPLETE head and hair are visible, with at least 8% of the canvas height of unobstructed sky above her hair. Keep the SAME girl, face, two low pigtails, mint/cream shirt, peach shorts, drawing pose, hands, pencil-to-paper contact, two crayons, sun drawing, wood table, park palette and warm gouache quality. The top of her head must NOT touch or intersect the canvas edge. Preserve a landscape 4:3 composition. No added people, text, borders or labels. Do not crop hands or the sheet of paper.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-ad79a34f-846a-404b-9b7e-8cfeaf31c713.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/draw-v2.png",
+      "sha256": "236aaa0fe26083cd2fac1bb7761ba3490c3f71bf34d7b5d754dcf1c304973e96",
+      "sizeBytes": 2348266,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "7ebf69b2b3d7ead1a2301807a267c42fef186b7b"
+    },
+    {
+      "key": "wet",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/wet.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 supplies the action, Image 2 fixes identity, Image 3 is same-project rendering style only. Create the FIRST frame of a consistent handwashing sequence, one canonical GIRL wetting BOTH hands under running water, looking at her palms with a gentle smile. Landscape 4:3 medium view; entire head and pigtails visible with 8% top margin, both elbows, hands, faucet and sink clearly visible. Fixed bathroom for this and the next two frames: girl on the LEFT facing right; white oval basin on a peach counter; ONE curved silver faucet above basin on the RIGHT; one amber soap dispenser on the viewer-left side of the basin, small yellow towel on a rail at far right; pale mint square-tiled wall. Exactly ONE water stream runs only from the faucet spout onto her two hands and into the basin. No water from the tap handle or wall. No foam yet. Warm, clean, simple, bright children's picture-book gouache; do not add labels or extra people.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-f6839ddf-5416-419f-a1e1-7358472db5df.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/wet.png",
+      "sha256": "c92239977eda2b52f1c9377f71dc26174d6b236e72ea397c452091a873a10e75",
+      "sizeBytes": 2486218,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "6272a305779aae9f4a81162ba54fcfabc03d0fa9"
+    },
+    {
+      "key": "soap",
+      "transparent": false,
+      "refs": [
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-f6839ddf-5416-419f-a1e1-7358472db5df.png",
+        "E:/project/language-playground/design/reference-extracts/v1/soap.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png"
+      ],
+      "prompt": "Use case: identity-preserve. Image 1 is the edit target and authoritative environment/camera/identity reference. Image 2 supplies ONLY the action of rubbing soapy hands; ignore its differing fixture positions. Image 3 is the canonical child's identity reference. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Transform Image 1 into the SECOND handwashing frame. Keep EXACTLY the same girl, scale, entire head, mint/cream shirt, peach shorts, warm gouache brushwork, pale mint wall tiles, white basin, peach countertop, single silver faucet on the right, amber dispenser at left and yellow towel still hanging at far right. Change ONLY her hand action: both hands are rubbing together above the basin, surrounded by white soap foam. The faucet is OFF: absolutely no running water stream or dripping from any spout. The girl's attention is on rubbing her hands, naturally cheerful. Preserve landscape 4:3 composition and safe margins. No new objects, extra limbs, text, numbers, labels or frame.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-e7c5145a-84df-4f8a-bf87-1162da6e18b3.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/soap.png",
+      "sha256": "a098e63b9f6e15a60bae0bfa2e06daa9e3b1fa9a5f4635b9705cdb3cc6f8c257",
+      "sizeBytes": 2349027,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "ec9b659acab038815ef269ba9a1f9dac70693f8c"
+    },
+    {
+      "key": "dry",
+      "transparent": false,
+      "refs": [
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-f6839ddf-5416-419f-a1e1-7358472db5df.png",
+        "E:/project/language-playground/design/reference-extracts/v1/dry.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png"
+      ],
+      "prompt": "Use case: identity-preserve. Image 1 is the edit target and authoritative fixed bathroom/camera reference. Image 2 supplies ONLY the drying-hands action; keep Image 1's fixture layout and the canonical identity from Image 3. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Transform Image 1 into the THIRD handwashing frame. Same girl on the left facing right, same framing and large full head, same shirt/shorts, same mint tiled wall, white basin, peach countertop, one silver faucet on the right and amber bottle at left. The faucet is OFF and hands have NO foam. The girl now holds the SAME pale yellow towel in BOTH hands at chest height BELOW her chin, clearly rubbing/drying her palms inside the cloth; she is NOT wiping her face. The towel has been taken from the far-right rail, which remains in the same location but is now empty. Her relaxed happy eyes may be closed. Preserve all important hands and towel, no head clipping. Warm polished gouache 4:3, no text/labels/arrows or new objects.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-a91f66e5-b092-40f2-8855-4704dc503c2b.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/dry.png",
+      "sha256": "fef1c2964bc3eb328523b619b0d9ef3ffd77204064a84d004b73227734c78f4c",
+      "sizeBytes": 2359505,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "23f0579e6df394ed22ef819fa0422959cd21d482"
+    },
+    {
+      "key": "scene",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/scene.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-cd3bd7bb-5534-4910-8b6f-4312818cf9f2.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image 1 is layout/action reference, image 2 canonical child identity, image 3 style. Wide panoramic landscape about 3:1. Girl at center-left watering flowers in a sunny pastel garden, blue watering can with small white flower motif held in both hands, spout pours a few clear water streams toward pink flower and green leaves at right. Full head, both pigtails, complete arms/hands/can/spout and flowers within safe margins, show child to knees or full body. Tree and bushes left, white picket fence behind, soft sky. No baked rounded corners. Keep teaching action especially clear, uncluttered.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-a32ef1f9-53c5-41cf-ac5f-7d44a06414f2.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 2172,
+      "height": 724,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/scene.png",
+      "sha256": "efb43a97b5c02efcbb65faa1c1b559564336a9ca89f6321b16a549e45828aed8",
+      "sizeBytes": 2617584,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "29d5c3a34900a09a4d6e5f2c863031afb2d7b0d3"
+    },
+    {
+      "key": "instruction",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/instruction.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-360de404-6250-472b-a767-ec151e46ac51.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image1 action/layout reference, image2 child identity, image3 style. Landscape 4:3. A girl left and an adult female caregiver right behind a low wooden table. The child holds ONE clearly recognizable RED TOY CAR, with wheels and windows, using both hands immediately above an open BLUE rectangular storage box on the table, preparing to put it into the box. Adult warm yellow shirt and apron, brown hair in low bun, kind expression, watching attentively. Both characters' entire heads, hands and whole blue box safely visible. Simple mint/cream background with tiny foliage accents. No extra toys, no arrows or text.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-1af7419e-0cb1-4a66-863e-cfec92d4b639.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/instruction.png",
+      "sha256": "98167f90f6c88892d4446482545a3d52a321357e4e5f07f5bf9a36e8bbdcdaa1",
+      "sizeBytes": 2580351,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "22929c441d2befa7e644e8621ab155bbc9d8b8c3"
+    },
+    {
+      "key": "shop",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/shop.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-360de404-6250-472b-a767-ec151e46ac51.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image1 action/layout reference, image2 girl identity, image3 style. Landscape 4:3. The same canonical girl left, in her mint shirt and peach shorts, stands at a small neighborhood produce shop counter, looking up and speaking with a kind adult woman shopkeeper right. Adult woman has short dark brown hair, white shop cap, cream shirt, brown apron, clearly adult proportions. Yellow/cream striped awning overhead with safe margins, a small basket of red tomatoes at right on counter. A few pastel packages behind without any text/labels. Friendly face-to-face exchange, girl hands resting gently near chest or on counter, both faces and all important hands visible. No speech balloons, no words, no price tags, no invented logos.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-b2400b58-86e4-4d8d-a3e5-2647b5417365.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/shop.png",
+      "sha256": "f0a442e3a23b760aaf59555aa0cff1fc4878f003ba4a2fb60cac801c7a6bfd42",
+      "sizeBytes": 2693323,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "58cfa5313784126418d4737630e11177c10826ef"
+    },
+    {
+      "key": "sceneMobile",
+      "transparent": false,
+      "refs": [
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-a32ef1f9-53c5-41cf-ac5f-7d44a06414f2.png",
+        "E:/project/language-playground/design/reference-extracts/v1/sceneMobile.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image1 is authoritative scene/style/object reference. Image2 demonstrates compact mobile framing only, image3 canonical identity. Recompose the SAME girl watering the SAME pink flower with SAME blue watering can in SAME garden into landscape4:3. Keep entire head and pigtails, both hands, whole watering can including spout and water, target pink flower and ground clearly visible, girl at left, flower at right. Preserve all teaching action; adjust background spacing, not a crop that cuts off any important parts. Show girl full body safely inside. No new people or objects, no text, no borders.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-82ae2da1-22cf-48cb-b3c4-663c99e566e2.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/sceneMobile.png",
+      "sha256": "4cf5738a60229bf0d6e2c6b393644a585009b23008e77d1eeeea5614bb475e2d",
+      "sizeBytes": 2612711,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "55bc66248cf2f66f46604b58ac7101bcdbc26da2"
+    },
+    {
+      "key": "play",
+      "transparent": false,
+      "refs": [
+        "E:/project/language-playground/design/reference-extracts/v1/play.png",
+        "E:/project/language-playground/public/assets/characters/child-girl-v1.png",
+        "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-360de404-6250-472b-a767-ec151e46ac51.png"
+      ],
+      "prompt": "Use case: illustration-story. Create ONE standalone production-quality draft bitmap asset for a Chinese language-playground app for children age 5–7, not a screen, not a UI board. Redraw cleanly from the composition reference at high resolution rather than merely upscaling it. Warm polished children's picture-book comic/gouache style, soft paper-like brush texture inside the drawing, clean rounded brown contours, cream/mint/peach/sky-blue palette. No text, labels, numbers, watermarks, UI, borders, logos, answer markers, or added characters. Preserve complete silhouettes and all important hands and objects with safe margins. Friendly and calm. The canonical child is the same 6-year-old East Asian girl: dark brown TWO LOW PIGTAILS with mint ties and wispy bangs, warm brown eyes and rosy cheeks, mint short-sleeved shirt with cream collar and cuff trim, peach shorts, cream sneakers, clearly childlike proportions. Preserve the reference girl's facial identity, hair and clothing. Image1 action/layout reference, image2 canonical girl left, image3 style. Landscape4:3 park scene. Two girls playing together with ONE red and cream beach ball between them. Canonical girl left, fullbody mint shirt/peach shorts/cream sneakers. Unnamed peer right with short dark brown bob and small peach bow, pale yellow shirt and peach skirt, cream shoes. Both smiling, looking at each other with welcoming open hands, ball at low waist height clearly between them. Entire heads, hands, legs and ball visible with generous safe margins. Subtle pastel blue slide and green trees behind, uncluttered grass. Clearly two separate children with distinct hair. No speech bubbles/text/extra people.",
+      "selected": true,
+      "sourcePath": "C:\\Users\\C5\\.codex\\generated_images\\01a1d817-0202-7e20-818c-771ae2c6838b\\exec-67da25fe-85d4-4b7e-9c51-b443a80437e3.png",
+      "generator": "built-in image_gen",
+      "verifiedModel": null,
+      "status": "draft-human-review-pending",
+      "width": 1448,
+      "height": 1086,
+      "mode": "RGB",
+      "alphaExtrema": null,
+      "path": "design/generated/v1/play.png",
+      "sha256": "ebc19ddd154c49260f9ee661ed5bdae4811b65a6fec8103ede4a1ca060cbfdbd",
+      "sizeBytes": 2662528,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      },
+      "figmaImageHash": "5f2f4130a15668e6ed49b8090402dc4e759e6391"
+    }
+  ],
+  "authorization": {
+    "date": "2026-11-14",
+    "choice": "使用内置图像工具重绘草稿，如实记录来源与审核状态"
+  },
+  "reviewStatus": "human-review-pending",
+  "figmaGallery": "https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua?node-id=61-2"
+}

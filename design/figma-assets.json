@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "status": "draft",
+  "status": "draft-human-review-pending",
   "date": "2026-11-14",
   "scope": "Figma design assets only; no runtime or question-bank changes",
   "items": [
@@ -8,7 +8,7 @@
       "key": "header",
       "title": "首页欢迎横幅",
       "target": "2048×512，宽横幅；女孩、芽芽与绿植",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/header.png",
         "width": 600,
@@ -21,13 +21,34 @@
         "height": 1086,
         "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/header.png",
+        "width": 2172,
+        "height": 724,
+        "sha256": "265bd796977600def358b2a111664c430985bcbc93fd89e9701f4d98165e5823",
+        "sizeBytes": 1568311,
+        "mode": "RGBA",
+        "alphaExtrema": [
+          0,
+          255
+        ],
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "dda75045c62feeceaa95323a8d7af5e749b8cf2e",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "headphones",
       "title": "听一听图标",
       "target": "1024×1024，透明底；薄荷耳机与星星",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/headphones.png",
         "width": 120,
@@ -35,13 +56,34 @@
         "sha256": "0c6c8ddf872bfc96657315cf1d393941560bdbec755e0871c29d9bdb0f0bb948"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/headphones.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "9ca266ba61cea651c3cf46ce9cf71dd59f2fdf33cfa55174c3ca9196dd50ca48",
+        "sizeBytes": 1158067,
+        "mode": "RGBA",
+        "alphaExtrema": [
+          0,
+          255
+        ],
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "d1e794fc6020cb566901e951695ca27aa281097f",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "speech",
       "title": "说一说图标",
       "target": "1024×1024，透明底；双对话气泡",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/speech.png",
         "width": 106,
@@ -49,13 +91,34 @@
         "sha256": "8718284837185e395d86a8b5aaf62a70b5b35e9f39ed3b950871c6fb29d8839c"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/speech.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "4e5fff9e60371dca5d02740045d3cd26882b81cd3a184418da244e6458189564",
+        "sizeBytes": 1018326,
+        "mode": "RGBA",
+        "alphaExtrema": [
+          0,
+          255
+        ],
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "77421b11519889b97b5490430ffb1efc87f5deae",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "book",
       "title": "讲故事图标",
       "target": "1024×1024，透明底；打开的故事书",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/book.png",
         "width": 119,
@@ -63,13 +126,34 @@
         "sha256": "baf4e08db72cee6fbe7cf3ea8c608d4218292d9b2a0ef42dc6a81a4272a6b892"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/book.png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "1c84afd0a72cc5e34aac3b1f62d02965adf6d35725b83d3bbfeb768755b83e3a",
+        "sizeBytes": 1287105,
+        "mode": "RGBA",
+        "alphaExtrema": [
+          0,
+          255
+        ],
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "f8e07c22de88ec7597fb9322269896172077a746",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "jump",
       "title": "选图：跳绳",
       "target": "2048×1536；默认女孩在公园跳绳",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/jump.png",
         "width": 200,
@@ -82,13 +166,31 @@
         "height": 1086,
         "sha256": "6296a9d0e91257b20987f735394a42833f072bb295a0f26c5bfd95d455262fcb"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/jump.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "0100939ac8f9da81c9d179739a44a48742cd18c6581c52726fe1da85a73266cb",
+        "sizeBytes": 2452160,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "5b6b8545f7735b9a746696eada500f94d312c47f",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "read",
       "title": "选图：读书",
       "target": "2048×1536；默认女孩读书",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/read.png",
         "width": 200,
@@ -101,13 +203,31 @@
         "height": 1086,
         "sha256": "8223ee60a9ab04b1047993c142a3b967a3476c70cae29f9ab0bf04a76ab7adc5"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/read.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "f23ebd1deda7273c5c713e241d6356b554b03eb11a74d0f4290a715b3dab1cf6",
+        "sizeBytes": 2672050,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "3e52adb4f34c2dbabd9a2f470201343cb07d459b",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "draw",
       "title": "选图：画画",
       "target": "2048×1536；默认女孩画画",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/draw.png",
         "width": 199,
@@ -120,13 +240,31 @@
         "height": 1086,
         "sha256": "442c752e4e4e97785c85611cec3b2ac67596b9d0a5446f0d0a2c61ee2904f962"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/draw-v2.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "236aaa0fe26083cd2fac1bb7761ba3490c3f71bf34d7b5d754dcf1c304973e96",
+        "sizeBytes": 2348266,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "7ebf69b2b3d7ead1a2301807a267c42fef186b7b",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "wet",
       "title": "故事：打湿双手",
       "target": "2048×1536；同一浴室、人物和服装",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/wet.png",
         "width": 200,
@@ -139,13 +277,31 @@
         "height": 1086,
         "sha256": "9af1b6d13878b57c1ad284740465e7e6a1ccb12503b4c82b302730a9b8317416"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/wet.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "c92239977eda2b52f1c9377f71dc26174d6b236e72ea397c452091a873a10e75",
+        "sizeBytes": 2486218,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "6272a305779aae9f4a81162ba54fcfabc03d0fa9",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "soap",
       "title": "故事：搓手起泡",
       "target": "2048×1536；同一浴室、人物和服装",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/soap.png",
         "width": 199,
@@ -158,13 +314,31 @@
         "height": 1086,
         "sha256": "b0fa8a4ca0a92e297e3da47256d02bcbfd92d8dbd97070549fa8fbab851d593d"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/soap.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "a098e63b9f6e15a60bae0bfa2e06daa9e3b1fa9a5f4635b9705cdb3cc6f8c257",
+        "sizeBytes": 2349027,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "ec9b659acab038815ef269ba9a1f9dac70693f8c",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "dry",
       "title": "故事：擦干双手",
       "target": "2048×1536；项目候选为多格连续动作，需人工选择",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/dry.png",
         "width": 200,
@@ -177,13 +351,31 @@
         "height": 1086,
         "sha256": "9b539f6a1cc8d06eb0091572ab01cff0c6b10872f4eec33fe5cdb6141b5926e3"
       },
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/dry.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "fef1c2964bc3eb328523b619b0d9ef3ffd77204064a84d004b73227734c78f4c",
+        "sizeBytes": 2359505,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "23f0579e6df394ed22ef819fa0422959cd21d482",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "scene",
       "title": "表达：浇花大屏",
       "target": "2560×896，宽场景；完整呈现浇水动作",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/scene.png",
         "width": 592,
@@ -191,13 +383,31 @@
         "sha256": "89eb9b7dbc77485e708133a563b9c73b0d751d22d7a9869da1a5f4248868d0d1"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/scene.png",
+        "width": 2172,
+        "height": 724,
+        "sha256": "efb43a97b5c02efcbb65faa1c1b559564336a9ca89f6321b16a549e45828aed8",
+        "sizeBytes": 2617584,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "29d5c3a34900a09a4d6e5f2c863031afb2d7b0d3",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "sceneMobile",
       "title": "表达：浇花手机",
       "target": "2048×1536；与大屏同一女孩和场景",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/sceneMobile.png",
         "width": 326,
@@ -205,13 +415,31 @@
         "sha256": "44183e9beaa54d740601761c75faa8a5a375bb09748086bb4c9de52930544b5d"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/sceneMobile.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "4cf5738a60229bf0d6e2c6b393644a585009b23008e77d1eeeea5614bb475e2d",
+        "sizeBytes": 2612711,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "55bc66248cf2f66f46604b58ac7101bcdbc26da2",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "instruction",
       "title": "动作指令：汽车入盒",
       "target": "2048×1536；女孩、成人、红色小汽车和蓝色盒子",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/instruction.png",
         "width": 335,
@@ -219,13 +447,31 @@
         "sha256": "15c165aee22d59ce6ae62fe4fd12f2f7173441fdeaddee43c8ddda22bdb0d257"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/instruction.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "98167f90f6c88892d4446482545a3d52a321357e4e5f07f5bf9a36e8bbdcdaa1",
+        "sizeBytes": 2580351,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "22929c441d2befa7e644e8621ab155bbc9d8b8c3",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "play",
       "title": "回答问题：一起玩",
       "target": "2048×1536；两个女孩在公园玩球",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/play.png",
         "width": 310,
@@ -233,13 +479,31 @@
         "sha256": "764cdfaf1cc4c3876aebb8978ed2b544012ced5a89560a602ecc20de0da6f283"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/play.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "ebc19ddd154c49260f9ee661ed5bdae4811b65a6fec8103ede4a1ca060cbfdbd",
+        "sizeBytes": 2662528,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "5f2f4130a15668e6ed49b8090402dc4e759e6391",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     },
     {
       "key": "shop",
       "title": "情景对话：买东西",
       "target": "2048×1536；女孩与商店成人交流",
-      "status": "draft-awaiting-production-choice",
+      "status": "draft-human-review-pending",
       "current": {
         "path": "design/reference-extracts/v1/shop.png",
         "width": 280,
@@ -247,7 +511,30 @@
         "sha256": "1cfdc0898e89794c483678be39bb83fde435246d50b2366ad69add1397239402"
       },
       "candidate": null,
-      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。"
+      "targetNote": "制作目标，最终尺寸按实际文件登记；不得将普通放大当作高清重绘。",
+      "generated": {
+        "path": "design/generated/v1/shop.png",
+        "width": 1448,
+        "height": 1086,
+        "sha256": "f0a442e3a23b760aaf59555aa0cff1fc4878f003ba4a2fb60cac801c7a6bfd42",
+        "sizeBytes": 2693323,
+        "mode": "RGB",
+        "alphaExtrema": null,
+        "generator": "built-in image_gen",
+        "verifiedModel": null,
+        "figmaImageHash": "58cfa5313784126418d4737630e11177c10826ef",
+        "status": "draft-human-review-pending"
+      },
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "reviewedAt": null
+      }
     }
-  ]
+  ],
+  "generationManifest": "design/generated/v1/manifest.json",
+  "authorization": {
+    "date": "2026-11-14",
+    "choice": "使用内置图像工具重绘草稿，如实记录来源与审核状态"
+  }
 }
