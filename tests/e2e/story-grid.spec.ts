@@ -39,3 +39,19 @@ test('桌面故事卡片可跨列拖动，并保留按钮排序', async ({ page 
  await cards.nth(2).getByRole('button', { name: /上移/ }).click();
  await expect(cards.nth(1).getByRole('img')).toHaveAttribute('alt', firstName);
 });
+
+test('桌面网格支持键盘移动到相邻列并播报位置', async ({page}) => {
+ await page.setViewportSize({width:1024,height:900});
+ await installChildFixtures(page, ['ST001']);
+ await gotoAfterSettling(page, '/child/exercise/story');
+ const cards = page.getByRole('listitem');
+ const name = await cards.first().getByRole('img').getAttribute('alt');
+ if (!name) throw new Error('故事卡片缺少描述');
+ const handle = cards.first().getByRole('button',{name:/拖动/});
+ await handle.focus(); await handle.press('Space'); await expect(handle).toHaveAttribute('aria-pressed','true');
+ await page.keyboard.press('ArrowRight');
+ await expect(page.getByRole('status').filter({hasText:'将移到第 2 张'})).toHaveCount(1);
+ await page.keyboard.press('Space');
+ await expect(cards.nth(1).getByRole('img')).toHaveAttribute('alt',name);
+ await expect(page.getByRole('status').filter({hasText:`已将“${name}”移到第 2 张，共 4 张。`})).toHaveCount(1);
+});

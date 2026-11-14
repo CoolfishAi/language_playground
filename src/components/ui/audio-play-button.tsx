@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useEffect, useRef, type ButtonHTMLAttributes, type JSX } from 'react';
 import styles from './ui.module.css';
 
@@ -9,12 +10,13 @@ type Props = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'> & { state
 export function AudioPlayButton({ state, disabled, onClick, className = '', ...props }: Props): JSX.Element {
  const button = useRef<HTMLButtonElement>(null);
  const restoreFocus = useRef(false);
+ const wasLoading = useRef(false);
  useEffect(()=>{
-  if (state === 'loading') return;
-  const restore = restoreFocus.current; restoreFocus.current = false;
+  if (state === 'loading') { wasLoading.current = true; return; }
+  const restore = restoreFocus.current && wasLoading.current; restoreFocus.current = false; wasLoading.current = false;
   if (restore && button.current && !button.current.disabled && document.activeElement === document.body) button.current.focus();
  }, [state, disabled]);
- return <button {...props} ref={button} type={props.type ?? 'button'} aria-label={labels[state]} aria-busy={state === 'loading' || undefined} disabled={disabled || state === 'loading' || state === 'missing'} onClick={event=>{
+ return <button {...props} ref={button} type={props.type ?? 'button'} data-audio-state={state} aria-label={labels[state]} aria-busy={state === 'loading' || undefined} disabled={disabled || state === 'loading' || state === 'missing'} onClick={event=>{
   restoreFocus.current = document.activeElement === event.currentTarget; onClick?.(event);
- }} className={`${styles.audio} ${className}`}><span aria-hidden="true">{state === 'playing' ? 'Ⅱ' : state === 'loading' ? '…' : state === 'missing' || state === 'error' ? '!' : '▶'}</span></button>;
+ }} className={`${styles.audio} ${className}`}><Image src={`/assets/ui/icons/audio-${state}.svg`} alt="" width={24} height={24} className={styles.audioIcon}/><span aria-hidden="true">{labels[state]}</span></button>;
 }

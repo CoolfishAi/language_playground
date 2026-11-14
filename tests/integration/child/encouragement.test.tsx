@@ -44,7 +44,7 @@ it('保存失败重试成功后播放，失败时不播放', async () => {
 it('卸载时迟到结算不播放，初始化失败释放播放器', async () => {
  await setup(); let release!:()=>void; const gate = new Promise<void>(resolve=>{release=resolve;}); const real = repo.finalizeAttempt.bind(repo); vi.spyOn(repo,'finalizeAttempt').mockImplementation(async input=>{await gate;return real(input);});
  await finishCorrect(); await waitFor(() => expect(repo.finalizeAttempt).toHaveBeenCalledTimes(1)); const pending = vi.mocked(repo.finalizeAttempt).mock.results[0].value; cleanup(); release(); await pending; expect(AudioPlayer.prototype.play).not.toHaveBeenCalled();
- vi.restoreAllMocks(); const dispose = vi.spyOn(AudioPlayer.prototype,'dispose'); vi.spyOn(repo,'startSession').mockRejectedValueOnce(new Error('unavailable')); await repo.clearLocalData(); render(<ExercisePage moduleId="listen" startNew />); await screen.findByText('暂时无法加载游戏，请返回后再试。'); expect(dispose).toHaveBeenCalled();
+ vi.restoreAllMocks(); const dispose = vi.spyOn(AudioPlayer.prototype,'dispose'); vi.spyOn(repo,'startSession').mockRejectedValueOnce(new Error('unavailable')); await repo.clearLocalData(); render(<ExercisePage moduleId="listen" startNew />); await screen.findByRole('heading',{name:'暂时无法加载游戏'}); expect(screen.getByRole('button',{name:'再试一次'})).toBeEnabled(); expect(dispose).toHaveBeenCalled();
 });
 
 it('未完成不触发播放', async () => {
@@ -56,7 +56,7 @@ it('后台期间迟到结算不出声', async () => {
 });
 it('播放失败不污染题目音频状态或阻止继续', async () => {
  vi.mocked(AudioPlayer.prototype.play).mockRejectedValueOnce(new Error('blocked')); await setup(); await finishCorrect(); await screen.findByText('你完成了这一题！');
- expect(screen.queryByText('音频暂时无法播放，请再试一次。')).not.toBeInTheDocument(); expect(screen.getByRole('button',{name:'下一题'})).toBeEnabled();
+ expect(screen.queryByText('可以重试，或请大人读题。')).not.toBeInTheDocument(); expect(screen.getByRole('button',{name:'下一题'})).toBeEnabled();
 });
 it('重复点击完成只播放一次', async () => {
  await setup(); fireEvent.click(screen.getByRole('button',{name:'小猫'})); await waitFor(() => expect(screen.getByRole('button',{name:'完成'})).toBeEnabled());
@@ -67,13 +67,13 @@ it('鼓励播放真实失败不显示题目音频错误', async () => {
  vi.mocked(AudioPlayer.prototype.play).mockRestore(); vi.spyOn(HTMLMediaElement.prototype,'play').mockRejectedValue(new Error('blocked'));
  await setup(); await finishCorrect(); await screen.findByText('你完成了这一题！');
  await waitFor(() => expect(screen.getByRole('button',{name:'播放音频'})).toBeInTheDocument());
- expect(screen.queryByText('音频暂时无法播放，请再试一次。')).not.toBeInTheDocument(); expect(screen.getByRole('button',{name:'下一题'})).toBeEnabled();
+ expect(screen.queryByText('可以重试，或请大人读题。')).not.toBeInTheDocument(); expect(screen.getByRole('button',{name:'下一题'})).toBeEnabled();
 });
 
 it('提示音频失败仍显示播放错误', async () => {
  vi.mocked(AudioPlayer.prototype.play).mockRestore(); vi.spyOn(HTMLMediaElement.prototype,'play').mockRejectedValue(new Error('blocked'));
  await setup(1,true); fireEvent.click(screen.getByRole('button',{name:'提示'})); await waitFor(() => expect(screen.getByRole('button',{name:'播放提示'})).toBeEnabled()); fireEvent.click(screen.getByRole('button',{name:'播放提示'}));
- expect(await screen.findByText('音频暂时无法播放，请再试一次。')).toBeInTheDocument();
+ expect(await screen.findByText('可以重试，或请大人读题。')).toBeInTheDocument();
 });
 it('主播放按钮可暂停正在播放的提示音频', async () => {
  vi.mocked(AudioPlayer.prototype.play).mockRestore(); vi.spyOn(HTMLMediaElement.prototype,'play').mockResolvedValue(); const pause = vi.spyOn(AudioPlayer.prototype,'pause');

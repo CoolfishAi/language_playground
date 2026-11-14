@@ -1,3 +1,4 @@
+import { recordCompletion } from '../fixtures/child/completion';
 import { gotoAfterSettling, reloadAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { parseDemoBundle } from '../../src/lib/content/demo-bundle';
@@ -53,7 +54,8 @@ test('三个模块真实语音可手动播放、暂停、重听与刷新恢复',
  await expect(page.getByRole('button', { name: '继续播放音频', exact: true })).toBeVisible();
  await page.getByRole('button', { name: '重听', exact: true }).click();
  await expect(page.getByRole('button', { name: '暂停音频', exact: true })).toBeVisible();
- await reloadAfterSettling(page);
+ // Refresh is available while image optimization/media requests are still in flight.
+ await page.reload({waitUntil:'domcontentloaded'});
  await expect(page.getByRole('button', { name: '播放音频', exact: true })).toBeVisible();
  await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
 
@@ -76,13 +78,14 @@ test('三个模块真实语音可手动播放、暂停、重听与刷新恢复',
  await page.getByRole('button', { name: '听示范故事', exact: true }).click();
  await expect(page.locator('html')).toHaveAttribute('data-played-src', new RegExp(story.modelAudioKey));
  await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
- await reloadAfterSettling(page);
+ // Refresh is available while image optimization/media requests are still in flight.
+ await page.reload({waitUntil:'domcontentloaded'});
  await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
  await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题', exact: true }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！', exact: true })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
  await gotoAfterSettling(page, '/demo/parent/gate');
  await page.getByLabel('3 + 4 = ?').fill('7');
  await page.getByRole('button', { name: '进入家长模式', exact: true }).click();
@@ -99,7 +102,7 @@ test('音频失败时仍可作答', async ({ page }) => {
  });
  await gotoAfterSettling(page, '/demo/child/exercise/L001?module=listen&new=1&single=1');
  await page.getByRole('button', { name: '播放音频', exact: true }).click();
- await expect(page.getByText('音频暂时无法播放，请再试一次。', { exact: true })).toBeVisible();
+ await expect(page.getByText('可以重试，或请大人读题。', { exact: true })).toBeVisible();
  await expect(page.getByRole('button', { name: '小猫', exact: true })).toBeEnabled();
  await page.getByRole('button', { name: '重试播放音频', exact: true }).click();
  await expect(page.locator('html')).toHaveAttribute('data-played-src', /listen.L001.prompt.v1/);
@@ -118,7 +121,7 @@ async function finishSingleDemo(page: Page): Promise<void> {
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
  await page.getByRole('button', { name: '下一题', exact: true }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！', exact: true })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
 }
 
 for (const width of [375, 768]) {
@@ -154,7 +157,7 @@ for (const width of [375, 768]) {
   await page.getByRole('button', { name: '下一个问题', exact: true }).click();
   await playAndCheck(page, '播放', speak.followUpQuestions[1].audioKey);
   await capture('S001');
-  await page.getByRole('button', { name: '独立完成', exact: true }).click();
+  await recordCompletion(page, '独立完成');
   await finishSingleDemo(page);
 
   await gotoAfterSettling(page, '/demo/child/exercise/ST001?module=story&new=1&single=1');
@@ -178,7 +181,7 @@ for (const width of [375, 768]) {
   await expect(page.getByText(story.modelStory, { exact: true })).toBeVisible();
   await expect(page.locator('html')).not.toHaveAttribute('data-played-src');
   await capture('ST001');
-  await page.getByRole('button', { name: '独立完成', exact: true }).click();
+  await recordCompletion(page, '独立完成');
   await finishSingleDemo(page);
   await gotoAfterSettling(page, '/demo/child');
   await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();

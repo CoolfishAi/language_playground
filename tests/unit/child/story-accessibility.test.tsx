@@ -30,3 +30,17 @@ it('disables native drag handles when reviewing and suppresses optional sorting 
  for (const handle of screen.getAllByRole('button',{name:/拖动/})) expect(handle).toBeDisabled();
  for (const card of container.querySelectorAll('li')) expect(card.style.transition).toBe('none');
 });
+
+it.each(['Space','Enter'])('keeps the card lifted while %s auto-repeats', code => {
+ const change=vi.fn();
+ render(<StoryCards cards={cards} order={order} images={images} onChange={change}/>);
+ const handle=screen.getByRole('button',{name:`拖动${cards[0].description}`});
+ fireEvent.keyDown(handle,{code});
+ expect(handle).toHaveAttribute('aria-pressed','true');
+ fireEvent.keyDown(handle,{code,repeat:true});
+ expect(handle).toHaveAttribute('aria-pressed','true');
+ expect(change).not.toHaveBeenCalled();
+ fireEvent.keyUp(handle,{code});
+ fireEvent.keyDown(handle,{code});
+ expect(handle).not.toHaveAttribute('aria-pressed','true');
+});

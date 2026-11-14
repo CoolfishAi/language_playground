@@ -1,3 +1,4 @@
+import { recordCompletion } from '../fixtures/child/completion';
 import { gotoAfterSettling, reloadAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { readFileSync } from 'node:fs';
@@ -21,10 +22,10 @@ for(const width of [375,768]) {
     await page.getByRole('button',{name:'下一个问题',exact:true}).click();
     await expect(page.getByRole('status').filter({hasText:'小狗在做什么？'})).toBeVisible();
     await page.getByRole('button',{name:'播放',exact:true}).click(); await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();
-    await page.getByRole('button',{name:'暂停音频',exact:true}).click(); await page.getByRole('button',{name:'独立完成',exact:true}).click();
+    await page.getByRole('button',{name:'暂停音频',exact:true}).click(); await recordCompletion(page, '独立完成');
    }
    await page.getByRole('button',{name:'完成',exact:true}).click(); await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
-   await page.getByRole('button',{name:'下一题',exact:true}).click(); await expect(page.getByRole('heading',{name:'玩得真棒！'})).toBeVisible();
+   await page.getByRole('button',{name:'下一题',exact:true}).click(); await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
   }
   await gotoAfterSettling(page, '/demo/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
   await page.getByRole('button',{name:'保存设置',exact:true}).click(); await expect(page.getByText('设置已保存',{exact:true})).toBeVisible();

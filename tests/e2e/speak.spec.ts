@@ -1,3 +1,4 @@
+import { recordCompletion } from '../fixtures/child/completion';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { mkdirSync } from 'node:fs';
@@ -8,21 +9,21 @@ test('S012 找球草稿支持开放原因和家长确认', async ({page}) => {
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/其他合理原因/)).toBeVisible();
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('看看他想找什么。')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s012-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 for (const [id,hint] of [['S002','看看她手里拿着什么。'],['S003','看看小朋友的手在做什么。'],['S004','看看这是家里的什么地方'],['S005','看看小狗和球。']] as const) test(`${id} 看图表达草稿显示分层提示`, async ({page}) => {
  await page.setViewportSize({width:320,height:812});
  await installChildFixtures(page,[id],true); await page.goto('/child/exercise/speak');
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText(new RegExp(hint))).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S011 小猫喝水支持提示与家长确认', async ({page}) => {
@@ -32,12 +33,12 @@ test('S011 小猫喝水支持提示与家长确认', async ({page}) => {
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/喝完后的想象追问可选/)).toBeVisible();
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('想一想，小猫喝水的地方。')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s011-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S009 画画课程支持提示与家长确认', async ({page}) => {
@@ -47,12 +48,12 @@ test('S009 画画课程支持提示与家长确认', async ({page}) => {
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/想象追问按意愿进行/)).toBeVisible();
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('看看纸上画的是什么。')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s009-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S017 关心朋友草稿支持提示与家长确认', async ({page}) => {
@@ -61,12 +62,12 @@ test('S017 关心朋友草稿支持提示与家长确认', async ({page}) => {
  const image=page.locator('img[src*="s017-scene-draft-v2"]');
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('看看朋友的表情，想想你想对朋友说什么。')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s017-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S016 雨天室内活动支持提示与家长确认', async ({page}) => {
@@ -75,12 +76,12 @@ test('S016 雨天室内活动支持提示与家长确认', async ({page}) => {
  const image=page.locator('img[src*="s016-scene-draft-v2"]');
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('想一想，在屋里你喜欢玩什么？')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s016-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S015 喜好提问支持分层提示与家长确认', async ({page}) => {
@@ -90,12 +91,12 @@ test('S015 喜好提问支持分层提示与家长确认', async ({page}) => {
  await expect(image).toBeVisible();
  await expect.poll(()=>image.evaluate(el=>(el as HTMLImageElement).naturalWidth)).toBeGreaterThan(0);
  await expect(page.getByText(/尊重没有最喜欢/)).toBeVisible();
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('想想你玩过什么，哪个让你开心？')).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s015-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S014 共同玩耍草稿支持提示和家长确认', async ({page}) => {
@@ -107,9 +108,9 @@ test('S014 共同玩耍草稿支持提示和家长确认', async ({page}) => {
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s014-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'提示',exact:true}).click();
+ await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('想一想，你玩的时候旁边有谁？')).toBeVisible();
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S004 展示厨房草稿并由家长确认', async ({page}) => {
@@ -121,7 +122,7 @@ test('S004 展示厨房草稿并由家长确认', async ({page}) => {
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s004-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S005 展示小狗追球草稿并由家长确认', async ({page}) => {
@@ -133,7 +134,7 @@ test('S005 展示小狗追球草稿并由家长确认', async ({page}) => {
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s005-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S003 展示洗手草稿并由家长确认', async ({page}) => {
@@ -145,7 +146,7 @@ test('S003 展示洗手草稿并由家长确认', async ({page}) => {
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s003-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('S002 展示跳绳场景草稿并由家长确认', async ({page}) => {
@@ -157,7 +158,7 @@ test('S002 展示跳绳场景草稿并由家长确认', async ({page}) => {
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  mkdirSync('output/playwright',{recursive:true});
  await page.screenshot({path:'output/playwright/s002-real-320.png',fullPage:true});
- await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('说一说由家长确认开放表达', async ({page}) => {
@@ -173,26 +174,26 @@ test('说一说由家长确认开放表达', async ({page}) => {
  await expect(page.getByText('小猫在哪里睡觉？')).toHaveCount(0);
  await page.getByRole('button',{name:'上一个问题'}).click();
  await expect(page.getByText('小猫在哪里睡觉？')).toBeVisible();
- await page.getByRole('button',{name:'提示后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 test('固定对话按回合进行，最后由家长确认', async ({page}) => {
  await installChildFixtures(page,['S019']); await page.goto('/child/exercise/speak');
  await expect(page.getByRole('button',{name:'独立完成'})).toHaveCount(0);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一回合'}).click();
- await page.getByRole('button',{name:'独立完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 for (const id of ['S007','S013']) test(`${id} 开放表达支持家长确认`, async ({page}) => {
  await installChildFixtures(page,[id]); await page.goto('/child/exercise/speak');
- await page.getByRole('button',{name:'示范后完成'}).click(); await page.getByRole('button',{name:'完成'}).click();
+ await recordCompletion(page, '示范后完成'); await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });
 for (const id of ['S019','S021','S022','S023','S024']) test(`${id} 两次儿童回合后由家长确认`, async ({page}) => {
  await installChildFixtures(page,[id]); await page.goto('/child/exercise/speak');
  await expect(page.getByRole('button',{name:'独立完成'})).toHaveCount(0);
  for (let i=0;i<3;i++) await page.getByRole('button',{name:'下一回合'}).click();
- await page.getByRole('button',{name:'独立完成'}).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button',{name:'完成'}).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
 });

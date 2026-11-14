@@ -10,7 +10,7 @@ test('缺少原生 randomUUID 时仍可开始训练、保存观察和清除演�
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
  await page.getByRole('button', { name: '下一题', exact: true }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！', exact: true })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
  await page.goto('/demo/parent/gate');
  await page.getByLabel('3 + 4 = ?').fill('7');
  await page.getByRole('button', { name: '进入家长模式', exact: true }).click();

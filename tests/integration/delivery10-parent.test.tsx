@@ -18,7 +18,7 @@ describe('delivery 10 parent regression with isolated data', () => {
   expect(await screen.findByText('保存失败，请重试。')).toBeInTheDocument();
   expect(screen.getByLabelText('每日训练时间（分钟）')).toHaveValue(15);
   fireEvent.click(screen.getByRole('button', {name:'保存时间'}));
-  await screen.findByText('已保存');
+  await screen.findByText('每日时间已保存');
   fireEvent.change(screen.getByLabelText('建议难度', {selector:'#speak-difficulty'}), {target:{value:'4'}});
   fireEvent.change(screen.getByLabelText('训练模式', {selector:'#speak-mode'}), {target:{value:'generalization'}});
   fireEvent.click(screen.getByLabelText('主动提问'));
@@ -35,9 +35,9 @@ describe('delivery 10 parent regression with isolated data', () => {
   const list = r.listHistory.bind(r);
   vi.spyOn(r, 'listHistory').mockRejectedValueOnce(new Error('offline')).mockImplementation(list);
   render(<History repository={r}/>);
-  expect(await screen.findByRole('alert')).toHaveTextContent('加载失败');
+  expect(await screen.findByRole('alert')).toHaveTextContent('无法读取训练记录');
   expect(screen.queryByText('还没有训练记录')).not.toBeInTheDocument();
-  fireEvent.click(screen.getByRole('button', {name:'重试'}));
+  fireEvent.click(screen.getByRole('button', {name:'重新读取'}));
   expect(await screen.findByText('还没有训练记录')).toBeInTheDocument();
  });
  it('validates, saves and reloads an observation in the local repository', async () => {
@@ -82,6 +82,6 @@ describe('delivery 10 parent regression with isolated data', () => {
   fireEvent.click(within(group).getByRole('button', {name:'确认清除'}));
   expect(await screen.findByText('清除失败，请重试。')).toBeInTheDocument();
   expect((await r.exportBackup('test')).children).toHaveLength(1);
-  expect(within(group).getByRole('button', {name:'确认清除'})).toBeEnabled();
+  expect(within(group).getByRole('button', {name:'重试清除'})).toBeEnabled();
  });
 });

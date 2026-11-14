@@ -1,3 +1,4 @@
+import { openCompletion } from '../fixtures/child/completion';
 import { gotoAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
@@ -24,15 +25,17 @@ test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂�
  } finally { release(); }
 });
 
-test('新提示与重试反馈有稳定播报区，帮助展开不抢焦点', async ({ page }) => {
+test('提示弹窗播报并隔离焦点，关闭后保留提示与重试反馈', async ({ page }) => {
  await installChildFixtures(page, ['L001']); await gotoAfterSettling(page, '/child/exercise/listen');
  const hint = page.getByRole('button', {name:'提示',exact:true});
  await hint.focus(); await hint.press('Enter');
- const status = page.getByRole('status').filter({hasText:'小提示'});
- await expect(status).toContainText('小提示');
- await expect(hint).toBeFocused();
- await hint.press('Enter'); await expect(hint).toBeFocused(); await hint.press('Enter');
- await expect(page.getByRole('region',{name:'小提示',exact:true})).toBeFocused();
+ const dialog=page.getByRole('dialog',{name:'芽芽的小提示'});
+ await expect(dialog).toBeVisible(); await expect(dialog.getByRole('heading',{name:'芽芽的小提示'})).toBeFocused();
+ await expect(dialog.getByRole('status')).toContainText('小提示');
+ await dialog.getByRole('button',{name:'我再试试'}).click(); await expect(hint).toBeFocused();
+ await hint.press('Enter'); await dialog.getByRole('button',{name:'我再试试'}).click(); await expect(hint).toBeFocused();
+ await hint.press('Enter'); await dialog.getByRole('button',{name:'我再试试'}).click();
+ await expect(page.getByRole('heading',{name:'请找到小猫',exact:true})).toBeFocused();
  await page.getByRole('button', {name:'小狗',exact:true}).click();
  await expect(page.getByRole('status').filter({hasText:'再试一次吧！'})).toBeVisible();
 });
@@ -57,13 +60,13 @@ for (const settings of [{width:375,height:812,font:100},{width:320,height:812,fo
   for (const [id,moduleId] of [['L001','listen'],['L019','listen'],['LA001','listen'],['S001','speak'],['S009','speak'],['S014','speak'],['S019','speak'],['ST001','story'],['STR001','story']]) {
    await visit(`/demo/child/exercise/${id}?module=${moduleId}&new=1&single=1`);
    await expect(page.getByRole('button',{name:'跳过',exact:true})).toBeVisible(); await inspect(id);
-   if(id==='S001') { await page.getByRole('button',{name:'下一个问题'}).click(); await page.getByRole('button',{name:'参考表达',exact:true}).click(); await expect(page.getByRole('button',{name:'独立完成',exact:true})).toBeEnabled(); await inspect('S001展开帮助'); }
+   if(id==='S001') { await page.getByRole('button',{name:'下一个问题'}).click(); await page.getByRole('button',{name:'参考表达',exact:true}).click(); await openCompletion(page); await expect(page.getByRole('button',{name:'独立完成',exact:true})).toBeEnabled(); await inspect('S001展开帮助'); }
    if(id==='ST001') await page.screenshot({path:info.outputPath('story-layout.png'),fullPage:true});
   }
   // Real demo completion supplies the result page and a nonempty parent history.
   await visit('/demo/child/exercise/L001?module=listen&new=1&single=1');
   await page.getByRole('button',{name:'小猫',exact:true}).click(); await page.getByRole('button',{name:'完成',exact:true}).click(); await page.getByRole('button',{name:'下一题',exact:true}).click();
-  await expect(page.getByRole('heading',{name:'玩得真棒！'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
   if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   await inspect('结果页');
   await visit('/demo/parent'); await inspect('家长确认');
@@ -95,7 +98,7 @@ for (const preference of ['system','parent'] as const) {
 
 test('确认、结算和下一题的键盘焦点沿当前训练流程前进', async ({ page }) => {
  await installChildFixtures(page, ['S001','S002']); await gotoAfterSettling(page, '/child/exercise/speak');
- const confirm = page.getByRole('button',{name:'独立完成',exact:true}); await confirm.focus(); await confirm.press('Enter');
+ await openCompletion(page); const confirm = page.getByRole('button',{name:'独立完成',exact:true}); await confirm.focus(); await confirm.press('Enter');
  const finish = page.getByRole('button',{name:'完成',exact:true}); await expect(finish).toBeFocused(); await finish.press('Enter');
  const next = page.getByRole('button',{name:'下一题',exact:true}); await expect(next).toBeFocused(); await next.press('Enter');
  await expect(page.getByRole('heading',{name:'小女孩在做什么？',exact:true})).toBeFocused();

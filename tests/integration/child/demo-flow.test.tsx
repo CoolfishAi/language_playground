@@ -111,7 +111,9 @@ it('draft speak reference and parent confirmation record actual help without med
  const play = vi.spyOn(HTMLMediaElement.prototype, 'play');
  const { repo } = await setup('speak');
  fireEvent.click(screen.getByRole('button', { name: '参考表达' }));
+ await revealCompletion();
  await waitFor(() => expect(screen.getByRole('button', { name: '独立完成' })).toBeEnabled());
+ await revealCompletion();
  fireEvent.click(screen.getByRole('button', { name: '独立完成' }));
  await waitFor(() => expect(screen.getByRole('button', { name: '完成' })).toBeEnabled());
  fireEvent.click(screen.getByRole('button', { name: '完成' }));
@@ -136,7 +138,9 @@ it('draft story uses text demonstration and settles order plus recall once', asy
  await waitFor(() => expect(screen.getByRole('button', { name: '看示范故事' })).toBeEnabled());
  fireEvent.click(screen.getByRole('button', { name: '看示范故事' }));
  await screen.findByText(question.modelStory);
+ await revealCompletion();
  await waitFor(() => expect(screen.getByRole('button', { name: '独立完成' })).toBeEnabled());
+ await revealCompletion();
  fireEvent.click(screen.getByRole('button', { name: '独立完成' }));
  await waitFor(() => expect(screen.getByRole('button', { name: '完成' })).toBeEnabled());
  fireEvent.click(screen.getByRole('button', { name: '完成' }));
@@ -146,3 +150,5 @@ it('draft story uses text demonstration and settles order plus recall once', asy
  expect(saved?.checkpoint?.attempt).toMatchObject({ orderResult: 'independent', recallResult: 'modeled', result: 'modeled', modelCount: 1 });
  expect(await repo.totalStars(profile.id)).toBe(1);
 });
+
+async function revealCompletion():Promise<void>{const done=screen.queryByRole('button',{name:/^我[说讲做]好了$/});if(done){await waitFor(()=>expect(done).toBeEnabled());fireEvent.click(done);}}

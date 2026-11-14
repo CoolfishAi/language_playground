@@ -1,0 +1,41 @@
+import { test, expect } from '@playwright/test';
+import { mkdirSync } from 'node:fs';
+import { parseDemoBundle } from '../../src/lib/content/demo-bundle';
+for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:768,height:1024},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 草稿逐屏证据 ${width}x${height}`,async({page})=>{
+ await page.setViewportSize({width,height});
+ const bundle=parseDemoBundle(await(await page.request.get('/content/demo.json')).json());
+ const root=`output/qa/figma/${width}`;mkdirSync(root,{recursive:true});
+ const capture=async(name:string):Promise<void>=>{
+  // Mobile navigation hides the desktop mascot; a hidden lazy image has no decode request.
+  for(const img of await page.locator('main img').all()) if(await img.isVisible()) await img.evaluate(async el=>{if(el instanceof HTMLImageElement)await el.decode();});
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.screenshot({path:`${root}/${name}.png`,fullPage:true});
+ };
+ await page.goto('/demo/child');await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();await capture('home');
+ for(const moduleId of ['listen','speak','story']){await page.goto(`/demo/child/module/${moduleId}`);await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();await capture(`module-${moduleId}`);}
+ for(const type of ['picture_select','sequence_select','instruction_parent_confirm','picture_description','sentence_expansion','question_answer','dialogue','picture_order','story_recall']){
+  const q=bundle.questions.find(q=>q.type===type);if(!q)throw new Error(`Missing ${type}`);
+  await page.goto(`/demo/child/exercise/${q.id}?module=${q.moduleId}&new=1&single=1`);await expect(page.getByRole('heading',{name:q.prompt.text,exact:true})).toBeVisible();await capture(type);
+  if(q.type==='dialogue')for(let turn=1;turn<q.dialogueTurns.length;turn++)await page.getByRole('button',{name:'下一回合',exact:true}).click();
+  if(q.type==='picture_order'){
+   const target=q.orderRule.kind==='accepted_sequences'?q.orderRule.sequences[0]:q.cards.map(card=>card.id);
+   for(let index=0;index<target.length;index++){
+    const card=page.locator(`[data-card-id="${target[index]}"]`);
+    while(await card.evaluate(el=>Array.from(el.parentElement!.children).indexOf(el))>index)await card.getByRole('button',{name:/上移/}).click();
+   }
+   await page.getByRole('button',{name:'排好了',exact:true}).click();
+   if(q.orderRule.kind==='parent_review')await page.getByRole('button',{name:'独立完成',exact:true}).click();
+  }
+  const done=page.getByRole('button',{name:/^我[说讲做]好了$/});if(q.type==='picture_order'||q.type==='dialogue')await expect(done).toBeVisible();if(await done.count()){await done.click();await capture(`${type}-parent-confirm`);}
+  if(q.type==='picture_select'){
+   await page.getByRole('button',{name:'提示',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('hint-dialog');await page.getByRole('button',{name:'我再试试'}).click();
+   await page.getByRole('link',{name:'← 返回',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('exit-dialog');await page.getByRole('button',{name:'继续玩'}).click();
+   const accepted=q.options.find(option=>q.acceptedOptionIds.includes(option.id));if(!accepted)throw new Error('Missing accepted option');
+   await page.getByRole('button',{name:accepted.label,exact:true}).click();await page.getByRole('button',{name:'完成',exact:true}).click();await page.getByRole('button',{name:'下一题',exact:true}).click();
+   await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();await capture('result');
+  }
+ }
+ await page.goto('/demo/parent/gate');await expect(page.getByLabel('3 + 4 = ?')).toBeVisible();await capture('parent-gate');
+ await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+ for(const path of ['','/plan','/history','/observation','/settings']){await page.goto(`/demo/parent${path}`);await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();await capture(`parent-${path.slice(1)||'overview'}`);}
+});

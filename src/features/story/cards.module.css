@@ -2,3 +2,5 @@
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none !important; }
 }
+.card { border:1px solid var(--color-border,#c7ddd0); }
+.card > div:last-child > button { flex:1; }

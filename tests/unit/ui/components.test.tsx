@@ -1,4 +1,4 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { AudioPlayButton, ChildButton, EmptyState, ExerciseProgress, HintPanel, PictureOptionCard, StarReward, SuccessFeedback } from "@/components/ui";
 import type { AudioButtonState } from "@/components/ui";
@@ -6,6 +6,24 @@ import type { AudioButtonState } from "@/components/ui";
 afterEach(cleanup);
 
 describe("shared UI", () => {
+  it('distinguishes a selected picture from a saved completion without revealing the answer label', () => {
+    const {rerender}=render(<PictureOptionCard label="小猫" imageSrc="/test.png" hideLabel selected/>);
+    expect(screen.getByText('✓ 已选择')).toBeInTheDocument();
+    expect(screen.queryByText('✓ 完成啦')).not.toBeInTheDocument();
+    expect(screen.queryByText('小猫')).not.toBeInTheDocument();
+    rerender(<PictureOptionCard label="小猫" imageSrc="/test.png" hideLabel selected feedback="✓ 完成啦"/>);
+    expect(screen.getByText('✓ 完成啦')).toBeInTheDocument();
+    expect(screen.queryByText('✓ 已选择')).not.toBeInTheDocument();
+  });
+  it('keeps a failed picture available for the original image retry and clears its placeholder on load',async()=>{
+    const view=render(<PictureOptionCard label="小猫" imageSrc="/test.png" hideLabel/>);
+    const image=view.container.querySelector('img')!;
+    fireEvent.error(image);
+    expect(screen.getByText('图片暂时没显示')).toBeInTheDocument();
+    expect(image.isConnected).toBe(true);
+    fireEvent.load(image);
+    await waitFor(()=>expect(screen.queryByText('图片暂时没显示')).not.toBeInTheDocument());
+  });
   it("restores audio focus after temporary loading without overriding another focused control", () => {
     const content = (state: AudioButtonState) => <><AudioPlayButton state={state} onClick={() => {}} /><button>返回</button></>;
     const { rerender } = render(content('idle'));
@@ -15,6 +33,15 @@ describe("shared UI", () => {
     fireEvent.click(screen.getByRole('button', { name: '暂停音频' })); rerender(content('loading'));
     screen.getByRole('button', { name: '返回' }).focus(); rerender(content('error'));
     expect(screen.getByRole('button', { name: '返回' })).toHaveFocus();
+  });
+  it("does not restore audio focus after a state change without a loading transition", () => {
+    const { rerender } = render(<AudioPlayButton state="playing" onClick={() => {}} />);
+    const button = screen.getByRole('button', { name: '暂停音频' });
+    button.focus();
+    fireEvent.click(button);
+    button.blur();
+    rerender(<AudioPlayButton state="paused" onClick={() => {}} />);
+    expect(button).not.toHaveFocus();
   });
   it("honors disabled and loading button states", () => {
     const onClick = vi.fn();
@@ -39,6 +66,8 @@ describe("shared UI", () => {
     const onClick = vi.fn();
     render(<AudioPlayButton state={state} onClick={onClick} />);
     const button = screen.getByRole("button", { name: label });
+    expect(button).toHaveAttribute('data-audio-state', state);
+    expect(button.querySelector('img')).toHaveAttribute('alt', '');
     if (disabled) expect(button).toBeDisabled();
     else expect(button).toBeEnabled();
     fireEvent.click(button);

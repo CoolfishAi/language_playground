@@ -1,0 +1,13 @@
+.dialog { box-sizing:border-box; margin:auto; width:min(600px, calc(100% - 32px)); max-height:calc(100vh - 32px); max-height:calc(100dvh - 32px); overflow:auto; padding:var(--space-8); border:1px solid #c7ddd0; border-radius:var(--radius-card); background:var(--color-surface); color:var(--color-text); box-shadow:var(--shadow-card); }
+.dialog::backdrop { background:rgba(31,46,43,.46); }
+.heading { display:flex; align-items:flex-start; justify-content:space-between; gap:var(--space-2); }
+.heading h2 { margin:0; font-size:var(--font-size-heading); }
+.heading button { min-width:48px; padding-inline:var(--space-3); }
+.mascot { display:block; width:auto; height:160px; max-width:100%; object-fit:contain; margin:var(--space-4) auto; }
+.notice { padding:var(--space-3); background:var(--color-primary-light); border-radius:var(--radius-button); }
+.actions { display:flex; gap:var(--space-3); margin-top:var(--space-4); }
+.actions > * { flex:1; }
+@media (max-width:600px) { .dialog { padding:var(--space-4); max-height:calc(100vh - 32px); } .actions { flex-direction:column; } }
+.warning { background:var(--color-warning-light,#fff0cc); }
+.heading h2 { font-weight:700; min-width:0; }
+.heading button { flex:none; }

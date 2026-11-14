@@ -6,7 +6,7 @@ test('非空家长记录跨视口、导出逐表一致且无外部网络', async
  const external:string[]=[]; page.on('request',request=>{const url=new URL(request.url());if(!['127.0.0.1','localhost'].includes(url.hostname)) external.push(`${request.method()} ${url.origin}${url.pathname}`);});
  await installChildFixtures(page,['L001']); await page.goto('/child/exercise/listen');
  await page.getByRole('button',{name:'小猫'}).click(); await page.getByRole('button',{name:'完成'}).click(); await page.getByRole('button',{name:'下一题'}).click();
- await expect(page.getByRole('heading',{name:'玩得真棒！'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
  await page.getByRole('link',{name:'返回首页'}).click(); await page.getByRole('link',{name:'家长入口'}).click(); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click(); await page.getByRole('link',{name:'家长观察',exact:true}).click();
  await page.getByLabel('具体表现和补充说明').fill('主动邀请朋友'); await page.getByRole('button',{name:'保存观察'}).click(); await expect(page.getByLabel('具体表现和补充说明')).toHaveValue(''); await expect(page.getByRole('article').filter({hasText:'主动邀请朋友'})).toBeVisible();
  await page.getByRole('link',{name:'训练历史',exact:true}).click(); await expect(page.getByText('题目 L001')).toBeVisible();

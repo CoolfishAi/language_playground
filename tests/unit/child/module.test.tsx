@@ -14,6 +14,7 @@ describe('模块页面', () => {
   render(<ModuleView moduleId="listen" status="empty" />);
   expect(screen.getByRole('heading', {name:'听一听'})).toBeInTheDocument();
   expect(screen.getByText('这里的游戏还在准备中')).toBeInTheDocument();
+  expect(screen.getByRole('link',{name:'请家长调整计划'})).toHaveAttribute('href','/parent/gate?next=/parent/plan');
  });
  it('加载失败与空题库分开', () => {
   render(<ModuleView moduleId="story" status="error" />);
@@ -25,6 +26,14 @@ describe('模块页面', () => {
   fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
   expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/L001\?module=listen&session=.+&new=1&theme=animal_recognition$/));
   expect(screen.queryByRole('button',{name:'认识物品'})).not.toBeInTheDocument();
+ });
+ it('有未完成训练时优先提供继续入口，同时保留开始新游戏', () => {
+  render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',version:1,skillId:'animal_recognition'}]} resume={{sessionId:'resume-1',exerciseId:'L001'}} />);
+  expect(screen.getByText('还有一场游戏没玩完')).toBeInTheDocument();
+  const resume = screen.getByRole('link',{name:'继续上次游戏 →'});
+  const start = screen.getByRole('button',{name:'开始新游戏 →'});
+  expect(resume).toHaveAttribute('href','/child/exercise/L001?module=listen&session=resume-1');
+  expect(resume.compareDocumentPosition(start) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
  });
 });
 it('显示当前关卡并随主题切换已完成状态', () => {

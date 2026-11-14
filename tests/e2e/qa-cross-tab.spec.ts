@@ -43,6 +43,7 @@ test('清除后旧标签页不能恢复或重新写入旧场次', async ({page, 
  await page.getByRole('button', {name:'小猫'}).click();
  await expect(page.getByRole('alert').filter({hasText:'保存未完成'})).toBeVisible();
  expect(await rows(page, 'sessions')).toHaveLength(0); expect(await rows(page, 'attempts')).toHaveLength(0); expect(await rows(page, 'rewards')).toHaveLength(0);
- await page.goto(oldUrl); await expect(page.getByText('暂时无法加载游戏，请返回后再试。')).toBeVisible();
+ await page.goto(oldUrl); await expect(page.getByText('当前游戏无法继续，请返回重新开始。')).toBeVisible();
+ await expect(page.getByRole('button', {name:'再试一次'})).toHaveCount(0);
  expect(await rows(page, 'sessions')).toHaveLength(0); expect(errors).toEqual([]); await parent.close();
 });

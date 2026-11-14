@@ -1,3 +1,4 @@
+import { recordCompletion } from '../fixtures/child/completion';
 import { expect, test } from '../fixtures/child/test';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { exerciseSchema } from '../../src/lib/content/schema';
@@ -26,7 +27,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await page.locator('a[data-demo-exercise="L001"]').click();
  await page.getByRole('button', { name: '小狗', exact: true }).click();
  await page.getByRole('button', { name: '再试一次', exact: true }).click();
- await page.getByRole('button', { name: '提示', exact: true }).click();
+ await page.getByRole('button', { name: '提示', exact: true }).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click();
  await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
  await page.reload();
  await expect(page.getByText('看看这三只小动物。', { exact: true })).toBeVisible();
@@ -38,7 +39,7 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
  await page.getByRole('button', { name: '下一题' }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！' })).toBeVisible();
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
 
  await page.getByRole('link', { name: /说一说/ }).click();
@@ -49,10 +50,10 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await expect(page.getByText(example, { exact: true })).toBeVisible();
  await decodePictures(page);
  await page.screenshot({ path: 'output/qa/demo/speak-mobile.png', fullPage: true });
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题' }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！' })).toBeVisible();
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
 
  await page.getByRole('link', { name: /讲故事/ }).click();
@@ -78,10 +79,10 @@ test('草稿演示三模块完整结算、刷新恢复、家长历史和正式�
  await expect(page.getByText(model, { exact: true })).toBeVisible();
  await decodePictures(page);
  await page.screenshot({ path: 'output/qa/demo/story-mobile.png', fullPage: true });
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题' }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！' })).toBeVisible();
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
  await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();
 
@@ -223,7 +224,7 @@ async function settleAndReturn(page: Page): Promise<void> {
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await expect(page.getByRole('status').filter({ hasText: '你完成了这一题！' })).toBeVisible();
  await page.getByRole('button', { name: '下一题' }).click();
- await expect(page.getByRole('heading', { name: '玩得真棒！' })).toBeVisible();
+ await expect(page.getByRole('heading', { name: '你完成啦！' })).toBeVisible();
  await page.getByRole('link', { name: '返回首页', exact: true }).click();
 }
 
@@ -246,7 +247,7 @@ test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原�
  await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
  await decodePictures(page);
  await page.screenshot({ path: 'output/qa/demo/action-mobile.png', fullPage: true });
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await settleAndReturn(page);
  await page.goto('/demo/child/module/story');
  await page.locator('a[data-demo-exercise="ST003"]').click();
@@ -260,7 +261,7 @@ test('新主题跳绳、动作表达和穿鞋出门可独立完成并保留原�
  await decodePictures(page);
  await page.screenshot({ path: 'output/qa/demo/shoes-mobile.png', fullPage: true });
  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
- await page.getByRole('button', { name: '示范后完成', exact: true }).click();
+ await recordCompletion(page, '示范后完成');
  await settleAndReturn(page);
  await expect(page.getByText(/今天完成 3 次.*3 颗星星/)).toBeVisible();
  await page.getByRole('link', { name: '家长入口' }).click();
@@ -276,19 +277,19 @@ test('连续演示保留完整级别流程，下一题刷新后仍可完成', as
  await page.goto('/demo/child/module/speak');
  await page.getByRole('button', { name: '开始新游戏 →' }).click();
  await expect(page.getByRole('heading', { name: firstQuestion.prompt.text })).toBeVisible();
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题' }).click();
  await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
  await page.reload();
  await expect(page.getByRole('heading', { name: '小女孩在做什么？' })).toBeVisible();
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await page.getByRole('button', { name: '完成', exact: true }).click();
  await page.getByRole('button', { name: '下一题' }).click();
  const thirdQuestion = speak.find(question => question.id === 'S003');
  if (!thirdQuestion) throw new Error('Missing third speak theme');
  await expect(page.getByRole('heading', { name: thirdQuestion.prompt.text })).toBeVisible();
- await page.getByRole('button', { name: '独立完成', exact: true }).click();
+ await recordCompletion(page, '独立完成');
  await settleAndReturn(page);
  await expect(page.getByText(/今天完成 1 次.*3 颗星星/)).toBeVisible();
 });
@@ -302,7 +303,8 @@ test('逐题加载当前漫画批次，所有图片真实解码且不回退 SVG'
  for (const question of bundle.questions) {
   await page.goto(`/demo/child/exercise/${question.id}?module=${question.moduleId}&new=1&single=1`);
   await expect(page.getByRole('heading', { name: question.prompt.text, exact: true })).toBeVisible();
-  const pictures = page.locator('main img');
+  // Functional SVG icons are permitted; every required teaching image must remain a real comic.
+  const pictures = page.locator('main [data-required-images] img');
   expect(await pictures.count()).toBeGreaterThan(0);
   for (const picture of await pictures.all()) {
    await picture.scrollIntoViewIfNeeded();

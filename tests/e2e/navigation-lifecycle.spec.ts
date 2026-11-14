@@ -11,6 +11,6 @@ test('页面等待与快速切换不启动未选择页面的自动预取',async(
   await page.goto('/demo/child/module/listen',{waitUntil:'domcontentloaded'});await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();
  }
  await page.getByRole('link',{name:'返回正式入口',exact:true}).click();await expect(page).toHaveURL(/\/child$/);
- await expect(page.getByRole('heading',{name:'语言小乐园'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'今天想玩什么？'})).toBeVisible();
  expect(prefetches).toEqual([]);
 });

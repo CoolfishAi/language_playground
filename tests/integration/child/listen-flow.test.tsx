@@ -21,6 +21,7 @@ it('听一听加载发布题目，答错重试并保存奖励', async () => {
  vi.stubGlobal('fetch', vi.fn(async () => ({ok:true,json:async () => ({version:1,questions:[q],manifest:{version:1,images,audio,animations:{}}})})));
  render(<ExercisePage moduleId="listen" />);
  fireEvent.click(await screen.findByRole('button', {name:'小狗'}));
+ await waitFor(() => expect(screen.getByRole('button', {name:'小狗'})).toHaveAttribute('aria-pressed', 'true'));
  await waitFor(() => expect(screen.getByRole('button', {name:'再试一次'})).toBeEnabled());
  fireEvent.click(screen.getByRole('button', {name:'再试一次'}));
  await waitFor(() => expect(screen.getByRole('button', {name:'小猫'})).toBeEnabled());
@@ -36,8 +37,11 @@ it('听一听加载发布题目，答错重试并保存奖励', async () => {
  fireEvent.click(screen.getByRole('button', {name:'下一题'}));
  await waitFor(async () => expect((await repo.getSession(session!.id))?.status).toBe('completed'));
  cleanup();
+ vi.spyOn(repo, 'getSession').mockRejectedValueOnce(new Error('temporary read failure'));
  render(<ResultPage sessionId={session!.id} />);
- expect(await screen.findByRole('heading', {name:'玩得真棒！'})).toBeInTheDocument();
+ expect(await screen.findByText('暂时无法读取结果')).toBeInTheDocument();
+ fireEvent.click(screen.getByRole('button', {name:'重新读取'}));
+ expect(await screen.findByRole('heading', {name:'你完成啦！'})).toBeInTheDocument();
  expect(screen.getByLabelText('获得 1 颗星星')).toBeInTheDocument();
  expect(await repo.totalStars(profile.id)).toBe(1);
 });

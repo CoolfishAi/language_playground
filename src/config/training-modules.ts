@@ -24,7 +24,7 @@ export const trainingModules: Record<ModuleId, TrainingModule> = {
     ],
   },
   speak: {
-    id: 'speak', title: '说一说', description: '看一看，说一说', color: '#e5f4fd',
+    id: 'speak', title: '说一说', description: '看一看，说一说', color: '#e3f4ff',
     skills: [
       { id: 'picture_description', title: '看图说话' },
       { id: 'sentence_expansion', title: '说完整句子' },
@@ -37,7 +37,7 @@ export const trainingModules: Record<ModuleId, TrainingModule> = {
     ],
   },
   story: {
-    id: 'story', title: '讲故事', description: '排一排，讲故事', color: '#fff0cf',
+    id: 'story', title: '讲故事', description: '排一排，讲故事', color: '#fff2c8',
     skills: [
       { id: 'daily_sequence', title: '日常顺序' },
       { id: 'cause_sequence', title: '原因和结果' },
