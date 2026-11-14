@@ -2,6 +2,8 @@
 
 可编辑分层稿：[Figma 设计文件](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua) · [目录、图层与验证说明](FIGMA.md)。
 
+当前迭代状态：[D01–D12 逐步执行记录](FIGMA_PROGRESS.md)。D09 素材制作方式待选择，D10–D12 尚未完成；P01–P07 暂不执行。
+
 归档日期：2026-11-14。11张原始PNG：1张选定设计系统参考、10张生成设计板。全部为设计草稿，不是生产素材或可编辑Figma文件。
 
 ## 设计板索引
