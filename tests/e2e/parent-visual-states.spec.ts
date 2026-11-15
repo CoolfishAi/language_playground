@@ -48,6 +48,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await page.setViewportSize({width,height:1024});await installFailures(page);
   await page.goto('/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
   await page.getByLabel('3 + 4 = ?').fill('7');await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
+  if(width<768){const save=page.getByRole('button',{name:'保存时间'});const box=await save.boundingBox();const group=await save.locator('..').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}
   for(const level of ['1','2','3','4','5']){await chooseParentOption(page,page.locator('#listen-difficulty'),`L${level}`);await capture(page,width,`plan-L${level}`);}
   await holdStorage(page);try{await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await expect(page.getByRole('button',{name:'保存说一说'})).toBeDisabled();await capture(page,width,'plan-saving');}finally{await release(page);}
   await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();await capture(page,width,'plan-saved');
@@ -70,6 +71,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
  });
  test(`家长设置导出与清除状态逐屏 ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:1024});await installFailures(page);await enter(page,'settings');await expect(page.getByRole('button',{name:'保存设置'})).toBeEnabled();
+  if(width<768){const exportButton=page.getByRole('button',{name:'导出 JSON'});const box=await exportButton.boundingBox();const group=await exportButton.locator('..').boundingBox();const clear=await page.getByRole('button',{name:'清除本地数据'}).boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);expect(clear!.y).toBeGreaterThanOrEqual(box!.y+box!.height);}
   await holdStorage(page);try{await page.getByRole('button',{name:'保存设置'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await capture(page,width,'settings-saving');}finally{await release(page);}
   await expect(page.getByText('设置已保存')).toBeVisible();await capture(page,width,'settings-saved');
   await page.getByLabel('每日训练时间（分钟）').fill('15');await fail(page,'plan');await page.getByRole('button',{name:'保存设置'}).click();

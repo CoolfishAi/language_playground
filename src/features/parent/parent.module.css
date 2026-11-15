@@ -63,8 +63,13 @@
 .moduleSummary p { display:flex; gap:12px; align-items:center; }
 .moduleIcon { width:32px; height:32px; object-fit:contain; }
 .recentSection { margin:24px 0; }
+.recentSection + p { margin:24px 0 16px; }
 .recentList { display:grid; gap:16px; margin:16px 0; }
 .recentList .record { padding:16px; border:1px solid var(--color-border,#c7ddd0); border-radius:24px; background:var(--color-surface); box-shadow:var(--shadow-card); }
+.overviewActions > * { width:min(100%,256px); }
+@media(max-width:767px) { .overviewActions { flex-direction:column; align-items:stretch; } .overviewActions > * { width:100%; } }
+@media(max-width:767px) { .stateActions { flex-direction:column; align-items:stretch; } .stateActions > * { width:100%; } }
+@media(max-width:767px) { .dataActions,.planPreference .actions { flex-direction:column; align-items:stretch; } .dataActions > *,.planPreference .actions > * { width:100%; } }
 .navMascot { width:148px; height:111px; object-fit:contain; margin-top:16px; }
 @media(max-width:767px) { .navMascot { display:none; } }
 .feedback { margin:16px 0; padding:16px; min-height:56px; border-radius:24px; background:var(--color-primary-light); font-size:16px; font-weight:400; }

@@ -21,6 +21,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
   await page.goto(`/child/exercise/${q.moduleId}?new=1`);await expect(page.getByRole('heading',{name:q.prompt.text,exact:true})).toBeVisible();await capture(type);
   if(q.type==='dialogue')for(let turn=1;turn<q.dialogueTurns.length;turn++)await page.getByRole('button',{name:'下一回合',exact:true}).click();
   if(q.type==='picture_order'){
+   if(width>=1024){const order=await page.getByRole('button',{name:'排好了',exact:true}).boundingBox();const hint=await page.getByRole('button',{name:'提示',exact:true}).boundingBox();expect(order!.y).toBeCloseTo(hint!.y,1);}
    const target=q.orderRule.kind==='accepted_sequences'?q.orderRule.sequences[0]:q.cards.map(card=>card.id);
    for(let index=0;index<target.length;index++){
     const card=page.locator(`[data-card-id="${target[index]}"]`);
@@ -29,7 +30,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
    await page.getByRole('button',{name:'排好了',exact:true}).click();
    if(q.orderRule.kind==='parent_review')await page.getByRole('button',{name:'独立完成',exact:true}).click();
   }
-  const done=page.getByRole('button',{name:/^我[说讲做]好了$/});if(q.type==='picture_order'||q.type==='dialogue')await expect(done).toBeVisible();if(await done.count()){await done.click();await capture(`${type}-parent-confirm`);}
+  const done=page.getByRole('button',{name:/^我[说讲做]好了$/});if(q.type==='picture_order'||q.type==='dialogue')await expect(done).toBeVisible();if(await done.count()){const box=await done.boundingBox();if(width<=600){const group=await page.locator('[data-required-images]').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}if(width>=1024 && q.type!=='picture_order'){const hint=await page.getByRole('button',{name:'提示',exact:true}).boundingBox();const skip=await page.getByRole('button',{name:'跳过',exact:true}).boundingBox();expect(box!.y).toBeCloseTo(hint!.y,1);expect(hint!.x).toBeGreaterThanOrEqual(box!.x+box!.width);expect(hint!.width).toBeCloseTo(skip!.width,1);expect(hint!.width).toBeGreaterThan(200);}await done.click();await capture(`${type}-parent-confirm`);}
   if(q.type==='picture_select'){
    await page.getByRole('button',{name:'提示',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('hint-dialog');await page.getByRole('button',{name:'我再试试'}).click();
    await page.getByRole('link',{name:'← 返回',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('exit-dialog');await page.getByRole('button',{name:'继续玩'}).click();

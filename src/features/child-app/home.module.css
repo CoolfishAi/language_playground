@@ -5,6 +5,8 @@
 .module { display:grid; grid-template-columns:128px minmax(0,1fr); gap:16px 24px; align-items:center; padding:24px; border:1px solid var(--color-border, #c7ddd0); border-radius:24px; color:var(--color-text); text-decoration:none; box-shadow:var(--shadow-card); }
 .featured { grid-column:1 / -1; grid-template-columns:144px minmax(0,1fr) minmax(160px,240px); }
 .moduleIcon { display:grid; place-items:center; min-height:104px; font-size:3rem; }
+.moduleText { display:grid; gap:8px; }
+.featured .moduleText { gap:16px; }
 .moduleText strong,.moduleText small { display:block; }
 .moduleText strong { font-size:clamp(26px, 3vw, 32px); line-height:1.5; }
 .moduleText small { font-size:20px; line-height:1.5; }
@@ -22,6 +24,8 @@
  .module { display:flex; flex-direction:column; align-items:stretch; gap:16px; padding:16px; }
  .moduleIcon { min-height:64px; place-items:center start; font-size:2rem; }
  .moduleText small { font-size:16px; }
+ .moduleText { gap:16px; }
+ .featured .moduleText small { font-size:20px; }
  .featured { display:grid; grid-template-columns:64px minmax(0,1fr); padding:24px; }
  .featured .enter { grid-column:1 / -1; }
 }

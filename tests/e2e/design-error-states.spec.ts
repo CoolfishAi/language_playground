@@ -11,6 +11,7 @@ for(const width of [375,1024]) {
    Object.defineProperty(IDBDatabase.prototype,'transaction',{configurable:true,value:function(this:IDBDatabase,stores:string|string[],mode?:IDBTransactionMode,options?:IDBTransactionOptions){if((typeof stores==='string'?[stores]:stores).includes('sessions'))throw new DOMException('fixture read failure','UnknownError');return transaction.call(this,stores,mode,options);}});
   });
   await page.goto('/parent/history');await expect(page.getByRole('heading',{name:'无法读取训练记录'})).toBeVisible();await expect(page.getByRole('button',{name:'重新读取'})).toBeVisible();
+  if(width<768){const retryButton=page.getByRole('button',{name:'重新读取'});const retry=await retryButton.boundingBox();const group=await retryButton.locator('..').boundingBox();const back=await page.getByRole('link',{name:'返回概览'}).boundingBox();expect(retry!.width).toBeCloseTo(group!.width,1);expect(back!.y).toBeGreaterThanOrEqual(retry!.y+retry!.height);}
   mkdirSync(`output/qa/figma/${width}`,{recursive:true});await page.screenshot({path:`output/qa/figma/${width}/history-read-failure.png`,fullPage:true});
  });
  childTest(`保存失败弹窗保留选择并允许重试 ${width}px`,async({page})=>{

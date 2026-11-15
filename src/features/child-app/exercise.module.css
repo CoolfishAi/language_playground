@@ -28,12 +28,16 @@
 .exerciseLayout > .prompt,.exerciseLayout > .feedback { margin:0; }
 .trainingContent { display:flex; flex-direction:column; gap:var(--section-gap); }
 .trainingContent > button { align-self:flex-start; min-width:min(100%,240px); }
+@media(max-width:600px) { .trainingContent > button { width:100%; } }
 .trainingContent > .parentConfirm { margin:0; }
 .supportActions > button { min-width:var(--button-min-width); }
 .supportActions { align-items:flex-start; }
 .supportActions > .primaryAction { width:min(100%,240px); }
+.supportActions > .openPrimaryAction { width:min(100%,468px); }
+.supportActions > .parentConfirm { flex-basis:100%; margin:0; }
+@media(min-width:1024px) { .supportActions > .openPrimaryAction ~ .supportSecondary { flex:1 1 360px; max-width:480px; } .supportSecondary > button { flex:1 1 0; } }
 .reservedAction { visibility:hidden; pointer-events:none; }
-@media(max-width:600px) { .supportActions > .primaryAction { width:100%; } }
+@media(max-width:600px) { .supportActions > .primaryAction,.supportActions > .openPrimaryAction { width:100%; } }
 .audioActions { align-items:center; }
 @media(max-width:600px) { .audioActions > * { width:100%; } }
 .preparing { display:flex; flex-direction:column; gap:24px; margin-top:24px; }
