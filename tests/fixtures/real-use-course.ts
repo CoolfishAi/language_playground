@@ -12,7 +12,7 @@ export const bank=parsePublishedBundle(JSON.parse(readFileSync('public/content/p
 export async function gate(page:Page,next='/parent/plan'):Promise<void>{
  await page.goto(`/parent/gate?next=${next}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
-export async function configure(page:Page,q:Exercise):Promise<Exercise[]>{
+export async function configure(page:Page,q:Exercise,options:{start?:boolean}={}):Promise<Exercise[]>{
  await gate(page);await chooseParentOption(page,page.locator(`#${q.moduleId}-difficulty`),`L${q.difficulty}`);
  await chooseParentOption(page,page.locator(`#${q.moduleId}-mode`),q.mode==='teaching'?'教学模式':'泛化模式');
  const section=page.locator('section').filter({has:page.getByRole('heading',{name:trainingModules[q.moduleId].title,exact:true})});
@@ -25,8 +25,10 @@ export async function configure(page:Page,q:Exercise):Promise<Exercise[]>{
  await expect(page.getByRole('status')).toContainText('今天完成');
  await page.getByRole('link',{name:new RegExp(trainingModules[q.moduleId].title)}).click();
  await expect(page).toHaveURL(url=>url.pathname===`/child/module/${q.moduleId}`);
- await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
- await expect(page).toHaveURL(url=>url.pathname.startsWith('/child/exercise/'));
+ if(options.start!==false){
+  await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
+  await expect(page).toHaveURL(url=>url.pathname.startsWith('/child/exercise/'));
+ }
  return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.mode===q.mode && item.skillId===q.skillId);
 }
 export async function ready(page:Page,q:Exercise):Promise<void>{
