@@ -58,3 +58,11 @@
 .brand { display:flex; align-items:center; gap:12px; font-size:26px; font-weight:700; }
 .brand img { width:36px; height:36px; object-fit:contain; }
 @media(max-width:767px) { .brand { font-size:18px; } .brand img { width:28px; height:28px; } }
+.filters { display:grid; gap:12px; margin:16px 0; min-width:0; }
+.filterRow { display:grid; gap:8px; min-width:0; }
+.filterLabel { font-size:16px; line-height:1.5; font-weight:700; }
+.filterButtons { display:flex; flex-wrap:wrap; gap:12px; min-width:0; }
+.filterButtons > * { min-width:0; }
+.topicDetails { display:grid; gap:8px; margin:12px 0; min-width:0; }
+.topicDetail { margin:0; font-size:14px; line-height:1.5; color:var(--color-text-muted); overflow-wrap:anywhere; }
+@media(max-width:767px) { .filterButtons { flex-direction:column; } .filterButtons > * { width:100%; } }

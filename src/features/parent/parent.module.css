@@ -85,7 +85,7 @@
 .card input:not([type=checkbox]):not([type=range]),.card textarea { border-color:var(--color-border); border-radius:var(--radius-button); }
 .mobileLabel { display:none; }
 @media(max-width:767px) {
- .layout .nav { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; padding:0; margin:24px 0; overflow:visible; }
+ .layout .nav { display:grid; grid-template-columns:repeat(auto-fit,minmax(72px,1fr)); gap:8px; padding:0; margin:24px 0; overflow:visible; }
  .layout .nav a { min-width:0; padding:6px; font-size:18px; font-weight:700; }
  .desktopLabel { display:none; }
  .mobileLabel { display:inline; }

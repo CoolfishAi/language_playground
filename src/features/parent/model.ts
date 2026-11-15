@@ -1,5 +1,5 @@
 import type { TrainingSession } from '@/types/database';
-const paths = ['/parent','/parent/plan','/parent/history','/parent/observation','/parent/settings'];
+const paths = ['/parent','/parent/plan','/parent/themes','/parent/history','/parent/observation','/parent/settings'];
 export function safeParentPath(path: string | null): string { return path && paths.includes(path) ? path : '/parent'; }
 export function summarizeToday(sessions: TrainingSession[], now = new Date()) {
  const today = sessions.filter(s => s.status === 'completed' && s.endedAt && new Date(s.endedAt).toDateString() === now.toDateString());
