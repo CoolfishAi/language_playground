@@ -109,6 +109,8 @@ Firefox／桌面 WebKit 定向初轮 78/80 通过，两个失败均为暂停断�
 
 流水线定义在 `.github/workflows/ci.yml`，使用 Node.js 24.22.2、packageManager 指定的 pnpm 10.33.0 和 Ubuntu 24.04；推送 master、向 master 提交 PR 或手动运行时触发。第三方 Actions 固定到明确的提交 SHA，工作流仅需 contents:read，不配置 TTS 或其他业务密钥。
 
+最终全量验收（2026-11-15）：[GitHub Actions 43673869575](https://github.com/yhsy/language-playground/actions/runs/43673869575) 单轮成功，源码 `bce48797712b307ccff04f39f46ffc8a3a527212`，BUILD_ID `Q59eRw0yjGhbKQyjl6Wf0`。lint、typecheck、73 题内容/资源校验、88 文件 473 项单元/集成及生产构建全部通过；Chromium 353/353（23.4 分钟）、Firefox 350/350（18.8 分钟）、WebKit 350/350（25.7 分钟），合计 1053 项 E2E。已下载三份 JSON 报告核对 expected=353/350/350，unexpected、skipped、flaky 均为 0；配置 retries=0。三引擎共用同一生产构建，早期失败和取消轮次保留在下文，不与本轮合并计数。本轮覆盖云端 Linux 桌面浏览器及视口模拟，未验证实体手机/iPad、软键盘或真人读屏。后续结果记录提交仅修改本文档，应用与 CI 配置的验收版本以上述源码为准。
+
 验收条件：锁文件安装、lint、typecheck、全库内容与资源校验、全部单元/集成、production build 任一失败均保留失败结果。工程检查通过后，仅构建一次并将 `.next` 与生成的 `public/content` 打包给三个浏览器任务，确保使用同一构建。Chromium 执行完整套件；Firefox/WebKit 沿用现有 compat 配置，排除由 Chromium 承担的全题库 `content-playthrough.spec.ts`，其余用例执行。浏览器任务相互独立，单 worker、零自动重试，禁止遗留 test.only；每个浏览器遇到首个失败即停止该任务，其他浏览器继续，未运行项目不得计为通过。不增加内容审核或审批门槛。
 
 本地复现：先 `pnpm build`，再运行 `pnpm test:e2e:ci --project=chromium`（也可指定 firefox 或 webkit；不指定时执行三引擎）。需事先安装相应 Playwright 浏览器，单元/集成的真实媒体校验需 ffmpeg/ffprobe。配置继续自动管理 3100 端口的生产服务，不复用已有服务。
