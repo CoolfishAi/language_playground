@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { describe, expect, it } from 'vitest';
 import { collectReferences } from '../../../src/lib/content/assets';
 import { isValidPublicAsset } from '../../../src/lib/content/file-validation';
@@ -67,5 +68,27 @@ describe('future coverage production inputs', () => {
     expect(production.audioTasks.filter(task => task.availability === 'missing')).toHaveLength(31);
     expect(production.imageTasks.filter(task => task.availability === 'missing')).toHaveLength(34);
     expect(production.imageTasks.filter(task => task.availability === 'existing')).toHaveLength(4);
+  });
+
+  it('keeps the production inventory one-to-one with question references and verifies the existing story images', () => {
+    const raw = z.object({
+      voice: z.object({ selection: z.string(), selectionSha256: z.string() }),
+      audioTasks: z.array(z.object({ key: z.string(), questionId: z.string() })),
+      imageTasks: z.array(z.object({ key: z.string(), questionId: z.string(), availability: z.enum(['missing', 'existing']), existingSrc: z.string().optional() })),
+    }).parse(JSON.parse(readFileSync(`${root}/production-manifest.json`, 'utf8')));
+    expect(createHash('sha256').update(readFileSync(raw.voice.selection)).digest('hex')).toBe(raw.voice.selectionSha256);
+    const future = [...planned, ...existingStory];
+    for (const [kind, tasks] of [['audio', raw.audioTasks], ['images', raw.imageTasks]] as const) {
+      expect(new Set(tasks.map(task => task.key)).size).toBe(tasks.length);
+      for (const task of tasks) {
+        const question = future.find(item => item.id === task.questionId);
+        expect(question, task.key).toBeDefined();
+        expect(question && collectReferences(question).some(ref => ref.kind === kind && ref.key === task.key), task.key).toBe(true);
+      }
+    }
+    for (const image of raw.imageTasks.filter(task => task.availability === 'existing')) {
+      expect(image.existingSrc, image.key).toBeDefined();
+      expect(isValidPublicAsset(image.existingSrc ?? '', 'images'), image.key).toBe(true);
+    }
   });
 });
