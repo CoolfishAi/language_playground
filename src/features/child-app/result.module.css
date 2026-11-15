@@ -4,11 +4,12 @@
 .encouragement { margin:0; font-size:20px; }
 .illustration { display:flex; justify-content:center; align-items:center; min-width:0; width:100%; min-height:280px; }
 .image { width:min(100%, 480px); max-height:350px; object-fit:contain; border-radius:var(--radius-button); }
-.reward { width:min(100%,264px); padding:12px; border-radius:var(--radius-button); background:var(--color-yellow-light); }
+.reward { width:min(100%,264px); border-radius:var(--radius-button); background:var(--color-yellow-light); }
+.reward > * { width:100%; }
 .actions { display:flex; justify-content:center; flex-wrap:wrap; gap:16px; width:100%; }
 .actions a { display:flex; align-items:center; justify-content:center; width:min(100%,300px); text-align:center; }
-@media(max-width:600px) { .brand { font-size:18px; } .actions { flex-direction:column; } .actions a { width:100%; } }
+@media(max-width:767px) { .brand { font-size:18px; } .actions { flex-direction:column; } .actions a { width:100%; } }
 .brand { display:flex; align-items:center; gap:12px; }
 .brand img { width:36px; height:36px; object-fit:contain; }
-@media(max-width:600px) { .brand img { width:28px; height:28px; } }
+@media(max-width:767px) { .brand img { width:28px; height:28px; } }
 .result h1 { font-weight:700; }

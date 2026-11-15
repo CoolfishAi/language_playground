@@ -2,6 +2,31 @@ import { mkdirSync } from 'node:fs';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 
+for (const width of [375, 700, 768, 1024]) {
+ test(`新版首页保留区块节奏与完整说明 ${width}px`, async ({ page }) => {
+  await page.setViewportSize({ width, height: 1024 });
+  await page.goto('/child');
+  const heading = page.getByRole('heading', { name: '今天想玩什么？' });
+  await expect(heading).toBeVisible();
+  await expect(heading).toHaveCSS('font-size', width < 768 ? '28px' : '32px');
+  const welcome = heading.locator('..').locator('..');
+  const header = page.getByRole('link', { name: '家长入口', exact: true });
+  const headerBox = await header.boundingBox();
+  const welcomeBox = await welcome.boundingBox();
+  expect(welcomeBox!.y - headerBox!.y - headerBox!.height).toBeCloseTo(24, 1);
+  if (width >= 768) {
+   for (const name of ['说一说', '讲故事']) {
+    const description = page.getByRole('link', { name: new RegExp(name) }).locator('small');
+    const lines = await description.evaluate(el => {
+     const range = document.createRange(); range.selectNodeContents(el);
+     return new Set(Array.from(range.getClientRects(), rect => Math.round(rect.y))).size;
+    });
+    expect(lines).toBe(1);
+   }
+  }
+ });
+}
+
 for (const width of [320, 375, 768, 1440]) {
  test(`统一视觉：欢迎区、模块层级和触摸目标 ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 1024 });
@@ -54,4 +79,21 @@ test('公共操作在儿童与家长页面使用同一套视觉 Token', async ({
  await expect(confirm).toHaveCSS('border-radius', appearance.radius);
  await page.emulateMedia({ reducedMotion: 'reduce' });
  await expect(confirm).toHaveCSS('transition-duration', '0s');
+});
+
+test('700px 手机布局保留竖排语音与全宽操作', async ({ page }) => {
+ await page.setViewportSize({ width: 700, height: 900 });
+ await installChildFixtures(page, ['L001']);
+ await page.goto('/child/module/listen');
+ const all = await page.getByRole('button', { name: '全部主题' }).boundingBox();
+ const topic = await page.getByRole('button', { name: '认识动物' }).boundingBox();
+ expect(topic!.y).toBeGreaterThanOrEqual(all!.y + all!.height);
+ await page.getByRole('button', { name: '开始新游戏 →' }).click();
+ const play = await page.getByRole('button', { name: '播放音频', exact: true }).boundingBox();
+ const replay = await page.getByRole('button', { name: '重听', exact: true }).boundingBox();
+ expect(replay!.y).toBeGreaterThanOrEqual(play!.y + play!.height);
+ expect(play!.width).toBeCloseTo(replay!.width, 1);
+ const complete = await page.getByRole('button', { name: '完成', exact: true }).boundingBox();
+ const images = await page.locator('[data-required-images]').boundingBox();
+ expect(complete!.width).toBeCloseTo(images!.width, 1);
 });

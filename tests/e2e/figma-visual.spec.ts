@@ -9,7 +9,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
  const root=`output/qa/figma/${width}`;mkdirSync(root,{recursive:true});
  const capture=async(name:string):Promise<void>=>{
   // Mobile navigation hides the desktop mascot; a hidden lazy image has no decode request.
-  for(const img of await page.locator('main img').all()) if(await img.isVisible()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(el=>el instanceof HTMLImageElement && el.complete && el.naturalWidth>0)).toBe(true);}
+  for(const img of await page.locator('main img').all()) if(await img.isVisible()){await img.scrollIntoViewIfNeeded();await expect.poll(()=>img.evaluate(el=>el instanceof HTMLImageElement && el.complete && el.naturalWidth>0),{timeout:15000,message:`图片未解码：${await img.getAttribute('src')}`}).toBe(true);}
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
   await page.screenshot({path:`${root}/${name}.png`,fullPage:true});
  };
