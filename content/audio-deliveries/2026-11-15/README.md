@@ -23,6 +23,8 @@
 
 本地90文件475项单元/集成、lint、typecheck、内容/资源校验及production build通过；三引擎浏览器结果在TESTING.md记录。实体手机/iPad与真人辅助技术未验证。
 
+最终[GitHub CI 43683639158](https://github.com/yhsy/language-playground/actions/runs/43683639158)已单轮全绿：Chromium 353/353、Firefox 350/350、WebKit 350/350，合计1053项E2E，零跳过、零失败、零flaky、零重试。测试源码`58422b4241f8bb2185cce095bb9b4b5307797243`，共享构建BUILD_ID为`9aRmPleXRR3wwWuJ2BTEB`；正式题包SHA-256为`fc5139ccb056c5a0a2db650c24a1194b862225fda2b8bbb4739b4673ae56442c`。期间修正了依赖旧L5空题假设的测试夹具及结果页懒加载图片就绪等待；完整首次失败、取消和最终通过记录见TESTING.md。
+
 首次本地全量回归为81文件通过、9文件失败，含14个失败断言及1个初始化失败的测试文件；主要暴露旧题数、STG001缺媒体断言和“所有图片均有SVG源”的历史夹具假设。随后明确区分历史快照与当前正式资源，保留历史资源与哈希校验，新增真实参考图及31段音频契约，最终90文件475项全通过。类型检查也覆盖了可选SVG来源的夹具分支；未将首次失败改记为通过。
 
 ## 主要变更文件
@@ -34,4 +36,4 @@
 - `tests/unit/content/{audio-expansion-delivery,raster-artwork,coverage-expansion}.test.ts`及相关历史资源、部署盘点、SVG夹具测试：检验31段真实文件、参考图路径和30个实际可玩单元；保留旧快照验证范围。
 - `.gitattributes`、TTS_GUIDE.md、TESTING.md和覆盖报告：保留交付清单原始字节，更新当前覆盖与验收状态。
 
-复验命令：`pnpm test --maxWorkers=2`、`pnpm lint`、`pnpm typecheck`、`pnpm validate:content`、`pnpm validate:assets`、`pnpm build`、`pnpm release:inventory`。浏览器使用GitHub CI的`pnpm test:e2e:ci --project=<chromium|firefox|webkit>`，共享同一个已测试生产构建，重试次数为0。CI源码提交为`823352915b7c885b092c2ffab4f19a4461337934`，BUILD_ID为`iSvbGiPlmhZj1jbEgV-Xc`。
+复验命令：`pnpm test --maxWorkers=2`、`pnpm lint`、`pnpm typecheck`、`pnpm validate:content`、`pnpm validate:assets`、`pnpm build`、`pnpm release:inventory`。浏览器使用GitHub CI的`pnpm test:e2e:ci --project=<chromium|firefox|webkit>`，共享同一个已测试生产构建，重试次数为0。首轮CI源码提交为`823352915b7c885b092c2ffab4f19a4461337934`，BUILD_ID为`iSvbGiPlmhZj1jbEgV-Xc`；后续测试夹具修正、图片就绪等待及最终完整结果见TESTING.md，不将失败或被取消轮次记为通过。
