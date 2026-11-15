@@ -58,7 +58,7 @@ test('正式包包含全部现有题目和真实资源且不依赖人工审核�
  expect(Object.values(bundle.manifest.audio).length).toBeGreaterThan(0);for(const moduleId of ['listen','speak','story']){await page.goto(`/child/module/${moduleId}`);await expect(page.getByRole('button',{name:'开始新游戏 →',exact:true})).toBeVisible();}await expect(page.getByText('草稿演示',{exact:true})).toHaveCount(0);
 });
 test('跳绳、动作表达和穿鞋课程保留题目级别并可完整结算',async({page})=>{
- test.setTimeout(180000);for(const id of ['L009','S002','ST003']){const q=question(id);const course=await configure(page,q,{start:false});await expect(page).toHaveURL(url=>url.pathname===`/child/module/${q.moduleId}`);await expect(page.getByLabel('当前关卡')).toContainText(`L${q.difficulty}`);await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();for(const item of course)await complete(page,item);await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();}
+ test.setTimeout(180000);for(const id of ['L009','S002','ST003']){const q=question(id);const course=await configure(page,q,{start:false});await expect(page).toHaveURL(url=>url.pathname===`/child/module/${q.moduleId}`);await expect(page.getByLabel('训练进度')).toBeVisible();await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();for(const item of course)await complete(page,item);await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();}
  await gate(page,'/parent/history');for(const id of ['L009','S002','ST003'])await expect(page.getByText(`题目 ${id}`,{exact:true})).toBeVisible();
 });
 test('连续正式课程下一题刷新恢复后仍可完成',async({page})=>{

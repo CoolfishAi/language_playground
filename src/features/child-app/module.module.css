@@ -58,11 +58,25 @@
 .brand { display:flex; align-items:center; gap:12px; font-size:26px; font-weight:700; }
 .brand img { width:36px; height:36px; object-fit:contain; }
 @media(max-width:767px) { .brand { font-size:18px; } .brand img { width:28px; height:28px; } }
-.filters { display:grid; gap:12px; margin:16px 0; min-width:0; }
-.filterRow { display:grid; gap:8px; min-width:0; }
-.filterLabel { font-size:16px; line-height:1.5; font-weight:700; }
-.filterButtons { display:flex; flex-wrap:wrap; gap:12px; min-width:0; }
-.filterButtons > * { min-width:0; }
-.topicDetails { display:grid; gap:8px; margin:12px 0; min-width:0; }
-.topicDetail { margin:0; font-size:14px; line-height:1.5; color:var(--color-text-muted); overflow-wrap:anywhere; }
-@media(max-width:767px) { .filterButtons { flex-direction:column; } .filterButtons > * { width:100%; } }
+
+/* 筛选栏：一排下拉选择框 */
+.filters { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin:16px 0; min-width:0; }
+.filterGroup { display:flex; align-items:center; gap:8px; flex:1 1 240px; min-width:0; margin:0; border:0; padding:0; }
+.filterLabel { font-size:16px; line-height:1.5; font-weight:700; white-space:nowrap; }
+.filterSelect { flex:1; min-width:0; min-height:48px; padding:0 12px; font-size:16px; line-height:1.5; font-family:inherit; color:inherit; background-color:#fff; border:1px solid var(--color-border-subtle); border-radius:12px; }
+.filterSelect:focus-visible { outline:3px solid var(--color-focus, var(--color-primary)); outline-offset:2px; }
+
+/* 主题卡片：难度角标固定在右上角 */
+.topicCards { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr)); gap:16px; margin:12px 0 16px; min-width:0; }
+.topicCard.topicCard { position:relative; display:flex; flex-direction:column; align-items:stretch; gap:8px; min-height:0; min-width:0; padding:16px; padding-top:20px; text-align:left; line-height:1.5; }
+.topicCardRow { display:flex; align-items:baseline; justify-content:space-between; gap:12px; min-width:0; }
+.topicCardTitle { font-size:18px; font-weight:700; line-height:1.5; min-width:0; overflow-wrap:anywhere; }
+.topicCardBadge { flex-shrink:0; font-size:14px; font-weight:700; line-height:1.5; color:var(--color-text-muted); background:var(--color-primary-light); border-radius:999px; padding:2px 10px; white-space:nowrap; }
+.topicCard[data-variant="primary"] .topicCardBadge { color:inherit; background:rgba(255,255,255,0.35); }
+.topicCardMeta { font-size:14px; line-height:1.5; color:var(--color-text-muted); overflow-wrap:anywhere; }
+.topicCard[data-variant="primary"] .topicCardMeta { color:inherit; }
+
+@media(max-width:767px) {
+  .topicCards { grid-template-columns:1fr; }
+  .filterGroup { flex:1 1 100%; }
+}

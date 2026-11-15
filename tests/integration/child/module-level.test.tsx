@@ -10,7 +10,7 @@ import { ENCOURAGEMENT_AUDIO_KEY } from '@/lib/content/common-audio';
 import questions from '../../../content/question-bank/listen.json';
 vi.mock('next/navigation',()=>({useRouter:()=>({push:vi.fn()})}));
 afterEach(()=>{cleanup();vi.unstubAllGlobals();});
-it('模块依据真实完成场次展示当前关卡', async () => {
+it('模块依据真实完成场次展示训练进度', async () => {
  const repo = getBrowserRepository(); await repo.clearLocalData(); const profile = await repo.getOrCreateProfile();
  const q = exerciseSchema.parse({...questions[0],status:'published',review:{reviewedAt:'2026-01-01T00:00:00Z',reviewer:'测试'}});
  const session = await createChildSession(repo,[q],{childId:profile.id,moduleId:'listen',difficulty:1,mode:'teaching'},{play:async()=>{},stop:()=>{}});
@@ -20,5 +20,5 @@ it('模块依据真实完成场次展示当前关卡', async () => {
  audio[ENCOURAGEMENT_AUDIO_KEY] = {src:'/test.mp3',version:1,status:'published',text:'太棒啦！',locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:100,contentHash:'fixture'};
  vi.stubGlobal('fetch',vi.fn(async()=>({ok:true,json:async()=>({version:1,questions:[q],manifest:{version:1,images,audio,animations:{}}})})));
  render(<ModulePage moduleId="listen" />);
- expect(await screen.findByText('L1 关卡')).toBeInTheDocument(); expect(screen.getByText('已完成')).toBeInTheDocument();
+ expect(await screen.findByText('已完成')).toBeInTheDocument(); expect(screen.queryByText(/L\d 关卡/)).not.toBeInTheDocument();
 });

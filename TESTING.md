@@ -47,6 +47,7 @@ lint、typecheck、production build、文档原生命令与`--check`均通过；
 | 音频暂停断言收到了ended | 使用真实HTTP测试音频；需要观察瞬态时可在夹具中循环，确认暂停及续播后解除循环并等待自然结束；仍保留状态、尺寸和失败路径断言 | `ui-component-consistency.spec.ts`、`training-visual-states.spec.ts`、`child-audio.spec.ts` |
 | 浏览器favicon请求404 | 新浏览器上下文检查控制台及资源请求，单独验证`/favicon.ico`的200、图标MIME和实际解码；复用品牌素材，ICO为16/32/48px方形 | 独立浏览器预览＋HTTP/图标解码检查；不能只凭首页E2E推定已覆盖 |
 | 主题库新增筛选后按当前计划隐藏主题 | 默认全量展示；分类/难度筛选只改浏览可见性，不改训练入口难度；不可玩主题只给文字提示；`aria-pressed`、计数、空态与清除筛选可核对；一条指令工作流未交付素材时不得回填题库 | `topic-library.spec.ts`、`module-layout.spec.ts`、`tests/unit/content/topics.test.ts`、`tests/unit/workflow/topic-workflow.test.ts` |
+| 儿童端关卡限制改版（2026-11-15）后误判不可玩 | 儿童端所有主题卡片可直接选中并开始，难度只在卡片右上角角标；筛选为一排下拉（`<label>`+`<select>`≥48px）；开始入口按计划难度优先、无内容回退最低可用难度组题（URL 带 `level` 参数）；所选主题在当前计划下无内容时开始禁用；不再断言「L{n} 关卡」横幅与不可玩提示 | `topic-library.spec.ts`、`module-layout.spec.ts`、`child-level.spec.ts`、`real-use.spec.ts`（计划难度回退）、`demo.spec.ts`、`tests/unit/child/module.test.tsx`、`tests/unit/child/completion.test.ts`、`tests/integration/child/module-level.test.tsx` |
 
 表内未写目录的文件均位于`tests/e2e/`。调整受影响组件时先复现并补充断言，修复后运行相关用例；最终功能/UI交付仍执行本文件与AGENTS.md规定的完整检查。
 

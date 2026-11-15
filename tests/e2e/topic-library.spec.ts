@@ -55,18 +55,20 @@ test('家长端按模块、难度、分类组合筛选并可清除', async ({ pa
  await expect(page.locator('[data-topic-id]')).toHaveCount(TOTAL);
 });
 
-test('儿童模块页全量展示主题，筛选与不可玩提示不改变训练入口', async ({ page }) => {
+test('儿童模块页全量展示主题卡片，下拉筛选与不限关卡选择不改变训练入口', async ({ page }) => {
  await installChildFixtures(page, ['L001']);
  await gotoAfterSettling(page, '/child/module/listen');
  await expect(page.getByRole('button', { name: '认识物品' })).toBeVisible();
  await expect(page.getByText('当前显示 9 / 9 个主题')).toBeVisible();
- await page.getByRole('button', { name: '动作与指令' }).click();
+ await page.getByLabel('主题分类').selectOption({ label: '动作与指令' });
  await expect(page.getByRole('button', { name: '认识动物' })).toHaveCount(0);
  await expect(page.getByRole('button', { name: '一步指令' })).toBeVisible();
- await page.getByRole('button', { name: '全部分类' }).click();
+ await page.getByLabel('主题分类').selectOption({ label: '全部分类' });
  await page.getByRole('button', { name: '认识物品' }).click();
- await expect(page.getByText(/当前 L1 关卡还没有题目/)).toBeVisible();
- await expect(page.getByRole('button', { name: '全部主题' })).toHaveAttribute('aria-pressed', 'true');
+ await expect(page.getByRole('button', { name: '认识物品' })).toHaveAttribute('aria-pressed', 'true');
+ // 夹具只包含 L001（认识动物）：所选主题没有可玩内容时开始入口禁用
+ await expect(page.getByRole('button', { name: '开始新游戏 →' })).toBeDisabled();
+ await page.getByRole('button', { name: '认识动物' }).click();
  await expect(page.getByRole('button', { name: '开始新游戏 →' })).toBeEnabled();
  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
