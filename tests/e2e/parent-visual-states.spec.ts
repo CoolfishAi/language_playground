@@ -1,4 +1,5 @@
 import {chooseParentOption} from '../fixtures/parent-select';
+import {chooseEmptyListenPlan} from '../fixtures/real-use-course';
 import {test,expect,type Page} from '@playwright/test';
 import {mkdirSync} from 'node:fs';
 
@@ -50,6 +51,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await page.getByLabel('3 + 4 = ?').fill('7');await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
   if(width<768){const save=page.getByRole('button',{name:'保存时间'});const box=await save.boundingBox();const group=await save.locator('..').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}
   for(const level of ['1','2','3','4','5']){await chooseParentOption(page,page.locator('#listen-difficulty'),`L${level}`);await capture(page,width,`plan-L${level}`);}
+  await chooseEmptyListenPlan(page);
   await holdStorage(page);try{await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await expect(page.getByRole('button',{name:'保存说一说'})).toBeDisabled();await capture(page,width,'plan-saving');}finally{await release(page);}
   await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();await capture(page,width,'plan-saved');
   await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'module-empty');

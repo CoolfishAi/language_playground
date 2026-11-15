@@ -12,6 +12,16 @@ export const bank=parsePublishedBundle(JSON.parse(readFileSync('public/content/p
 export async function gate(page:Page,next='/parent/plan'):Promise<void>{
  await page.goto(`/parent/gate?next=${next}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
+/** Keep empty-plan coverage when new real courses fill previously unavailable levels. */
+export async function chooseEmptyListenPlan(page:Page):Promise<void>{
+ const difficulty=5;
+ const theme=trainingModules.listen.skills.find(skill=>!bank.questions.some(q=>q.moduleId==='listen' && q.mode==='teaching' && q.difficulty===difficulty && q.skillId===skill.id));
+ if(!theme)throw new Error('Empty-plan fixture requires an actual unavailable listen theme/level combination');
+ await chooseParentOption(page,page.locator('#listen-difficulty'),`L${difficulty}`);
+ await chooseParentOption(page,page.locator('#listen-mode'),'教学模式');
+ const section=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});
+ for(const skill of trainingModules.listen.skills)await section.getByRole('checkbox',{name:skill.title,exact:true}).setChecked(skill.id===theme.id);
+}
 export async function configure(page:Page,q:Exercise,options:{start?:boolean}={}):Promise<Exercise[]>{
  await gate(page);await chooseParentOption(page,page.locator(`#${q.moduleId}-difficulty`),`L${q.difficulty}`);
  await chooseParentOption(page,page.locator(`#${q.moduleId}-mode`),q.mode==='teaching'?'教学模式':'泛化模式');

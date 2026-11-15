@@ -5,7 +5,7 @@ import {trainingModules} from '../../src/config/training-modules';
 import {chooseParentOption} from '../fixtures/parent-select';
 import {startRealUseHttp} from '../fixtures/real-use-http';
 
-import {bank,gate,configure,ready,complete,exportData} from '../fixtures/real-use-course';
+import {bank,gate,configure,ready,complete,exportData,chooseEmptyListenPlan} from '../fixtures/real-use-course';
 const kinds:Exercise['type'][]=['picture_select','sequence_select','instruction_parent_confirm','picture_description','sentence_expansion','question_answer','dialogue','picture_order','story_recall'];
 const errors=new WeakMap<Page,string[]>();
 const networkFaults=new WeakSet<Page>();
@@ -43,7 +43,7 @@ test('真人路线：家长防误触、观察保存、导出、清除取消与�
 });
 
 test('真人路线：无题与关闭模块能经家长计划恢复',async({page},info)=>{
- test.setTimeout(60_000);await gate(page);await chooseParentOption(page,page.locator('#listen-difficulty'),'L5');await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:/听一听/}).click();await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,info,'empty-level');
+ test.setTimeout(60_000);await gate(page);await chooseEmptyListenPlan(page);await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:/听一听/}).click();await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,info,'empty-level');
  await page.getByRole('link',{name:'请家长调整计划'}).click();await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await chooseParentOption(page,page.locator('#listen-difficulty'),'L1');const section=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});await section.getByRole('checkbox',{name:'开启此模块'}).uncheck();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:/听一听/}).click();await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,info,'disabled-module');
  await page.getByRole('link',{name:'请家长开启'}).click();await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await section.getByRole('checkbox',{name:'开启此模块'}).check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();await page.getByRole('link',{name:/听一听/}).click();await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible();
 });
