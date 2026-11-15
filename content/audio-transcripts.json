@@ -1321,7 +1321,7 @@
       "sha256": "109fa61ab03a2eae17a16213bbca77ec150be46db23c3d454a75a1230fdb839d",
       "transcript": "朋友的画纸破了，他有些难过，小朋友先问他怎么了，认真听他说，再问他想不想一起换张纸。朋友说想先休息一下，小朋友答应陪他坐一会儿。",
       "model": "SenseVoice CTC int8",
-      "comparison": "exact"
+      "comparison": "phonetic-match"
     },
     {
       "key": "story.STG401.prompt.v1",

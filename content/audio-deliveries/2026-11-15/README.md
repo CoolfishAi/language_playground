@@ -22,3 +22,16 @@
 已生成的34张漫画以真实参考图路径、提示词、尺寸和SHA-256登记，未虚构SVG来源；STG001沿用已有四幅漫画。生产输入与当前运行时状态见`content/coverage-production/2026-11-15/production-manifest.json`。
 
 本地90文件475项单元/集成、lint、typecheck、内容/资源校验及production build通过；三引擎浏览器结果在TESTING.md记录。实体手机/iPad与真人辅助技术未验证。
+
+首次本地全量回归为81文件通过、9文件失败，含14个失败断言及1个初始化失败的测试文件；主要暴露旧题数、STG001缺媒体断言和“所有图片均有SVG源”的历史夹具假设。随后明确区分历史快照与当前正式资源，保留历史资源与哈希校验，新增真实参考图及31段音频契约，最终90文件475项全通过。类型检查也覆盖了可选SVG来源的夹具分支；未将首次失败改记为通过。
+
+## 主要变更文件
+
+- `content/question-bank/{listen,speak,story}.json`、`content/question-index.json`：15道新题与索引，现有题目对象不变。
+- `content/manifest.json`、`content/demo/{audio,illustrations,courses}.json`、`public/content/{demo,published}.json`：音频、漫画及选题登记；历史命名不表示另开一个产品版本。
+- `src/lib/content/{artwork,demo-bundle,demo-audio}.ts`、`scripts/illustrations/register-comics.ts`：接受具备真实参考图的漫画来源，保留历史SVG来源和严格路径校验；逐项关联音频交付批次。
+- `public/assets/audio/`、`public/assets/demo-audio/`、`content/audio-import-receipts/`：原件、转换文件及可追溯回执；本目录保留原始交付清单、批次信息和转写证据。
+- `tests/unit/content/{audio-expansion-delivery,raster-artwork,coverage-expansion}.test.ts`及相关历史资源、部署盘点、SVG夹具测试：检验31段真实文件、参考图路径和30个实际可玩单元；保留旧快照验证范围。
+- `.gitattributes`、TTS_GUIDE.md、TESTING.md和覆盖报告：保留交付清单原始字节，更新当前覆盖与验收状态。
+
+复验命令：`pnpm test --maxWorkers=2`、`pnpm lint`、`pnpm typecheck`、`pnpm validate:content`、`pnpm validate:assets`、`pnpm build`、`pnpm release:inventory`。浏览器使用GitHub CI的`pnpm test:e2e:ci --project=<chromium|firefox|webkit>`，共享同一个已测试生产构建，重试次数为0。CI源码提交为`823352915b7c885b092c2ffab4f19a4461337934`，BUILD_ID为`iSvbGiPlmhZj1jbEgV-Xc`。
