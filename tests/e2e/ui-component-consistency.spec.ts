@@ -9,6 +9,8 @@ async function geometry(control:Locator):Promise<{width:number;height:number}>{
 }
 
 test('语音按钮在加载、播放、暂停、结束时保持 Figma 尺寸',async({page,fixtureMedia})=>{
+ // Keep the real synthetic tone playing until the pause state has been inspected.
+ await page.addInitScript(()=>{const play=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){this.loop=true;window.addEventListener('finish-sizing-tone',()=>{this.loop=false;},{once:true});return play.call(this);};});
  await installChildFixtures(page,['L001']);
  await gotoAfterSettling(page,'/child/exercise/listen');
  const audio=page.locator('button[data-audio-state]');
@@ -22,7 +24,9 @@ test('语音按钮在加载、播放、暂停、结束时保持 Figma 尺寸',as
  }finally{release();}
  await expect(audio).toHaveAttribute('data-audio-state','playing');expect(await geometry(audio)).toEqual(before);
  await audio.click();await expect(audio).toHaveAttribute('data-audio-state','paused');expect(await geometry(audio)).toEqual(before);
- await audio.click();await expect(audio).toHaveAttribute('data-audio-state','ended',{timeout:15000});expect(await geometry(audio)).toEqual(before);
+ await audio.click();await expect(audio).toHaveAttribute('data-audio-state','playing');
+ await page.evaluate(()=>window.dispatchEvent(new Event('finish-sizing-tone')));
+ await expect(audio).toHaveAttribute('data-audio-state','ended',{timeout:15000});expect(await geometry(audio)).toEqual(before);
 });
 
 test('按钮与图片卡片的悬停、焦点和选择状态保持布局',async({page})=>{

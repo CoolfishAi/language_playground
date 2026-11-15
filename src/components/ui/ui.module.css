@@ -47,7 +47,7 @@
 .panel { background: var(--color-primary-light); }
 .panel:focus-visible { outline: var(--focus-ring-width) solid var(--color-focus); outline-offset: var(--focus-ring-offset); }
 .success { display:flex; align-items:center; justify-content:center; gap:8px; min-height:64px; padding:12px; background:var(--color-primary-light); border-radius:var(--radius-button); font-size:18px; font-weight:700; }
-.reward { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:min(100%,240px); min-height:64px; padding:12px; border-radius:var(--radius-button); background:var(--color-yellow-light); color:var(--color-text); font-size:26px; font-weight:700; }
+.reward { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:min(100%,240px); min-height:64px; padding:12px; border-radius:var(--radius-button); background:var(--color-yellow-light); color:var(--color-text); font-size:26px; font-weight:700; line-height:var(--line-height-action); }
 .reward > span:first-child { color:var(--color-text); font-size:26px; }
 .reward[data-motion="on"] > span:first-child { display:inline-block; animation:reward-pop 700ms ease-out both; }
 @keyframes reward-pop { 0% { transform: translateY(8px) scale(.85); opacity: .7; } 65% { transform: translateY(-3px) scale(1.08); opacity: 1; } 100% { transform: none; opacity: 1; } }
