@@ -8,6 +8,6 @@
 .actions { display:flex; gap:var(--space-3); margin-top:var(--space-4); }
 .actions > * { flex:1; }
 @media (max-width:600px) { .dialog { padding:var(--space-4); max-height:calc(100vh - 32px); } .actions { flex-direction:column; } }
-.warning { background:var(--color-warning-light,#fff0cc); }
+.warning { background:var(--color-warning-light); }
 .heading h2 { font-weight:700; min-width:0; }
 .heading button { flex:none; }

@@ -1,11 +1,11 @@
-.select { display:flex; flex-direction:column; align-items:stretch; align-self:start; gap:8px; min-width:0; padding:16px; border-radius:24px; background:var(--color-surface); color:var(--color-text); font-size:16px; line-height:1.5; }
+.select { display:flex; flex-direction:column; align-items:stretch; align-self:start; gap:8px; min-width:0; padding:16px; border-radius:var(--radius-card); background:var(--color-surface); color:var(--color-text); font-size:16px; line-height:1.5; }
 .select label { margin:0; font-weight:400; }
-.trigger { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; min-width:0; width:100%; min-height:48px; margin:0; padding:11px 12px; border:1px solid var(--color-border,#c7ddd0); border-radius:18px; background:var(--color-surface); color:inherit; font:inherit; text-align:left; cursor:pointer; }
+.trigger { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; min-width:0; width:100%; min-height:48px; margin:0; padding:11px 12px; border:1px solid var(--color-border); border-radius:var(--radius-button); background:var(--color-surface); color:inherit; font:inherit; text-align:left; cursor:pointer; }
 .trigger > span:first-child { min-width:0; overflow-wrap:anywhere; }
 .trigger:focus-visible { outline:3px solid var(--color-focus); outline-offset:2px; }
 .select[data-open=true] .trigger { padding:12px; border:3px solid var(--color-focus); }
 .select[data-open=true] .trigger:focus-visible { outline:none; }
-.select[data-open=true][data-plain=true] .trigger { border:1px solid var(--color-border,#c7ddd0); }
+.select[data-open=true][data-plain=true] .trigger { border:1px solid var(--color-border); }
 .select[data-open=true][data-plain=true] .trigger:focus-visible { outline:3px solid var(--color-focus); outline-offset:2px; }
 .select[data-open=true][data-plain=false][data-count="5"] { min-height:420px; }
 .select[data-open=true][data-plain=false][data-count="2"] { min-height:240px; }
@@ -16,7 +16,7 @@
 .select[data-keyboard=true] .option[data-active=true] { outline:2px solid var(--color-focus); outline-offset:-2px; }
 .toggleRow { display:flex !important; align-items:center; justify-content:space-between; gap:12px; min-height:80px; font-size:16px; line-height:1.5; font-weight:400 !important; cursor:pointer; }
 .toggleRow > span:first-child { min-width:0; flex:1; }
-.toggleControl { display:flex; flex:none; align-items:center; gap:8px; width:160px; min-height:80px; padding:16px; border-radius:24px; background:var(--color-surface); font-size:16px; line-height:1.5; }
+.toggleControl { display:flex; flex:none; align-items:center; gap:8px; width:160px; min-height:80px; padding:16px; border-radius:var(--radius-card); background:var(--color-surface); font-size:16px; line-height:1.5; }
 .toggleControl input { appearance:none; -webkit-appearance:none; flex:none; width:56px; height:32px; margin:0; border:0; border-radius:16px; background:url('/assets/ui/icons/toggle-off.svg') center no-repeat; cursor:pointer; }
 .toggleControl input:checked { background-image:url('/assets/ui/icons/toggle-on.svg'); }
 .toggleControl input:focus-visible { outline:3px solid var(--color-focus); outline-offset:3px; }

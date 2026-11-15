@@ -10,7 +10,7 @@ export interface TrainingModule {
 
 export const trainingModules: Record<ModuleId, TrainingModule> = {
   listen: {
-    id: 'listen', title: '听一听', description: '听声音，找一找', color: '#e6f5ec',
+    id: 'listen', title: '听一听', description: '听声音，找一找', color: 'var(--color-primary-light)',
     skills: [
       { id: 'animal_recognition', title: '认识动物' },
       { id: 'object_recognition', title: '认识物品' },
@@ -24,7 +24,7 @@ export const trainingModules: Record<ModuleId, TrainingModule> = {
     ],
   },
   speak: {
-    id: 'speak', title: '说一说', description: '看一看，说一说', color: '#e3f4ff',
+    id: 'speak', title: '说一说', description: '看一看，说一说', color: 'var(--color-secondary-light)',
     skills: [
       { id: 'picture_description', title: '看图说话' },
       { id: 'sentence_expansion', title: '说完整句子' },
@@ -37,7 +37,7 @@ export const trainingModules: Record<ModuleId, TrainingModule> = {
     ],
   },
   story: {
-    id: 'story', title: '讲故事', description: '排一排，讲故事', color: '#fff2c8',
+    id: 'story', title: '讲故事', description: '排一排，讲故事', color: 'var(--color-yellow-light)',
     skills: [
       { id: 'daily_sequence', title: '日常顺序' },
       { id: 'cause_sequence', title: '原因和结果' },

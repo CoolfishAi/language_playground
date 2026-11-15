@@ -15,6 +15,12 @@
 
 > 2026-11-14 本轮状态：69 文件 397 项单元/集成、lint/typecheck/build 通过；浏览器按平台分别记录，见 [P06 复验](content/reviews/P06_BROWSER_QA_2026-11-14.md)。已修复禁用提示焦点和故事复述慢加载占位，并新增部署资源只读盘点。内容批准、真人辅助技术、真机和非空正式发布仍待完成。以下 2026-11-12 记录按历史阶段理解，后续交付按日期追加。
 
+## 统一 UI 验收（2026-11-15）
+
+按 Awesome DESIGN.md 参考统一设计 Token、公共控件及儿童/家长端视觉。`pnpm test --maxWorkers=2` 最终 88 文件、473 项单元/集成通过；lint、typecheck、生产构建通过。完整 Chromium E2E 347/347 通过（无失败、重试、跳过），包含新增的四档首页布局和跨页面控件样式回归。构建 ID `4rw8rJ5Km9nHBWfv0AkVy`。
+
+修改文件、参考来源、原始日志、逐屏截图和覆盖限制见 [统一 UI 实施与验收](content/reviews/UI_UNIFIED_2026-11-15.md)。本轮为桌面 Chromium 与视口模拟；未执行 Firefox/WebKit、实体手机/iPad 或真人读屏，不沿用历史结果替代本轮结论。
+
 ## 历史验收结果（2026-11-12）
 
 **完整 MVP 验收尚未通过。** 产品逻辑沿用 `dc2c8d8`；后续为测试工具及文档更新。Windows 前轮构建 BUILD_ID 为 `g8m_YeJo9ELEUpAWMOdxq`，新增 Linux 复验构建为 `Z8RDNTXUNoZtX7sR7T6HC`。测试主机为 Windows 10 专业版 10.0.19045；Linux 浏览器位于官方 Ubuntu 24.04.5 容器。浏览器为 Chromium 158.0.8127.18、Firefox 159.0、Playwright WebKit 27.2，平台结果分别记录。
