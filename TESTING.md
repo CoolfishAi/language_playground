@@ -63,6 +63,16 @@
 
 ## 1. 阶段门禁
 
+### GitHub Actions CI（2026-11-15）
+
+流水线定义在 `.github/workflows/ci.yml`，使用 Node.js 24.22.2、packageManager 指定的 pnpm 10.33.0 和 Ubuntu 24.04；推送 master、向 master 提交 PR 或手动运行时触发。第三方 Actions 固定到明确的提交 SHA，工作流仅需 contents:read，不配置 TTS 或其他业务密钥。
+
+验收条件：锁文件安装、lint、typecheck、全库内容与资源校验、全部单元/集成、production build 任一失败均保留失败结果。工程检查通过后，仅构建一次并将 `.next` 与生成的 `public/content` 打包给三个浏览器任务，确保使用同一构建。Chromium 执行完整套件；Firefox/WebKit 沿用现有 compat 配置，排除由 Chromium 承担的全题库 `content-playthrough.spec.ts`，其余用例执行。浏览器任务相互独立，单 worker、零自动重试，禁止遗留 test.only；不增加内容审核或审批门槛。
+
+本地复现：先 `pnpm build`，再运行 `pnpm test:e2e:ci --project=chromium`（也可指定 firefox 或 webkit；不指定时执行三引擎）。需事先安装相应 Playwright 浏览器，单元/集成的真实媒体校验需 ffmpeg/ffprobe。配置继续自动管理 3100 端口的生产服务，不复用已有服务。
+
+Actions 页面显示各阶段日志；check-results 记录 Vitest JSON、commit 与 BUILD_ID。e2e-浏览器名产物包含 HTML/JSON 报告、失败截图/trace 和已有逐屏证据，保留 3 天；中转构建保留 1 天。取消运行可能没有完整产物，失败与补验需按独立轮次记录。桌面浏览器和视口模拟不等于手机/iPad 真机验收。当前节描述配置与验收标准，实际远端执行结论以对应 Actions 运行结果为准。
+
 必须遵循 SDD + TDD：先把需求写成可观察行为与验收条件，写相关失败测试，再实现并验证。文档变更做结构与一致性检查；应用代码变更运行相关自动化检查。
 
 最终 MVP 验收必须执行 lint、typecheck、unit tests、integration tests、Playwright E2E、production build，以及内容与资源校验。任何跳过、失败或真机未测都必须明确列出，不能把构建成功当作功能已完成。

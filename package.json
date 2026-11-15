@@ -30,6 +30,7 @@
     "release:inventory": "node --experimental-strip-types scripts/release/public-inventory.ts",
     "qa:prepare-review": "node --experimental-strip-types scripts/qa/prepare-review-kit.ts",
     "test:e2e:compat": "playwright test --config playwright.compat.config.ts",
+    "test:e2e:ci": "playwright test --config playwright.ci.config.ts",
     "test:e2e:webkit:remote": "playwright test --config playwright.webkit-remote.config.ts"
   },
   "dependencies": {

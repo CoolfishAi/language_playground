@@ -106,6 +106,8 @@ pnpm test:e2e
 
 跨浏览器检查先执行 `pnpm exec playwright install chromium firefox webkit`，构建后运行 `pnpm test:e2e:compat`。该配置复用生产服务，串行运行三种引擎，并将产物写入 `test-results/compat`；同一时间只运行一个验收进程。
 
+GitHub Actions 配置位于 `.github/workflows/ci.yml`：推送 master、提交到 master 的 PR 和手动运行均会执行 lint、类型与内容/资源检查、单元/集成、生产构建，再由 Chromium/Firefox/WebKit 分别验证同一构建。失败报告、截图和 trace 可在 Actions 的 Artifacts 中下载，保留 3 天。先构建后运行 `pnpm test:e2e:ci --project=chromium` 可复现相应浏览器任务，完整范围与限制见 [TESTING.md](TESTING.md#github-actions-ci2026-11-15)。CI 不调用 TTS 服务，也不自动部署产品。
+
 Linux WebKit 的 Docker 复验入口为 `pnpm test:e2e:webkit:remote`。采用[官方远程浏览器方式](https://playwright.dev/docs/docker#remote-connection)，容器与项目 Playwright 均固定为 1.65.0。先在一个终端启动浏览器服务：
 
 ```sh
