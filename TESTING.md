@@ -73,7 +73,7 @@ Firefox／桌面 WebKit 定向初轮 78/80 通过，两个失败均为短测试�
 
 流水线定义在 `.github/workflows/ci.yml`，使用 Node.js 24.22.2、packageManager 指定的 pnpm 10.33.0 和 Ubuntu 24.04；推送 master、向 master 提交 PR 或手动运行时触发。第三方 Actions 固定到明确的提交 SHA，工作流仅需 contents:read，不配置 TTS 或其他业务密钥。
 
-验收条件：锁文件安装、lint、typecheck、全库内容与资源校验、全部单元/集成、production build 任一失败均保留失败结果。工程检查通过后，仅构建一次并将 `.next` 与生成的 `public/content` 打包给三个浏览器任务，确保使用同一构建。Chromium 执行完整套件；Firefox/WebKit 沿用现有 compat 配置，排除由 Chromium 承担的全题库 `content-playthrough.spec.ts`，其余用例执行。浏览器任务相互独立，单 worker、零自动重试，禁止遗留 test.only；不增加内容审核或审批门槛。
+验收条件：锁文件安装、lint、typecheck、全库内容与资源校验、全部单元/集成、production build 任一失败均保留失败结果。工程检查通过后，仅构建一次并将 `.next` 与生成的 `public/content` 打包给三个浏览器任务，确保使用同一构建。Chromium 执行完整套件；Firefox/WebKit 沿用现有 compat 配置，排除由 Chromium 承担的全题库 `content-playthrough.spec.ts`，其余用例执行。浏览器任务相互独立，单 worker、零自动重试，禁止遗留 test.only；每个浏览器遇到首个失败即停止该任务，其他浏览器继续，未运行项目不得计为通过。不增加内容审核或审批门槛。
 
 本地复现：先 `pnpm build`，再运行 `pnpm test:e2e:ci --project=chromium`（也可指定 firefox 或 webkit；不指定时执行三引擎）。需事先安装相应 Playwright 浏览器，单元/集成的真实媒体校验需 ffmpeg/ffprobe。配置继续自动管理 3100 端口的生产服务，不复用已有服务。
 
@@ -84,6 +84,10 @@ Actions 页面显示各阶段日志；check-results 记录 Vitest JSON、commit 
 第二轮（[8ddd22b](https://github.com/yhsy/language-playground/actions/runs/43669411324)）工程检查、473 项单元/集成、生产构建和 Chromium 347 项通过；WebKit 343/344 通过，课程关卡用例因硬导航中断题库请求产生 access-control pageerror 失败。该用例先由 configure 启动训练，又立即硬跳回模块页；改为 configure 的 start:false 模式，从真实模块页检查级别后再启动课程，并断言所在模块 URL。保留所有 console/pageerror 断言，也保留独立快速导航回归；未修改产品网络或跨域策略。旧用例本机 Linux WebKit 连续三次通过，说明本地未稳定复现云端竞态，不将其描述为已确定的产品跨域缺陷。修复后的验证单独记录。
 
 该导航修复在独立 bb1a866 检出中完成：lint、typecheck、production build 通过；官方 Playwright 1.65.0 Linux 容器的 WebKit 对修复用例连续 3/3、独立快速导航连续 3/3 通过，保留严格错误断言。测试连接独立 3189 端口的生产服务，未混入主工作区正在进行的 UI 改动。完整云端回归仍以修复提交后的 Actions 为准。
+
+前轮 Firefox 的未完成日志显示音频在原生 playing 后进入错误状态，导致长等待；新提交取消了该未完成轮次，不能计作 Firefox 全量通过。官方 Linux 容器中用原始 MP3、原生 HTMLAudioElement 独立复现 `OnMediaSinkAudioError`（MediaError code 3），与应用代码无关；安装并启动 PulseAudio、设置明确的 null sink 后同一探针没有错误且播放时间推进。因此 CI 的 Firefox 任务增加真实音频服务与虚拟输出设备，继续使用原始资源、原生播放器事件和哈希校验，不以模拟播放或放宽断言替代。该环境验证不证明实体扬声器出声。
+
+随后在独立检出合并已提交的 4d16ecd 界面更新，重新通过生产构建、lint、typecheck 和 actionlint；同一官方 Linux 容器的 Firefox 真实音频专项 7/7 通过，包含追问/示范暂停续播、换句与刷新、原生播放、失败可作答和三个模块完整语音交互。完整云端验证以合并及环境修复后的新提交为准，不能沿用先前 347 项的 Chromium 结论。
 
 必须遵循 SDD + TDD：先把需求写成可观察行为与验收条件，写相关失败测试，再实现并验证。文档变更做结构与一致性检查；应用代码变更运行相关自动化检查。
 

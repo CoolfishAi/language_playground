@@ -4,6 +4,7 @@ import compatibility from './playwright.compat.config';
 export default defineConfig({
   ...compatibility,
   forbidOnly: true,
+  maxFailures: 1,
   retries: 0,
   workers: 1,
   outputDir: './test-results/ci',
