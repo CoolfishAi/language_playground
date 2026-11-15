@@ -73,6 +73,8 @@
 
 Actions 页面显示各阶段日志；check-results 记录 Vitest JSON、commit 与 BUILD_ID。e2e-浏览器名产物包含 HTML/JSON 报告、失败截图/trace 和已有逐屏证据，保留 3 天；中转构建保留 1 天。取消运行可能没有完整产物，失败与补验需按独立轮次记录。桌面浏览器和视口模拟不等于手机/iPad 真机验收。当前节描述配置与验收标准，实际远端执行结论以对应 Actions 运行结果为准。
 
+首次 Linux CI（[0730ac3](https://github.com/yhsy/language-playground/actions/runs/43668992205)）单元/集成 472/473 通过，未进入浏览器阶段；唯一失败是音色来源 JSON 的原始字节哈希。该文件在 Windows 工作区为 CRLF，Git 自动转为 LF 后与制作清单记录的真实来源哈希不同。`.gitattributes` 针对该来源文件设置 `-text` 并保存其原始字节，使 Windows/Linux 检出一致；未改音色内容、制作清单哈希或原始完整性断言。该修复的远端结果以之后的独立 CI 轮次为准。
+
 必须遵循 SDD + TDD：先把需求写成可观察行为与验收条件，写相关失败测试，再实现并验证。文档变更做结构与一致性检查；应用代码变更运行相关自动化检查。
 
 最终 MVP 验收必须执行 lint、typecheck、unit tests、integration tests、Playwright E2E、production build，以及内容与资源校验。任何跳过、失败或真机未测都必须明确列出，不能把构建成功当作功能已完成。

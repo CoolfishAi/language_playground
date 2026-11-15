@@ -1,0 +1,3 @@
+# This provenance document is referenced by its raw SHA-256 in production manifests.
+# Preserve the original bytes across Windows and Linux checkouts.
+content/audio-deliveries/2026-11-13/voice-selection.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
