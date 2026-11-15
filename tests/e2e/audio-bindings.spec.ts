@@ -180,6 +180,16 @@ for (const moduleId of ['listen', 'speak', 'story'] as const) {
    }
    await expect(page).toHaveURL(url => url.pathname === '/child/result');
    await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
+   // The heading can render before lazy artwork starts its request. Firefox can
+   // report a truncated image if the next hard navigation interrupts that load.
+   const resultArtwork = page.locator('main img[src*="celebration"]');
+   await expect(resultArtwork).toBeVisible();
+   await resultArtwork.scrollIntoViewIfNeeded();
+   await expect.poll(() => resultArtwork.evaluate(image => image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0), { timeout: 15_000 }).toBe(true);
+   await resultArtwork.evaluate(async image => {
+    if (!(image instanceof HTMLImageElement)) throw new Error('Expected result image');
+    await image.decode();
+   });
    // A visible result can precede the end of its RSC request. Let that navigation
    // settle before configure() replaces the document for the next course.
    await page.waitForLoadState('networkidle');
