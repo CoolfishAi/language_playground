@@ -75,6 +75,10 @@ Actions 页面显示各阶段日志；check-results 记录 Vitest JSON、commit 
 
 首次 Linux CI（[0730ac3](https://github.com/yhsy/language-playground/actions/runs/43668992205)）单元/集成 472/473 通过，未进入浏览器阶段；唯一失败是音色来源 JSON 的原始字节哈希。该文件在 Windows 工作区为 CRLF，Git 自动转为 LF 后与制作清单记录的真实来源哈希不同。`.gitattributes` 针对该来源文件设置 `-text` 并保存其原始字节，使 Windows/Linux 检出一致；未改音色内容、制作清单哈希或原始完整性断言。该修复的远端结果以之后的独立 CI 轮次为准。
 
+第二轮（[8ddd22b](https://github.com/yhsy/language-playground/actions/runs/43669411324)）工程检查、473 项单元/集成、生产构建和 Chromium 347 项通过；WebKit 343/344 通过，课程关卡用例因硬导航中断题库请求产生 access-control pageerror 失败。该用例先由 configure 启动训练，又立即硬跳回模块页；改为 configure 的 start:false 模式，从真实模块页检查级别后再启动课程，并断言所在模块 URL。保留所有 console/pageerror 断言，也保留独立快速导航回归；未修改产品网络或跨域策略。旧用例本机 Linux WebKit 连续三次通过，说明本地未稳定复现云端竞态，不将其描述为已确定的产品跨域缺陷。修复后的验证单独记录。
+
+该导航修复在独立 bb1a866 检出中完成：lint、typecheck、production build 通过；官方 Playwright 1.65.0 Linux 容器的 WebKit 对修复用例连续 3/3、独立快速导航连续 3/3 通过，保留严格错误断言。测试连接独立 3189 端口的生产服务，未混入主工作区正在进行的 UI 改动。完整云端回归仍以修复提交后的 Actions 为准。
+
 必须遵循 SDD + TDD：先把需求写成可观察行为与验收条件，写相关失败测试，再实现并验证。文档变更做结构与一致性检查；应用代码变更运行相关自动化检查。
 
 最终 MVP 验收必须执行 lint、typecheck、unit tests、integration tests、Playwright E2E、production build，以及内容与资源校验。任何跳过、失败或真机未测都必须明确列出，不能把构建成功当作功能已完成。
