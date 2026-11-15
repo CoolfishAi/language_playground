@@ -19,6 +19,7 @@
     "validate:content": "node --experimental-strip-types scripts/validate-content.ts",
     "validate:assets": "node --experimental-strip-types scripts/validate-assets.ts",
     "build:question-index": "node --experimental-strip-types scripts/build-question-index.ts",
+    "docs:resources": "pnpm build:published && node --experimental-strip-types scripts/build-course-resources.ts",
     "predev": "pnpm build:published",
     "prebuild": "pnpm build:published",
     "build:published": "node --experimental-strip-types scripts/build-published-content.ts",
