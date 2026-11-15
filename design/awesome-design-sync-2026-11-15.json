@@ -1,0 +1,185 @@
+{
+  "date": "2026-11-15",
+  "fileKey": "HuIvVh5j9utuhRATgRGOua",
+  "sessionId": "c4cb8bea-de6b-43f2-aa9c-fed2f88cbab9",
+  "pages": 18,
+  "nodes": 13209,
+  "roots": 251,
+  "imageFills": 690,
+  "buttonInstances": 1654,
+  "reactions": 1222,
+  "issues": [],
+  "missingTargets": [],
+  "fonts": [
+    "Noto Sans SC"
+  ],
+  "scopedPages": [
+    {
+      "page": "0:1",
+      "name": "00 · 导览与规范",
+      "nodes": 97,
+      "roots": 3,
+      "issues": 0,
+      "links": 0
+    },
+    {
+      "page": "2:2",
+      "name": "01 · 组件与状态",
+      "nodes": 174,
+      "roots": 2,
+      "issues": 0,
+      "links": 14
+    },
+    {
+      "page": "2:3",
+      "name": "02 · 儿童核心",
+      "nodes": 292,
+      "roots": 7,
+      "issues": 0,
+      "links": 18
+    },
+    {
+      "page": "2:4",
+      "name": "03 · 家长空间",
+      "nodes": 384,
+      "roots": 5,
+      "issues": 0,
+      "links": 32
+    },
+    {
+      "page": "2:5",
+      "name": "04 · 入口与状态",
+      "nodes": 112,
+      "roots": 4,
+      "issues": 0,
+      "links": 1
+    },
+    {
+      "page": "2:6",
+      "name": "05 · 九类题型",
+      "nodes": 263,
+      "roots": 6,
+      "issues": 0,
+      "links": 7
+    },
+    {
+      "page": "2:7",
+      "name": "06 · 手机核心与弹窗",
+      "nodes": 359,
+      "roots": 8,
+      "issues": 0,
+      "links": 18
+    },
+    {
+      "page": "2:8",
+      "name": "07 · 手机家长",
+      "nodes": 328,
+      "roots": 4,
+      "issues": 0,
+      "links": 32
+    },
+    {
+      "page": "2:9",
+      "name": "08 · 异常与恢复",
+      "nodes": 176,
+      "roots": 6,
+      "issues": 0,
+      "links": 2
+    },
+    {
+      "page": "20:104",
+      "name": "10 · 模块入口补齐",
+      "nodes": 140,
+      "roots": 5,
+      "issues": 0,
+      "links": 0
+    },
+    {
+      "page": "20:220",
+      "name": "11 · 手机题型补齐",
+      "nodes": 273,
+      "roots": 6,
+      "issues": 0,
+      "links": 7
+    },
+    {
+      "page": "21:2",
+      "name": "12 · 手机入口与异常",
+      "nodes": 297,
+      "roots": 11,
+      "issues": 0,
+      "links": 3
+    },
+    {
+      "page": "27:2",
+      "name": "13 · 响应式适配",
+      "nodes": 2475,
+      "roots": 32,
+      "issues": 0,
+      "links": 225
+    },
+    {
+      "page": "40:1014",
+      "name": "15 · 儿童完整交互",
+      "nodes": 1451,
+      "roots": 41,
+      "issues": 0,
+      "links": 176
+    },
+    {
+      "page": "40:2022",
+      "name": "16 · 手机完整交互",
+      "nodes": 1524,
+      "roots": 41,
+      "issues": 0,
+      "links": 176
+    },
+    {
+      "page": "43:2386",
+      "name": "17 · 家长完整交互",
+      "nodes": 2319,
+      "roots": 32,
+      "issues": 0,
+      "links": 252
+    },
+    {
+      "page": "43:4807",
+      "name": "18 · 手机家长交互",
+      "nodes": 2364,
+      "roots": 32,
+      "issues": 0,
+      "links": 252
+    },
+    {
+      "page": "47:2",
+      "name": "19 · 动效与静态替代",
+      "nodes": 181,
+      "roots": 6,
+      "issues": 0,
+      "links": 7
+    }
+  ],
+  "guideNode": "177:2",
+  "representativeVisuals": [
+    "177:2",
+    "4:2",
+    "4:44",
+    "4:141",
+    "6:2",
+    "6:34",
+    "6:194",
+    "28:58",
+    "28:286",
+    "29:390",
+    "29:1256",
+    "29:1632",
+    "20:105",
+    "20:151",
+    "4:251"
+  ],
+  "pending": [
+    "真实设备和辅助技术验证",
+    "应用按新版Figma逐页复核"
+  ],
+  "runtimeEditsByThisTask": false
+}

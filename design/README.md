@@ -2,7 +2,7 @@
 
 可编辑分层稿：[Figma 设计文件](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua) · [目录、图层与验证说明](FIGMA.md)。
 
-当前迭代状态：[D01–D12 逐步执行记录](FIGMA_PROGRESS.md)。D09 素材制作方式待选择，D10–D12 尚未完成；P01–P07 暂不执行。
+当前视觉规范 **v1.1（2026-11-15）**：[Awesome参考吸收与Figma同步](AWESOME_DESIGN_SYNC_2026-11-15.md) · [Figma新版规范板](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua?node-id=177-2)。已在现有18个分区同步规范、组件、页面和原型；[D01–D12记录](FIGMA_PROGRESS.md)保留历史阶段，不能替代本轮设计和应用验收。
 
 归档日期：2026-11-14。11张原始PNG：1张选定设计系统参考、10张生成设计板。全部为设计草稿，不是生产素材或可编辑Figma文件。
 

@@ -4,6 +4,14 @@
 
 [设计文件](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua) · [高清重绘对照](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua?node-id=61-2)
 
+## 最新：2026-11-15 Awesome DESIGN.md 参考吸收
+
+用户已明确要求补充DESIGN.md并吸收参考修改现有Figma。本轮在原文件内更新18个页面分区，补齐语义Token映射、卡片/按钮样式和模块导航变体，更新大小屏/平板首页、题面、结果、模块入口、家长与对应原型；静态替代遵循无位移反馈及稳定操作位置。
+
+[新版规范板](https://www.figma.com/design/HuIvVh5j9utuhRATgRGOua?node-id=177-2) · [修改范围与验收](AWESOME_DESIGN_SYNC_2026-11-15.md) · [结构摘要](awesome-design-sync-2026-11-15.json)
+
+结构扫描与代表截图通过；lint、typecheck、473项单元/集成测试通过。应用按新稿逐页复核、真实设备及辅助技术仍是独立验证范围。下方D01–D12为历史制作过程，不作为当前个人产品使用或本轮Figma更新的人工审批门槛。
+
 ## 当前完成口径
 
 本轮交付仍是可编辑的设计候选。D10 本轮设计层检查与修正已通过，D12 人工定稿尚未进行。首轮 40 个样例、单次无横向溢出和工程检查通过，均不能代替页面内容完整性、真实辅助技术、设备或发布验收。
