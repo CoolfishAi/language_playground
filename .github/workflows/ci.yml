@@ -124,7 +124,6 @@ jobs:
           name: e2e-${{ matrix.browser }}
           path: |
             playwright-report/
-            test-results/ci/
-            output/qa/
+            output/qa/ci/runner-report.json
           if-no-files-found: warn
           retention-days: 3
