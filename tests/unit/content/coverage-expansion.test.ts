@@ -45,7 +45,7 @@ describe('future coverage production inputs', () => {
   const production = z.object({
     runtimeIncluded: z.literal(false),
     audioTasks: z.array(z.object({ key: z.string(), text: z.string(), availability: z.enum(['missing', 'existing']) })),
-    imageTasks: z.array(z.object({ key: z.string(), availability: z.enum(['missing', 'existing']), scene: z.string().min(1), src: z.never().optional() })),
+    imageTasks: z.array(z.object({ key: z.string(), availability: z.enum(['missing', 'existing', 'generated']), scene: z.string().min(1), src: z.string().optional() })),
   }).parse(JSON.parse(readFileSync(`${root}/production-manifest.json`, 'utf8')));
 
   it('specifies distinct content for remaining module/mode/level cells without adding unavailable media to runtime', () => {
@@ -66,7 +66,8 @@ describe('future coverage production inputs', () => {
       for (const entry of audioTextEntries(q)) expect(production.audioTasks.find(task => task.key === entry.key)?.text).toBe(entry.text);
     }
     expect(production.audioTasks.filter(task => task.availability === 'missing')).toHaveLength(31);
-    expect(production.imageTasks.filter(task => task.availability === 'missing')).toHaveLength(34);
+    expect(production.imageTasks.filter(task => task.availability === 'missing')).toHaveLength(0);
+    expect(production.imageTasks.filter(task => task.availability === 'generated')).toHaveLength(34);
     expect(production.imageTasks.filter(task => task.availability === 'existing')).toHaveLength(4);
   });
 
@@ -74,7 +75,7 @@ describe('future coverage production inputs', () => {
     const raw = z.object({
       voice: z.object({ selection: z.string(), selectionSha256: z.string() }),
       audioTasks: z.array(z.object({ key: z.string(), questionId: z.string() })),
-      imageTasks: z.array(z.object({ key: z.string(), questionId: z.string(), availability: z.enum(['missing', 'existing']), existingSrc: z.string().optional() })),
+      imageTasks: z.array(z.object({ key: z.string(), questionId: z.string(), availability: z.enum(['missing', 'existing', 'generated']), existingSrc: z.string().optional() })),
     }).parse(JSON.parse(readFileSync(`${root}/production-manifest.json`, 'utf8')));
     expect(createHash('sha256').update(readFileSync(raw.voice.selection)).digest('hex')).toBe(raw.voice.selectionSha256);
     const future = [...planned, ...existingStory];
@@ -89,6 +90,24 @@ describe('future coverage production inputs', () => {
     for (const image of raw.imageTasks.filter(task => task.availability === 'existing')) {
       expect(image.existingSrc, image.key).toBeDefined();
       expect(isValidPublicAsset(image.existingSrc ?? '', 'images'), image.key).toBe(true);
+    }
+  });
+
+  it('registers 34 unique, real PNG files with matching hashes, dimensions and production keys', () => {
+    const catalog = z.object({
+      generator: z.literal('built-in-image_gen'), model: z.null(),
+      images: z.array(z.object({ key: z.string(), src: z.string(), sha256: z.string(), width: z.number(), height: z.number(), prompt: z.string().min(1) })),
+    }).parse(JSON.parse(readFileSync(`${root}/image-generation.json`, 'utf8')));
+    expect(catalog.images).toHaveLength(34);
+    expect(new Set(catalog.images.map(image => image.sha256)).size).toBe(34);
+    for (const image of catalog.images) {
+      const bytes = readFileSync(`public${image.src}`);
+      expect(isValidPublicAsset(image.src, 'images'), image.key).toBe(true);
+      expect(createHash('sha256').update(bytes).digest('hex'), image.key).toBe(image.sha256);
+      expect(bytes.readUInt32BE(16)).toBe(image.width);
+      expect(bytes.readUInt32BE(20)).toBe(image.height);
+      expect(image.width / image.height).toBe(4 / 3);
+      expect(production.imageTasks.find(task => task.key === image.key)).toMatchObject({ availability: 'generated', src: image.src });
     }
   });
 });

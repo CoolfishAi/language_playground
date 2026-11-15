@@ -3,7 +3,7 @@
   "kind": "production-specification",
   "createdDate": "2026-11-15",
   "runtimeIncluded": false,
-  "reason": "本轮用户决定先完成现有素材可用部分，新增配音后补；这里是完整生产输入，不是第二体验版本或审批流程。缺少真实媒体时不向正式题池写入虚构路径。",
+  "reason": "34张缺失漫画已生成并校验，STG001四图保留；音频由用户后续在豆包制作，媒体未齐的新题尚未进入运行时。",
   "scope": {
     "target": "三模块各L1-L5教学/泛化至少一题基础可玩；不要求每个主题覆盖所有难度",
     "existingQuestionCount": 73,
@@ -131,18 +131,17 @@
   "artwork": {
     "requestedModel": "GPT-image2.6",
     "actualModel": null,
-    "generated": false,
+    "generated": true,
     "characterReference": "CHARACTERS.md",
     "styleReference": "DESIGN.md#13-漫画图片生成与替换规范",
     "instructions": "使用既有标准人物参考；默认6岁女孩，同一故事的人物服装道具空间保持一致，暖色儿童漫画，4:3构图；图片无文字、编号、对错标记，关键动作和物品完整可见。精确模型不能核实时如实记录，不虚称。",
-    "source": "planned-not-generated"
+    "source": "built-in-image_gen; precise model not returned"
   },
   "cost": {
-    "providerRequests": 0,
-    "actualSpend": 0,
+    "actualSpend": null,
     "currency": "USD",
     "estimate": null,
-    "note": "本轮未调用生成服务；未知单价和复生成次数，不填虚构估价。正式制作前先按可用渠道估价，避免重复生成已有STG001四图。"
+    "note": "本轮内置图片工具产出38张实物（34张选用、4张被修正替换）；另一次请求被工具拦截，同批其余调用未返回实物。工具未返回价格或用量，实际花费未知。"
   },
   "validation": {
     "questionSchema": "src/lib/content/schema.ts",
@@ -410,206 +409,342 @@
     {
       "key": "listen.LX501.scene.v1",
       "questionId": "LX501",
-      "availability": "missing",
-      "scene": "家中低桌边，默认女孩、小兔芽芽只作辅助。桌上有蓝、红两块大小相近积木、一个空盒；妈妈在旁，画面是任务准备状态，两块积木尚未放到目标位置，不画完成答案。"
+      "availability": "generated",
+      "scene": "家中低桌边，默认女孩、小兔芽芽只作辅助。桌上有蓝、红两块大小相近积木、一个空盒；妈妈在旁，画面是任务准备状态，两块积木尚未放到目标位置，不画完成答案。",
+      "src": "/assets/coverage-2026-11-15/listen.LX501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "84d4d4e738de3f936248bec02bfc182796080156de2958f1e6d6d5aff45dac7a"
     },
     {
       "key": "listen.LG501.scene.v1",
       "questionId": "LG501",
-      "availability": "missing",
-      "scene": "另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。"
+      "availability": "generated",
+      "scene": "另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。",
+      "src": "/assets/coverage-2026-11-15/listen.LG501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "8f338ef0c379d01408670a41910e26dafa163d2e800a7de25f295ce71fa25729"
     },
     {
       "key": "speak.SX501.scene.v1",
       "questionId": "SX501",
-      "availability": "missing",
-      "scene": "家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。"
+      "availability": "generated",
+      "scene": "家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。",
+      "src": "/assets/coverage-2026-11-15/speak.SX501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "0d23ef73f5158fee672fa8f13013b5514beaadc18e0acd04ffdf49582b4f77a1"
     },
     {
       "key": "speak.SG501.scene.v1",
       "questionId": "SG501",
-      "availability": "missing",
-      "scene": "不同的家庭活动桌，两名相同角色准备玩一盒橡皮泥；盒内有小兔和小鱼两种圆角模具，各一个；都还没有拿起模具，不画争抢或完成的分配。"
+      "availability": "generated",
+      "scene": "不同的家庭活动桌，两名相同角色准备玩一盒橡皮泥；盒内有小兔和小鱼两种圆角模具，各一个；都还没有拿起模具，不画争抢或完成的分配。",
+      "src": "/assets/coverage-2026-11-15/speak.SG501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "6ff86cbe5b0df36256c478a1c5c806baf3823bd63c75f3b293cae27f997acd12"
     },
     {
       "key": "story.STX501.card1.v1",
       "questionId": "STX501",
-      "availability": "missing",
-      "scene": "野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "ed911b63bf85124ebcf740bbb07ee317a1243abe312ff44e061e18a21cdda6f1"
     },
     {
       "key": "story.STX501.card2.v1",
       "questionId": "STX501",
-      "availability": "missing",
-      "scene": "野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "23497a85491b478bbabf9c8529a38c3464302b9b26b3b6a6bfd9a4a3e19c0648"
     },
     {
       "key": "story.STX501.card3.v1",
       "questionId": "STX501",
-      "availability": "missing",
-      "scene": "野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "b8e866fc4c71836d1fc014de2a600bcbb4da7e53693b976e0f8bc4176433f1ee"
     },
     {
       "key": "story.STX501.card4.v1",
       "questionId": "STX501",
-      "availability": "missing",
-      "scene": "野餐遇到小雨；第4幅：全家把物品带进凉亭，在屋顶下休息。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "野餐遇到小雨；第4幅：全家把物品带进凉亭，在屋顶下休息。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "955f2d722e327ad62841699c720e0e4a123d3c7db5fd60d705570541a0723eea"
     },
     {
       "key": "story.STX501.card5.v1",
       "questionId": "STX501",
-      "availability": "missing",
-      "scene": "野餐遇到小雨；第5幅：雨停后全家收好物品，和家长一起回家。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "野餐遇到小雨；第5幅：雨停后全家收好物品，和家长一起回家。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card5.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "77366793d9c10bfa96aa436c4ec940057f345891cc317c692fa3ba239e3de2f7"
     },
     {
       "key": "story.STG501.card1.v1",
       "questionId": "STG501",
-      "availability": "missing",
-      "scene": "出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "91ca8455e2e9771833933ca77e191fcd4b358087222e528c4344e95a2d8c7b06"
     },
     {
       "key": "story.STG501.card2.v1",
       "questionId": "STG501",
-      "availability": "missing",
-      "scene": "出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "6eeb09e4f88f08fbc37a9d39c21a2a34909659f1ca8f91bb27ec865febe1329e"
     },
     {
       "key": "story.STG501.card3.v1",
       "questionId": "STG501",
-      "availability": "missing",
-      "scene": "出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "7f7969319d75d8976d1df4f3115ccccfb26602ef20c2c1750596c32372767d7c"
     },
     {
       "key": "story.STG501.card4.v1",
       "questionId": "STG501",
-      "availability": "missing",
-      "scene": "出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "d5e796416ae135e219cf2b2a353b618ca0640330731c7507fa4cc1fc4831a439"
     },
     {
       "key": "story.STG501.card5.v1",
       "questionId": "STG501",
-      "availability": "missing",
-      "scene": "出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card5.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "3791b4ad3f16dbc058b213b8e5958f432f6a4935dfe254c7400a859946de27aa"
     },
     {
       "key": "story.STX101.card1.v1",
       "questionId": "STX101",
-      "availability": "missing",
-      "scene": "拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX101.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "63ca02c5c7acd1fb6b4ddccfb0e84d680c7b5e4cd48ee1505ea0ec02f19f22a0"
     },
     {
       "key": "story.STX101.card2.v1",
       "questionId": "STX101",
-      "availability": "missing",
-      "scene": "拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STX101.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "300b1686499b48753d6c56aa950873026500d6209aea8143590b6313ec3188dd"
     },
     {
       "key": "story.STG101.card1.v1",
       "questionId": "STG101",
-      "availability": "missing",
-      "scene": "拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG101.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "43e10dcfcb28bead2680a226f38f4096f2863f5d9a9c85879afcb093fee9c654"
     },
     {
       "key": "story.STG101.card2.v1",
       "questionId": "STG101",
-      "availability": "missing",
-      "scene": "拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG101.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "18c1ec3ed716379e189082e6ff132cddd19c053889206421a7fd1492b90e1465"
     },
     {
       "key": "story.STG201.card1.v1",
       "questionId": "STG201",
-      "availability": "missing",
-      "scene": "整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "902c5abb8d7740f9e26f9e0f2e9f5c65dc09fefc46459e4185d95b391857e306"
     },
     {
       "key": "story.STG201.card2.v1",
       "questionId": "STG201",
-      "availability": "missing",
-      "scene": "整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "16e99aa31d19f17e52850d295cff8e7d51246b93d021bbaae8aab771937135e2"
     },
     {
       "key": "story.STG201.card3.v1",
       "questionId": "STG201",
-      "availability": "missing",
-      "scene": "整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "6a53fa797e4c3543942d9322522d75f5452b0c8f8a91abf690273526c130b751"
     },
     {
       "key": "story.STG401.card1.v1",
       "questionId": "STG401",
-      "availability": "missing",
-      "scene": "画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "e540243e5cb1870b589a094c6643994d1f47ecca0381880a018c2cbb3162f023"
     },
     {
       "key": "story.STG401.card2.v1",
       "questionId": "STG401",
-      "availability": "missing",
-      "scene": "画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "629ba2dcc371a298c5be509d4f7ee7383e1d1343abd5dcd693094c3c86ab2627"
     },
     {
       "key": "story.STG401.card3.v1",
       "questionId": "STG401",
-      "availability": "missing",
-      "scene": "画纸破了以后；第3幅：小朋友听朋友说完，指向一旁的新纸，询问是否想换一张。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "画纸破了以后；第3幅：小朋友听朋友说完，指向一旁的新纸，询问是否想换一张。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "971b7b6b500d097fca59cc4e1b37fe11d70e6eefe03492e1235adebe31ba79b6"
     },
     {
       "key": "story.STG401.card4.v1",
       "questionId": "STG401",
-      "availability": "missing",
-      "scene": "画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。"
+      "availability": "generated",
+      "scene": "画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "a0e7fe72d36412c4bc33c14df972a2982eba7cceb5247fced4ca16de2996ca62"
     },
     {
       "key": "listen.LG301.take.v1",
       "questionId": "LG301",
-      "availability": "missing",
-      "scene": "拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。"
+      "availability": "generated",
+      "scene": "拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.take.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "6824e35f01b8865e7bd2e5ace88e1a8fe7eeb25cbddb4ca255c0969308412831"
     },
     {
       "key": "listen.LG301.chair.v1",
       "questionId": "LG301",
-      "availability": "missing",
-      "scene": "小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。"
+      "availability": "generated",
+      "scene": "小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.chair.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "8ed7706148b7715b310eb14053d874087a11dbd0e8b2bba7edf21fe0cbe6e9dd"
     },
     {
       "key": "listen.LG301.takeChair.v1",
       "questionId": "LG301",
-      "availability": "missing",
-      "scene": "女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。"
+      "availability": "generated",
+      "scene": "女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.takeChair.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "4054c36c2908b4382f8a25580ad0d3ab2b45eabf3e11388a5e67420393cb7964"
     },
     {
       "key": "listen.LG301.hold.v1",
       "questionId": "LG301",
-      "availability": "missing",
-      "scene": "女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。"
+      "availability": "generated",
+      "scene": "女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.hold.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "898c8206f40ec961cc788f9bb137eb27c558b0773aae65ac54e1e968fbb20387"
     },
     {
       "key": "listen.LG401.option1.v1",
       "questionId": "LG401",
-      "availability": "missing",
-      "scene": "小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+      "availability": "generated",
+      "scene": "小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "0216fc6b74097db9f63f860a6197cd463843165d3952445cbfe0fadee718599f"
     },
     {
       "key": "listen.LG401.option2.v1",
       "questionId": "LG401",
-      "availability": "missing",
-      "scene": "小狗睡觉；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+      "availability": "generated",
+      "scene": "小狗睡觉；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "432c6e35afe8ea3f3895e7869b922d1442a690428d688ad041579787e35d99c6"
     },
     {
       "key": "listen.LG401.option3.v1",
       "questionId": "LG401",
-      "availability": "missing",
-      "scene": "小狗玩球；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。"
+      "availability": "generated",
+      "scene": "小狗玩球；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "880c0523ee88778397622cd68e7a8739d9cf7dd70a39611d79aa8a8e5d643e9e"
     },
     {
       "key": "speak.SG301.scene.v1",
       "questionId": "SG301",
-      "availability": "missing",
-      "scene": "室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。"
+      "availability": "generated",
+      "scene": "室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。",
+      "src": "/assets/coverage-2026-11-15/speak.SG301.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "14c342fe1526b75f70dd18aeeb6881e98e8462a9e8f3078d9d367396a7c7cac4"
     },
     {
       "key": "speak.SG401.scene.v1",
       "questionId": "SG401",
-      "availability": "missing",
-      "scene": "家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。"
+      "availability": "generated",
+      "scene": "家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。",
+      "src": "/assets/coverage-2026-11-15/speak.SG401.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "e1ea12fbfae1bde5e944b206710d494f66612cbeb56c6f9ea942d58562135672"
     },
     {
       "key": "story.STG001.card1.v1",
