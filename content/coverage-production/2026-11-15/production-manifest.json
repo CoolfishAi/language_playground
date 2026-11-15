@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "kind": "production-specification",
   "createdDate": "2026-11-15",
-  "runtimeIncluded": false,
-  "reason": "34张缺失漫画已生成并校验，STG001四图保留；音频由用户后续在豆包制作，媒体未齐的新题尚未进入运行时。",
+  "runtimeIncluded": true,
+  "reason": "31段用户交付音频通过哈希、PCM、完整解码和本地无预期文本转写校验；结合已有34张新插画及STG001四图，15题接入唯一正式版本。",
   "scope": {
     "target": "三模块各L1-L5教学/泛化至少一题基础可玩；不要求每个主题覆盖所有难度",
     "existingQuestionCount": 73,
@@ -161,7 +161,7 @@
       "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
       "role": "prompt",
       "questionId": "LX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "listen.LX501.prompt.v1.mp3"
     },
     {
@@ -169,7 +169,7 @@
       "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
       "role": "prompt",
       "questionId": "LG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "listen.LG501.prompt.v1.mp3"
     },
     {
@@ -177,7 +177,7 @@
       "text": "我们来商量怎样一起画画。",
       "role": "prompt",
       "questionId": "SX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SX501.prompt.v1.mp3"
     },
     {
@@ -185,7 +185,7 @@
       "text": "这里只有一盒彩笔，我们都想用。",
       "role": "dialogue-system",
       "questionId": "SX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SX501.turn1.v1.mp3"
     },
     {
@@ -193,7 +193,7 @@
       "text": "我想先用红色，你还想用什么颜色？",
       "role": "dialogue-system",
       "questionId": "SX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SX501.turn3.v1.mp3"
     },
     {
@@ -201,7 +201,7 @@
       "text": "如果我们想用同一种颜色，可以怎么安排？",
       "role": "dialogue-system",
       "questionId": "SX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SX501.turn5.v1.mp3"
     },
     {
@@ -209,7 +209,7 @@
       "text": "我们来商量怎样一起玩橡皮泥。",
       "role": "prompt",
       "questionId": "SG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG501.prompt.v1.mp3"
     },
     {
@@ -217,7 +217,7 @@
       "text": "这里只有一盒橡皮泥，我们都想用。",
       "role": "dialogue-system",
       "questionId": "SG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG501.turn1.v1.mp3"
     },
     {
@@ -225,7 +225,7 @@
       "text": "我想先用小兔模具，你还想用哪个？",
       "role": "dialogue-system",
       "questionId": "SG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG501.turn3.v1.mp3"
     },
     {
@@ -233,7 +233,7 @@
       "text": "如果我们想用同一个模具，可以怎么安排？",
       "role": "dialogue-system",
       "questionId": "SG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG501.turn5.v1.mp3"
     },
     {
@@ -241,7 +241,7 @@
       "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
       "role": "prompt",
       "questionId": "STX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STX501.prompt.v1.mp3"
     },
     {
@@ -249,7 +249,7 @@
       "text": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
       "role": "model",
       "questionId": "STX501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STX501.model.v1.mp3"
     },
     {
@@ -257,7 +257,7 @@
       "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
       "role": "prompt",
       "questionId": "STG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG501.prompt.v1.mp3"
     },
     {
@@ -265,7 +265,7 @@
       "text": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
       "role": "model",
       "questionId": "STG501",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG501.model.v1.mp3"
     },
     {
@@ -273,7 +273,7 @@
       "text": "请把两张图片排好，讲讲拿杯子喝水。",
       "role": "prompt",
       "questionId": "STX101",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STX101.prompt.v1.mp3"
     },
     {
@@ -281,7 +281,7 @@
       "text": "小朋友拿起杯子，喝了一口水。",
       "role": "model",
       "questionId": "STX101",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STX101.model.v1.mp3"
     },
     {
@@ -289,7 +289,7 @@
       "text": "请把两张图片排好，讲讲拿毛巾擦手。",
       "role": "prompt",
       "questionId": "STG101",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG101.prompt.v1.mp3"
     },
     {
@@ -297,7 +297,7 @@
       "text": "小朋友拿起毛巾，擦干双手。",
       "role": "model",
       "questionId": "STG101",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG101.model.v1.mp3"
     },
     {
@@ -305,7 +305,7 @@
       "text": "请把图片排好，再讲一讲整理玩具。",
       "role": "prompt",
       "questionId": "STG201",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG201.prompt.v1.mp3"
     },
     {
@@ -313,7 +313,7 @@
       "text": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
       "role": "model",
       "questionId": "STG201",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG201.model.v1.mp3"
     },
     {
@@ -321,7 +321,7 @@
       "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
       "role": "prompt",
       "questionId": "STG401",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG401.prompt.v1.mp3"
     },
     {
@@ -329,7 +329,7 @@
       "text": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
       "role": "model",
       "questionId": "STG401",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG401.model.v1.mp3"
     },
     {
@@ -337,7 +337,7 @@
       "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
       "role": "prompt",
       "questionId": "LG301",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "listen.LG301.prompt.v1.mp3"
     },
     {
@@ -345,7 +345,7 @@
       "text": "小狗口渴了，它可能会做什么？",
       "role": "prompt",
       "questionId": "LG401",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "listen.LG401.prompt.v1.mp3"
     },
     {
@@ -353,7 +353,7 @@
       "text": "我们来聊一聊：想借别人的积木。",
       "role": "prompt",
       "questionId": "SG301",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG301.prompt.v1.mp3"
     },
     {
@@ -361,7 +361,7 @@
       "text": "我正在玩这些积木。",
       "role": "dialogue-system",
       "questionId": "SG301",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG301.turn1.v1.mp3"
     },
     {
@@ -369,7 +369,7 @@
       "text": "我还想玩一会儿，你愿意等一下吗？",
       "role": "dialogue-system",
       "questionId": "SG301",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG301.turn3.v1.mp3"
     },
     {
@@ -377,7 +377,7 @@
       "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
       "role": "prompt",
       "questionId": "SG401",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG401.prompt.v1.mp3"
     },
     {
@@ -385,7 +385,7 @@
       "text": "对方再说清楚以后，你可以怎么回应？",
       "role": "optional-followup",
       "questionId": "SG401",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "speak.SG401.followup1.v1.mp3"
     },
     {
@@ -393,7 +393,7 @@
       "text": "请把图片排好，再讲一讲种菜苗。",
       "role": "prompt",
       "questionId": "STG001",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG001.prompt.v1.mp3"
     },
     {
@@ -401,7 +401,7 @@
       "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
       "role": "model",
       "questionId": "STG001",
-      "availability": "missing",
+      "availability": "delivered",
       "targetFile": "story.STG001.model.v1.mp3"
     }
   ],
@@ -775,5 +775,6 @@
       "scene": "许多天后长出菜苗"
     }
   ],
-  "existingCandidateSource": "content/task-delivery/05-generalization/story.json"
+  "existingCandidateSource": "content/task-delivery/05-generalization/story.json",
+  "delivery": "content/audio-deliveries/2026-11-15/batch.json"
 }

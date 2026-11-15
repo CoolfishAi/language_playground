@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "deliveryDate": "2026-11-15",
+  "source": "User-delivered Doubao WAV archive",
+  "provider": "doubao",
+  "model": null,
+  "providerVoiceId": null,
+  "speed": null,
+  "generatedAt": null,
+  "generatedDate": null,
+  "voiceSelection": "content/audio-deliveries/2026-11-13/voice-selection.json",
+  "voiceSelectionSha256": "3f6ad9299bec3d97b9bedf58265d5af04f3c089a10037467c7c22690fb698912",
+  "archive": {
+    "file": "public/assets/audio/audio-wav-missing-31.zip",
+    "sha256": "a1ddc952e6c0eeffda231f232b3cc6b0da53fd09e44f5370f34038d2891c9e38"
+  },
+  "conversion": {
+    "format": "mp3",
+    "sampleRate": 44100,
+    "channels": 1,
+    "bitRateKbps": 96,
+    "sourceBytesPreserved": true,
+    "normalizedWavHeadersInIgnoredCacheOnly": true,
+    "trimmed": false,
+    "speedChanged": false
+  },
+  "voiceReferences": [
+    "listen.L001.prompt.v1",
+    "listen.L019.prompt.v1",
+    "speak.S001.prompt.v1",
+    "speak.S020.turn3.v1",
+    "story.ST002.model.v1",
+    "common.encourage.v1"
+  ],
+  "imported": [
+    {
+      "key": "listen.LG301.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+      "sha256": "0a28bdced0481793d975d1bd31a0cf9bc1b229aee0fff220b0a6a208a7f15e7e",
+      "requestHash": "df22d1d37a971700c3a0bbaedabf0bc45ef93db1de90f0929c328b4592cb0e3f",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "listen.LG401.prompt.v1",
+      "text": "小狗口渴了，它可能会做什么？",
+      "sha256": "dd3def3a77f8303b854466d4a77863dee42d3437140a253c2e00b9648526244d",
+      "requestHash": "5a46ff9a8e4bcd621ca599682500f7ada36ed78167e903a6deb66b02b7a7a07d",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "listen.LG501.prompt.v1",
+      "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+      "sha256": "f602e1c9144c184c78811da4989e9a19ca33766022745bbfb1b0931d0104361e",
+      "requestHash": "4a59c727a4c93b595e611e3d6ca6c41896987dfbd73f832b344ff110f02b73e2",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "listen.LX501.prompt.v1",
+      "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+      "sha256": "78573697a7957e6f4eaa344761552661949cca5253eac21738c7c384bea661ff",
+      "requestHash": "8012b9691b62a2bd80fe8e9a3307db69933ec4ed04d0e5f15d20e6b3057e0926",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG301.prompt.v1",
+      "text": "我们来聊一聊：想借别人的积木。",
+      "sha256": "b85592beb3c50ff083e9aabd61d86f991265f7d24f634f76e4f64964e669f31c",
+      "requestHash": "656ffb893a410a61cda6f4bef533ce86f3dd0e505e2bfdfa3a8cc0edcacdac18",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG301.turn1.v1",
+      "text": "我正在玩这些积木。",
+      "sha256": "4697ef8dfbc30a1816cb10f28c448611a64f2022f0f2e72054885d7924b0b783",
+      "requestHash": "4f038204a27bd7ecb42d910df3e59c3999020fa361aeaf5b08fd0f531c324c8b",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG301.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "sha256": "7cb5aa086ec07f6a2a13782df954a768db6222f6f3836281f2ea97fa2f2fe7fe",
+      "requestHash": "0ff7190f95501a5c84f2065861c9c824ab950f4df41dbc209532a8575ef9dea1",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG401.followup1.v1",
+      "text": "对方再说清楚以后，你可以怎么回应？",
+      "sha256": "ee6268265a4e4a0c191518b60210855374bbf8486ed152d44980bb948ee3950c",
+      "requestHash": "42b0b6dc619ae69fe31bf36ea60bc3ab1dfdfc67c5a104a4db381b5d1ccd12a8",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG401.prompt.v1",
+      "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+      "sha256": "d2d0e0ada28328cf3d8623d35218d8392839bad46552f5fef110deeaacd618a0",
+      "requestHash": "8e895944df4ff012095d151af7babb2129cba4490b5db3d65708a1bde7079d64",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG501.prompt.v1",
+      "text": "我们来商量怎样一起玩橡皮泥。",
+      "sha256": "77f85d4951e0dd5cb65c96f6ced3d81683fa95c080bf3355b31015b848ef91c5",
+      "requestHash": "ef1c6e4ec2e51e46457522f4dba006fc8bb942392df0d8e82f2719b7fecd3394",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG501.turn1.v1",
+      "text": "这里只有一盒橡皮泥，我们都想用。",
+      "sha256": "9383e3b59e4afc3239debf5f86d7b4828db0d7af9a2af2d15c28f87083a0ca03",
+      "requestHash": "2c0ca00847e7c094a355ef18d2f83b82e0f13f2400b860e61081d79a10cc8dfe",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG501.turn3.v1",
+      "text": "我想先用小兔模具，你还想用哪个？",
+      "sha256": "672b6f088c7d4df6e3ef7fd7bd304bcca93fefac6f15a5820e0473b1725cca45",
+      "requestHash": "2d916aded5e194e5025356784b38790b41b3253923a7478a80d316ddf482db6c",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SG501.turn5.v1",
+      "text": "如果我们想用同一个模具，可以怎么安排？",
+      "sha256": "19f401250670aaa5c9d2eb459532889e4b1d8d5c2a8bcf398372ad8a0d0164e3",
+      "requestHash": "2fa1d9b27b8e458ad281f1f2acbedb61ad7c069a031f74e7457919dd74f633ab",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SX501.prompt.v1",
+      "text": "我们来商量怎样一起画画。",
+      "sha256": "483ea7d5ba240c9956649320b4884fd76bfd0b2ab81aecfaa40291e6769f8b8c",
+      "requestHash": "fa2ecac918dcb628a48add7125787596810b6afc9a754f9961262fa17a72cd6d",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SX501.turn1.v1",
+      "text": "这里只有一盒彩笔，我们都想用。",
+      "sha256": "ab61ab7b313e5797d96abbc8759adc6db4c106882d741d8ead9b74723178c09a",
+      "requestHash": "ecd73d16f8cfe01a5c038f96280f0efa24decffc151ccbcf53004a102704a6d0",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SX501.turn3.v1",
+      "text": "我想先用红色，你还想用什么颜色？",
+      "sha256": "3aa77b48f8757ca1cd6f2310f6cce8685ab462d270d3403f25a984f989f64fdc",
+      "requestHash": "5f38a81042089f5b20f88d2adb0cb18a101647161034523fa01cfc4591385f65",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "speak.SX501.turn5.v1",
+      "text": "如果我们想用同一种颜色，可以怎么安排？",
+      "sha256": "1da31a7a8b04b624a4eaa4b7b2496fc02d116d3dfe4bfaab89091175d5b9a142",
+      "requestHash": "2d2e9a9c1138132bd001a675cef89a65e99bc68cab534a03489b7bf97e65fcaa",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG001.model.v1",
+      "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+      "sha256": "32b94e65e1db2ee7954a621fe64f1e309d2c4a23f102ad8e6d0f8df720a11087",
+      "requestHash": "d715445373c2a7050177b6722d2af0c763b1d72cd4266fa2881c849284b7dde4",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG001.prompt.v1",
+      "text": "请把图片排好，再讲一讲种菜苗。",
+      "sha256": "5c1cb89036dd746d271765a0822ec65261bd57018188297c987ed93a207625e1",
+      "requestHash": "57d8c88f4b8b5ad16e4dc92bfb587099f937d2d23a9ab44a4b27bdc359d40575",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG101.model.v1",
+      "text": "小朋友拿起毛巾，擦干双手。",
+      "sha256": "cbf69b3c04b867d24e580989435f9e9bacfac19a073b5310118450e5d8f12d90",
+      "requestHash": "529ac810a06bc0fe60b382cb15d8982e06a1cf8fcc72746c6051964f833535f6",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+      "sha256": "2f5bf9003f61fae3fcaa743c22242e41b20f19eb8bab1f9bd75350ec97de4847",
+      "requestHash": "c6c6093bcb7675d3ee164ff448712720eb81a697aa9f9f744adc6938b305df9d",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG201.model.v1",
+      "text": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+      "sha256": "2616022775eccec5ac8569e3eb454b8ed38e8941a08076eefbc116509f54d112",
+      "requestHash": "dfc51c87fe452121ef8eaa5c5c6eb6a6cd0185dfcf5a82ab3a435c2130eaf203",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG201.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理玩具。",
+      "sha256": "bf476221af3d485587453edb138d8d15b328172021d13bbcc5c3aba9bd9d4f78",
+      "requestHash": "fa2ae36e19032e7c38650125b9ea1e2edb15a59276c6722a6b268c013ef727aa",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG401.model.v1",
+      "text": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+      "sha256": "109fa61ab03a2eae17a16213bbca77ec150be46db23c3d454a75a1230fdb839d",
+      "requestHash": "81e70733f85ea96d84353f0199b4dd29957481e7256e25bec4e90f0bb04a622a",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG401.prompt.v1",
+      "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+      "sha256": "6983f7dc135273d149d584a89982baf0de69716057a2940873e526c0d77f53e5",
+      "requestHash": "eacb1105fe4a6f1aa78de28e57311a293f3d4ac53217df4fad7c841c278a507d",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG501.model.v1",
+      "text": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+      "sha256": "5b1e2dbfc30d4216183d343b11bfe4148f055ff7a816f2aaa25257b930b80bb0",
+      "requestHash": "6752dddfad2dee46c0f5038f0c83330d9295bc941907ee66ad8a247ebe30fdbb",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STG501.prompt.v1",
+      "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+      "sha256": "71aa9ef965372ff37bc4b81b7f29078c931dcc4c1e3bc7981187b24f39b7ae70",
+      "requestHash": "bfb1cdff3e3c925cd21ea4296a920e9075f6e117dacbf3f5151dd31a1d7d585b",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STX101.model.v1",
+      "text": "小朋友拿起杯子，喝了一口水。",
+      "sha256": "45889524c50f29137c6245e5e6bf9d8079afffa20e4719d49a5100fd2ad0494d",
+      "requestHash": "c51d3dab369ac1df00a574845e209d61903b8d5b908de18924f1c0d88e751a89",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STX101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿杯子喝水。",
+      "sha256": "c2b17d5829b038da0ec979c4efcaa65933b56cf0581eabbb98aaba1d01ea0a0e",
+      "requestHash": "9313eeb882874ff6257ea18ea39a95211adc91fe19f451ac85f115791dbe4cc1",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STX501.model.v1",
+      "text": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+      "sha256": "1011a128383794da41ac844bf3245c52d2d73d8dbdde924e09a1c3de9b9f8bbe",
+      "requestHash": "c10e5206ce6cf05923e0767d8279896ae9d736dbf4e57d20b01a0f66a7faa6f3",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    },
+    {
+      "key": "story.STX501.prompt.v1",
+      "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+      "sha256": "ef812b6095f0b29a08c919438010b9f9817e6f5503ff3e3242fce5d704556b75",
+      "requestHash": "89b966aa929cbe698f79f2de682369a8220e1682c002ad6558b373c2266069a0",
+      "voiceId": "sample-set:219ad0116ceb06270ec77ac90b8a34713d967923f86882a078d885187413a4c0"
+    }
+  ],
+  "deliveryManifests": [
+    {
+      "file": "content/audio-deliveries/2026-11-15/delivery-manifest.json",
+      "sha256": "95cd6968aa3ce56625d072dba4d70303fad38b491d6a16eea3939e5acc71ea69"
+    },
+    {
+      "file": "content/audio-deliveries/2026-11-15/delivery-manifest.csv",
+      "sha256": "b996398d441b46c540fb76b2d2d53c9caf0bcaff213b795406609b5c89c8e2d7"
+    }
+  ]
+}

@@ -340,6 +340,46 @@
     "type": "picture_select"
   },
   {
+    "id": "LX501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 5,
+    "mode": "teaching",
+    "skillId": "two_step_sequence",
+    "type": "instruction_parent_confirm"
+  },
+  {
+    "id": "LG501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 5,
+    "mode": "generalization",
+    "skillId": "two_step_sequence",
+    "type": "instruction_parent_confirm"
+  },
+  {
+    "id": "LG301",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 3,
+    "mode": "generalization",
+    "skillId": "two_step_sequence",
+    "type": "sequence_select"
+  },
+  {
+    "id": "LG401",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "listen",
+    "difficulty": 4,
+    "mode": "generalization",
+    "skillId": "cause_effect",
+    "type": "picture_select"
+  },
+  {
     "id": "S001",
     "version": 2,
     "status": "draft",
@@ -600,6 +640,46 @@
     "type": "sentence_expansion"
   },
   {
+    "id": "SX501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 5,
+    "mode": "teaching",
+    "skillId": "turn_taking",
+    "type": "dialogue"
+  },
+  {
+    "id": "SG501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 5,
+    "mode": "generalization",
+    "skillId": "turn_taking",
+    "type": "dialogue"
+  },
+  {
+    "id": "SG301",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 3,
+    "mode": "generalization",
+    "skillId": "turn_taking",
+    "type": "dialogue"
+  },
+  {
+    "id": "SG401",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "speak",
+    "difficulty": 4,
+    "mode": "generalization",
+    "skillId": "reason_and_repair",
+    "type": "question_answer"
+  },
+  {
     "id": "ST001",
     "version": 3,
     "status": "draft",
@@ -728,5 +808,75 @@
     "mode": "teaching",
     "skillId": "experience_narrative",
     "type": "story_recall"
+  },
+  {
+    "id": "STX501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 5,
+    "mode": "teaching",
+    "skillId": "problem_solution",
+    "type": "picture_order"
+  },
+  {
+    "id": "STG501",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 5,
+    "mode": "generalization",
+    "skillId": "problem_solution",
+    "type": "picture_order"
+  },
+  {
+    "id": "STX101",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 1,
+    "mode": "teaching",
+    "skillId": "daily_sequence",
+    "type": "picture_order"
+  },
+  {
+    "id": "STG101",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 1,
+    "mode": "generalization",
+    "skillId": "daily_sequence",
+    "type": "picture_order"
+  },
+  {
+    "id": "STG201",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 2,
+    "mode": "generalization",
+    "skillId": "daily_sequence",
+    "type": "picture_order"
+  },
+  {
+    "id": "STG401",
+    "version": 1,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 4,
+    "mode": "generalization",
+    "skillId": "social_narrative",
+    "type": "picture_order"
+  },
+  {
+    "id": "STG001",
+    "version": 2,
+    "status": "draft",
+    "moduleId": "story",
+    "difficulty": 3,
+    "mode": "generalization",
+    "skillId": "cause_sequence",
+    "type": "picture_order"
   }
 ]

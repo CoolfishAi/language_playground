@@ -1568,6 +1568,399 @@
       "sourceSvg": "/assets/images/stg001-garden-4-source-v1.svg",
       "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FINAL FRAME: MANY DAYS LATER, rows of small healthy leafy VEGETABLE SEEDLINGS have emerged in the same ground-level bed. The same girl crouches on the LEFT and looks at the little seedlings with a gentle pleased expression, hands relaxed near her knees, not actively sowing, digging or watering. Show three modest tidy rows of small green broad-leaf seedlings, not flowers, not mature vegetables. The pale-blue watering can rests unused on far-right grass and the small trowel rests on the left grass. Subtly fresh morning light suggests a later day, but no symbols or magic. Growth is gradual over days, never an instant watering effect.",
       "sha256": "2ac07a47a5f7af4dfcff63c50a639cc93581c89844abefb69567397d5daa852f"
+    },
+    {
+      "key": "listen.LX501.scene.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LX501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 children's picture-book illustration, not a contact sheet. Reference image is ONLY the canonical girl's identity and gouache style. Keep this exact 6-year-old girl: dark brown low twin pigtails, mint hair ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Scene: 家中低桌边，女孩与妈妈，桌上只有蓝、红两块大小相近积木和一个空盒；两块积木还在桌上，尚未放到盒子旁或交给妈妈。妈妈深棕低马尾，淡紫长袖、奶油长裤，站在桌子右侧陪伴。任务准备状态，不画完成答案。 Large readable subjects, simple room, full hands and relevant objects visible, gentle brown outlines, warm ivory paper and soft painted gouache texture, mint peach cream pale blue palette. No words, letters, numbers, arrows, speech bubbles, logos, watermark, panels, or answer marks.",
+      "sha256": "84d4d4e738de3f936248bec02bfc182796080156de2958f1e6d6d5aff45dac7a",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG501.scene.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Scene: 另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。",
+      "sha256": "8f338ef0c379d01408670a41910e26dafa163d2e800a7de25f295ce71fa25729",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "speak.SX501.scene.v1",
+      "src": "/assets/coverage-2026-11-15/speak.SX501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Scene: 家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。",
+      "sha256": "0d23ef73f5158fee672fa8f13013b5514beaadc18e0acd04ffdf49582b4f77a1",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "speak.SG501.scene.v1",
+      "src": "/assets/coverage-2026-11-15/speak.SG501.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO girls ONLY: mint tee pigtail canonical girl and pale blue tee bob-haired peer. No adults or other people. Both sit at different familiar home activity table preparing to play modeling clay. ONE open tray holds four clay tubs and exactly ONE pink rabbit mold and ONE blue fish mold. Both molds still in tray, neither child takes a mold, no completed allocation or grabbing.",
+      "sha256": "6ff86cbe5b0df36256c478a1c5c806baf3823bd63c75f3b293cae27f997acd12",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/speak.SX501.scene.v1.png"
+      ]
+    },
+    {
+      "key": "story.STX501.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and mother. Park with right-side roofed wooden gazebo, red-and-cream picnic blanket, wicker basket. Sunny before rain. Scene: 野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "ed911b63bf85124ebcf740bbb07ee317a1243abe312ff44e061e18a21cdda6f1",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STX501.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series setting/props continuity anchor; preserve those. Gentle light rain now, drops visible, wet darker patches on blanket; girl and mother look at rain. Basket still beside blanket. Scene: 野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "23497a85491b478bbabf9c8529a38c3464302b9b26b3b6a6bfd9a4a3e19c0648",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STX501.card3.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series continuity reference, preserve same clothes, props, setting. Girl points clearly to roofed gazebo at right while discussing shelter with mother; rain and wet picnic blanket still visible. Scene: 野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "b8e866fc4c71836d1fc014de2a600bcbb4da7e53693b976e0f8bc4176433f1ee",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STX501.card4.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO PEOPLE TOTAL: ONLY girl and mother as in image 2. There is NO father or peer in this story. Girl and mother INSIDE gazebo under roof with wicker basket and folded red-cream blanket, rain OUTSIDE; don't sit exposed in rain. Render just this single moment.",
+      "sha256": "955f2d722e327ad62841699c720e0e4a123d3c7db5fd60d705570541a0723eea",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STX501.card5.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX501.card5.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO PEOPLE TOTAL: ONLY girl and mother as in image 2. There is NO father or peer in this story. Rain STOPPED, girl and mother walk toward home carrying basket and folded blanket, gazebo behind, clear sky. Render just this single moment.",
+      "sha256": "77366793d9c10bfa96aa436c4ec940057f345891cc317c692fa3ba239e3de2f7",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG501.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and father, only girl wears small pale yellow backpack with empty side water-bottle pocket. Cream home entry with low wooden shoe bench. Scene: 出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "91ca8455e2e9771833933ca77e191fcd4b358087222e528c4344e95a2d8c7b06",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STG501.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series setting/props continuity anchor; preserve those. Girl has taken pale yellow backpack OFF and looks inside the clearly empty bottle side pocket; father nearby. No bottle yet. Scene: 出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "6eeb09e4f88f08fbc37a9d39c21a2a34909659f1ca8f91bb27ec865febe1329e",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG501.card3.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series continuity reference, preserve same clothes, props, setting. Girl looks at father and explains missing bottle; father crouches at her eye level listening; yellow backpack nearby. Scene: 出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "7f7969319d75d8976d1df4f3115ccccfb26602ef20c2c1750596c32372767d7c",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG501.card4.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO people: girl and father. Inside same home, girl and father put a plain empty light blue plastic water bottle into yellow backpack's side pocket. Scene: 出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "d5e796416ae135e219cf2b2a353b618ca0640330731c7507fa4cc1fc4831a439",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG501.card5.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG501.card5.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO people: girl and father. Girl now wears SAME yellow backpack WITH light blue bottle visible in side pocket, walking outward with father. Scene: 出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "3791b4ad3f16dbc058b213b8e5958f432f6a4935dfe254c7400a859946de27aa",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STX101.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX101.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Low wooden table, single clear cup holding a little room-temperature water, simple mint living room. Scene: 拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "63ca02c5c7acd1fb6b4ddccfb0e84d680c7b5e4cd48ee1505ea0ec02f19f22a0",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STX101.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STX101.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl drinks a small sip from SAME clear cup, cup rim touches mouth. Same low table and room. Scene: 拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "300b1686499b48753d6c56aa950873026500d6209aea8143590b6313ec3188dd",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STX101.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG101.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG101.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Bathroom with mint wall, white basin at left and ONE yellow towel on low wooden rail at right. Water off, hands wet. Everyone fully dressed in everyday outfits. Scene: 拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "43e10dcfcb28bead2680a226f38f4096f2863f5d9a9c85879afcb093fee9c654",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STG101.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG101.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl holds SAME yellow towel away from rail and rubs both hands dry inside it; same mint bathroom, tap off. Fully dressed. Scene: 拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "18c1ec3ed716379e189082e6ff132cddd19c053889206421a7fd1492b90e1465",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG101.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG201.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Warm playroom, low cream 2-cubby shelf at right, empty rectangular wicker toy basket on floor, large safe red blue yellow blocks beside basket. Everyone fully dressed in everyday outfits. Scene: 整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "902c5abb8d7740f9e26f9e0f2e9f5c65dc09fefc46459e4185d95b391857e306",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STG201.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl puts one large block into basket, other blocks partly in basket, shelf right. Scene: 整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "16e99aa31d19f17e52850d295cff8e7d51246b93d021bbaae8aab771937135e2",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG201.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG201.card3.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG201.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl puts SAME basket now containing blocks into low shelf cubby, floor is tidy. Scene: 整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "6a53fa797e4c3543942d9322522d75f5452b0c8f8a91abf690273526c130b751",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG201.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG401.card1.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and peer only. Art table with a visibly torn single white drawing paper in peer's hands, spare intact paper stack at right, low bench nearby. Peer sad, girl approaches compassionately, no touching paper. Everyone fully dressed in everyday outfits. Scene: 画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "e540243e5cb1870b589a094c6643994d1f47ecca0381880a018c2cbb3162f023",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "story.STG401.card2.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO girls as in image 2. Girl gently asks what happened; peer points to her torn paper explaining. No forced smile; spare paper stays on right. Scene: 画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "629ba2dcc371a298c5be509d4f7ee7383e1d1343abd5dcd693094c3c86ab2627",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG401.card3.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO girls: mint-clad pigtail girl and pale-blue bob-haired peer. Both beside art table. Peer at LEFT holds torn paper close to chest. Mint girl at CENTER turns torso RIGHT and EXTENDS RIGHT ARM ALL THE WAY RIGHT; index finger ends immediately ABOVE the stack of INTACT clean paper on RIGHT side of table. She looks back at peer asking. Clearly point at NEW PAPER STACK, never at torn paper or peer. Same room/clothes as reference.",
+      "sha256": "971b7b6b500d097fca59cc4e1b37fe11d70e6eefe03492e1235adebe31ba79b6",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+      ]
+    },
+    {
+      "key": "story.STG401.card4.v1",
+      "src": "/assets/coverage-2026-11-15/story.STG401.card4.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly TWO girls only. Girl and sad peer sit quietly together on low bench, torn paper remains on art table. Comfortable neutral expressions, no forced smile. Scene: 画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+      "sha256": "a0e7fe72d36412c4bc33c14df972a2982eba7cceb5247fced4ca16de2996ca62",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG301.take.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.take.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Teddy golden brown red bow. Low wooden table left, empty wooden child chair right. Girl lifts teddy from table, teddy above table not over chair. Everyone fully dressed in everyday outfits. Scene: 拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。",
+      "sha256": "6824e35f01b8865e7bd2e5ace88e1a8fe7eeb25cbddb4ca255c0969308412831",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG301.chair.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.chair.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Teddy sitting ON chair seat with bottom supported by chair. Girl hands just releasing, visible gap between hands and teddy. Scene: 小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。",
+      "sha256": "8ed7706148b7715b310eb14053d874087a11dbd0e8b2bba7edf21fe0cbe6e9dd",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG301.takeChair.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.takeChair.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Girl actively LIFTS teddy UP FROM chair seat; teddy feet immediately above seat and girl's hands holding torso. Distinct from table lifting. Scene: 女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。",
+      "sha256": "4054c36c2908b4382f8a25580ad0d3ab2b45eabf3e11388a5e67420393cb7964",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG301.hold.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG301.hold.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Girl hugs teddy against chest, empty chair at right and empty table left. Scene: 女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。",
+      "sha256": "898c8206f40ec961cc788f9bb137eb27c558b0773aae65ac54e1e968fbb20387",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png",
+        "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG401.option1.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly ONE golden brown floppy-eared puppy with cream muzzle on pale sage grass, plain ivory background. Puppy drinks from shallow blue clean water bowl, clearly tongue at water, no people. Everyone fully dressed in everyday outfits. Scene: 小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+      "sha256": "0216fc6b74097db9f63f860a6197cd463843165d3952445cbfe0fadee718599f",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG401.option2.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option2.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "ONE landscape 4:3 gouache picture-book card. Match the reference dog's identity, palette, paper texture, pale sage grass and scale. No people, no writing, no symbols. Same single puppy curled asleep, eyes closed; no water bowl or ball. Render just this single moment.",
+      "sha256": "432c6e35afe8ea3f3895e7869b922d1442a690428d688ad041579787e35d99c6",
+      "referenceImages": [
+        "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png"
+      ]
+    },
+    {
+      "key": "listen.LG401.option3.v1",
+      "src": "/assets/coverage-2026-11-15/listen.LG401.option3.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "ONE landscape 4:3 gouache picture-book card. Match the reference dog's identity, palette, paper texture, pale sage grass and scale. No people, no writing, no symbols. Same single puppy playing with one red ball; awake, no water bowl. Render just this single moment.",
+      "sha256": "880c0523ee88778397622cd68e7a8739d9cf7dd70a39611d79aa8a8e5d643e9e",
+      "referenceImages": [
+        "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png"
+      ]
+    },
+    {
+      "key": "speak.SG301.scene.v1",
+      "src": "/assets/coverage-2026-11-15/speak.SG301.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and peer only. Peer playing large wooden building blocks, girl beside preparing to politely borrow, no grabbing. Scene: 室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。",
+      "sha256": "14c342fe1526b75f70dd18aeeb6881e98e8462a9e8f3078d9d367396a7c7cac4",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
+    },
+    {
+      "key": "speak.SG401.scene.v1",
+      "src": "/assets/coverage-2026-11-15/speak.SG401.scene.v1.png",
+      "width": 1448,
+      "height": 1086,
+      "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and mother only. Art table has exactly two paintbrushes with distinct red and blue handles; mother speaks naturally, girl asks attentively. No questions symbols. Scene: 家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。",
+      "sha256": "e1ea12fbfae1bde5e944b206710d494f66612cbeb56c6f9ea942d58562135672",
+      "referenceImages": [
+        "/assets/characters/child-girl-v1.png"
+      ]
     }
   ]
 }

@@ -1849,6 +1849,440 @@
         "url": "https://aka.doubaocdn.com/s/pJMGpB3Jnl",
         "durationMs": 4500
       }
+    },
+    {
+      "key": "listen.LG301.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+      "src": "/assets/demo-audio/listen.LG301.prompt.v1-a5a2751ae096-v1.mp3",
+      "sha256": "0a28bdced0481793d975d1bd31a0cf9bc1b229aee0fff220b0a6a208a7f15e7e",
+      "durationMs": 10000,
+      "source": {
+        "file": "/assets/audio/listen/listen.LG301.prompt.v1.wav",
+        "sha256": "a5a2751ae096ed65e2a0b03d1f0904b55984e7e835cd9f2465f6fac4372ae644",
+        "url": "https://aka.doubaocdn.com/s/r7nwsrdmbD",
+        "durationMs": 10000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "listen.LG401.prompt.v1",
+      "text": "小狗口渴了，它可能会做什么？",
+      "src": "/assets/demo-audio/listen.LG401.prompt.v1-f2f8131ebe1d-v1.mp3",
+      "sha256": "dd3def3a77f8303b854466d4a77863dee42d3437140a253c2e00b9648526244d",
+      "durationMs": 4800,
+      "source": {
+        "file": "/assets/audio/listen/listen.LG401.prompt.v1.wav",
+        "sha256": "f2f8131ebe1d42bb98d362be52903f41c0654d320e320b308b37ffe8aae58fe3",
+        "url": "https://aka.doubaocdn.com/s/evV4lsU7t3",
+        "durationMs": 4800,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "listen.LG501.prompt.v1",
+      "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+      "src": "/assets/demo-audio/listen.LG501.prompt.v1-2f164fcb5635-v1.mp3",
+      "sha256": "f602e1c9144c184c78811da4989e9a19ca33766022745bbfb1b0931d0104361e",
+      "durationMs": 12300,
+      "source": {
+        "file": "/assets/audio/listen/listen.LG501.prompt.v1.wav",
+        "sha256": "2f164fcb5635f01b3b5c0bda723d7b8fa21113ac7662f8248f8c15f85f26ed1c",
+        "url": "https://aka.doubaocdn.com/s/VwzSVb3Ky9",
+        "durationMs": 12300,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "listen.LX501.prompt.v1",
+      "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+      "src": "/assets/demo-audio/listen.LX501.prompt.v1-841483d397e1-v1.mp3",
+      "sha256": "78573697a7957e6f4eaa344761552661949cca5253eac21738c7c384bea661ff",
+      "durationMs": 14300,
+      "source": {
+        "file": "/assets/audio/listen/listen.LX501.prompt.v1.wav",
+        "sha256": "841483d397e11d0438a6c4208de864ce92953269119b1349e18b76b3f1f60628",
+        "url": "https://aka.doubaocdn.com/s/E2vIZmZzUE",
+        "durationMs": 14300,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG301.prompt.v1",
+      "text": "我们来聊一聊：想借别人的积木。",
+      "src": "/assets/demo-audio/speak.SG301.prompt.v1-79f30fa5aa40-v1.mp3",
+      "sha256": "b85592beb3c50ff083e9aabd61d86f991265f7d24f634f76e4f64964e669f31c",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG301.prompt.v1.wav",
+        "sha256": "79f30fa5aa4047f7eb471a7858156c1d123adbc528547b3c13d4850fbd7f0f87",
+        "url": "https://aka.doubaocdn.com/s/dBZWBH0H8t",
+        "durationMs": 4000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG301.turn1.v1",
+      "text": "我正在玩这些积木。",
+      "src": "/assets/demo-audio/speak.SG301.turn1.v1-b5092e189b00-v1.mp3",
+      "sha256": "4697ef8dfbc30a1816cb10f28c448611a64f2022f0f2e72054885d7924b0b783",
+      "durationMs": 3580,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG301.turn1.v1.wav",
+        "sha256": "b5092e189b00ec501fad57b961b7ff9bd08e3e98589e634d2e4f2fb3328afea8",
+        "url": "https://aka.doubaocdn.com/s/rVlVloPVnF",
+        "durationMs": 3580,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG301.turn3.v1",
+      "text": "我还想玩一会儿，你愿意等一下吗？",
+      "src": "/assets/demo-audio/speak.SG301.turn3.v1-f5945d573605-v1.mp3",
+      "sha256": "7cb5aa086ec07f6a2a13782df954a768db6222f6f3836281f2ea97fa2f2fe7fe",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG301.turn3.v1.wav",
+        "sha256": "f5945d573605a5c113b8e3422cce5a68aca473d2f9eb5dcf990a5111375eaa86",
+        "url": "https://aka.doubaocdn.com/s/hzVWFp75J4",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG401.followup1.v1",
+      "text": "对方再说清楚以后，你可以怎么回应？",
+      "src": "/assets/demo-audio/speak.SG401.followup1.v1-83288a72c302-v1.mp3",
+      "sha256": "ee6268265a4e4a0c191518b60210855374bbf8486ed152d44980bb948ee3950c",
+      "durationMs": 7500,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG401.followup1.v1.wav",
+        "sha256": "83288a72c3026485db2a4a50233acc409dedf99528f769a00532ba3fd3a8a4d4",
+        "url": "https://aka.doubaocdn.com/s/x17PJ1yuXn",
+        "durationMs": 7500,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG401.prompt.v1",
+      "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+      "src": "/assets/demo-audio/speak.SG401.prompt.v1-2fee05536174-v1.mp3",
+      "sha256": "d2d0e0ada28328cf3d8623d35218d8392839bad46552f5fef110deeaacd618a0",
+      "durationMs": 7000,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG401.prompt.v1.wav",
+        "sha256": "2fee055361748d23ecaf034dc35bb58388e143102435b3f592ba6cc8d50e2bb3",
+        "url": "https://aka.doubaocdn.com/s/bsmEe6Um66",
+        "durationMs": 7000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG501.prompt.v1",
+      "text": "我们来商量怎样一起玩橡皮泥。",
+      "src": "/assets/demo-audio/speak.SG501.prompt.v1-e3a4da6d595e-v1.mp3",
+      "sha256": "77f85d4951e0dd5cb65c96f6ced3d81683fa95c080bf3355b31015b848ef91c5",
+      "durationMs": 4400,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG501.prompt.v1.wav",
+        "sha256": "e3a4da6d595e72b0edc0fcfd8bc3f2f7b9295f2378aa549cf6b00456395ecdfa",
+        "url": "https://aka.doubaocdn.com/s/dKlUgOCQSX",
+        "durationMs": 4400,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG501.turn1.v1",
+      "text": "这里只有一盒橡皮泥，我们都想用。",
+      "src": "/assets/demo-audio/speak.SG501.turn1.v1-72781a1ae01c-v1.mp3",
+      "sha256": "9383e3b59e4afc3239debf5f86d7b4828db0d7af9a2af2d15c28f87083a0ca03",
+      "durationMs": 4500,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG501.turn1.v1.wav",
+        "sha256": "72781a1ae01c19b3cd40ac3dc5f33b402fb50b3b1890526bfd82b905fcc598ff",
+        "url": "https://aka.doubaocdn.com/s/jPtJqsN50g",
+        "durationMs": 4500,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG501.turn3.v1",
+      "text": "我想先用小兔模具，你还想用哪个？",
+      "src": "/assets/demo-audio/speak.SG501.turn3.v1-4f0553732cd3-v1.mp3",
+      "sha256": "672b6f088c7d4df6e3ef7fd7bd304bcca93fefac6f15a5820e0473b1725cca45",
+      "durationMs": 5900,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG501.turn3.v1.wav",
+        "sha256": "4f0553732cd384be2f4435512e29cd5df5af9374eeb385c83ad14b238f7dea2b",
+        "url": "https://aka.doubaocdn.com/s/hmnUzzgU2d",
+        "durationMs": 5900,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SG501.turn5.v1",
+      "text": "如果我们想用同一个模具，可以怎么安排？",
+      "src": "/assets/demo-audio/speak.SG501.turn5.v1-3dc99b6776a1-v1.mp3",
+      "sha256": "19f401250670aaa5c9d2eb459532889e4b1d8d5c2a8bcf398372ad8a0d0164e3",
+      "durationMs": 6800,
+      "source": {
+        "file": "/assets/audio/speak/speak.SG501.turn5.v1.wav",
+        "sha256": "3dc99b6776a1fb860646a18fe8a6bb3b422f0575f401c39feb08af6026980df0",
+        "url": "https://aka.doubaocdn.com/s/ekUd4PPolR",
+        "durationMs": 6800,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SX501.prompt.v1",
+      "text": "我们来商量怎样一起画画。",
+      "src": "/assets/demo-audio/speak.SX501.prompt.v1-8ae3c10f02b8-v1.mp3",
+      "sha256": "483ea7d5ba240c9956649320b4884fd76bfd0b2ab81aecfaa40291e6769f8b8c",
+      "durationMs": 3500,
+      "source": {
+        "file": "/assets/audio/speak/speak.SX501.prompt.v1.wav",
+        "sha256": "8ae3c10f02b8b896ecf7008dc4f3047339736b9c33fd0a00c170b7dcad533682",
+        "url": "https://aka.doubaocdn.com/s/BUHidGOj7P",
+        "durationMs": 3500,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SX501.turn1.v1",
+      "text": "这里只有一盒彩笔，我们都想用。",
+      "src": "/assets/demo-audio/speak.SX501.turn1.v1-8f5eb6748ee7-v1.mp3",
+      "sha256": "ab61ab7b313e5797d96abbc8759adc6db4c106882d741d8ead9b74723178c09a",
+      "durationMs": 3780,
+      "source": {
+        "file": "/assets/audio/speak/speak.SX501.turn1.v1.wav",
+        "sha256": "8f5eb6748ee7084e91fdf31688152b6ee2a27ffda16c8eb0d5bf495a5072ba00",
+        "url": "https://aka.doubaocdn.com/s/9mxwJZeuzp",
+        "durationMs": 3780,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SX501.turn3.v1",
+      "text": "我想先用红色，你还想用什么颜色？",
+      "src": "/assets/demo-audio/speak.SX501.turn3.v1-9b401cc49362-v1.mp3",
+      "sha256": "3aa77b48f8757ca1cd6f2310f6cce8685ab462d270d3403f25a984f989f64fdc",
+      "durationMs": 5900,
+      "source": {
+        "file": "/assets/audio/speak/speak.SX501.turn3.v1.wav",
+        "sha256": "9b401cc493626578c7934342cd0110ff5598e9873826ba12d6fc89d78d36a310",
+        "url": "https://aka.doubaocdn.com/s/1bK3QeYInz",
+        "durationMs": 5900,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "speak.SX501.turn5.v1",
+      "text": "如果我们想用同一种颜色，可以怎么安排？",
+      "src": "/assets/demo-audio/speak.SX501.turn5.v1-07fcf29312c7-v1.mp3",
+      "sha256": "1da31a7a8b04b624a4eaa4b7b2496fc02d116d3dfe4bfaab89091175d5b9a142",
+      "durationMs": 7900,
+      "source": {
+        "file": "/assets/audio/speak/speak.SX501.turn5.v1.wav",
+        "sha256": "07fcf29312c7cce6c0d0825e1e1a17a72026b69165c0c079da956d42d1c38e9c",
+        "url": "https://aka.doubaocdn.com/s/MIAHcTKVdN",
+        "durationMs": 7900,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG001.model.v1",
+      "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+      "src": "/assets/demo-audio/story.STG001.model.v1-1e32400b81f1-v1.mp3",
+      "sha256": "32b94e65e1db2ee7954a621fe64f1e309d2c4a23f102ad8e6d0f8df720a11087",
+      "durationMs": 9800,
+      "source": {
+        "file": "/assets/audio/story/story.STG001.model.v1.wav",
+        "sha256": "1e32400b81f1905b45cf1501976df8badbbda021493f2e831971f4806ad88804",
+        "url": "https://aka.doubaocdn.com/s/X6yNyH7Urz",
+        "durationMs": 9800,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG001.prompt.v1",
+      "text": "请把图片排好，再讲一讲种菜苗。",
+      "src": "/assets/demo-audio/story.STG001.prompt.v1-6a1688c21e3a-v1.mp3",
+      "sha256": "5c1cb89036dd746d271765a0822ec65261bd57018188297c987ed93a207625e1",
+      "durationMs": 4300,
+      "source": {
+        "file": "/assets/audio/story/story.STG001.prompt.v1.wav",
+        "sha256": "6a1688c21e3a16d47a104cb3040cbe412f6b26b40141a991fcb50b7078b28663",
+        "url": "https://aka.doubaocdn.com/s/QMpGf8VjoM",
+        "durationMs": 4300,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG101.model.v1",
+      "text": "小朋友拿起毛巾，擦干双手。",
+      "src": "/assets/demo-audio/story.STG101.model.v1-6e736ddc6b44-v1.mp3",
+      "sha256": "cbf69b3c04b867d24e580989435f9e9bacfac19a073b5310118450e5d8f12d90",
+      "durationMs": 3580,
+      "source": {
+        "file": "/assets/audio/story/story.STG101.model.v1.wav",
+        "sha256": "6e736ddc6b4426f3327042bb70c4276293cacdfaf885ac668727edc4ef9d7da9",
+        "url": "https://aka.doubaocdn.com/s/ZA6JWZOY5Z",
+        "durationMs": 3580,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+      "src": "/assets/demo-audio/story.STG101.prompt.v1-def642c0a847-v1.mp3",
+      "sha256": "2f5bf9003f61fae3fcaa743c22242e41b20f19eb8bab1f9bd75350ec97de4847",
+      "durationMs": 5500,
+      "source": {
+        "file": "/assets/audio/story/story.STG101.prompt.v1.wav",
+        "sha256": "def642c0a847a6a292aa315e9a00c11ddea871eb3a62c2450b55d3bcb21954a4",
+        "url": "https://aka.doubaocdn.com/s/8ZHEJMCIEx",
+        "durationMs": 5500,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG201.model.v1",
+      "text": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+      "src": "/assets/demo-audio/story.STG201.model.v1-24360cbea31c-v1.mp3",
+      "sha256": "2616022775eccec5ac8569e3eb454b8ed38e8941a08076eefbc116509f54d112",
+      "durationMs": 9800,
+      "source": {
+        "file": "/assets/audio/story/story.STG201.model.v1.wav",
+        "sha256": "24360cbea31ca9db50a37fb59c29980abb91378c40ef480e76644de64eec44fb",
+        "url": "https://aka.doubaocdn.com/s/8jdwOA4I2E",
+        "durationMs": 9800,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG201.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理玩具。",
+      "src": "/assets/demo-audio/story.STG201.prompt.v1-60e30318654d-v1.mp3",
+      "sha256": "bf476221af3d485587453edb138d8d15b328172021d13bbcc5c3aba9bd9d4f78",
+      "durationMs": 6300,
+      "source": {
+        "file": "/assets/audio/story/story.STG201.prompt.v1.wav",
+        "sha256": "60e30318654d9eddadfc760b1b6027c35faad53c5cc6a5fc8943ff38fd84ad0d",
+        "url": "https://aka.doubaocdn.com/s/Ctaz6Vt3R6",
+        "durationMs": 6300,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG401.model.v1",
+      "text": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+      "src": "/assets/demo-audio/story.STG401.model.v1-226cbcb6eff5-v1.mp3",
+      "sha256": "109fa61ab03a2eae17a16213bbca77ec150be46db23c3d454a75a1230fdb839d",
+      "durationMs": 20200,
+      "source": {
+        "file": "/assets/audio/story/story.STG401.model.v1.wav",
+        "sha256": "226cbcb6eff5c3f13f8b86652c10130f8c6c9f176427a6b20ea5fa57e720a8f5",
+        "url": "https://aka.doubaocdn.com/s/bFMIIhn5UU",
+        "durationMs": 20200,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG401.prompt.v1",
+      "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+      "src": "/assets/demo-audio/story.STG401.prompt.v1-1f13d4435556-v1.mp3",
+      "sha256": "6983f7dc135273d149d584a89982baf0de69716057a2940873e526c0d77f53e5",
+      "durationMs": 6500,
+      "source": {
+        "file": "/assets/audio/story/story.STG401.prompt.v1.wav",
+        "sha256": "1f13d44355562831e8848081ab08d106362c6d41ee0df8cfda12f98dafcdbfa9",
+        "url": "https://aka.doubaocdn.com/s/cSThqBKtsg",
+        "durationMs": 6500,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG501.model.v1",
+      "text": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+      "src": "/assets/demo-audio/story.STG501.model.v1-65e8801f19ad-v1.mp3",
+      "sha256": "5b1e2dbfc30d4216183d343b11bfe4148f055ff7a816f2aaa25257b930b80bb0",
+      "durationMs": 17000,
+      "source": {
+        "file": "/assets/audio/story/story.STG501.model.v1.wav",
+        "sha256": "65e8801f19add62ff17fc6886babfa5d91f78454ea486e7441e3e28770188cff",
+        "url": "https://aka.doubaocdn.com/s/YjoRViVmXp",
+        "durationMs": 17000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STG501.prompt.v1",
+      "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+      "src": "/assets/demo-audio/story.STG501.prompt.v1-26934d09e54a-v1.mp3",
+      "sha256": "71aa9ef965372ff37bc4b81b7f29078c931dcc4c1e3bc7981187b24f39b7ae70",
+      "durationMs": 9000,
+      "source": {
+        "file": "/assets/audio/story/story.STG501.prompt.v1.wav",
+        "sha256": "26934d09e54a27785c97117de25babcfc4932f5dcefb025b9c75836f371fdcc7",
+        "url": "https://aka.doubaocdn.com/s/p0qJPdpU2U",
+        "durationMs": 9000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STX101.model.v1",
+      "text": "小朋友拿起杯子，喝了一口水。",
+      "src": "/assets/demo-audio/story.STX101.model.v1-35370be5b8ad-v1.mp3",
+      "sha256": "45889524c50f29137c6245e5e6bf9d8079afffa20e4719d49a5100fd2ad0494d",
+      "durationMs": 4000,
+      "source": {
+        "file": "/assets/audio/story/story.STX101.model.v1.wav",
+        "sha256": "35370be5b8ad7f351c1faa44c0818d521d45c18dc61c14d7ea6c227b396fabfe",
+        "url": "https://aka.doubaocdn.com/s/fWgcmDCXSq",
+        "durationMs": 4000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STX101.prompt.v1",
+      "text": "请把两张图片排好，讲讲拿杯子喝水。",
+      "src": "/assets/demo-audio/story.STX101.prompt.v1-0e48c5beddd2-v1.mp3",
+      "sha256": "c2b17d5829b038da0ec979c4efcaa65933b56cf0581eabbb98aaba1d01ea0a0e",
+      "durationMs": 5000,
+      "source": {
+        "file": "/assets/audio/story/story.STX101.prompt.v1.wav",
+        "sha256": "0e48c5beddd2fbf87b788efd89694ca4768baebb05075ea748c89e4cd4ad9b30",
+        "url": "https://aka.doubaocdn.com/s/t9OSTOcUMu",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STX501.model.v1",
+      "text": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+      "src": "/assets/demo-audio/story.STX501.model.v1-79ad42aed91b-v1.mp3",
+      "sha256": "1011a128383794da41ac844bf3245c52d2d73d8dbdde924e09a1c3de9b9f8bbe",
+      "durationMs": 17000,
+      "source": {
+        "file": "/assets/audio/story/story.STX501.model.v1.wav",
+        "sha256": "79ad42aed91b9b767371cffd84adcad4006e5383285b4c0630faf232d1ba4082",
+        "url": "https://aka.doubaocdn.com/s/WUPrfVDdC8",
+        "durationMs": 17000,
+        "deliveryBatch": "2026-11-15"
+      }
+    },
+    {
+      "key": "story.STX501.prompt.v1",
+      "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+      "src": "/assets/demo-audio/story.STX501.prompt.v1-18ec86e2c8c0-v1.mp3",
+      "sha256": "ef812b6095f0b29a08c919438010b9f9817e6f5503ff3e3242fce5d704556b75",
+      "durationMs": 9800,
+      "source": {
+        "file": "/assets/audio/story/story.STX501.prompt.v1.wav",
+        "sha256": "18ec86e2c8c0fb9fe88433dab637bea76ec63316a21d13f0a17793cce13a4e19",
+        "url": "https://aka.doubaocdn.com/s/AtfuzJo9rk",
+        "durationMs": 9800,
+        "deliveryBatch": "2026-11-15"
+      }
     }
   ]
 }

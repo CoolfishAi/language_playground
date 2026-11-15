@@ -15,7 +15,7 @@ it('keeps all delivered formal audio as intact drafts with truthful source and s
  const manifest = manifestSchema.parse(rawManifest);
  const tasks = collectTasks(validateBank([...listen, ...speak, ...story]), [common.encouragement]);
  expect(Object.keys(manifest.audio).sort()).toEqual(tasks.map(task => task.key).sort());
- const provenanceSchema = z.object({ audioKey: z.string(), sha256: z.string(), source: z.literal('ai-generated-speech'), provider: z.literal('doubao'), voiceId: z.string(), providerVoiceId: z.null(), model: z.null(), speed: z.null(), generatedAt: z.null(), generatedDate: z.literal('2026-11-13'), audioReviewStatus: z.literal('pending'), voiceSelection: voiceSelectionSchema });
+ const provenanceSchema = z.object({ audioKey: z.string(), sha256: z.string(), source: z.enum(['ai-generated-speech', 'User-delivered Doubao WAV; local MP3 conversion 2026-11-15']), provider: z.literal('doubao'), voiceId: z.string(), providerVoiceId: z.null(), model: z.null(), speed: z.null(), generatedAt: z.null(), generatedDate: z.literal('2026-11-13').nullable(), audioReviewStatus: z.literal('pending'), voiceSelection: voiceSelectionSchema });
  const provenance = readdirSync('content/audio-import-receipts').filter(name => name.endsWith('.json')).map(name => provenanceSchema.parse(JSON.parse(readFileSync(`content/audio-import-receipts/${name}`, 'utf8'))));
  for (const task of tasks) {
   const item = manifest.audio[task.key];

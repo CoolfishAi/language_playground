@@ -4897,6 +4897,1097 @@
       "modelStory": "早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
       "modelAudioKey": "story.ST012.model.v1",
       "assessmentMode": "parent_review"
+    },
+    {
+      "id": "LX501",
+      "title": "整理积木再交给妈妈",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 5,
+      "mode": "teaching",
+      "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+      "prompt": {
+        "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+        "audioKey": "listen.LX501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先听一听有哪两个动作。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "留意第一个物品放在哪里，第二个交给谁。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需分别示范：把蓝色积木放在盒子旁边；把红色积木交给妈妈。然后请孩子再试；示范后不记独立完成。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "两个动作是否包含要求的对象和位置或接收者",
+          "重听或请求重述不自动算提示",
+          "不额外要求主动请求重述或固定句式"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "type": "instruction_parent_confirm",
+      "sceneImageKey": "listen.LX501.scene.v1",
+      "steps": [
+        "把蓝色积木放在盒子旁边",
+        "把红色积木交给妈妈"
+      ]
+    },
+    {
+      "id": "LG501",
+      "title": "整理小熊再交给爸爸",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 5,
+      "mode": "generalization",
+      "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+      "prompt": {
+        "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+        "audioKey": "listen.LG501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先听一听有哪两个动作。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "留意第一个物品放在哪里，第二个交给谁。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需分别示范：把小熊放在椅子旁边；把杯子交给爸爸。然后请孩子再试；示范后不记独立完成。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "两个动作是否包含要求的对象和位置或接收者",
+          "重听或请求重述不自动算提示",
+          "不额外要求主动请求重述或固定句式"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "LX501",
+      "type": "instruction_parent_confirm",
+      "sceneImageKey": "listen.LG501.scene.v1",
+      "steps": [
+        "把小熊放在椅子旁边",
+        "把杯子交给爸爸"
+      ]
+    },
+    {
+      "id": "SX501",
+      "title": "商量一起画画",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 5,
+      "mode": "teaching",
+      "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+      "prompt": {
+        "text": "我们来商量怎样一起画画。",
+        "audioKey": "speak.SX501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先说说你自己的想法。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "听听对方想用什么，再说说怎样安排。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：我们可以先各选一支，用完再换。。示例只是一种安排，再邀请孩子自己表达。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+        "exampleAnswers": [
+          "我们可以先各选一支，用完再换。",
+          "你先用红色，我等一下，也可以先用别的颜色。"
+        ],
+        "observationPoints": [
+          "是否表达自己的需要",
+          "是否回应对方的具体意思",
+          "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "sceneImageKey": "speak.SX501.scene.v1",
+      "followUpQuestions": [],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "这里只有一盒彩笔，我们都想用。",
+          "audioKey": "speak.SX501.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "表达自己想怎样使用彩笔",
+          "exampleAnswers": [
+            "我们可以先各选一支，用完再换。"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我想先用红色，你还想用什么颜色？",
+          "audioKey": "speak.SX501.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方选色并表达自己的选择",
+          "exampleAnswers": []
+        },
+        {
+          "role": "system",
+          "text": "如果我们想用同一种颜色，可以怎么安排？",
+          "audioKey": "speak.SX501.turn5.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "针对同色需求提出安排",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "SG501",
+      "title": "商量一起玩橡皮泥",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 5,
+      "mode": "generalization",
+      "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+      "prompt": {
+        "text": "我们来商量怎样一起玩橡皮泥。",
+        "audioKey": "speak.SG501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先说说你自己的想法。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "听听对方想用什么，再说说怎样安排。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：我们可以先各用一个模具，用完再交换。。示例只是一种安排，再邀请孩子自己表达。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+        "exampleAnswers": [
+          "我们可以先各用一个模具，用完再交换。",
+          "你先用小兔的，我先用小鱼的。"
+        ],
+        "observationPoints": [
+          "是否表达自己的需要",
+          "是否回应对方的具体意思",
+          "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "SX501",
+      "sceneImageKey": "speak.SG501.scene.v1",
+      "followUpQuestions": [],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "这里只有一盒橡皮泥，我们都想用。",
+          "audioKey": "speak.SG501.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "表达自己想怎样一起使用材料",
+          "exampleAnswers": [
+            "我们可以先各用一个模具，用完再交换。"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我想先用小兔模具，你还想用哪个？",
+          "audioKey": "speak.SG501.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应同伴并表达选择",
+          "exampleAnswers": []
+        },
+        {
+          "role": "system",
+          "text": "如果我们想用同一个模具，可以怎么安排？",
+          "audioKey": "speak.SG501.turn5.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "针对同一模具的需求提出安排",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "STX501",
+      "title": "野餐遇到小雨",
+      "moduleId": "story",
+      "skillId": "problem_solution",
+      "difficulty": 5,
+      "mode": "teaching",
+      "objective": "联系起因、遇到的问题、办法和结果讲述完整事件",
+      "prompt": {
+        "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+        "audioKey": "story.STX501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 不做真实淋雨或雷雨模拟；图中家长始终同行。讲出问题、一个合理办法和结果即可，允许讨论其他安全办法，示范不是唯一方案。",
+        "exampleAnswers": [
+          "他们想野餐，可是下雨了，就一起去亭子里等雨停，最后回家了。"
+        ],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STX501.card1.v1",
+          "description": "家长和小朋友铺好野餐垫准备野餐"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STX501.card2.v1",
+          "description": "开始落小雨，大家看到野餐垫被淋湿"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.STX501.card3.v1",
+          "description": "小朋友指向近旁的有顶凉亭，和家长商量去避雨"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.STX501.card4.v1",
+          "description": "全家把物品带进凉亭，在屋顶下休息"
+        },
+        {
+          "id": "card5",
+          "imageKey": "story.STX501.card5.v1",
+          "description": "雨停后全家收好物品，和家长一起回家"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4",
+            "card5"
+          ]
+        ]
+      },
+      "modelStory": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+      "modelAudioKey": "story.STX501.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STG501",
+      "title": "出门发现忘带水杯",
+      "moduleId": "story",
+      "skillId": "problem_solution",
+      "difficulty": 5,
+      "mode": "generalization",
+      "objective": "在不同生活场景中联系问题、表达求助、解决办法和结果",
+      "prompt": {
+        "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+        "audioKey": "story.STG501.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 不要求孩子独自外出或折返；爸爸全程陪伴。可以说忘了杯子、回去拿、检查后再走，不要求复述所有细节。",
+        "exampleAnswers": [
+          "忘带水杯了，先告诉爸爸，一起回家拿，再检查书包出门。"
+        ],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "STX501",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STG501.card1.v1",
+          "description": "小朋友和爸爸背好书包走到家门口"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STG501.card2.v1",
+          "description": "小朋友查看书包里空着的水杯位置，发现没带水杯"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.STG501.card3.v1",
+          "description": "小朋友告诉爸爸忘带水杯，爸爸蹲下来听"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.STG501.card4.v1",
+          "description": "小朋友和爸爸一起回家，把空塑料水杯放进书包"
+        },
+        {
+          "id": "card5",
+          "imageKey": "story.STG501.card5.v1",
+          "description": "小朋友检查书包，和爸爸再次出门"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4",
+            "card5"
+          ]
+        ]
+      },
+      "modelStory": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+      "modelAudioKey": "story.STG501.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STX101",
+      "title": "拿杯子喝水",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 1,
+      "mode": "teaching",
+      "objective": "用两个直观事件练习先后，可用词组表达，不要求完整长句",
+      "prompt": {
+        "text": "请把两张图片排好，讲讲拿杯子喝水。",
+        "audioKey": "story.STX101.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STX101.card1.v1",
+          "description": "小朋友在桌边拿起装少量常温水的杯子"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STX101.card2.v1",
+          "description": "同一小朋友用同一杯子喝一小口水"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2"
+          ]
+        ]
+      },
+      "modelStory": "小朋友拿起杯子，喝了一口水。",
+      "modelAudioKey": "story.STX101.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STG101",
+      "title": "拿毛巾擦手",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 1,
+      "mode": "generalization",
+      "objective": "在新的两步生活场景中表达先拿取、后使用的顺序",
+      "prompt": {
+        "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+        "audioKey": "story.STG101.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "STX101",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STG101.card1.v1",
+          "description": "小朋友洗完手，在毛巾架旁拿起一条小毛巾"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STG101.card2.v1",
+          "description": "同一小朋友用同一条毛巾擦干双手"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2"
+          ]
+        ]
+      },
+      "modelStory": "小朋友拿起毛巾，擦干双手。",
+      "modelAudioKey": "story.STG101.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STG201",
+      "title": "整理玩具",
+      "moduleId": "story",
+      "skillId": "daily_sequence",
+      "difficulty": 2,
+      "mode": "generalization",
+      "objective": "在新的三步日常场景中排列准备、整理、完成的事件并讲述",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲整理玩具。",
+        "audioKey": "story.STG201.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "ST003",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STG201.card1.v1",
+          "description": "小朋友把空玩具篮放到散落的安全大颗粒积木旁"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STG201.card2.v1",
+          "description": "小朋友把积木逐个放进同一玩具篮"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.STG201.card3.v1",
+          "description": "小朋友把装好积木的篮子放回低矮收纳格"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3"
+          ]
+        ]
+      },
+      "modelStory": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+      "modelAudioKey": "story.STG201.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "STG401",
+      "title": "画纸破了以后",
+      "moduleId": "story",
+      "skillId": "social_narrative",
+      "difficulty": 4,
+      "mode": "generalization",
+      "objective": "在新的情绪场景中讲出发生的事情、倾听和尊重对方选择",
+      "prompt": {
+        "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+        "audioKey": "story.STG401.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "看看开始发生了什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "后来发生了什么，和前面的事情有什么关系？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以按需用题目的参考故事示范，再请孩子用自己的话讲；不要求逐字相同。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 朋友可以暂时难过、想休息或拒绝一起画，不以马上开心作为完成条件；不要求孩子负责改变朋友情绪。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "排序和讲述分别需要什么帮助",
+          "是否讲出本题主要事件；不以句子长短或速度判断能力"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "ST010",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STG401.card1.v1",
+          "description": "朋友发现画纸破了，有些难过，小朋友走过来关心"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STG401.card2.v1",
+          "description": "小朋友先问朋友怎么了，朋友指着破纸说明"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.STG401.card3.v1",
+          "description": "小朋友听朋友说完，指向一旁的新纸，询问是否想换一张"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.STG401.card4.v1",
+          "description": "朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+      "modelAudioKey": "story.STG401.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
+    },
+    {
+      "id": "LG301",
+      "title": "先拿小熊再放到椅上",
+      "moduleId": "listen",
+      "skillId": "two_step_sequence",
+      "difficulty": 3,
+      "mode": "generalization",
+      "objective": "听懂两个连续动作及其先后，在另一套熟悉玩具场景中选择完整顺序",
+      "prompt": {
+        "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+        "audioKey": "listen.LG301.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "听一听先做哪件事。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看小熊先在哪里，后来放在哪里。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：先从桌上拿小熊，再放在椅子上。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否区分两个动作的先后",
+          "选整组图不代表已经执行真实动作"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "L019",
+      "type": "sequence_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "先拿小熊再放到椅上",
+          "frames": [
+            {
+              "imageKey": "listen.LG301.take.v1",
+              "description": "从低桌上拿起小熊"
+            },
+            {
+              "imageKey": "listen.LG301.chair.v1",
+              "description": "把小熊放在椅子上"
+            }
+          ]
+        },
+        {
+          "id": "option2",
+          "label": "先放到椅上再拿起",
+          "frames": [
+            {
+              "imageKey": "listen.LG301.chair.v1",
+              "description": "把小熊放在椅子上"
+            },
+            {
+              "imageKey": "listen.LG301.takeChair.v1",
+              "description": "从椅子上拿起小熊"
+            }
+          ]
+        },
+        {
+          "id": "option3",
+          "label": "拿起小熊后一直抱着",
+          "frames": [
+            {
+              "imageKey": "listen.LG301.take.v1",
+              "description": "从低桌上拿起小熊"
+            },
+            {
+              "imageKey": "listen.LG301.hold.v1",
+              "description": "拿着小熊没有放到椅子上"
+            }
+          ]
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "LG401",
+      "title": "小狗口渴了",
+      "moduleId": "listen",
+      "skillId": "cause_effect",
+      "difficulty": 4,
+      "mode": "generalization",
+      "objective": "联系口渴与喝水，在新的动物和需求场景中选择合理行为",
+      "prompt": {
+        "text": "小狗口渴了，它可能会做什么？",
+        "audioKey": "listen.LG401.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "想一想口渴的时候需要什么。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "看看哪张图能帮助小狗解渴。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需指着喝水图说：小狗口渴了，可以喝水。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [],
+        "observationPoints": [
+          "是否联系口渴与喝水",
+          "其他合理做法可讨论，机器只反馈预设图片选择"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "L026",
+      "type": "picture_select",
+      "options": [
+        {
+          "id": "option1",
+          "label": "小狗喝水",
+          "imageKey": "listen.LG401.option1.v1"
+        },
+        {
+          "id": "option2",
+          "label": "小狗睡觉",
+          "imageKey": "listen.LG401.option2.v1"
+        },
+        {
+          "id": "option3",
+          "label": "小狗玩球",
+          "imageKey": "listen.LG401.option3.v1"
+        }
+      ],
+      "acceptedOptionIds": [
+        "option1"
+      ]
+    },
+    {
+      "id": "SG301",
+      "title": "借用朋友的积木",
+      "moduleId": "speak",
+      "skillId": "turn_taking",
+      "difficulty": 3,
+      "mode": "generalization",
+      "objective": "在新玩具场景中提出借用并回应对方",
+      "prompt": {
+        "text": "我们来聊一聊：想借别人的积木。",
+        "audioKey": "speak.SG301.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "先说说你自己的想法。"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "听听对方想用什么，再说说怎样安排。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：你玩完以后可以借给我吗？。示例只是一种安排，再邀请孩子自己表达。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+        "exampleAnswers": [
+          "你玩完以后可以借给我吗？",
+          "那我先玩别的。"
+        ],
+        "observationPoints": [
+          "是否表达自己的需要",
+          "是否回应对方的具体意思",
+          "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "S020",
+      "sceneImageKey": "speak.SG301.scene.v1",
+      "followUpQuestions": [],
+      "assessmentMode": "parent_review",
+      "type": "dialogue",
+      "dialogueTurns": [
+        {
+          "role": "system",
+          "text": "我正在玩这些积木。",
+          "audioKey": "speak.SG301.turn1.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "提出借用的想法",
+          "exampleAnswers": [
+            "你玩完以后可以借给我吗？"
+          ]
+        },
+        {
+          "role": "system",
+          "text": "我还想玩一会儿，你愿意等一下吗？",
+          "audioKey": "speak.SG301.turn3.v1"
+        },
+        {
+          "role": "child",
+          "expectedIntent": "回应对方，表达愿意等待或其他合理安排",
+          "exampleAnswers": []
+        }
+      ]
+    },
+    {
+      "id": "SG401",
+      "title": "没听清要拿哪支画笔",
+      "moduleId": "speak",
+      "skillId": "reason_and_repair",
+      "difficulty": 4,
+      "mode": "generalization",
+      "objective": "在新的画画场景中表达没有听清并请求对方补充或重说",
+      "prompt": {
+        "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+        "audioKey": "speak.SG401.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "你还需要知道什么才好拿画笔？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "可以请对方说清颜色，或者再说一遍。"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长按需示范：我没听清，请再说一遍要哪支画笔。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+        "exampleAnswers": [
+          "你要哪种颜色的？",
+          "我没有听清，可以再说一遍吗？"
+        ],
+        "observationPoints": [
+          "是否表达未听清或请求澄清",
+          "不强制固定句式，不故意制造刺耳或含混声音"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 1,
+      "status": "published",
+      "variantOf": "S018",
+      "sceneImageKey": "speak.SG401.scene.v1",
+      "followUpQuestions": [
+        {
+          "text": "对方再说清楚以后，你可以怎么回应？",
+          "audioKey": "speak.SG401.followup1.v1"
+        }
+      ],
+      "assessmentMode": "parent_review",
+      "type": "question_answer"
+    },
+    {
+      "id": "STG001",
+      "title": "种菜苗",
+      "moduleId": "story",
+      "skillId": "cause_sequence",
+      "difficulty": 3,
+      "mode": "generalization",
+      "objective": "按事件先后排列种菜苗的图片并尝试讲述",
+      "prompt": {
+        "text": "请把图片排好，再讲一讲种菜苗。",
+        "audioKey": "story.STG001.prompt.v1"
+      },
+      "hints": [
+        {
+          "level": 1,
+          "type": "text",
+          "text": "开始种菜之前准备了什么？"
+        },
+        {
+          "level": 2,
+          "type": "text",
+          "text": "浇水以后，菜苗马上就长出来了吗？"
+        },
+        {
+          "level": 3,
+          "type": "example",
+          "text": "家长可以示范：小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。"
+        }
+      ],
+      "parentGuide": {
+        "instruction": "分别观察排序和讲述；示范仅供参考，整组完成一次结算。",
+        "exampleAnswers": [
+          "先准备菜地，再播种、浇水，过了些日子长出小苗。"
+        ],
+        "observationPoints": [
+          "是否表达主要事件及先后",
+          "排序和讲述分别需要哪些帮助"
+        ]
+      },
+      "rewardStars": 1,
+      "version": 2,
+      "status": "published",
+      "variantOf": "ST002",
+      "type": "picture_order",
+      "cards": [
+        {
+          "id": "card1",
+          "imageKey": "story.STG001.card1.v1",
+          "description": "准备菜地"
+        },
+        {
+          "id": "card2",
+          "imageKey": "story.STG001.card2.v1",
+          "description": "播下种子"
+        },
+        {
+          "id": "card3",
+          "imageKey": "story.STG001.card3.v1",
+          "description": "给菜地浇水"
+        },
+        {
+          "id": "card4",
+          "imageKey": "story.STG001.card4.v1",
+          "description": "许多天后长出菜苗"
+        }
+      ],
+      "orderRule": {
+        "kind": "accepted_sequences",
+        "sequences": [
+          [
+            "card1",
+            "card2",
+            "card3",
+            "card4"
+          ]
+        ]
+      },
+      "modelStory": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+      "modelAudioKey": "story.STG001.model.v1",
+      "recallPrompt": "请用自己的话讲讲这个故事。",
+      "assessmentMode": "auto_order_parent_recall"
     }
   ],
   "manifest": {
@@ -7451,6 +8542,663 @@
           "prompt": "Use case: illustration-story. Produce one beautiful warm comic picture-book raster illustration for a Chinese language-learning app for ages 5–7. Input image 1 is the original SVG rendered to PNG: preserve the educational object, action, counts, spatial relationships and this exact frame's meaning, while replacing crude drawing with polished hand-painted gouache, warm ivory paper texture, delicate brown outlines and soft mint/peach/cream/sky-blue palette. Other inputs are canonical character references, used only where the semantic frame actually contains those characters. Default human child is the SAME six-year-old GIRL, dark-brown TWO LOW PIGTAILS with mint ties, mint shirt with cream trim, peach shorts, cream velcro sneakers. Mother wears lilac blouse/cream trousers/low ponytail; peer friend A has dark bob/peach top/cream overalls; teacher teal cardigan; Nini boy blue top/navy shorts. Cats are orange tabbies, dogs golden-brown floppy-eared. Do not add people to object-only or animal-only frames. Respect explicitly named boy in S012. Composition landscape 4:3, large clear subjects, uncluttered readable context and generous margins, all meaningful hands and props fully visible. Output ONE scene, not a contact sheet, not a whole story or collage. Never add text, speech text, symbols of correct answers, numbers, watermarks, arrows, brand marks or UI. A distractor option must depict its own specified action, not be 'corrected' into the course's desired answer. Gentle child-safe depiction; no injury or gore. Keep natural, plausible hands and object contact. \nTHIS FRAME ONLY: 晚上回家分享\nAdditional mandatory constraints: 晚上女孩在温暖客厅向家长分享白天的活动，窗外暮色，家长耐心听。\nLesson context (do NOT render its whole story or text): 分享一天 / 讲讲小朋友的一天; 早上小朋友和家长出门，白天和朋友玩游戏，晚上回家分享今天的事情。",
           "sha256": "31f507136ed9416e9644be01693a2d1059a081acc1d655cb678db3a5640df82d"
         }
+      },
+      "listen.LX501.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LX501.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "家中低桌边，默认女孩、小兔芽芽只作辅助。桌上有蓝、红两块大小相近积木、一个空盒；妈妈在旁，画面是任务准备状态，两块积木尚未放到目标位置，不画完成答案。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 children's picture-book illustration, not a contact sheet. Reference image is ONLY the canonical girl's identity and gouache style. Keep this exact 6-year-old girl: dark brown low twin pigtails, mint hair ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Scene: 家中低桌边，女孩与妈妈，桌上只有蓝、红两块大小相近积木和一个空盒；两块积木还在桌上，尚未放到盒子旁或交给妈妈。妈妈深棕低马尾，淡紫长袖、奶油长裤，站在桌子右侧陪伴。任务准备状态，不画完成答案。 Large readable subjects, simple room, full hands and relevant objects visible, gentle brown outlines, warm ivory paper and soft painted gouache texture, mint peach cream pale blue palette. No words, letters, numbers, arrows, speech bubbles, logos, watermark, panels, or answer marks.",
+          "sha256": "84d4d4e738de3f936248bec02bfc182796080156de2958f1e6d6d5aff45dac7a"
+        }
+      },
+      "listen.LG501.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG501.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Scene: 另一处熟悉家庭空间，同一女孩和爸爸在低椅旁。桌面有小熊玩具和空塑料杯，椅子旁尚未放小熊、爸爸尚未拿杯；不要画出完整动作答案。",
+          "sha256": "8f338ef0c379d01408670a41910e26dafa163d2e800a7de25f295ce71fa25729"
+        }
+      },
+      "speak.SX501.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/speak.SX501.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Scene: 家中活动桌，两名6岁儿童准备画画；桌面两张空白纸和一盒完整彩笔，彩笔都在盒内，两人看向同一盒彩笔，不画争抢、不画完成方案。",
+          "sha256": "0d23ef73f5158fee672fa8f13013b5514beaadc18e0acd04ffdf49582b4f77a1"
+        }
+      },
+      "speak.SG501.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/speak.SG501.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "不同的家庭活动桌，两名相同角色准备玩一盒橡皮泥；盒内有小兔和小鱼两种圆角模具，各一个；都还没有拿起模具，不画争抢或完成的分配。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/speak.SX501.scene.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO girls ONLY: mint tee pigtail canonical girl and pale blue tee bob-haired peer. No adults or other people. Both sit at different familiar home activity table preparing to play modeling clay. ONE open tray holds four clay tubs and exactly ONE pink rabbit mold and ONE blue fish mold. Both molds still in tray, neither child takes a mold, no completed allocation or grabbing.",
+          "sha256": "6ff86cbe5b0df36256c478a1c5c806baf3823bd63c75f3b293cae27f997acd12"
+        }
+      },
+      "story.STX501.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX501.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and mother. Park with right-side roofed wooden gazebo, red-and-cream picnic blanket, wicker basket. Sunny before rain. Scene: 野餐遇到小雨；第1幅：家长和小朋友铺好野餐垫准备野餐。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "ed911b63bf85124ebcf740bbb07ee317a1243abe312ff44e061e18a21cdda6f1"
+        }
+      },
+      "story.STX501.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX501.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series setting/props continuity anchor; preserve those. Gentle light rain now, drops visible, wet darker patches on blanket; girl and mother look at rain. Basket still beside blanket. Scene: 野餐遇到小雨；第2幅：开始落小雨，大家看到野餐垫被淋湿。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "23497a85491b478bbabf9c8529a38c3464302b9b26b3b6a6bfd9a4a3e19c0648"
+        }
+      },
+      "story.STX501.card3.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX501.card3.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series continuity reference, preserve same clothes, props, setting. Girl points clearly to roofed gazebo at right while discussing shelter with mother; rain and wet picnic blanket still visible. Scene: 野餐遇到小雨；第3幅：小朋友指向近旁的有顶凉亭，和家长商量去避雨。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "b8e866fc4c71836d1fc014de2a600bcbb4da7e53693b976e0f8bc4176433f1ee"
+        }
+      },
+      "story.STX501.card4.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX501.card4.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "野餐遇到小雨；第4幅：全家把物品带进凉亭，在屋顶下休息。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO PEOPLE TOTAL: ONLY girl and mother as in image 2. There is NO father or peer in this story. Girl and mother INSIDE gazebo under roof with wicker basket and folded red-cream blanket, rain OUTSIDE; don't sit exposed in rain. Render just this single moment.",
+          "sha256": "955f2d722e327ad62841699c720e0e4a123d3c7db5fd60d705570541a0723eea"
+        }
+      },
+      "story.STX501.card5.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX501.card5.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "野餐遇到小雨；第5幅：雨停后全家收好物品，和家长一起回家。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STX501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO PEOPLE TOTAL: ONLY girl and mother as in image 2. There is NO father or peer in this story. Rain STOPPED, girl and mother walk toward home carrying basket and folded blanket, gazebo behind, clear sky. Render just this single moment.",
+          "sha256": "77366793d9c10bfa96aa436c4ec940057f345891cc317c692fa3ba239e3de2f7"
+        }
+      },
+      "story.STG501.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG501.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and father, only girl wears small pale yellow backpack with empty side water-bottle pocket. Cream home entry with low wooden shoe bench. Scene: 出门发现忘带水杯；第1幅：小朋友和爸爸背好书包走到家门口。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "91ca8455e2e9771833933ca77e191fcd4b358087222e528c4344e95a2d8c7b06"
+        }
+      },
+      "story.STG501.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG501.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series setting/props continuity anchor; preserve those. Girl has taken pale yellow backpack OFF and looks inside the clearly empty bottle side pocket; father nearby. No bottle yet. Scene: 出门发现忘带水杯；第2幅：小朋友查看书包里空着的水杯位置，发现没带水杯。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "6eeb09e4f88f08fbc37a9d39c21a2a34909659f1ca8f91bb27ec865febe1329e"
+        }
+      },
+      "story.STG501.card3.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG501.card3.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Image 2 is series continuity reference, preserve same clothes, props, setting. Girl looks at father and explains missing bottle; father crouches at her eye level listening; yellow backpack nearby. Scene: 出门发现忘带水杯；第3幅：小朋友告诉爸爸忘带水杯，爸爸蹲下来听。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "7f7969319d75d8976d1df4f3115ccccfb26602ef20c2c1750596c32372767d7c"
+        }
+      },
+      "story.STG501.card4.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG501.card4.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO people: girl and father. Inside same home, girl and father put a plain empty light blue plastic water bottle into yellow backpack's side pocket. Scene: 出门发现忘带水杯；第4幅：小朋友和爸爸一起回家，把空塑料水杯放进书包。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "d5e796416ae135e219cf2b2a353b618ca0640330731c7507fa4cc1fc4831a439"
+        }
+      },
+      "story.STG501.card5.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG501.card5.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG501.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO people: girl and father. Girl now wears SAME yellow backpack WITH light blue bottle visible in side pocket, walking outward with father. Scene: 出门发现忘带水杯；第5幅：小朋友检查书包，和爸爸再次出门。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "3791b4ad3f16dbc058b213b8e5958f432f6a4935dfe254c7400a859946de27aa"
+        }
+      },
+      "story.STX101.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX101.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Low wooden table, single clear cup holding a little room-temperature water, simple mint living room. Scene: 拿杯子喝水；第1幅：小朋友在桌边拿起装少量常温水的杯子。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "63ca02c5c7acd1fb6b4ddccfb0e84d680c7b5e4cd48ee1505ea0ec02f19f22a0"
+        }
+      },
+      "story.STX101.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STX101.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STX101.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl drinks a small sip from SAME clear cup, cup rim touches mouth. Same low table and room. Scene: 拿杯子喝水；第2幅：同一小朋友用同一杯子喝一小口水。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "300b1686499b48753d6c56aa950873026500d6209aea8143590b6313ec3188dd"
+        }
+      },
+      "story.STG101.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG101.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Bathroom with mint wall, white basin at left and ONE yellow towel on low wooden rail at right. Water off, hands wet. Everyone fully dressed in everyday outfits. Scene: 拿毛巾擦手；第1幅：小朋友洗完手，在毛巾架旁拿起一条小毛巾。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "43e10dcfcb28bead2680a226f38f4096f2863f5d9a9c85879afcb093fee9c654"
+        }
+      },
+      "story.STG101.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG101.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG101.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl holds SAME yellow towel away from rail and rubs both hands dry inside it; same mint bathroom, tap off. Fully dressed. Scene: 拿毛巾擦手；第2幅：同一小朋友用同一条毛巾擦干双手。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "18c1ec3ed716379e189082e6ff132cddd19c053889206421a7fd1492b90e1465"
+        }
+      },
+      "story.STG201.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG201.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Warm playroom, low cream 2-cubby shelf at right, empty rectangular wicker toy basket on floor, large safe red blue yellow blocks beside basket. Everyone fully dressed in everyday outfits. Scene: 整理玩具；第1幅：小朋友把空玩具篮放到散落的安全大颗粒积木旁。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "902c5abb8d7740f9e26f9e0f2e9f5c65dc09fefc46459e4185d95b391857e306"
+        }
+      },
+      "story.STG201.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG201.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG201.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl puts one large block into basket, other blocks partly in basket, shelf right. Scene: 整理玩具；第2幅：小朋友把积木逐个放进同一玩具篮。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "16e99aa31d19f17e52850d295cff8e7d51246b93d021bbaae8aab771937135e2"
+        }
+      },
+      "story.STG201.card3.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG201.card3.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG201.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly ONE person: girl. Girl puts SAME basket now containing blocks into low shelf cubby, floor is tidy. Scene: 整理玩具；第3幅：小朋友把装好积木的篮子放回低矮收纳格。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "6a53fa797e4c3543942d9322522d75f5452b0c8f8a91abf690273526c130b751"
+        }
+      },
+      "story.STG401.card1.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG401.card1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and peer only. Art table with a visibly torn single white drawing paper in peer's hands, spare intact paper stack at right, low bench nearby. Peer sad, girl approaches compassionately, no touching paper. Everyone fully dressed in everyday outfits. Scene: 画纸破了以后；第1幅：朋友发现画纸破了，有些难过，小朋友走过来关心。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "e540243e5cb1870b589a094c6643994d1f47ecca0381880a018c2cbb3162f023"
+        }
+      },
+      "story.STG401.card2.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG401.card2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes the room, props and clothes. Exactly TWO girls as in image 2. Girl gently asks what happened; peer points to her torn paper explaining. No forced smile; spare paper stays on right. Scene: 画纸破了以后；第2幅：小朋友先问朋友怎么了，朋友指着破纸说明。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "629ba2dcc371a298c5be509d4f7ee7383e1d1343abd5dcd693094c3c86ab2627"
+        }
+      },
+      "story.STG401.card3.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG401.card3.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "画纸破了以后；第3幅：小朋友听朋友说完，指向一旁的新纸，询问是否想换一张。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Exactly TWO girls: mint-clad pigtail girl and pale-blue bob-haired peer. Both beside art table. Peer at LEFT holds torn paper close to chest. Mint girl at CENTER turns torso RIGHT and EXTENDS RIGHT ARM ALL THE WAY RIGHT; index finger ends immediately ABOVE the stack of INTACT clean paper on RIGHT side of table. She looks back at peer asking. Clearly point at NEW PAPER STACK, never at torn paper or peer. Same room/clothes as reference.",
+          "sha256": "971b7b6b500d097fca59cc4e1b37fe11d70e6eefe03492e1235adebe31ba79b6"
+        }
+      },
+      "story.STG401.card4.v1": {
+        "src": "/assets/coverage-2026-11-15/story.STG401.card4.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/story.STG401.card1.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly TWO girls only. Girl and sad peer sit quietly together on low bench, torn paper remains on art table. Comfortable neutral expressions, no forced smile. Scene: 画纸破了以后；第4幅：朋友表示想休息，两人在旁边安静坐一会儿，不强迫微笑。人物、衣服、道具和空间与该组其他帧一致；不用文字或编号表明顺序。",
+          "sha256": "a0e7fe72d36412c4bc33c14df972a2982eba7cceb5247fced4ca16de2996ca62"
+        }
+      },
+      "listen.LG301.take.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG301.take.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl only. Teddy golden brown red bow. Low wooden table left, empty wooden child chair right. Girl lifts teddy from table, teddy above table not over chair. Everyone fully dressed in everyday outfits. Scene: 拿起桌上小熊，椅子空着；同一女孩、小熊、低桌和椅子。",
+          "sha256": "6824e35f01b8865e7bd2e5ace88e1a8fe7eeb25cbddb4ca255c0969308412831"
+        }
+      },
+      "listen.LG301.chair.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG301.chair.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Teddy sitting ON chair seat with bottom supported by chair. Girl hands just releasing, visible gap between hands and teddy. Scene: 小熊已在椅子上，女孩双手刚放开小熊；同一女孩、小熊、低桌和椅子。",
+          "sha256": "8ed7706148b7715b310eb14053d874087a11dbd0e8b2bba7edf21fe0cbe6e9dd"
+        }
+      },
+      "listen.LG301.takeChair.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG301.takeChair.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Girl actively LIFTS teddy UP FROM chair seat; teddy feet immediately above seat and girl's hands holding torso. Distinct from table lifting. Scene: 女孩从椅面重新拿起小熊；同一女孩、小熊、低桌和椅子。",
+          "sha256": "4054c36c2908b4382f8a25580ad0d3ab2b45eabf3e11388a5e67420393cb7964"
+        }
+      },
+      "listen.LG301.hold.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG301.hold.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png",
+            "/assets/coverage-2026-11-15/listen.LG301.take.v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 warm children's picture-book illustration. Canonical girl from Image 1: 6 years old, dark brown low twin pigtails, mint ties, mint tee with cream trim, peach shorts, cream sneakers. Include ONLY people explicitly specified in the scene, no additional characters. Large clear subjects, complete relevant hands and props, soft gouache paper, clean brown contours, cream mint peach pale blue palette. No writing, letters, numbers, symbols, logos, watermark or panels. Image 2 fixes props, scene and clothing. Exactly ONE girl and ONE teddy only. Girl hugs teddy against chest, empty chair at right and empty table left. Scene: 女孩双手抱着小熊，椅子仍空着；同一女孩、小熊、低桌和椅子。",
+          "sha256": "898c8206f40ec961cc788f9bb137eb27c558b0773aae65ac54e1e968fbb20387"
+        }
+      },
+      "listen.LG401.option1.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly ONE golden brown floppy-eared puppy with cream muzzle on pale sage grass, plain ivory background. Puppy drinks from shallow blue clean water bowl, clearly tongue at water, no people. Everyone fully dressed in everyday outfits. Scene: 小狗喝水；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+          "sha256": "0216fc6b74097db9f63f860a6197cd463843165d3952445cbfe0fadee718599f"
+        }
+      },
+      "listen.LG401.option2.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG401.option2.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "小狗睡觉；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png"
+          ],
+          "prompt": "ONE landscape 4:3 gouache picture-book card. Match the reference dog's identity, palette, paper texture, pale sage grass and scale. No people, no writing, no symbols. Same single puppy curled asleep, eyes closed; no water bowl or ball. Render just this single moment.",
+          "sha256": "432c6e35afe8ea3f3895e7869b922d1442a690428d688ad041579787e35d99c6"
+        }
+      },
+      "listen.LG401.option3.v1": {
+        "src": "/assets/coverage-2026-11-15/listen.LG401.option3.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "小狗玩球；同一只小狗、相同草地背景、相近主体尺寸，不画文字、勾选或视觉突出答案。喝水图用干净浅水碗。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/coverage-2026-11-15/listen.LG401.option1.v1.png"
+          ],
+          "prompt": "ONE landscape 4:3 gouache picture-book card. Match the reference dog's identity, palette, paper texture, pale sage grass and scale. No people, no writing, no symbols. Same single puppy playing with one red ball; awake, no water bowl. Render just this single moment.",
+          "sha256": "880c0523ee88778397622cd68e7a8739d9cf7dd70a39611d79aa8a8e5d643e9e"
+        }
+      },
+      "speak.SG301.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/speak.SG301.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and peer only. Peer playing large wooden building blocks, girl beside preparing to politely borrow, no grabbing. Scene: 室内活动区，同伴在玩大颗粒积木，女孩在旁边准备提出借用；没有争抢动作。",
+          "sha256": "14c342fe1526b75f70dd18aeeb6881e98e8462a9e8f3078d9d367396a7c7cac4"
+        }
+      },
+      "speak.SG401.scene.v1": {
+        "src": "/assets/coverage-2026-11-15/speak.SG401.scene.v1.png",
+        "version": 1,
+        "status": "published",
+        "alt": "家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "referenceImages": [
+            "/assets/characters/child-girl-v1.png"
+          ],
+          "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and mother only. Art table has exactly two paintbrushes with distinct red and blue handles; mother speaks naturally, girl asks attentively. No questions symbols. Scene: 家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。",
+          "sha256": "e1ea12fbfae1bde5e944b206710d494f66612cbeb56c6f9ea942d58562135672"
+        }
+      },
+      "story.STG001.card1.v1": {
+        "src": "/assets/demo/stg001-garden-1-comic-v1.jpg",
+        "version": 1,
+        "status": "published",
+        "alt": "小女孩用小铲准备菜地",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/stg001-garden-1-source-v1.svg",
+          "prompt": "Use case: illustration-story. Create frame 1 of a continuous educational picture-book story about sowing vegetables in a garden, for a six-year-old. Image 1 is the simple SVG composition/meaning reference, not final aesthetics. Image 2 is the canonical GIRL reference: preserve her six-year-old face, dark brown double low pigtails with mint ties, mint-green short-sleeve shirt with cream edges, peach shorts, cream shoes, soft brown eyes. Beautiful gentle gouache paper texture, rounded brown outlines, cream/mint/peach pastels. New scene: exactly this ONE girl crouches on the LEFT of a low rectangular vegetable soil bed, using a SMALL HAND TROWEL to loosen/prepare the bare brown soil. Her hands and trowel are clearly visible in the soil; this is PREPARING THE GARDEN, no seeds being dropped, no watering and NO sprouts/plants in the bed yet. A simple low wooden border around the soil bed, three shallow rows of loose soil, small pale-sage garden fence in the distant background and two unobtrusive rounded bushes. Keep the bed on the right and girl on the left, a small pale-blue watering can resting unused near the bed's far right edge for continuity. The garden bed must look like soil at GROUND LEVEL, not a flower pot or tabletop. No other people. Landscape 4:3, uncluttered clear mobile-size storytelling, entire girl, hands and plot uncropped with generous margins. No text, letters, numbers, calendars, captions, logos, speech balloons, arrows, answer marks or watermark. Match the established project picture-book quality. This is one full illustration, not a storyboard grid.",
+          "sha256": "53e518e62475346793b60c2136850b74ca57933f22b9e8b072e1a6e754ab37f6"
+        }
+      },
+      "story.STG001.card2.v1": {
+        "src": "/assets/demo/stg001-garden-2-comic-v1.jpg",
+        "version": 1,
+        "status": "published",
+        "alt": "小女孩把种子放进菜地",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/stg001-garden-2-source-v1.svg",
+          "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FRAME: the girl crouches beside the bed and clearly DROPS A FEW SMALL BROWN SEEDS from the fingers of one hand into a prepared shallow soil row. Her other palm holds several seeds, with just a few falling visibly into the furrow. The tiny trowel is resting on the grass to the girl's left, and the pale-blue watering can remains unused on the far-right grass just like frame 1. No watering action, NO shoots or plants in the bed. This is sowing, not digging. Keep the seeds large enough to recognize at phone size without exaggerating into stones.",
+          "sha256": "e781f5d0ebc711ae2587d28a54fb3fbc629bd06974e6792bf36458a0c5f38adb"
+        }
+      },
+      "story.STG001.card3.v1": {
+        "src": "/assets/demo/stg001-garden-3-comic-v1.jpg",
+        "version": 1,
+        "status": "published",
+        "alt": "小女孩给菜地浇水，土里还没有幼苗",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/stg001-garden-3-source-v1.svg",
+          "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FRAME: the same girl is on the LEFT, holding the same pale-blue watering can and gently WATERING the three soil rows. A modest clearly visible stream of blue droplets falls from the can's rose spout to darkening soil. The small trowel rests on the left-side grass. Seeds are now covered; NO shoots or plants anywhere in the bed, no packet, no sowing action, no magical immediate growth. Distinguish wet soil from the preceding dry sowing frame.",
+          "sha256": "8556603df7c477f6db34e77a46dc11ba338ff52c72e78f4b2b641d751398ea9b"
+        }
+      },
+      "story.STG001.card4.v1": {
+        "src": "/assets/demo/stg001-garden-4-comic-v1.jpg",
+        "version": 1,
+        "status": "published",
+        "alt": "过了许多天，同一块菜地长出小菜苗",
+        "width": 1448,
+        "height": 1086,
+        "artwork": {
+          "generator": "built-in-image_gen",
+          "model": null,
+          "sourceSvg": "/assets/images/stg001-garden-4-source-v1.svg",
+          "prompt": "Use case: illustration-story. Create ONE full picture-book frame in the SAME continuous vegetable garden story. Image 1 is the specific SVG meaning/composition reference, image 2 is the finished story frame 1 and is the STRICT visual continuity reference: preserve exactly the same six-year-old girl, face, dark-brown double low pigtails and mint ties, mint shirt with cream edges, peach shorts, cream shoes; the same ground-level rectangular brown soil bed with low wooden border, three rows, left-side girl, pale sage background fence and two rounded bushes. Same camera, 4:3 framing, warm soft gouache paper texture, gentle outlines, cream/mint/peach palette, full girl and bed uncropped. No other people, text, numbers, letters, captions, arrows, logos, calendars, magic or watermark. ACTION FOR THIS FINAL FRAME: MANY DAYS LATER, rows of small healthy leafy VEGETABLE SEEDLINGS have emerged in the same ground-level bed. The same girl crouches on the LEFT and looks at the little seedlings with a gentle pleased expression, hands relaxed near her knees, not actively sowing, digging or watering. Show three modest tidy rows of small green broad-leaf seedlings, not flowers, not mature vegetables. The pale-blue watering can rests unused on far-right grass and the small trowel rests on the left grass. Subtly fresh morning light suggests a later day, but no symbols or magic. Growth is gradual over days, never an instant watering effect.",
+          "sha256": "2ac07a47a5f7af4dfcff63c50a639cc93581c89844abefb69567397d5daa852f"
+        }
       }
     },
     "audio": {
@@ -9004,6 +10752,347 @@
         "provider": "doubao",
         "durationMs": 4500,
         "contentHash": "38ee8dad8f489adb8305eac70fa40d5292fe8b3a0fdb74cf2a0c71c8da0588a4"
+      },
+      "listen.LX501.prompt.v1": {
+        "src": "/assets/demo-audio/listen.LX501.prompt.v1-841483d397e1-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 14300,
+        "contentHash": "78573697a7957e6f4eaa344761552661949cca5253eac21738c7c384bea661ff"
+      },
+      "listen.LG501.prompt.v1": {
+        "src": "/assets/demo-audio/listen.LG501.prompt.v1-2f164fcb5635-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 12300,
+        "contentHash": "f602e1c9144c184c78811da4989e9a19ca33766022745bbfb1b0931d0104361e"
+      },
+      "speak.SX501.prompt.v1": {
+        "src": "/assets/demo-audio/speak.SX501.prompt.v1-8ae3c10f02b8-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我们来商量怎样一起画画。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 3500,
+        "contentHash": "483ea7d5ba240c9956649320b4884fd76bfd0b2ab81aecfaa40291e6769f8b8c"
+      },
+      "speak.SX501.turn1.v1": {
+        "src": "/assets/demo-audio/speak.SX501.turn1.v1-8f5eb6748ee7-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "这里只有一盒彩笔，我们都想用。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 3780,
+        "contentHash": "ab61ab7b313e5797d96abbc8759adc6db4c106882d741d8ead9b74723178c09a"
+      },
+      "speak.SX501.turn3.v1": {
+        "src": "/assets/demo-audio/speak.SX501.turn3.v1-9b401cc49362-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我想先用红色，你还想用什么颜色？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 5900,
+        "contentHash": "3aa77b48f8757ca1cd6f2310f6cce8685ab462d270d3403f25a984f989f64fdc"
+      },
+      "speak.SX501.turn5.v1": {
+        "src": "/assets/demo-audio/speak.SX501.turn5.v1-07fcf29312c7-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "如果我们想用同一种颜色，可以怎么安排？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 7900,
+        "contentHash": "1da31a7a8b04b624a4eaa4b7b2496fc02d116d3dfe4bfaab89091175d5b9a142"
+      },
+      "speak.SG501.prompt.v1": {
+        "src": "/assets/demo-audio/speak.SG501.prompt.v1-e3a4da6d595e-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我们来商量怎样一起玩橡皮泥。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4400,
+        "contentHash": "77f85d4951e0dd5cb65c96f6ced3d81683fa95c080bf3355b31015b848ef91c5"
+      },
+      "speak.SG501.turn1.v1": {
+        "src": "/assets/demo-audio/speak.SG501.turn1.v1-72781a1ae01c-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "这里只有一盒橡皮泥，我们都想用。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4500,
+        "contentHash": "9383e3b59e4afc3239debf5f86d7b4828db0d7af9a2af2d15c28f87083a0ca03"
+      },
+      "speak.SG501.turn3.v1": {
+        "src": "/assets/demo-audio/speak.SG501.turn3.v1-4f0553732cd3-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我想先用小兔模具，你还想用哪个？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 5900,
+        "contentHash": "672b6f088c7d4df6e3ef7fd7bd304bcca93fefac6f15a5820e0473b1725cca45"
+      },
+      "speak.SG501.turn5.v1": {
+        "src": "/assets/demo-audio/speak.SG501.turn5.v1-3dc99b6776a1-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "如果我们想用同一个模具，可以怎么安排？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 6800,
+        "contentHash": "19f401250670aaa5c9d2eb459532889e4b1d8d5c2a8bcf398372ad8a0d0164e3"
+      },
+      "story.STX501.prompt.v1": {
+        "src": "/assets/demo-audio/story.STX501.prompt.v1-18ec86e2c8c0-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把图片排好，讲讲野餐时遇到小雨，大家怎样想办法。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 9800,
+        "contentHash": "ef812b6095f0b29a08c919438010b9f9817e6f5503ff3e3242fce5d704556b75"
+      },
+      "story.STX501.model.v1": {
+        "src": "/assets/demo-audio/story.STX501.model.v1-79ad42aed91b-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友和家长准备野餐，忽然下起小雨。小朋友提议去旁边的凉亭，大家带好物品一起去避雨。等雨停了，他们收好东西，一起回家。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 17000,
+        "contentHash": "1011a128383794da41ac844bf3245c52d2d73d8dbdde924e09a1c3de9b9f8bbe"
+      },
+      "story.STG501.prompt.v1": {
+        "src": "/assets/demo-audio/story.STG501.prompt.v1-26934d09e54a-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把图片排好，讲讲出门发现没带水杯时，大家怎样想办法。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 9000,
+        "contentHash": "71aa9ef965372ff37bc4b81b7f29078c931dcc4c1e3bc7981187b24f39b7ae70"
+      },
+      "story.STG501.model.v1": {
+        "src": "/assets/demo-audio/story.STG501.model.v1-65e8801f19ad-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友和爸爸走到家门口，发现书包里没有水杯。他告诉爸爸，和爸爸一起回家拿好水杯，又检查了一次，然后一起出门。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 17000,
+        "contentHash": "5b1e2dbfc30d4216183d343b11bfe4148f055ff7a816f2aaa25257b930b80bb0"
+      },
+      "story.STX101.prompt.v1": {
+        "src": "/assets/demo-audio/story.STX101.prompt.v1-0e48c5beddd2-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把两张图片排好，讲讲拿杯子喝水。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 5000,
+        "contentHash": "c2b17d5829b038da0ec979c4efcaa65933b56cf0581eabbb98aaba1d01ea0a0e"
+      },
+      "story.STX101.model.v1": {
+        "src": "/assets/demo-audio/story.STX101.model.v1-35370be5b8ad-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友拿起杯子，喝了一口水。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4000,
+        "contentHash": "45889524c50f29137c6245e5e6bf9d8079afffa20e4719d49a5100fd2ad0494d"
+      },
+      "story.STG101.prompt.v1": {
+        "src": "/assets/demo-audio/story.STG101.prompt.v1-def642c0a847-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把两张图片排好，讲讲拿毛巾擦手。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 5500,
+        "contentHash": "2f5bf9003f61fae3fcaa743c22242e41b20f19eb8bab1f9bd75350ec97de4847"
+      },
+      "story.STG101.model.v1": {
+        "src": "/assets/demo-audio/story.STG101.model.v1-6e736ddc6b44-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友拿起毛巾，擦干双手。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 3580,
+        "contentHash": "cbf69b3c04b867d24e580989435f9e9bacfac19a073b5310118450e5d8f12d90"
+      },
+      "story.STG201.prompt.v1": {
+        "src": "/assets/demo-audio/story.STG201.prompt.v1-60e30318654d-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把图片排好，再讲一讲整理玩具。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 6300,
+        "contentHash": "bf476221af3d485587453edb138d8d15b328172021d13bbcc5c3aba9bd9d4f78"
+      },
+      "story.STG201.model.v1": {
+        "src": "/assets/demo-audio/story.STG201.model.v1-24360cbea31c-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友先拿来玩具篮，再把积木收进去，最后把篮子放回低矮的收纳格。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 9800,
+        "contentHash": "2616022775eccec5ac8569e3eb454b8ed38e8941a08076eefbc116509f54d112"
+      },
+      "story.STG401.prompt.v1": {
+        "src": "/assets/demo-audio/story.STG401.prompt.v1-1f13d4435556-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把图片排好，讲讲朋友的画纸破了以后，大家怎样交流。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 6500,
+        "contentHash": "6983f7dc135273d149d584a89982baf0de69716057a2940873e526c0d77f53e5"
+      },
+      "story.STG401.model.v1": {
+        "src": "/assets/demo-audio/story.STG401.model.v1-226cbcb6eff5-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "朋友的画纸破了，她有些难过。小朋友先问她怎么了，认真听她说，再问她想不想一起换张纸。朋友说想先休息一下，小朋友答应陪她坐一会儿。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 20200,
+        "contentHash": "109fa61ab03a2eae17a16213bbca77ec150be46db23c3d454a75a1230fdb839d"
+      },
+      "listen.LG301.prompt.v1": {
+        "src": "/assets/demo-audio/listen.LG301.prompt.v1-a5a2751ae096-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 10000,
+        "contentHash": "0a28bdced0481793d975d1bd31a0cf9bc1b229aee0fff220b0a6a208a7f15e7e"
+      },
+      "listen.LG401.prompt.v1": {
+        "src": "/assets/demo-audio/listen.LG401.prompt.v1-f2f8131ebe1d-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小狗口渴了，它可能会做什么？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4800,
+        "contentHash": "dd3def3a77f8303b854466d4a77863dee42d3437140a253c2e00b9648526244d"
+      },
+      "speak.SG301.prompt.v1": {
+        "src": "/assets/demo-audio/speak.SG301.prompt.v1-79f30fa5aa40-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我们来聊一聊：想借别人的积木。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4000,
+        "contentHash": "b85592beb3c50ff083e9aabd61d86f991265f7d24f634f76e4f64964e669f31c"
+      },
+      "speak.SG301.turn1.v1": {
+        "src": "/assets/demo-audio/speak.SG301.turn1.v1-b5092e189b00-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我正在玩这些积木。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 3580,
+        "contentHash": "4697ef8dfbc30a1816cb10f28c448611a64f2022f0f2e72054885d7924b0b783"
+      },
+      "speak.SG301.turn3.v1": {
+        "src": "/assets/demo-audio/speak.SG301.turn3.v1-f5945d573605-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "我还想玩一会儿，你愿意等一下吗？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 5000,
+        "contentHash": "7cb5aa086ec07f6a2a13782df954a768db6222f6f3836281f2ea97fa2f2fe7fe"
+      },
+      "speak.SG401.prompt.v1": {
+        "src": "/assets/demo-audio/speak.SG401.prompt.v1-2fee05536174-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 7000,
+        "contentHash": "d2d0e0ada28328cf3d8623d35218d8392839bad46552f5fef110deeaacd618a0"
+      },
+      "speak.SG401.followup1.v1": {
+        "src": "/assets/demo-audio/speak.SG401.followup1.v1-83288a72c302-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "对方再说清楚以后，你可以怎么回应？",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 7500,
+        "contentHash": "ee6268265a4e4a0c191518b60210855374bbf8486ed152d44980bb948ee3950c"
+      },
+      "story.STG001.prompt.v1": {
+        "src": "/assets/demo-audio/story.STG001.prompt.v1-6a1688c21e3a-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "请把图片排好，再讲一讲种菜苗。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 4300,
+        "contentHash": "5c1cb89036dd746d271765a0822ec65261bd57018188297c987ed93a207625e1"
+      },
+      "story.STG001.model.v1": {
+        "src": "/assets/demo-audio/story.STG001.model.v1-1e32400b81f1-v1.mp3",
+        "version": 1,
+        "status": "published",
+        "text": "小朋友先准备菜地，再播下种子，然后浇水。过了一些日子，菜苗长出来了。",
+        "locale": "zh-CN",
+        "voiceId": "unconfirmed",
+        "provider": "doubao",
+        "durationMs": 9800,
+        "contentHash": "32b94e65e1db2ee7954a621fe64f1e309d2c4a23f102ad8e6d0f8df720a11087"
       }
     },
     "animations": {}

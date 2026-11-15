@@ -17,6 +17,7 @@ vi.mock('next/navigation', () => ({ useRouter: () => router }));
 const bank = validateBank([...listen, ...speak, ...story]);
 const manifest = manifestSchema.parse(rawManifest);
 for (const image of realArtwork.images) {
+ if (!image.sourceSvg) continue;
  const { artwork: _artwork, ...original } = manifest.images[image.key]; void _artwork;
  manifest.images[image.key] = { ...original, src: image.sourceSvg };
 }

@@ -26,6 +26,7 @@ it('CLI dry run is read only; apply is idempotent; corrupt files and wrong dimen
     const catalog = { ...rawCatalog, images: rawCatalog.images.filter(i => keys.has(i.key)).map(i => ({ ...i, src: raster.src, sha256: raster.sha256, width: raster.width, height: raster.height, prompt: 'Shared raster CLI fixture; no content approval' })) };
     const manifest = manifestSchema.parse({ version: 1, images: {}, audio: {} });
     for (const image of catalog.images) {
+      if (!image.sourceSvg) throw new Error('Legacy CLI fixture must retain its SVG source');
       const original = manifestSchema.parse(rawManifest).images[image.key];
       const { artwork: _artwork, ...rest } = original; void _artwork;
       manifest.images[image.key] = { ...rest, src: image.sourceSvg, version: 1 };

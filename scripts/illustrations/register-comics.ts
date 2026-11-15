@@ -26,7 +26,7 @@ export function planComicRegistration(bankInput: unknown, manifestInput: unknown
   for (const key of keys) {
     const original = manifest.images[key];
     const image = catalog.images.find(item => item.key === key);
-    if (!original || !image || !fileHash(image.sourceSvg)) throw new Error(`Missing artwork/source: ${key}`);
+    if (!original || !image || (image.sourceSvg && !fileHash(image.sourceSvg)) || image.referenceImages?.some(src => !fileHash(src))) throw new Error(`Missing artwork/source: ${key}`);
     const registered = matchesRegisteredArtwork(original, image, catalog);
     if (!registered && (original.status !== 'draft' || original.artwork || original.src !== image.sourceSvg)) throw new Error(`Conflicting or protected artwork: ${key}`);
     const signature = `${image.sha256}:${image.width}:${image.height}`;

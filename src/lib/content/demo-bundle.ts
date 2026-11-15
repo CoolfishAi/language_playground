@@ -4,7 +4,7 @@ import { exerciseSchema, manifestSchema, validateBank } from './schema.ts';
 import { audioTextEntries } from './audio-text.ts';
 import { commonAudioSchema, ENCOURAGEMENT_AUDIO_KEY } from './common-audio.ts';
 import { demoAudioCatalogSchema } from './demo-audio.ts';
-import { artworkCatalogSchema, matchesRegisteredArtwork } from './artwork.ts';
+import { artworkCatalogSchema, generatedImagePathSchema, matchesRegisteredArtwork } from './artwork.ts';
 
 export const demoCourseSelectionSchema = z.strictObject({ version: z.literal(1), exerciseIds: z.array(z.string().min(1)).min(1).refine(ids => new Set(ids).size === ids.length, 'Duplicate demo exercise IDs') });
 export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.literal('draft-demo'), questions: z.array(exerciseSchema).min(1), manifest: manifestSchema }).superRefine((bundle, ctx) => {
@@ -22,7 +22,7 @@ export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.
     if (q.status !== 'draft' || q.review) fail('Demo questions must remain unreviewed drafts');
     for (const ref of collectReferences(q)) if (ref.kind === 'images') {
       const image = bundle.manifest.images[ref.key];
-      if (!image || image.status !== 'draft' || !/^\/assets\/demo\/[A-Za-z0-9._-]+\.(png|jpe?g)$/.test(image.src)) fail(`Missing generated demo image: ${ref.key}`);
+      if (!image || image.status !== 'draft' || !generatedImagePathSchema.safeParse(image.src).success) fail(`Missing generated demo image: ${ref.key}`);
     }
   }
 });

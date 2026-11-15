@@ -2257,5 +2257,255 @@
       "option1"
     ],
     "variantOf": "L013"
+  },
+  {
+    "id": "LX501",
+    "title": "整理积木再交给妈妈",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 5,
+    "mode": "teaching",
+    "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+    "prompt": {
+      "text": "请先把蓝色积木放在盒子旁边，再把红色积木交给妈妈。如果没听清，可以请我再说一遍。",
+      "audioKey": "listen.LX501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先听一听有哪两个动作。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "留意第一个物品放在哪里，第二个交给谁。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需分别示范：把蓝色积木放在盒子旁边；把红色积木交给妈妈。然后请孩子再试；示范后不记独立完成。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "两个动作是否包含要求的对象和位置或接收者",
+        "重听或请求重述不自动算提示",
+        "不额外要求主动请求重述或固定句式"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "instruction_parent_confirm",
+    "sceneImageKey": "listen.LX501.scene.v1",
+    "steps": [
+      "把蓝色积木放在盒子旁边",
+      "把红色积木交给妈妈"
+    ]
+  },
+  {
+    "id": "LG501",
+    "title": "整理小熊再交给爸爸",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 5,
+    "mode": "generalization",
+    "objective": "综合物品、颜色或对象、位置与接收者信息，完成两个连续的安全动作；没听清时可请求重述",
+    "prompt": {
+      "text": "请先把小熊放在椅子旁边，再把杯子交给爸爸。如果没听清，可以请我再说一遍。",
+      "audioKey": "listen.LG501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先听一听有哪两个动作。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "留意第一个物品放在哪里，第二个交给谁。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需分别示范：把小熊放在椅子旁边；把杯子交给爸爸。然后请孩子再试；示范后不记独立完成。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 使用安全、大小合适的玩具和空塑料杯，成人在旁陪伴；先说明实际物品叫法，不用陌生词增加难度。系统不自动识别真实动作。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "两个动作是否包含要求的对象和位置或接收者",
+        "重听或请求重述不自动算提示",
+        "不额外要求主动请求重述或固定句式"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "LX501",
+    "type": "instruction_parent_confirm",
+    "sceneImageKey": "listen.LG501.scene.v1",
+    "steps": [
+      "把小熊放在椅子旁边",
+      "把杯子交给爸爸"
+    ]
+  },
+  {
+    "id": "LG301",
+    "title": "先拿小熊再放到椅上",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "generalization",
+    "objective": "听懂两个连续动作及其先后，在另一套熟悉玩具场景中选择完整顺序",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先拿小熊，再把小熊放在椅子上。",
+      "audioKey": "listen.LG301.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听先做哪件事。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看小熊先在哪里，后来放在哪里。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：先从桌上拿小熊，再放在椅子上。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否区分两个动作的先后",
+        "选整组图不代表已经执行真实动作"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "L019",
+    "type": "sequence_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "先拿小熊再放到椅上",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.take.v1",
+            "description": "从低桌上拿起小熊"
+          },
+          {
+            "imageKey": "listen.LG301.chair.v1",
+            "description": "把小熊放在椅子上"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先放到椅上再拿起",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.chair.v1",
+            "description": "把小熊放在椅子上"
+          },
+          {
+            "imageKey": "listen.LG301.takeChair.v1",
+            "description": "从椅子上拿起小熊"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "拿起小熊后一直抱着",
+        "frames": [
+          {
+            "imageKey": "listen.LG301.take.v1",
+            "description": "从低桌上拿起小熊"
+          },
+          {
+            "imageKey": "listen.LG301.hold.v1",
+            "description": "拿着小熊没有放到椅子上"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "LG401",
+    "title": "小狗口渴了",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 4,
+    "mode": "generalization",
+    "objective": "联系口渴与喝水，在新的动物和需求场景中选择合理行为",
+    "prompt": {
+      "text": "小狗口渴了，它可能会做什么？",
+      "audioKey": "listen.LG401.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "想一想口渴的时候需要什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪张图能帮助小狗解渴。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需指着喝水图说：小狗口渴了，可以喝水。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否联系口渴与喝水",
+        "其他合理做法可讨论，机器只反馈预设图片选择"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "L026",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "小狗喝水",
+        "imageKey": "listen.LG401.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小狗睡觉",
+        "imageKey": "listen.LG401.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "小狗玩球",
+        "imageKey": "listen.LG401.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
   }
 ]

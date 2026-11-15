@@ -324,7 +324,7 @@ describe('retained draft SVG production sources', () => {
   it('keeps the historical listening and speaking review index aligned with source SVGs', () => {
     const html = readFileSync('content/course-production/listen-speak-review.html', 'utf8');
     const doc = new DOMParser().parseFromString(html, 'text/html');
-    for (const q of validateBank([...listen, ...speak]).filter(q=>q.mode==='teaching')) {
+    for (const q of validateBank([...listen, ...speak]).filter(q=>q.mode==='teaching' && collectReferences(q).filter(r => r.kind === 'images').every(r => manifest.images[r.key].artwork?.sourceSvg))) {
       const section = doc.getElementById(q.id);
       expect(section, q.id).not.toBeNull();
       const keys = [...new Set(collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key))];
@@ -339,18 +339,18 @@ describe('retained draft SVG production sources', () => {
       if (id === 'ST012') return `content/course-production/ST012/st012-${['morning', 'day', 'evening'][index - 1]}.svg`;
       return `content/course-production/${id}/card${index}.svg`;
     };
-    for (const q of validateBank(story).filter(item => item.type === 'picture_order')) {
+    for (const q of validateBank(story).filter(item => item.type === 'picture_order').filter(item => /^ST\d+$/.test(item.id))) {
       q.cards.forEach((card, index) => {
         const asset = manifest.images[card.imageKey as keyof typeof manifest.images];
         expect(readFileSync(source(q.id, index + 1)), `${q.id} card ${index + 1}`).toEqual(readFileSync(resolve('public', `.${sourceSvg(asset)}`)));
       });
     }
   });
-  it('retains a local draft SVG source for every referenced illustration', () => {
-    const keys = validateBank([...listen, ...speak, ...story]).filter(q=>q.mode==='teaching').flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images').map(ref => ref.key));
+  it('retains every historical SVG production source alongside new reference-based rasters', () => {
+    const keys = validateBank([...listen, ...speak, ...story]).filter(q=>q.mode==='teaching').flatMap(q => collectReferences(q).filter(ref => ref.kind === 'images' && (manifest.images[ref.key]?.artwork?.sourceSvg || manifest.images[ref.key]?.src.endsWith('.svg'))).map(ref => ref.key));
     expect(new Set(keys).size).toBe(167);
     expect(Object.keys(manifest.images)).toEqual(expect.arrayContaining([...new Set(keys)]));
-    const files = new Set(Object.values(manifest.images).map(entry => sourceSvg(entry).replace('/assets/images/', '')));
+    const files = new Set(Object.values(manifest.images).filter(entry => entry.artwork?.sourceSvg || entry.src.endsWith('.svg')).map(entry => sourceSvg(entry).replace('/assets/images/', '')));
     expect([...files].sort()).toEqual(readdirSync(resolve('public/assets/images')).filter(name => name.endsWith('.svg')).sort());
     for (const key of keys) {
       const entry = manifest.images[key as keyof typeof manifest.images];
@@ -409,7 +409,7 @@ describe('retained draft SVG production sources', () => {
     expect(Object.keys(manifest.images)).toContain(`speak.${id}.scene.v2`);
   });
   it('references versioned draft images for every story without discarding v1', () => {
-    for (const question of validateBank(story).filter(q => q.type === 'picture_order')) {
+    for (const question of validateBank(story).filter(q => q.type === 'picture_order').filter(q => /^ST\d+$/.test(q.id))) {
       expect(question.version, question.id).toBe(question.id === 'ST003' ? 4 : 3);
       expect(question.status, question.id).toBe('draft');
       question.cards.forEach((card, index) => {

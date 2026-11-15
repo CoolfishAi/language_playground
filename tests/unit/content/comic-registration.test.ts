@@ -16,6 +16,7 @@ const questions = validateBank([...listen, ...speak, ...story]).filter(q => ['L0
 // A stable legacy fixture also exercises migration after the real manifest is registered.
 const legacy = manifestSchema.parse(rawManifest);
 for (const image of catalog.images) {
+  if (!image.sourceSvg) continue;
   const { artwork: _artwork, ...original } = legacy.images[image.key]; void _artwork;
   legacy.images[image.key] = { ...original, src: image.sourceSvg, width: 480, height: 360, version: 1 };
 }

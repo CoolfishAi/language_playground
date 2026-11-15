@@ -1636,5 +1636,300 @@
     "type": "sentence_expansion",
     "baseSentence": "小狗跑",
     "variantOf": "S008"
+  },
+  {
+    "id": "SX501",
+    "title": "商量一起画画",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 5,
+    "mode": "teaching",
+    "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+    "prompt": {
+      "text": "我们来商量怎样一起画画。",
+      "audioKey": "speak.SX501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：我们可以先各选一支，用完再换。。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "我们可以先各选一支，用完再换。",
+        "你先用红色，我等一下，也可以先用别的颜色。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "sceneImageKey": "speak.SX501.scene.v1",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "type": "dialogue",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "这里只有一盒彩笔，我们都想用。",
+        "audioKey": "speak.SX501.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "表达自己想怎样使用彩笔",
+        "exampleAnswers": [
+          "我们可以先各选一支，用完再换。"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我想先用红色，你还想用什么颜色？",
+        "audioKey": "speak.SX501.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应对方选色并表达自己的选择",
+        "exampleAnswers": []
+      },
+      {
+        "role": "system",
+        "text": "如果我们想用同一种颜色，可以怎么安排？",
+        "audioKey": "speak.SX501.turn5.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "针对同色需求提出安排",
+        "exampleAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "SG501",
+    "title": "商量一起玩橡皮泥",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 5,
+    "mode": "generalization",
+    "objective": "围绕共同活动表达需要、听取不同想法，再提出可以实行的安排",
+    "prompt": {
+      "text": "我们来商量怎样一起玩橡皮泥。",
+      "audioKey": "speak.SG501.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：我们可以先各用一个模具，用完再交换。。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "我们可以先各用一个模具，用完再交换。",
+        "你先用小兔的，我先用小鱼的。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "SX501",
+    "sceneImageKey": "speak.SG501.scene.v1",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "type": "dialogue",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "这里只有一盒橡皮泥，我们都想用。",
+        "audioKey": "speak.SG501.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "表达自己想怎样一起使用材料",
+        "exampleAnswers": [
+          "我们可以先各用一个模具，用完再交换。"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我想先用小兔模具，你还想用哪个？",
+        "audioKey": "speak.SG501.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应同伴并表达选择",
+        "exampleAnswers": []
+      },
+      {
+        "role": "system",
+        "text": "如果我们想用同一个模具，可以怎么安排？",
+        "audioKey": "speak.SG501.turn5.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "针对同一模具的需求提出安排",
+        "exampleAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "SG301",
+    "title": "借用朋友的积木",
+    "moduleId": "speak",
+    "skillId": "turn_taking",
+    "difficulty": 3,
+    "mode": "generalization",
+    "objective": "在新玩具场景中提出借用并回应对方",
+    "prompt": {
+      "text": "我们来聊一聊：想借别人的积木。",
+      "audioKey": "speak.SG301.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先说说你自己的想法。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "听听对方想用什么，再说说怎样安排。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可以示范：你玩完以后可以借给我吗？。示例只是一种安排，再邀请孩子自己表达。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。 家长扮演图中同伴，给足每次儿童回合；可商量轮流、一起用、换材料或暂不参加，不强迫分享。固定回应不表示系统理解了孩子的实际话语。",
+      "exampleAnswers": [
+        "你玩完以后可以借给我吗？",
+        "那我先玩别的。"
+      ],
+      "observationPoints": [
+        "是否表达自己的需要",
+        "是否回应对方的具体意思",
+        "是否提出可实行的安排；不要求固定礼貌词或必须让出物品"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "S020",
+    "sceneImageKey": "speak.SG301.scene.v1",
+    "followUpQuestions": [],
+    "assessmentMode": "parent_review",
+    "type": "dialogue",
+    "dialogueTurns": [
+      {
+        "role": "system",
+        "text": "我正在玩这些积木。",
+        "audioKey": "speak.SG301.turn1.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "提出借用的想法",
+        "exampleAnswers": [
+          "你玩完以后可以借给我吗？"
+        ]
+      },
+      {
+        "role": "system",
+        "text": "我还想玩一会儿，你愿意等一下吗？",
+        "audioKey": "speak.SG301.turn3.v1"
+      },
+      {
+        "role": "child",
+        "expectedIntent": "回应对方，表达愿意等待或其他合理安排",
+        "exampleAnswers": []
+      }
+    ]
+  },
+  {
+    "id": "SG401",
+    "title": "没听清要拿哪支画笔",
+    "moduleId": "speak",
+    "skillId": "reason_and_repair",
+    "difficulty": 4,
+    "mode": "generalization",
+    "objective": "在新的画画场景中表达没有听清并请求对方补充或重说",
+    "prompt": {
+      "text": "如果没有听清要拿哪支画笔，你可以怎么问？",
+      "audioKey": "speak.SG401.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "你还需要知道什么才好拿画笔？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "可以请对方说清颜色，或者再说一遍。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：我没听清，请再说一遍要哪支画笔。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先让孩子按原任务独立尝试；原任务中的问题不算额外提示。额外线索和完整示范按实际帮助记录；不要求逐字复述，不依据速度判断能力，可重听、跳过或休息。",
+      "exampleAnswers": [
+        "你要哪种颜色的？",
+        "我没有听清，可以再说一遍吗？"
+      ],
+      "observationPoints": [
+        "是否表达未听清或请求澄清",
+        "不强制固定句式，不故意制造刺耳或含混声音"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "variantOf": "S018",
+    "sceneImageKey": "speak.SG401.scene.v1",
+    "followUpQuestions": [
+      {
+        "text": "对方再说清楚以后，你可以怎么回应？",
+        "audioKey": "speak.SG401.followup1.v1"
+      }
+    ],
+    "assessmentMode": "parent_review",
+    "type": "question_answer"
   }
 ]

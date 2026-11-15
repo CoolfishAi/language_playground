@@ -38,8 +38,8 @@ describe('generalization delivery 05', () => {
     expect(exercise.version).toBe(2);
     expect(exercise.hints.find(h => h.level === 3)?.text).toContain(exercise.modelStory);
   });
-  it('distinguishes real resources from explicitly pending keys', () => {
-    const pending = new Set(['listen.LG001.prompt.v1','speak.SG001.prompt.v1','speak.SG001.followup1.v1','story.STG001.prompt.v1','story.STG001.model.v1']);
+  it('keeps superseded task keys distinct from the newly delivered story audio', () => {
+    const pending = new Set(['listen.LG001.prompt.v1','speak.SG001.prompt.v1','speak.SG001.followup1.v1']);
     const actualPending = new Set<string>();
     for (const q of bank) for (const ref of collectReferences(q)) {
       const entries: Record<string, { src: string }> = manifest[ref.kind] ?? {};

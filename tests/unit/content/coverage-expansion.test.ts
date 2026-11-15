@@ -38,34 +38,38 @@ describe('resource-backed generalization expansion', () => {
   });
 });
 
-describe('future coverage production inputs', () => {
+describe('delivered coverage production inputs', () => {
   const root = 'content/coverage-production/2026-11-15';
   const planned = validateBank(JSON.parse(readFileSync(`${root}/questions.json`, 'utf8')));
   const existingStory = validateBank(JSON.parse(readFileSync('content/task-delivery/05-generalization/story.json', 'utf8')));
   const production = z.object({
-    runtimeIncluded: z.literal(false),
-    audioTasks: z.array(z.object({ key: z.string(), text: z.string(), availability: z.enum(['missing', 'existing']) })),
+    runtimeIncluded: z.literal(true),
+    audioTasks: z.array(z.object({ key: z.string(), text: z.string(), availability: z.enum(['delivered', 'existing']) })),
     imageTasks: z.array(z.object({ key: z.string(), availability: z.enum(['missing', 'existing', 'generated']), scene: z.string().min(1), src: z.string().optional() })),
   }).parse(JSON.parse(readFileSync(`${root}/production-manifest.json`, 'utf8')));
 
-  it('specifies distinct content for remaining module/mode/level cells without adding unavailable media to runtime', () => {
+  it('ships all 30 module/mode/level cells with complete, traceable media', () => {
     expect(planned).toHaveLength(14);
     expect(planned.filter(q => q.difficulty === 5)).toHaveLength(6);
     const future = [...planned, ...existingStory];
-    const all = validateBank([...bank, ...future]);
+    const all = bank;
+    expect(all).toHaveLength(88);
     for (const moduleId of ['listen', 'speak', 'story']) for (const mode of ['teaching', 'generalization']) for (const difficulty of [1, 2, 3, 4, 5]) {
       expect(all.some(q => q.moduleId === moduleId && q.mode === mode && q.difficulty === difficulty), `${moduleId}/${mode}/L${difficulty}`).toBe(true);
     }
     for (const q of future) {
-      expect(bank.some(active => active.id === q.id)).toBe(false);
+      expect(bank.find(active => active.id === q.id)).toEqual(q);
       expect(q.review).toBeUndefined();
       for (const ref of collectReferences(q)) {
         const tasks = ref.kind === 'audio' ? production.audioTasks : production.imageTasks;
         expect(tasks.some(task => task.key === ref.key), `${q.id}/${ref.key}`).toBe(true);
+        const asset = manifest[ref.kind]?.[ref.key];
+        expect(asset, ref.key).toBeDefined();
+        if (asset) expect(isValidPublicAsset(asset.src, ref.kind), ref.key).toBe(true);
       }
       for (const entry of audioTextEntries(q)) expect(production.audioTasks.find(task => task.key === entry.key)?.text).toBe(entry.text);
     }
-    expect(production.audioTasks.filter(task => task.availability === 'missing')).toHaveLength(31);
+    expect(production.audioTasks.filter(task => task.availability === 'delivered')).toHaveLength(31);
     expect(production.imageTasks.filter(task => task.availability === 'missing')).toHaveLength(0);
     expect(production.imageTasks.filter(task => task.availability === 'generated')).toHaveLength(34);
     expect(production.imageTasks.filter(task => task.availability === 'existing')).toHaveLength(4);

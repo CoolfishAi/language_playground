@@ -13,9 +13,9 @@ describe('audio delivery inventory', () => {
     const exercises = validateBank([...listen, ...speak, ...story]);
     const before = JSON.stringify(exercises);
     const rows = makeUnkeyedHintReview(exercises, collectTasks(exercises, [common.encouragement]));
-    expect(rows).toHaveLength(219);
-    expect(rows.filter(row => row.category === 'child-text-cue')).toHaveLength(146);
-    expect(rows.filter(row => row.category === 'parent-example')).toHaveLength(73);
+    expect(rows).toHaveLength(264);
+    expect(rows.filter(row => row.category === 'child-text-cue')).toHaveLength(176);
+    expect(rows.filter(row => row.category === 'parent-example')).toHaveLength(88);
     expect(rows.filter(row => row.category === 'parent-example').every(row => row.audioRecommendation === 'keep-parent-guidance')).toBe(true);
     const recall = rows.find(row => row.exerciseId === 'STR001' && row.level === 3)!;
     expect(recall.matchingAudioKeys).toEqual(['story.ST012.model.v1']);
@@ -23,8 +23,8 @@ describe('audio delivery inventory', () => {
     expect(rows.every(row => row.decision === 'pending' && !('audioKey' in row))).toBe(true);
     expect(JSON.stringify(exercises)).toBe(before);
     expect(hintReviewCsv(rows)).toContain('家长可以示范');
-    expect(hintReviewMarkdown(rows)).toContain('146');
-    expect(hintReviewMarkdown(rows)).toContain('73');
+    expect(hintReviewMarkdown(rows)).toContain('176');
+    expect(hintReviewMarkdown(rows)).toContain('88');
     const changed = [{ ...exercises[0], hints: [{ ...exercises[0].hints[0], type: 'audio' as const }] }];
     expect(makeUnkeyedHintReview(changed, [])[0].category).toBe('resource-review');
   });
@@ -60,8 +60,10 @@ describe('audio delivery inventory', () => {
       expect(row.text).toBe(q.hints.find(h => h.level === row.level)!.text);
     }
   });
-  it('keeps the committed hint review aligned with the current question bank', () => {
-    const exercises = validateBank([...listen, ...speak, ...story]);
+  it('preserves the historical 73-question hint snapshot against its source questions', () => {
+    const historicalIds = new Set(JSON.parse(readFileSync('content/task-delivery/03-audio/unkeyed-hints-review.json', 'utf8')).items.map((item: { exerciseId: string }) => item.exerciseId));
+    const exercises = validateBank([...listen, ...speak, ...story]).filter(q => historicalIds.has(q.id));
+    expect(exercises).toHaveLength(73);
     const tasks = collectTasks(exercises.map(q => ({...q, status:'draft' as const})), [common.encouragement]);
     const review = JSON.parse(readFileSync('content/task-delivery/03-audio/unkeyed-hints-review.json', 'utf8'));
     expect(review.items).toEqual(makeUnkeyedHintReview(exercises, tasks));
