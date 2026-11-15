@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "categories": [
+    { "id": "basics", "title": "词汇与认识", "description": "听懂并辨认熟悉的人、动物、物品、颜色、大小和位置" },
+    { "id": "instruction", "title": "动作与指令", "description": "理解单步与连续两步指令，按先后顺序做动作" },
+    { "id": "reasoning", "title": "原因与推理", "description": "理解为什么、可能发生什么，以及解决问题的办法" },
+    { "id": "expression", "title": "表达与交流", "description": "看图说话、把句子说完整、分享自己的经历" },
+    { "id": "social", "title": "情绪与社交", "description": "请求、轮流、关心他人与沟通修复" },
+    { "id": "sequence", "title": "顺序与叙事", "description": "按时间顺序排列图片并讲述事情经过" }
+  ],
+  "skills": [
+    { "id": "animal_recognition", "moduleId": "listen", "title": "认识动物", "categoryId": "basics" },
+    { "id": "object_recognition", "moduleId": "listen", "title": "认识物品", "categoryId": "basics" },
+    { "id": "action_comprehension", "moduleId": "listen", "title": "理解动作", "categoryId": "basics" },
+    { "id": "attribute_comprehension", "moduleId": "listen", "title": "颜色和大小", "categoryId": "basics" },
+    { "id": "spatial_comprehension", "moduleId": "listen", "title": "认识位置", "categoryId": "basics" },
+    { "id": "single_instruction", "moduleId": "listen", "title": "一步指令", "categoryId": "instruction" },
+    { "id": "two_step_sequence", "moduleId": "listen", "title": "连续指令", "categoryId": "instruction" },
+    { "id": "cause_effect", "moduleId": "listen", "title": "原因和结果", "categoryId": "reasoning" },
+    { "id": "social_comprehension", "moduleId": "listen", "title": "生活与交流", "categoryId": "social" },
+    { "id": "picture_description", "moduleId": "speak", "title": "看图说话", "categoryId": "expression" },
+    { "id": "sentence_expansion", "moduleId": "speak", "title": "说完整句子", "categoryId": "expression" },
+    { "id": "cause_expression", "moduleId": "speak", "title": "表达原因", "categoryId": "reasoning" },
+    { "id": "experience_expression", "moduleId": "speak", "title": "分享经历", "categoryId": "expression" },
+    { "id": "reason_and_repair", "moduleId": "speak", "title": "想法与解决办法", "categoryId": "reasoning" },
+    { "id": "turn_taking", "moduleId": "speak", "title": "轮流交流", "categoryId": "social" },
+    { "id": "caring_expression", "moduleId": "speak", "title": "关心别人", "categoryId": "social" },
+    { "id": "active_question", "moduleId": "speak", "title": "主动提问", "categoryId": "social" },
+    { "id": "daily_sequence", "moduleId": "story", "title": "日常顺序", "categoryId": "sequence" },
+    { "id": "cause_sequence", "moduleId": "story", "title": "原因和结果", "categoryId": "reasoning" },
+    { "id": "event_sequence", "moduleId": "story", "title": "事情经过", "categoryId": "sequence" },
+    { "id": "problem_solution", "moduleId": "story", "title": "解决问题", "categoryId": "reasoning" },
+    { "id": "cooperative_sequence", "moduleId": "story", "title": "一起合作", "categoryId": "social" },
+    { "id": "social_narrative", "moduleId": "story", "title": "朋友之间", "categoryId": "social" },
+    { "id": "experience_narrative", "moduleId": "story", "title": "讲述经历", "categoryId": "sequence" }
+  ]
+}
