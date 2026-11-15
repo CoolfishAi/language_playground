@@ -12,5 +12,6 @@
 ## 验证记录
 
 - 新增 320px 时长文本单行断言，修复前 WebKit 实际失败；修复后 Chromium、Firefox、WebKit 三项均通过。
-- 修复版本 production build、lint、typecheck 通过；家长页面集成测试 6 项通过。
-- 浏览器自动化运行和异常超时的完整结果待本轮执行结束后补充。Playwright 桌面 WebKit 不等同 iOS Safari／WKWebView；系统软键盘、真机和真实辅助技术未验证。
+- 修复版本 production build、lint、typecheck 通过；Vitest 单元与集成共 88 文件、473 项通过。
+- 修复前 Firefox 定向套件 82 项通过、1 项加载状态超时，单独重跑通过；WebKit 定向套件 81 项通过、2 项 430px 超时，修复版本低负载重跑相关 430px 组 5 项全部通过。首次超时分别为等待模块关闭、等待图片完成和整个家长计划用例超过 30 秒，无法仅凭重跑确定根因。
+- 修复版本完整 Chromium Playwright 347 项通过，包含全题库流程及七视口截图。Playwright 桌面 WebKit 不等同 iOS Safari／WKWebView；系统软键盘、真机和真实辅助技术未验证。
