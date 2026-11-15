@@ -2,7 +2,9 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { ModuleView } from '@/features/child-app/module';
 import { DemoCourseLinks } from '@/features/child-app/demo-courses';
+import type { TopicEntry } from '@/lib/content/topics';
 afterEach(cleanup);
+const topic = (id: string, skillId: string, difficulty: 1|2|3|4|5): TopicEntry => ({ id, title: id, moduleId: 'listen', moduleTitle: '听一听', skillId, skillTitle: skillId, categoryId: 'basics', categoryTitle: '词汇与认识', difficulty, mode: 'teaching', type: 'picture_select', objective: '目标', status: 'published', version: 1, imageCount: 0, audioCount: 0, availability: 'available' });
 const { push } = vi.hoisted(() => ({push:vi.fn()}));
 vi.mock('next/navigation', () => ({useRouter: () => ({push})}));
 describe('模块页面', () => {
@@ -20,12 +22,30 @@ describe('模块页面', () => {
   render(<ModuleView moduleId="story" status="error" />);
   expect(screen.getByText('暂时无法加载游戏')).toBeInTheDocument();
  });
- it('只提供已发布内容中的主题并带入开始入口', () => {
+ it('全量展示所有主题，筛选后仍能从当前计划内容进入开始入口', () => {
   render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',version:1,skillId:'animal_recognition'}]} />);
+  expect(screen.getByRole('button',{name:'认识物品'})).toBeInTheDocument();
+  expect(screen.getByRole('button',{name:'全部分类'})).toHaveAttribute('aria-pressed','true');
+  fireEvent.click(screen.getByRole('button',{name:'动作与指令'}));
+  expect(screen.queryByRole('button',{name:'认识动物'})).not.toBeInTheDocument();
+  expect(screen.getByRole('button',{name:'一步指令'})).toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button',{name:'全部分类'}));
   fireEvent.click(screen.getByRole('button',{name:'认识动物'}));
   fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
   expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/L001\?module=listen&session=.+&new=1&theme=animal_recognition$/));
-  expect(screen.queryByRole('button',{name:'认识物品'})).not.toBeInTheDocument();
+ });
+ it('按难度筛选只显示该难度存在内容的主题', () => {
+  render(<ModuleView moduleId="listen" status="ready" difficulty={1} skills={['animal_recognition','object_recognition']} topics={[topic('A','animal_recognition',1),topic('B','object_recognition',2)]} />);
+  fireEvent.click(screen.getByRole('button',{name:'L2'}));
+  expect(screen.getByRole('button',{name:'认识物品'})).toBeInTheDocument();
+  expect(screen.queryByRole('button',{name:'认识动物'})).not.toBeInTheDocument();
+  expect(screen.getByText('当前显示 1 / 9 个主题')).toBeInTheDocument();
+ });
+ it('点击当前关卡不可玩的主题只提示，不改变训练选择', () => {
+  render(<ModuleView moduleId="listen" status="ready" difficulty={1} skills={['animal_recognition']} questions={[{id:'L001',version:1,skillId:'animal_recognition'}]} />);
+  fireEvent.click(screen.getByRole('button',{name:'认识物品'}));
+  expect(screen.getByText(/当前 L1 关卡还没有题目/)).toBeInTheDocument();
+  expect(screen.getByRole('button',{name:'全部主题'})).toHaveAttribute('aria-pressed','true');
  });
  it('有未完成训练时优先提供继续入口，同时保留开始新游戏', () => {
   render(<ModuleView moduleId="listen" status="ready" skills={['animal_recognition']} questions={[{id:'L001',version:1,skillId:'animal_recognition'}]} resume={{sessionId:'resume-1',exerciseId:'L001'}} />);

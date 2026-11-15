@@ -2,7 +2,7 @@ import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { gotoAfterSettling } from '../fixtures/settled-navigation';
 
-for (const width of [320, 375, 768, 1024]) {
+for (const width of [320, 360, 375, 430, 700, 767, 768, 1024, 1440]) {
  test(`模块入口的主题与开始操作适配 ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 900 });
   await installChildFixtures(page, ['L001']);
