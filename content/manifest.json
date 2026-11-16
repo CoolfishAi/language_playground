@@ -4537,6 +4537,91 @@
         "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl sitting at a low table taking a clear bite from a whole red apple she holds with both hands, one visible bite mark on the apple, happy calm expression; clean warm home background, no other characters. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
         "sha256": "b7379aea00ca40acf56fd4214ff38be6b1397f39b9723ebb5a4917b7692856d8"
       }
+    },
+    "speak.S029.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/speak.S029.scene.v1.png",
+      "alt": "小女孩站在摆着苹果、香蕉、橘子和葡萄的桌前",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl standing happily in front of a low wooden table with a neat arrangement of ONE red apple, ONE yellow banana, ONE orange and a small bunch of purple grapes on a clean plate; she points at them with a bright curious smile, thinking about which fruit she likes. Simple warm home background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "3ad91d0e3396ea8709c5e9d0ddbe101a8b78d083030fe0629a768cd95cb333d5"
+      }
+    },
+    "speak.S030.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/speak.S030.scene.v1.png",
+      "alt": "周末公园里小女孩和妈妈散步放风筝",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl at a sunny park on a weekend, walking on a path beside her mother (low dark brown ponytail, lavender long sleeve, cream trousers), small kite flying in the pale blue sky, green trees and a bench; both smiling, relaxed happy outing. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "e0034223069542c22a971bfda44922dea120fcc795cd7a0a0a0c3a38c19c7098"
+      }
+    },
+    "speak.S031.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/speak.S031.scene.v1.png",
+      "alt": "小女孩双手接过朋友送来的礼物盒",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl at home just receiving a small gift box tied with a soft mint ribbon from an off-frame friend, holding the closed box gently with both hands, warm surprised happy expression; simple warm living room background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "42fe413c38ef27ebb91ad6d40a8202f408e3caf86eaba103403d689b28cbaf3a"
+      }
+    },
+    "speak.S033.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/speak.S033.scene.v1.png",
+      "alt": "小女孩看着桌上散落的积木准备重新搭",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl at a low table looking at her wooden block tower that has just toppled over, blocks scattered on the tabletop, she looks thoughtful and calm rather than upset, one hand reaching to gather the blocks, ready to try again; simple warm home background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "ac87ac63aeec541d53c0bccf94e1106f22b6241fc02b0c9e715c62a88744c60b"
+      }
+    },
+    "speak.S034.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/speak.S034.scene.v1.png",
+      "alt": "小女孩和同伴在游乐场开心地荡秋千",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl laughing joyfully on a playground swing pushed gently by a friendly classmate girl (short dark brown bob, pale blue tee, cream trousers), both clearly having a happy moment together; simple sunny playground background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "9155d5bb38850e0ad22071d8d66ea15daa42dc41c08bb0d6dbcbd6c82b58309d"
+      }
     }
   },
   "audio": {
