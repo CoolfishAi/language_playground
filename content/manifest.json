@@ -4622,6 +4622,584 @@
         "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl laughing joyfully on a playground swing pushed gently by a friendly classmate girl (short dark brown bob, pale blue tee, cream trousers), both clearly having a happy moment together; simple sunny playground background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
         "sha256": "9155d5bb38850e0ad22071d8d66ea15daa42dc41c08bb0d6dbcbd6c82b58309d"
       }
+    },
+    "story.ST013.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST013.card1.v1.png",
+      "alt": "在卫生间往牙刷上挤牙膏",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: BRUSHING TEETH, card of 4. Subject: the same girl in a warm home bathroom standing at the sink, squeezing toothpaste from a tube onto her toothbrush, careful and focused; pale mint bathroom, round mirror above the sink Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "14778b02a91875684419f682663a5d83d5013b8db1e1d31a013f18f764a4f499"
+      }
+    },
+    "story.ST013.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST013.card2.v1.png",
+      "alt": "对着洗手池认真刷牙",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST013.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BRUSHING TEETH series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl now brushing her teeth over the sink with the toothbrush in her mouth, cheeks puffed slightly, happy concentrated expression No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "fe1d4fb3cffc5b06398aa6741a282d876128e5212c38d0d25f93772b3fa7f890"
+      }
+    },
+    "story.ST013.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST013.card3.v1.png",
+      "alt": "用水杯漱口吐进水池",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST013.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BRUSHING TEETH series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl now rinsing her mouth and spitting water into the sink, holding a small cup in one hand, water splashing gently into the basin No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "a7ab74acdae933259b3f2ba30c1e2929f1d6251e9a03f7d6f5a737d8f60b084e"
+      }
+    },
+    "story.ST013.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST013.card4.v1.png",
+      "alt": "用毛巾擦干嘴巴",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST013.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BRUSHING TEETH series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl now drying her mouth with a soft peach towel, smiling clean and satisfied, toothbrush resting in its cup by the sink No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "d282d424d1f50a765b0d49822a6c9e4b8bef9b66abd2a2e07e0ad1a11800660c"
+      }
+    },
+    "story.ST014.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST014.card1.v1.png",
+      "alt": "拿起一根香蕉",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: EATING A BANANA, card of 3. Subject: the same girl at a low table picking up ONE whole yellow banana with her right hand, looking at it happily; warm ivory home background with simple pale mint floor Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "baf514eed9dca8504ef9f88a32b3c8514e9106ac004222e45732f4fe3c4ba001"
+      }
+    },
+    "story.ST014.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST014.card2.v1.png",
+      "alt": "剥开皮吃香蕉",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST014.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the EATING A BANANA series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 3. Subject: the same girl now peeling the banana (peel folded down in strips) and taking a happy bite of the yellow fruit, standing by the low table No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "7f8f1d6b298eba9d021b2e3b4449902194158d55493d89a36da2198cee269b9e"
+      }
+    },
+    "story.ST014.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST014.card3.v1.png",
+      "alt": "把香蕉皮扔进垃圾桶",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST014.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the EATING A BANANA series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 3. Subject: the same girl now standing beside a small trash bin, dropping the finished banana peel into it with one hand, satisfied smile, table in front of her empty except a small plate No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "1690e2c0f309b71577a2c6a2d6141f6d7db4b631852f9664813e1782448f14f1"
+      }
+    },
+    "story.ST015.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST015.card1.v1.png",
+      "alt": "晴天在阳台晾衣服",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: RAIN AND LAUNDRY, card of 4. Subject: the same girl in a bright home balcony hanging small clothes on a low drying rack with clothespins, sunny pale blue sky outside; a few small shirts and towels already hanging Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "46b22724b7e3bede6f8042f21b59b54323944853b739053377b3b32a8adb33f8"
+      }
+    },
+    "story.ST015.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST015.card2.v1.png",
+      "alt": "乌云密布天要下雨",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST015.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the RAIN AND LAUNDRY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the sky has turned grey with dark rain clouds gathering over the same balcony, the same girl looks up at the clouds holding a clothespin, slightly worried expression, wind gently lifting the hanging clothes No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "58cae3b0f47a36b8c619c4ac1a124e318904144c74be0559b5333a7da7445072"
+      }
+    },
+    "story.ST015.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST015.card3.v1.png",
+      "alt": "下雨了赶紧收衣服",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST015.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the RAIN AND LAUNDRY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: rain now falling with soft blue streaks, the same girl and her mother (low dark brown ponytail, lavender long sleeve, cream trousers) quickly taking the clothes off the drying rack and gathering them, the girl holding a bundle of dry clothes against her chest to keep them dry No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "30386e709830c2131779220bc3fae6eb5d0c5e81a3fefdb4dfa0f01ded279070"
+      }
+    },
+    "story.ST015.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST015.card4.v1.png",
+      "alt": "在屋里把衣服叠好",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST015.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the RAIN AND LAUNDRY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: warm indoor scene, the same girl and her mother inside the dry living room folding the saved clothes neatly on the low table, rain visible through the window outside, both relaxed and smiling No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "4e86d1760ef1cdfa7cab6b7af806acee64a3f2ee576768830dcc347298f3f803"
+      }
+    },
+    "story.ST016.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST016.card1.v1.png",
+      "alt": "给有花苞的植物浇水",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: WATERING THE FLOWER, card of 3. Subject: the same girl in a warm home garden corner holding a small pale blue watering can, watering a potted green plant with CLOSED green buds only (no open flowers yet); she bends slightly toward the pot, gentle focused smile Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "a2045e1dcc4da952dbbf7a2d92d11b41cc09e15957e4e2a15ae29ca6c1c1c18b"
+      }
+    },
+    "story.ST016.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST016.card2.v1.png",
+      "alt": "阳光晒在浇过水的植物上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST016.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the WATERING THE FLOWER series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 3. Subject: the same girl has finished watering; she stands upright beside the pot holding the pale blue watering can at her side, warm sunlight rays falling on the green plant with closed buds, both looking fresh and watered, gentle happy smile No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "f1a270f1e8c7d68e6663ba7ef0a1e491a3e89a41661e990bb1a9cde7cf90562e"
+      }
+    },
+    "story.ST016.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST016.card3.v1.png",
+      "alt": "花苞开了两朵粉红色的花",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST016.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the WATERING THE FLOWER series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 3. Subject: the same plant in the same pot has now BLOOMED with two open coral-pink flowers, the same girl kneeling beside it clapping softly with a delighted surprised smile, watering can resting on the ground nearby No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "5b6803c963b66746518bce7a4ab4f5a4910b102c8864fce049f0b38bd5e92120"
+      }
+    },
+    "story.ST017.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST017.card1.v1.png",
+      "alt": "在公园开心放风筝",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. park keeper uncle: tall kind man, dark green cap and vest, friendly smile.  Series: KITE STUCK IN TREE, card of 4. Subject: the same girl in a green park running happily while holding the string of a flying coral-red kite; wide grassy space, blue sky, no tree trouble yet Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "b55c4603edac69e60a941c32edfad1cc211712b2886a981ec09fedab9c961606"
+      }
+    },
+    "story.ST017.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST017.card2.v1.png",
+      "alt": "风筝挂到了树上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST017.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the KITE STUCK IN TREE series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the coral-red kite is now stuck on a leafy branch of one tree, string tangled, the same girl stands under the tree looking up with worried expression, pulling the string gently No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "8176c78c5f11756e371d3abd43bbd4c94d68cfe18456a4e86546b7bb14b0edc1"
+      }
+    },
+    "story.ST017.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST017.card3.v1.png",
+      "alt": "请管理员叔叔用长杆帮忙",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST017.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the KITE STUCK IN TREE series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl now asking a kind tall park keeper uncle for help; he holds a long light pole and reaches toward the kite stuck in the tree branch, the girl watching hopefully with hands clasped No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "707ca081160487a79c27ba88a70248217008f54b92de075b7efb802ca263b7d7"
+      }
+    },
+    "story.ST017.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST017.card4.v1.png",
+      "alt": "拿回风筝重新开心",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST017.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the KITE STUCK IN TREE series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl happily holding her rescued coral-red kite in her arms, jumping with joy on the grass, park keeper uncle in the background smiling and waving, sky clear again No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "19be17271391c7ea2953c416b260fe77cf3eac8ed9f8e48abca7630a2f7bb646"
+      }
+    },
+    "story.ST018.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST018.card1.v1.png",
+      "alt": "搭积木塔",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: BLOCK TOWER TOPPLES, card of 4. Subject: the same girl at a low table placing a wooden block on top of her half-built colorful block tower, happy and focused; blocks of simple red yellow blue colors on the table Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "b8f3a1e998e8112a4ed8e45f7283ac810617004af95716a2f83b0531f4ebb34d"
+      }
+    },
+    "story.ST018.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST018.card2.v1.png",
+      "alt": "塔倒了",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST018.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BLOCK TOWER TOPPLES series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the block tower has just toppled over, blocks scattered across the table, the same girl looking at the fallen blocks with a disappointed but calm expression, hands lowered No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "cec79f21d1ef21f9ef88fb98c25027e936c3644493978cd49faf25814596c28e"
+      }
+    },
+    "story.ST018.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST018.card3.v1.png",
+      "alt": "重新把大积木放在底下稳稳地搭",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST018.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BLOCK TOWER TOPPLES series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl now rebuilding the tower carefully, placing the largest red block firmly at the bottom first, tongue slightly out in concentration, gathering blocks in order No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "546bb392f45a6e0cbe0b97f14100956acbd58bb787267c40d699147a7d00a0b5"
+      }
+    },
+    "story.ST018.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST018.card4.v1.png",
+      "alt": "搭好高高的塔开心拍手",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST018.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BLOCK TOWER TOPPLES series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl proudly clapping her hands beside her finished stable tall block tower standing on the table, big happy smile No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "52e6b670520979597f8bba312160bd239ccbcb04bf9a37d11085720aa2e73770"
+      }
+    },
+    "story.ST019.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST019.card1.v1.png",
+      "alt": "新朋友站在旁边看着",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. new friend: 6-year-old girl with short dark brown bob, pale blue tee, cream trousers.  Series: NEW FRIEND JOINS, card of 4. Subject: in a kindergarten play corner with large blocks on a rug, the new friend girl stands slightly apart watching the pigtail girl play with blocks, shy hopeful expression, hands clasped; the pigtail girl is busy building, not noticing yet Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "1ad542ec8d3bde4accaf9b9167cdd65a39e8c5e45329fea49ed3f14b86229589"
+      }
+    },
+    "story.ST019.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST019.card2.v1.png",
+      "alt": "小朋友发现并招手邀请",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST019.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the NEW FRIEND JOINS series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the pigtail girl notices the shy new friend and turns toward her with a warm open smile, waving her hand to invite her over, holding one block; the new friend lights up a little No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "0c7228cdff8fdbdd185691e4b571bcfd19da687b3a66247d24c3e575acefc257"
+      }
+    },
+    "story.ST019.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST019.card3.v1.png",
+      "alt": "两个人一起搭积木",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST019.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the NEW FRIEND JOINS series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the two girls now sitting together on the rug building the block tower as a team, each placing blocks, both focused and smiling No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "020fa68ec978e62ad39ab2b70708fd143b1c9251d640d8c4652af2f5564a7a06"
+      }
+    },
+    "story.ST019.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST019.card4.v1.png",
+      "alt": "搭好后开心击掌",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST019.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the NEW FRIEND JOINS series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the two girls celebrating beside their finished block tower, giving each other a gentle high-five, both laughing happily No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "9d596248678f62bbed1f1f8e77bd7f67c552c2f80232f0b7a39271d5a071c0be"
+      }
+    },
+    "story.ST020.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST020.card1.v1.png",
+      "alt": "一个人推不动小桌子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. classmate: short dark hair, yellow tee, blue shorts.  Series: MOVING THE TABLE TOGETHER, card of 4. Subject: in a warm home room, the same girl trying to push a small light wooden table all alone, leaning with both hands on the tabletop, table barely moving, gentle effortful expression Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "5e918b82ed10868d24280d108f07e3587c33913fc4f969705cc4033aa87d6e58"
+      }
+    },
+    "story.ST020.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST020.card2.v1.png",
+      "alt": "请同学来帮忙",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST020.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the MOVING THE TABLE TOGETHER series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl pauses and turns toward a friendly classmate boy entering the room, she raises one hand as if asking him for help, hopeful smile No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "c677e3fcd724f6214712a12c3cc6ec8759b1a1e8ac2048cc5e964c351852c508"
+      }
+    },
+    "story.ST020.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST020.card3.v1.png",
+      "alt": "两个人一起抬桌子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST020.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the MOVING THE TABLE TOGETHER series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl and the classmate boy now lifting the small wooden table TOGETHER, one on each side, both bending slightly with shared effort, moving it smoothly No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "9d1119727c64b3d0af5eb8586738c7a3a91d90dee3e2489cd2c7a162184dbcab"
+      }
+    },
+    "story.ST020.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST020.card4.v1.png",
+      "alt": "桌子摆好开心击掌",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST020.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the MOVING THE TABLE TOGETHER series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the table now stands neatly in its new place by the window, the same girl and the classmate boy giving each other a happy high-five beside it, both proud and smiling No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "ad6ef69ee25f504b6527c4c054c8886df9aa4af1800a210ec38bb9ab9b0da410"
+      }
+    },
+    "story.ST021.card1.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST021.card1.v1.png",
+      "alt": "摆好蛋糕和盘子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers.  Series: BIRTHDAY PARTY, card of 4. Subject: warm living room decorated for a birthday with pastel bunting (no text on it), the same girl helping set a simple white cake (unlit candles) on the low table with plates around; excited smile Character, clothes, props and space must stay consistent across the whole series. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "6eb21b0c736768940e84a127fa5b997d1b3aad07b6aecba76b4cf1a1eb0fdd8c"
+      }
+    },
+    "story.ST021.card2.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST021.card2.v1.png",
+      "alt": "客人来了一起唱歌",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BIRTHDAY PARTY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: two little guests have arrived (one boy short dark hair yellow tee, one girl with short dark brown bob pale blue tee), everyone gathered around the low table singing happy birthday together, mouths open in song, warm joyful mood, candles still unlit No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "ef0fcf85306d5e58570870aaf4d1b527f709c193957dec095c66a3eb8e180ae1"
+      }
+    },
+    "story.ST021.card3.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST021.card3.v1.png",
+      "alt": "吹灭蜡烛",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BIRTHDAY PARTY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: the same girl leaning forward blowing out the small warm-glowing candles on the white cake, guests watching with delight and clapping, soft glow on her face No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "dc6b7951107c0326467700ef8932db175b3a4eff47e880dec0fbdd34c528acb7"
+      }
+    },
+    "story.ST021.card4.v1": {
+      "src": "/assets/coverage-2026-11-16/story.ST021.card4.v1.png",
+      "alt": "一起分享蛋糕",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BIRTHDAY PARTY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: everyone now sharing slices of the cake on small plates around the low table, the same girl handing a slice to a guest, all smiling warmly together No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "723e0bb6f098cf9ae67ef993e1fd459a67b8470a9d93bfda44a5365318ad5fb2"
+      }
     }
   },
   "audio": {
