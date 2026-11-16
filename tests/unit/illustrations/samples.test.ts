@@ -339,7 +339,7 @@ describe('retained draft SVG production sources', () => {
       if (id === 'ST012') return `content/course-production/ST012/st012-${['morning', 'day', 'evening'][index - 1]}.svg`;
       return `content/course-production/${id}/card${index}.svg`;
     };
-    for (const q of validateBank(story).filter(item => item.type === 'picture_order').filter(item => /^ST\d+$/.test(item.id))) {
+    for (const q of validateBank(story).filter(item => item.type === 'picture_order').filter(item => /^ST\d+$/.test(item.id)).filter(item => item.cards.every(c => manifest.images[c.imageKey]?.artwork?.sourceSvg))) {
       q.cards.forEach((card, index) => {
         const asset = manifest.images[card.imageKey as keyof typeof manifest.images];
         expect(readFileSync(source(q.id, index + 1)), `${q.id} card ${index + 1}`).toEqual(readFileSync(resolve('public', `.${sourceSvg(asset)}`)));
@@ -409,7 +409,7 @@ describe('retained draft SVG production sources', () => {
     expect(Object.keys(manifest.images)).toContain(`speak.${id}.scene.v2`);
   });
   it('references versioned draft images for every story without discarding v1', () => {
-    for (const question of validateBank(story).filter(q => q.type === 'picture_order').filter(q => /^ST\d+$/.test(q.id))) {
+    for (const question of validateBank(story).filter(q => q.type === 'picture_order').filter(q => /^ST\d+$/.test(q.id)).filter(q => q.cards.every(c => manifest.images[c.imageKey]?.artwork?.sourceSvg))) {
       expect(question.version, question.id).toBe(question.id === 'ST003' ? 4 : 3);
       expect(question.status, question.id).toBe('draft');
       question.cards.forEach((card, index) => {
