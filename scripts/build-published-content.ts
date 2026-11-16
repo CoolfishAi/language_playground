@@ -29,6 +29,20 @@ const assembledQuestions = validateBank(questions).map(({ review, ...question })
  return { ...question, status: 'draft' as const };
 });
 const source = buildDemoBundle(assembledQuestions, read('content/manifest.json'), artwork, isValidPublicAsset, selection.exerciseIds, { catalog: audio, common: read('content/common-audio.json') });
+// M25：发布包集合断言——发布包必须与 courses.json 选择完全一致（删 courses ID 立即构建失败）；
+// 源题库是候选池，未编入的题目只打印报告不阻塞（编入需要配套音频与 courses 登记）。
+{
+ const bankIds = assembledQuestions.map(question => question.id).sort();
+ const selectedIds = [...selection.exerciseIds].sort();
+ const notSelected = bankIds.filter(id => !selectedIds.includes(id));
+ if (notSelected.length) console.log(`候选题库未编入正式包 ${notSelected.length} 题：${notSelected.join(', ')}`);
+ const sourceIds = source.questions.map(question => question.id).sort();
+ if (JSON.stringify(sourceIds) !== JSON.stringify(selectedIds)) {
+  const missing = selectedIds.filter(id => !sourceIds.includes(id));
+  const extra = sourceIds.filter(id => !selectedIds.includes(id));
+  throw new Error(`发布包与 courses.json 不一致：缺少 ${JSON.stringify(missing)}，多余 ${JSON.stringify(extra)}`);
+ }
+}
 const promote = <T extends { status: string }>(entry: T) => ({ ...entry, status: 'published' as const });
 const bundle = parsePublishedBundle({
  version: 1,

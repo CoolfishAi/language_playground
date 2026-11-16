@@ -215,7 +215,7 @@ function commitStage(plan: WorkflowPlan, questions: Exercise[], tasks: AssetTask
  const backupDir = join(outDir, 'backup');
  mkdirSync(backupDir, { recursive: true });
  const backup = (relativePath: string): void => { const source = join(root, relativePath); if (!existsSync(source)) return; const target = join(backupDir, relativePath); mkdirSync(dirname(target), { recursive: true }); copyFileSync(source, target); };
- const touched = ['content/question-bank/listen.json', 'content/question-bank/speak.json', 'content/question-bank/story.json', 'content/manifest.json', 'content/question-index.json', 'content/topic-catalog.json', 'content/demo/courses.json', 'content/demo/audio.json', 'content/demo/illustrations.json', 'public/content/published.json'];
+ const touched = ['content/question-bank/listen.json', 'content/question-bank/speak.json', 'content/question-bank/story.json', 'content/manifest.json', 'content/topic-catalog.json', 'content/demo/courses.json', 'content/demo/audio.json', 'content/demo/illustrations.json', 'public/content/published.json'];
  for (const path of touched) backup(path);
  const write = (relativePath: string, value: unknown): void => { writeJson(join(root, relativePath), value); changed.push(relativePath); };
  const bankFile = `content/question-bank/${spec.moduleId}.json`;
@@ -253,8 +253,6 @@ function commitStage(plan: WorkflowPlan, questions: Exercise[], tasks: AssetTask
  write('content/demo/illustrations.json', artworkCatalog);
  const courses = z.object({ version: z.literal(1), exerciseIds: z.array(z.string()) }).parse(readJson(contentPath(root, 'demo/courses.json')));
  write('content/demo/courses.json', { ...courses, exerciseIds: [...courses.exerciseIds.filter(id => !plan.ids.includes(id)), ...plan.ids] });
- const index = readBank(root).map(({ id, version, status, moduleId, difficulty: level, mode, skillId, type }) => ({ id, version, status, moduleId, difficulty: level, mode, skillId, type }));
- write('content/question-index.json', index);
  let rebuilt = false; let rebuildOutput = 'skipped (rebuild=false)';
  if (options.rebuild !== false) {
   const result = spawnSync(process.execPath, ['--experimental-strip-types', join(projectRoot, 'scripts/build-published-content.ts'), '--', spec.moduleId], { cwd: root, encoding: 'utf8' });

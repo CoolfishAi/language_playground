@@ -18,7 +18,6 @@ function makeRoot(): string {
  const root = mkdtempSync(join(tmpdir(), 'lp-topic-workflow-'));
  for (const name of ['listen', 'speak', 'story']) write(root, `content/question-bank/${name}.json`, []);
  write(root, 'content/manifest.json', { version: 1, images: {}, audio: {}, animations: {} });
- write(root, 'content/question-index.json', []);
  write(root, 'content/topic-catalog.json', catalog);
  write(root, 'content/demo/courses.json', { version: 1, exerciseIds: [] });
  write(root, 'content/demo/audio.json', { version: 1, kind: 'unreviewed-audio-candidates', provenance: { provider: null, model: null, voiceId: null, speed: null, generatedDate: '2026-11-15', voiceDescription: 'test fixture', reviewStatus: 'pending' }, encoding: { format: 'mp3', sampleRate: 44100, channels: 1, bitRateKbps: 96 }, items: [] });
@@ -94,7 +93,6 @@ describe('主题内容自动化工作流', () => {
   expect((read(join(root, 'content/question-bank/listen.json')) as unknown[])).toHaveLength(3);
   const courses = read(join(root, 'content/demo/courses.json')) as { exerciseIds: string[] };
   expect(courses.exerciseIds).toEqual(['L001', 'L002', 'L003']);
-  expect((read(join(root, 'content/question-index.json')) as unknown[])).toHaveLength(3);
   expect(Object.keys((read(join(root, 'content/manifest.json')) as { images: Record<string, unknown>; audio: Record<string, unknown> }).images)).toHaveLength(9);
   expect(Object.keys((read(join(root, 'content/manifest.json')) as { images: Record<string, unknown>; audio: Record<string, unknown> }).audio)).toHaveLength(3);
   expect((read(join(root, 'content/demo/audio.json')) as { items: unknown[] }).items).toHaveLength(3);

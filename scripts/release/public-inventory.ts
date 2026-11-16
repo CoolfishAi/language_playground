@@ -3,24 +3,23 @@ import { existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, realpathSy
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { z } from 'zod';
-import { parseDemoBundle } from '../../src/lib/content/demo-bundle.ts';
 import { parsePublishedBundle } from '../../src/lib/content/published-bundle.ts';
 import { manifestSchema } from '../../src/lib/content/schema.ts';
 import { isValidPublicAsset } from '../../src/lib/content/file-validation.ts';
 import type { Manifest } from '../../src/lib/content/schema.ts';
 import type { ResourceKind } from '../../src/lib/content/assets.ts';
 
-type Role = 'demo' | 'published' | 'character-library' | 'illustration-library' | 'content-bundle';
+type Role = 'published' | 'character-library' | 'illustration-library' | 'content-bundle';
 type Status = 'draft' | 'review' | 'published';
 type Exclusion = 'original-audio' | 'delivery-metadata' | 'svg-source' | 'registered-unused' | 'unreferenced';
 interface FileSnapshot { src: string; bytes: number; sha256: string }
 interface RuntimeFile extends FileSnapshot { roles: Role[]; statuses: Status[] }
 export interface PublicInventory {
  version: 1;
- scope: 'current-app-including-draft-demo';
+ scope: 'current-app';
  releaseDecision: 'not-evaluated';
  sources: Array<{ path: string; sha256: string }>;
- summary: { demoQuestions: number; publishedQuestions: number; publicFiles: number; publicBytes: number; runtimeFiles: number; runtimeBytes: number; excludedFiles: number; excludedBytes: number };
+ summary: { publishedQuestions: number; publicFiles: number; publicBytes: number; runtimeFiles: number; runtimeBytes: number; excludedFiles: number; excludedBytes: number };
  runtime: RuntimeFile[];
  excluded: Array<FileSnapshot & { reason: Exclusion }>;
 }
@@ -52,8 +51,7 @@ export function auditPublicAssets(projectRoot: string): PublicInventory {
   sources.push({ path, sha256: sha(bytes) });
   return JSON.parse(bytes.toString('utf8'));
  };
- const demo = parseDemoBundle(readJson('public/content/demo.json'));
- const published = parsePublishedBundle(readJson('public/content/published.json'));
+  const published = parsePublishedBundle(readJson('public/content/published.json'));
  const characters = charactersSchema.parse(readJson('content/characters/catalog.json'));
  const library = librarySchema.parse(readJson('content/illustrations/library.json'));
  const registered = manifestSchema.parse(readJson('content/manifest.json'));
@@ -83,13 +81,13 @@ export function auditPublicAssets(projectRoot: string): PublicInventory {
   if (status && !item.statuses.includes(status)) item.statuses.push(status);
   runtime.set(src, item);
  };
- const addManifest = (manifest: Manifest, role: 'demo' | 'published'): void => {
+ const addManifest = (manifest: Manifest, role: 'published'): void => {
   for (const asset of Object.values(manifest.images)) add(asset.src,role,'images',asset.artwork?.sha256,asset.status);
   for (const asset of Object.values(manifest.audio)) add(asset.src,role,'audio',asset.contentHash,asset.status);
   for (const asset of Object.values(manifest.animations ?? {})) add(asset.src,role,'animations',undefined,asset.status);
  };
- add('/content/demo.json','content-bundle'); add('/content/published.json','content-bundle');
- addManifest(demo.manifest,'demo'); addManifest(published.manifest,'published');
+ add('/content/published.json','content-bundle');
+ addManifest(published.manifest,'published');
  for (const character of Object.values(characters.characters)) for (const pose of Object.values(character.poses)) add(pose.src,'character-library','images');
  for (const image of Object.values(library.images)) add(image.src,'illustration-library','images',image.sha256,image.status);
  const registeredSources = new Set([...Object.values(registered.images),...Object.values(registered.audio),...Object.values(registered.animations ?? {})].map(item=>item.src));
@@ -105,8 +103,8 @@ export function auditPublicAssets(projectRoot: string): PublicInventory {
  for (const item of required) { item.roles.sort(); item.statuses.sort(); }
  const totalBytes = (list: readonly FileSnapshot[]): number => list.reduce((total,item)=>total+item.bytes,0);
  return {
-  version: 1, scope: 'current-app-including-draft-demo', releaseDecision: 'not-evaluated', sources,
-  summary: { demoQuestions: demo.questions.length, publishedQuestions: published.questions.length, publicFiles: files.size, publicBytes: totalBytes([...files.values()]), runtimeFiles: required.length, runtimeBytes: totalBytes(required), excludedFiles: excluded.length, excludedBytes: totalBytes(excluded) },
+  version: 1, scope: 'current-app', releaseDecision: 'not-evaluated', sources,
+  summary: { publishedQuestions: published.questions.length, publicFiles: files.size, publicBytes: totalBytes([...files.values()]), runtimeFiles: required.length, runtimeBytes: totalBytes(required), excludedFiles: excluded.length, excludedBytes: totalBytes(excluded) },
   runtime: required, excluded,
  };
 }
@@ -116,7 +114,7 @@ export function renderInventoryMarkdown(report: PublicInventory): string {
  const lines = [
   '# 当前应用的 public 资源盘点', '',
   '本报告包含草稿演示、人物 UI 库和现有正式入口；不代表内容审批或部署完成。它不是正式生产发布白名单，不包含 Next.js 服务端与静态构建产物。', '',
-  `演示 ${s.demoQuestions} 题；正式 ${s.publishedQuestions} 题。空正式包不能作为已可发布的结论。`, '',
+  `正式 ${s.publishedQuestions} 题。空正式包不能作为已可发布的结论。`, '',
   '| 范围 | 文件数 | 字节 |', '|---|---:|---:|',
   `| public 全量 | ${s.publicFiles} | ${s.publicBytes} |`,
   `| 当前应用引用（含草稿演示） | ${s.runtimeFiles} | ${s.runtimeBytes} |`,

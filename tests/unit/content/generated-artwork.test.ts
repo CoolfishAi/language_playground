@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { z } from 'zod';
-import { parseDemoBundle } from '@/lib/content/demo-bundle';
+import { parsePublishedBundle } from '@/lib/content/published-bundle';
 import { collectReferences } from '@/lib/content/assets';
 import { isValidPublicAsset } from '@/lib/content/file-validation';
 import { manifestSchema, validateBank } from '@/lib/content/schema';
@@ -13,7 +13,7 @@ import { publicChecks } from '../../../scripts/release/validate-candidate';
 
 const read = (path: string): unknown => JSON.parse(readFileSync(path, 'utf8'));
 it('ships actual generated files with matching hashes and unchanged source exercises', () => {
- const bundle = parseDemoBundle(read('public/content/demo.json'));
+ const bundle = parsePublishedBundle(read('public/content/published.json'));
  const source = validateBank(['listen','speak','story'].flatMap(module => {
   const data = read(`content/question-bank/${module}.json`);
   if (!Array.isArray(data)) throw new Error('Invalid bank');
@@ -29,7 +29,7 @@ it('ships actual generated files with matching hashes and unchanged source exerc
  expect(bundle.questions).toHaveLength(88);
  expect(Object.keys(bundle.manifest.images)).toHaveLength(208);
  for (const question of bundle.questions) {
-  expect(question).toEqual(source.find(item => item.id === question.id));
+  expect(question).toEqual({...source.find(item => item.id === question.id)!, review: undefined, status: 'published'});
   for (const ref of collectReferences(question).filter(ref => ref.kind === 'images')) {
    const entry = artwork.images.find(item => item.key === ref.key);
    expect(entry).toBeDefined();
@@ -47,7 +47,7 @@ it('registers every active comic as a traceable draft without approving content 
  const manifest = manifestSchema.parse(read('content/manifest.json'));
  const catalog = artworkCatalogSchema.parse(read('content/demo/illustrations.json'));
  const ledger = ledgerSchema.parse(read('content/reviews/ledger.json'));
- const bundle = parseDemoBundle(read('public/content/demo.json'));
+ const bundle = parsePublishedBundle(read('public/content/published.json'));
  const keys = new Set(bundle.questions.flatMap(collectReferences).filter(r => r.kind === 'images').map(r => r.key));
  expect(keys.size).toBe(208);
  expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(200);
@@ -66,7 +66,7 @@ it('registers every active comic as a traceable draft without approving content 
  expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id)).map(q => q.id)).toEqual(expect.arrayContaining(['LG002','LG003','SG002','STG001','STX501','LG501']));
  for (const q of historical) {
   const entry = ledger.entries.find(e => e.id === q.id)!;
-  expect(validateEntry(q, manifest, entry, checks.fileHash)).toEqual([]);
+  expect(validateEntry({...q, status:'draft' as const}, manifest, entry, checks.fileHash)).toEqual([]);
   expect(entry.conclusion).toBe('pending'); expect(entry.review).toBeNull();
   expect(Object.values(entry.checks).every(c => c.status === 'pending')).toBe(true);
  }

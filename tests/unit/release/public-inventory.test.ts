@@ -24,6 +24,9 @@ function fixture(run: (root: string, writeJson: (path: string, value: unknown) =
  };
  const image = {src:'/assets/demo/one.png',alt:'fixture',width:1,height:1,version:1,status:'draft'};
  const speech = {src:'/assets/demo-audio/one.mp3',text:question.prompt.text,locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:1,contentHash:sha(audio),version:1,status:'draft'};
+ const publishedImage = {...image, status:'published'};
+ const publishedSpeech = {...speech, status:'published'};
+ const publishedQuestion = {...question, status:'published', review:{reviewedAt:'2026-01-01T00:00:00Z',reviewer:'fixture'}};
  const manifest = {version:1,images:Object.fromEntries(question.options.map(o=>[o.imageKey,image])),audio:{[question.prompt.audioKey]:speech,'common.encourage.v1':{...speech,text:'太棒啦！'}}};
  try {
   mkdirSync(join(root,'public/assets/demo'),{recursive:true}); mkdirSync(join(root,'public/assets/demo-audio'),{recursive:true});
@@ -31,8 +34,7 @@ function fixture(run: (root: string, writeJson: (path: string, value: unknown) =
   writeFileSync(join(root,'public/assets/demo/one.png'),png); writeFileSync(join(root,'public/assets/demo-audio/one.mp3'),audio);
   writeFileSync(join(root,'public/assets/audio/original.wav'),'RIFForiginal'); writeFileSync(join(root,'public/assets/audio/delivery.csv'),'fixture');
   writeFileSync(join(root,'public/assets/images/source.svg'),'<svg/>'); writeFileSync(join(root,'public/assets/demo/prepared.png'),png);
-  writeJson('public/content/demo.json',{version:1,kind:'draft-demo',questions:[listen[0]],manifest});
-  writeJson('public/content/published.json',{version:1,questions:[],manifest:{version:1,images:{},audio:{}}});
+  writeJson('public/content/published.json',{version:1,questions:[publishedQuestion],manifest:{version:1,images:Object.fromEntries(question.options.map(o=>[o.imageKey,publishedImage])),audio:{[question.prompt.audioKey]:publishedSpeech,'common.encourage.v1':{...publishedSpeech,text:'太棒啦！'}}}});
   writeJson('content/manifest.json',{...manifest,images:{...manifest.images,'prepared':{...image,src:'/assets/demo/prepared.png'}}});
   writeJson('content/characters/catalog.json',{version:1,characters:{'child-girl':{poses:{portrait:{src:image.src}}}}});
   writeJson('content/illustrations/library.json',{version:1,images:{'ui-mascot':{src:image.src,sha256:sha(png),status:'draft'}}});
@@ -46,10 +48,10 @@ function fixture(run: (root: string, writeJson: (path: string, value: unknown) =
 describe('deployment public asset inventory',()=>{
  it('deduplicates actual URLs, preserves draft status and never infers release approval',()=>fixture(root=>{
   const report=auditPublicAssets(root);
-  expect(report.summary).toMatchObject({demoQuestions:1,publishedQuestions:0,runtimeFiles:4,excludedFiles:4});
+  expect(report.summary).toMatchObject({publishedQuestions:1,runtimeFiles:3,excludedFiles:4});
   expect(report.releaseDecision).toBe('not-evaluated');
   const image=report.runtime.find(file=>file.src==='/assets/demo/one.png')!;
-  expect(image.sha256).toBe(sha(png)); expect(image.roles).toEqual(['character-library','demo','illustration-library']); expect(image.statuses).toEqual(['draft']);
+  expect(image.sha256).toBe(sha(png)); expect(image.roles).toEqual(['character-library','illustration-library','published']); expect(image.statuses).toEqual(['draft','published']); // M24：同一 URL 现在同时登记草稿（源清单）与正式状态
   expect(report.excluded.map(file=>file.reason).sort()).toEqual(['delivery-metadata','original-audio','registered-unused','svg-source']);
   expect(renderInventoryMarkdown(report)).toContain('不代表内容审批或部署完成');
  }));
@@ -71,12 +73,12 @@ describe('deployment public asset inventory',()=>{
   expect(readFileSync(join(target,'keep.txt'),'utf8')).toBe('private fixture');
  }));
  it('runs the native CLI, writes only ignored reports and rejects unknown arguments',()=>fixture(root=>{
-  const before=readFileSync(join(root,'public/content/demo.json'));
+  const before=readFileSync(join(root,'public/content/published.json'));
   const result=spawnSync(process.execPath,['--experimental-strip-types',script],{cwd:root,encoding:'utf8',timeout:15000});
   expect(result.status,result.stderr).toBe(0);
   expect(readdirSync(join(root,'output/release')).sort()).toEqual(['public-inventory.json','public-inventory.md']);
-  expect(JSON.parse(readFileSync(join(root,'output/release/public-inventory.json'),'utf8')).summary.runtimeFiles).toBe(4);
-  expect(readFileSync(join(root,'public/content/demo.json'))).toEqual(before);
+  expect(JSON.parse(readFileSync(join(root,'output/release/public-inventory.json'),'utf8')).summary.runtimeFiles).toBe(3);
+  expect(readFileSync(join(root,'public/content/published.json'))).toEqual(before);
   const invalid=spawnSync(process.execPath,['--experimental-strip-types',script,'--approve'],{cwd:root,encoding:'utf8',timeout:15000});
   expect(invalid.status).toBe(1);
  }),20000);
@@ -89,12 +91,12 @@ describe('deployment public asset inventory',()=>{
  it('covers the real 88-question catalog without WAV, source SVG or delivery archives',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
-  expect(report.summary).toMatchObject({demoQuestions:88,publishedQuestions:88});
-  expect(report.runtime.filter(file=>file.roles.includes('demo') && file.src.endsWith('.mp3'))).toHaveLength(172);
+  expect(report.summary).toMatchObject({publishedQuestions:88});
+  expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(172);
   expect(report.runtime.some(file=>/\.(wav|zip)$|\/assets\/images\//i.test(file.src))).toBe(false);
   expect(report.runtime.filter(file=>/stg001-garden-/.test(file.src))).toHaveLength(4);
   expect(report.excluded.filter(file=>file.reason==='original-audio')).toHaveLength(172);
-  expect(report.sources).toHaveLength(5);
+  expect(report.sources).toHaveLength(4); // M24：demo.json 移除后为 4 个清单来源
   expect(readFileSync('content/reviews/ledger.json')).toEqual(ledger);
  },20000);
 });

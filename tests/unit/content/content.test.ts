@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { exerciseSchema, manifestSchema, validateBank } from '../../../src/lib/content/schema';
-import { loadPublished, queryExercises } from '../../../src/lib/content/loader';
 import { collectReferences, validateAssets } from '../../../src/lib/content/assets';
+import { buildPublishedBundle } from '../../../src/lib/content/published-bundle';
+import { ENCOURAGEMENT_AUDIO_KEY } from '../../../src/lib/content/common-audio';
 import listen from '../../../content/question-bank/listen.json';
 import speak from '../../../content/question-bank/speak.json';
 import story from '../../../content/question-bank/story.json';
@@ -54,14 +55,15 @@ describe('content contract', () => {
     expect(exerciseSchema.safeParse({ ...q, orderRule: { kind: 'parent_review', guidance: '家长判断' } }).success).toBe(true);
   });
   it('filters drafts and queries published content only after resource checks', () => {
-    expect(loadPublished([draft], empty, () => false)).toEqual([]);
-    expect(() => loadPublished([published], empty, () => false)).toThrow(/L001/);
+    const common = { version: 1, encouragement: { key: ENCOURAGEMENT_AUDIO_KEY, text: '太棒啦' } };
+    expect(buildPublishedBundle([draft], empty, () => false, common).questions).toEqual([]);
+    expect(() => buildPublishedBundle([published], empty, () => false, common)).toThrow(/L001/);
     const images = Object.fromEntries(draft.options.map(o => [o.imageKey, { src: '/a.png', alt: '图', width: 1, height: 1, version: 1, status: 'published' }]));
-    const audio = { [draft.prompt.audioKey]: { src: '/a.mp3', text: '提示', locale: 'zh-CN', voiceId: 'v', provider: 'p', durationMs: 1, contentHash: 'hash', version: 1, status: 'published' } };
-    const loaded = loadPublished([published], { ...empty, images, audio }, () => true);
-    expect(() => loadPublished([published], { ...empty, images, audio }, () => false)).toThrow(/missing or invalid file/);
-    expect(queryExercises(loaded, { moduleId: 'listen', difficulty: 1, mode: 'teaching', id: draft.id })).toHaveLength(1);
-    expect(queryExercises(loaded, { moduleId: 'story' })).toHaveLength(0);
+    const audio = { [draft.prompt.audioKey]: { src: '/a.mp3', text: '提示', locale: 'zh-CN', voiceId: 'v', provider: 'p', durationMs: 1, contentHash: 'hash', version: 1, status: 'published' }, [ENCOURAGEMENT_AUDIO_KEY]: { src: '/a.mp3', text: '太棒啦', locale: 'zh-CN', voiceId: 'v', provider: 'p', durationMs: 1, contentHash: 'hash', version: 1, status: 'published' } };
+    const loaded = buildPublishedBundle([published], { ...empty, images, audio }, () => true, common);
+    expect(loaded.questions).toHaveLength(1);
+    expect(loaded.questions[0].id).toBe(draft.id);
+    expect(() => buildPublishedBundle([published], { ...empty, images, audio }, () => false, common)).toThrow(/missing or invalid file/);
   });
   it('reports missing published keys and missing files with context', () => {
     const errors = validateAssets(validateBank([published]), manifestSchema.parse(empty), () => false);
