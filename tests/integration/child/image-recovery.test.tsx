@@ -1,6 +1,6 @@
 import 'fake-indexeddb/auto';
 import { afterEach, expect, it, vi } from 'vitest';
-import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { ExercisePage } from '@/features/child-app/exercise';
 import { getBrowserRepository } from '@/lib/db';
 import { collectReferences } from '@/lib/content/assets';
@@ -10,7 +10,8 @@ import questions from '../../../content/question-bank/listen.json';
 vi.mock('next/navigation', () => { const router = {push: vi.fn(), replace: vi.fn()}; return {useRouter: () => router}; });
 afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
 
-it('教学图片失败时阻止作答，重试加载成功后恢复，并保留跳过入口', async () => {
+// M16：重试改为带 lp_image_retry 参数重新挂载图片节点；节点替换后由新的 load/error 事件驱动恢复或保持拦截。
+it('教学图片失败时阻止作答，重试成功后恢复，并保留跳过入口', async () => {
  const repo = getBrowserRepository(); await repo.clearLocalData();
  const q = exerciseSchema.parse({...questions[0], status:'published', review:{reviewedAt:'2026-01-01T00:00:00Z',reviewer:'测试夹具'}});
  const next = exerciseSchema.parse({...q,id:'TEST-NEXT',title:'下一张图片',prompt:{...q.prompt,text:'请继续找图片'}});
@@ -21,33 +22,30 @@ it('教学图片失败时阻止作答，重试加载成功后恢复，并保留�
  }
  audio['common.encourage.v1'] = {src:'/test.mp3',version:1,status:'published',text:'太棒啦！',locale:'zh-CN',voiceId:'fixture',provider:'fixture',durationMs:300,contentHash:'fixture'};
  vi.stubGlobal('fetch', vi.fn(async () => ({ok:true,json:async () => ({version:1,questions:[q,next],manifest:{version:1,images,audio,animations:{}}})})));
- const view = render(<ExercisePage moduleId="listen" />);
+ render(<ExercisePage moduleId="listen" />);
  const choice = await screen.findByRole('button', {name:'小猫'});
- const picture = screen.getByRole('img', {name:'小猫'});
- const otherPicture = screen.getByRole('img', {name:'小狗'});
- fireEvent.error(picture);
- fireEvent.error(picture);
- fireEvent.error(otherPicture);
+ fireEvent.error(screen.getByRole('img', {name:'小猫'}));
+ fireEvent.error(screen.getByRole('img', {name:'小狗'}));
  expect(await screen.findByText('图片暂时没显示，图片加载后再作答。')).toBeInTheDocument();
  expect(choice).toBeDisabled();
  expect(screen.getByRole('button', {name:'跳过'})).toBeEnabled();
- let resolveOldDecode!: () => void;
- const oldDecode = new Promise<void>(resolve => { resolveOldDecode = resolve; });
- Object.defineProperty(picture, 'decode', {configurable:true, value:vi.fn().mockReturnValueOnce(oldDecode).mockReturnValue(new Promise<void>(() => {}))});
- Object.defineProperty(picture, 'complete', {configurable:true, value:true});
- Object.defineProperty(picture, 'naturalWidth', {configurable:true, value:100});
- const remove = vi.spyOn(picture, 'removeEventListener');
+ // 第一次重试：节点重新挂载，src 携带 retry 参数；再次失败仍保持拦截
  fireEvent.click(screen.getByRole('button', {name:'重新加载图片'}));
+ const retried = screen.getByRole('img', {name:'小猫'});
+ expect(retried.getAttribute('src')).toContain('lp_image_retry=1');
+ fireEvent.error(retried);
+ fireEvent.error(screen.getByRole('img', {name:'小狗'}));
+ await waitFor(() => expect(choice).toBeDisabled());
+ expect(screen.getByText('图片暂时没显示，图片加载后再作答。')).toBeInTheDocument();
+ // 第二次重试后加载成功：解除拦截
  fireEvent.click(screen.getByRole('button', {name:'重新加载图片'}));
- expect(remove).toHaveBeenCalledWith('load', expect.any(Function));
- expect(choice).toBeDisabled();
- fireEvent.load(otherPicture);
- await act(async () => { resolveOldDecode(); await oldDecode; });
- expect(choice).toBeDisabled();
- fireEvent.load(picture);
+ const recovered = screen.getByRole('img', {name:'小猫'});
+ expect(recovered.getAttribute('src')).toContain('lp_image_retry=2');
+ fireEvent.load(recovered);
+ fireEvent.load(screen.getByRole('img', {name:'小狗'}));
  await waitFor(() => expect(choice).toBeEnabled());
  expect(screen.queryByText('图片暂时没显示，图片加载后再作答。')).not.toBeInTheDocument();
- fireEvent.error(picture);
+ fireEvent.error(recovered);
  fireEvent.click(screen.getByRole('button', {name:'跳过'}));
  await waitFor(() => expect(screen.getByRole('button', {name:'完成'})).toBeEnabled());
  fireEvent.click(screen.getByRole('button', {name:'完成'}));
@@ -57,19 +55,11 @@ it('教学图片失败时阻止作答，重试加载成功后恢复，并保留�
  await screen.findByText('请继续找图片');
  expect(screen.queryByText('图片暂时没显示，图片加载后再作答。')).not.toBeInTheDocument();
  await waitFor(() => expect(screen.getByRole('button', {name:'小猫'})).toBeEnabled());
+ // 下一题重试后恢复：新节点不报错误即解除拦截
+ fireEvent.error(screen.getByRole('img', {name:'小猫'}));
+ expect(screen.getByRole('button', {name:'小猫'})).toBeDisabled();
+ fireEvent.click(screen.getByRole('button', {name:'重新加载图片'}));
  const nextPicture = screen.getByRole('img', {name:'小猫'});
- fireEvent.error(nextPicture);
- const nextRemove = vi.spyOn(nextPicture, 'removeEventListener');
- Object.defineProperty(nextPicture, 'decode', {configurable:true, value:vi.fn().mockResolvedValue(undefined)});
- Object.defineProperty(nextPicture, 'complete', {configurable:true, value:true});
- Object.defineProperty(nextPicture, 'naturalWidth', {configurable:true, value:100});
- fireEvent.click(screen.getByRole('button', {name:'重新加载图片'}));
- await waitFor(() => expect(nextRemove).toHaveBeenCalledWith('load', expect.any(Function)));
- await waitFor(() => expect(screen.queryByText('图片暂时没显示，图片加载后再作答。')).not.toBeInTheDocument());
- fireEvent.error(nextPicture);
- Object.defineProperty(nextPicture, 'decode', {configurable:true, value:vi.fn().mockReturnValue(new Promise<void>(() => {}))});
- nextRemove.mockClear();
- fireEvent.click(screen.getByRole('button', {name:'重新加载图片'}));
- view.unmount();
- expect(nextRemove).toHaveBeenCalledWith('load', expect.any(Function));
+ expect(nextPicture.getAttribute('src')).toContain('lp_image_retry=3');
+ await waitFor(() => expect(screen.getByRole('button', {name:'小猫'})).toBeEnabled());
 });

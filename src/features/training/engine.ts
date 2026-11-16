@@ -229,7 +229,11 @@ export function createTrainingEngine(ports: TrainingPorts): TrainingEngine {
         reject = fail;
       });
       replayPending = operation;
-      attemptPatch({ replayCount: a.replayCount + 1 });
+      // M33：仅在音频真正开始播放后计数，失败与取消不计。
+      void operation.then(() => {
+        const current = state.attempt;
+        if (current && current.id === a.id && current.replayCount === a.replayCount) attemptPatch({ replayCount: a.replayCount + 1 });
+      }, () => {});
       try {
         ports.audio.play(key).then(resolve, reject);
       } catch (error: unknown) {

@@ -16,7 +16,7 @@ export function AudioPlayButton({ state, disabled, onClick, className = '', ...p
   const restore = restoreFocus.current && wasLoading.current; restoreFocus.current = false; wasLoading.current = false;
   if (restore && button.current && !button.current.disabled && document.activeElement === document.body) button.current.focus();
  }, [state, disabled]);
- return <button {...props} ref={button} type={props.type ?? 'button'} data-audio-state={state} aria-label={labels[state]} aria-busy={state === 'loading' || undefined} disabled={disabled || state === 'loading' || state === 'missing'} onClick={event=>{
+ return <button {...props} ref={button} type={props.type ?? 'button'} data-audio-state={state} aria-label={labels[state]} aria-busy={state === 'loading' || undefined} disabled={disabled || state === 'missing'} onClick={event=>{
   restoreFocus.current = document.activeElement === event.currentTarget; onClick?.(event);
  }} className={`${styles.audio} ${className}`}><Image src={`/assets/ui/icons/audio-${state}.svg`} alt="" width={24} height={24} className={styles.audioIcon}/><span aria-hidden="true">{labels[state]}</span></button>;
 }

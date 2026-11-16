@@ -50,9 +50,10 @@ it('普通保存失败可留在原题并重试，不提前奖励',async()=>{
  const profile=await repo.getOrCreateProfile();expect(await repo.totalStars(profile.id)).toBe(0);
  await waitFor(()=>expect(within(dialog).getByRole('button',{name:'继续留在本题'})).toBeEnabled());
  fireEvent.click(within(dialog).getByRole('button',{name:'继续留在本题'}));
+ // M10：留在原题后错误提示被清除，不再以内联 alert 重复打扰（重试入口随下次保存失败再出现）
  expect(screen.queryByRole('dialog')).not.toBeInTheDocument();expect(screen.getByRole('button',{name:'小猫'})).toHaveAttribute('aria-pressed','true');
- fireEvent.click(screen.getByRole('button',{name:'重试保存'}));
- await waitFor(()=>expect(screen.queryByRole('alert')).not.toBeInTheDocument());
+ expect(screen.queryByRole('button',{name:'重试保存'})).not.toBeInTheDocument();
+ expect(screen.queryByRole('alert')).not.toBeInTheDocument();
  expect(navigation.push).not.toHaveBeenCalled();expect(await repo.totalStars(profile.id)).toBe(0);
  fireEvent.click(screen.getByRole('button',{name:'完成'}));await screen.findByText('你完成了这一题！');expect(await repo.totalStars(profile.id)).toBe(1);
 });

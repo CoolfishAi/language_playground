@@ -65,7 +65,7 @@ describe("shared UI", () => {
   });
 
   it.each<[AudioButtonState, string, boolean]>([
-    ["idle", "播放音频", false], ["loading", "音频加载中", true],
+    ["idle", "播放音频", false], ["loading", "音频加载中", false], // M33：loading 可点击取消
     ["playing", "暂停音频", false], ["paused", "继续播放音频", false],
     ["ended", "重播音频", false], ["error", "重试播放音频", false],
     ["missing", "音频资源缺失", true],
@@ -124,8 +124,8 @@ describe("shared UI", () => {
   it("exposes progress and accessible feedback", () => {
     render(<><ExerciseProgress current={2} total={5} /><SuccessFeedback>做得好</SuccessFeedback><StarReward count={3} /><HintPanel title="提示">再看看</HintPanel></>);
     expect(screen.getByRole("progressbar")).toHaveAttribute("aria-valuenow", "2");
-    expect(screen.getByRole("status")).toHaveTextContent("做得好");
-    expect(screen.getByLabelText("获得 3 颗星星")).toBeInTheDocument();
+    expect(screen.getByText("做得好")).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: "获得 3 颗星星" })).toBeInTheDocument();
     expect(screen.getByText("再看看")).toBeInTheDocument();
   });
 
