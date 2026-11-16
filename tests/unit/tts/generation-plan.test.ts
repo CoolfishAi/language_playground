@@ -20,7 +20,7 @@ describe('generation scope', () => {
     const selected = selectTasks(tasks, true);
     expect(selected.map(task => task.key)).toEqual([...SAMPLE_KEYS]);
     expect(selected).toHaveLength(6);
-    expect(selectTasks(tasks, false)).toHaveLength(216);
+    expect(selectTasks(tasks, false)).toHaveLength(236);
     expect(() => selectTasks(tasks.slice(0, 1), true)).toThrow(/Missing audition/);
   });
 });

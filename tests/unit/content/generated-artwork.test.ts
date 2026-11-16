@@ -51,7 +51,7 @@ it('registers every active comic as a traceable draft without approving content 
  const keys = new Set(bundle.questions.flatMap(collectReferences).filter(r => r.kind === 'images').map(r => r.key));
  expect(keys.size).toBe(208);
  expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(200);
- expect(Object.keys(manifest.images)).toHaveLength(359);
+ expect(Object.keys(manifest.images)).toHaveLength(393);
  expect(Object.values(manifest.images).filter(i => i.src.endsWith('.svg'))).toHaveLength(128);
  for (const key of keys) {
   const image = manifest.images[key];

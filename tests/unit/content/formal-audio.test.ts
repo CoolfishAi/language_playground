@@ -16,12 +16,12 @@ it('keeps all delivered formal audio as intact drafts with truthful source and s
  // L031-L040 and S025-S034 prompt audio (2026-11-16 batch) is registered in the bank but
  // pending TTS delivery (B4, audio path undecided). Remove this filter once
  // their clips are delivered and imported.
- // 2026-11-16 batch (L031-L040, S025-S034) is registered in the source bank
+ // 2026-11-16 batch (L031-L040, S025-S034, ST013-ST022) is registered in the source bank
  // but not yet delivered: audio generation is deferred to B4. Filter by
  // exercise ID so every prompt/followup/turn key of these questions is exempt.
  // Remove once the batch audio is delivered and imported.
- const pendingIds = new Set(['L031', 'L032', 'L033', 'L034', 'L035', 'L036', 'L037', 'L038', 'L039', 'L040', 'S025', 'S026', 'S027', 'S028', 'S029', 'S030', 'S031', 'S032', 'S033', 'S034']);
- const isPending = (key: string): boolean => [...pendingIds].some(id => key.startsWith(`listen.${id}.`) || key.startsWith(`speak.${id}.`));
+ const pendingIds = new Set(['L031', 'L032', 'L033', 'L034', 'L035', 'L036', 'L037', 'L038', 'L039', 'L040', 'S025', 'S026', 'S027', 'S028', 'S029', 'S030', 'S031', 'S032', 'S033', 'S034', 'ST013', 'ST014', 'ST015', 'ST016', 'ST017', 'ST018', 'ST019', 'ST020', 'ST021', 'ST022']);
+ const isPending = (key: string): boolean => [...pendingIds].some(id => key.startsWith(`listen.${id}.`) || key.startsWith(`speak.${id}.`) || key.startsWith(`story.${id}.`));
  const tasks = collectTasks(validateBank([...listen, ...speak, ...story]), [common.encouragement]).filter(task => !isPending(task.key));
  expect(Object.keys(manifest.audio).sort()).toEqual(tasks.map(task => task.key).sort());
  const provenanceSchema = z.object({ audioKey: z.string(), sha256: z.string(), source: z.enum(['ai-generated-speech', 'User-delivered Doubao WAV; local MP3 conversion 2026-11-15']), provider: z.literal('doubao'), voiceId: z.string(), providerVoiceId: z.null(), model: z.null(), speed: z.null(), generatedAt: z.null(), generatedDate: z.literal('2026-11-13').nullable(), audioReviewStatus: z.literal('pending'), voiceSelection: voiceSelectionSchema });

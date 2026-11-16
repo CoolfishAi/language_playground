@@ -14,7 +14,7 @@ const published = { ...draft, status: 'published', review: { reviewedAt: '2026-0
 describe('content contract', () => {
   it('validates the complete current bank and rejects duplicates', () => {
     const all = [...listen, ...speak, ...story];
-    expect(validateBank(all)).toHaveLength(108);
+    expect(validateBank(all)).toHaveLength(118);
     expect(() => validateBank([...all, draft])).toThrow();
     expect(manifestSchema.parse(empty)).toEqual(empty);
   });
