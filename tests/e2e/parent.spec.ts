@@ -1,11 +1,12 @@
 import { test, expect } from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { attemptRecordSchema, sessionSchema } from '../../src/types/database';
 for (const viewport of [{width:375,height:812},{width:768,height:1024}]) {
  test(`家长后台真实存储与布局 ${viewport.width}`,async({page},testInfo)=>{
   const errors:string[]=[]; page.on('pageerror',error=>errors.push(error.message)); page.on('console',message=>{if(message.type()==='error')errors.push(message.text());});
   await page.setViewportSize(viewport); await page.goto('/parent/settings');
   await expect(page.getByText('家长确认')).toBeVisible(); await expect(page.getByText('本地数据')).toHaveCount(0);
-  await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).press('Enter');
+  await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).press('Enter');
   await expect(page.getByRole('heading',{name:'设置',exact:true})).toBeVisible();
   await page.getByLabel(/音量/).fill('0.5'); await page.getByRole('button',{name:'保存设置'}).click(); await expect(page.getByText('设置已保存')).toBeVisible(); await page.waitForLoadState('networkidle', {timeout:10000}); await page.reload(); await expect(page.getByLabel(/音量/)).toHaveValue('0.5');
   await page.getByRole('link',{name:'今日概览'}).click(); await expect(page.getByText('还没有训练记录')).toBeVisible();
@@ -24,6 +25,6 @@ for (const viewport of [{width:375,height:812},{width:768,height:1024}]) {
   await page.getByRole('link',{name:'设置',exact:true}).click(); const downloadPromise=page.waitForEvent('download'); await page.getByRole('button',{name:'导出 JSON'}).click(); const download=await downloadPromise; expect(download.suggestedFilename()).toBe('language-playground-backup.json');
   await page.getByRole('button',{name:'清除本地数据'}).click(); await page.getByRole('button',{name:'取消'}).click(); await page.getByRole('link',{name:'家长观察'}).click(); await expect(page.getByText('主动邀请朋友一起玩')).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true); await page.screenshot({path:testInfo.outputPath('parent-observation.png'),fullPage:true});
-  await page.getByRole('link',{name:'设置',exact:true}).click(); await page.getByRole('button',{name:'清除本地数据'}).click(); await page.getByRole('button',{name:'确认清除'}).click(); await expect(page).toHaveURL(/\/child/); await page.getByRole('link',{name:'家长入口'}).click(); await expect(page.getByText('家长确认')).toBeVisible(); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click(); await page.getByRole('link',{name:'家长观察',exact:true}).click(); await expect(page.getByText('还没有观察记录')).toBeVisible(); expect(errors).toEqual([]);
+  await page.getByRole('link',{name:'设置',exact:true}).click(); await page.getByRole('button',{name:'清除本地数据'}).click(); await page.getByRole('button',{name:'确认清除'}).click(); await expect(page).toHaveURL(/\/child/); await page.getByRole('link',{name:'家长入口'}).click(); await expect(page.getByText('家长确认')).toBeVisible(); await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).click(); await page.getByRole('link',{name:'家长观察',exact:true}).click(); await expect(page.getByText('还没有观察记录')).toBeVisible(); expect(errors).toEqual([]);
  });
 }

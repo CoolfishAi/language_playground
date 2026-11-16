@@ -1,4 +1,5 @@
 import { openCompletion } from '../fixtures/child/completion';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { gotoAfterSettling } from '../fixtures/settled-navigation';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
@@ -21,7 +22,8 @@ test('音频加载结束后键盘焦点回到同一播放按钮，可直接暂�
  const release=fixtureMedia.hold('/fixture/tone.mp3');
  try {
   await gotoAfterSettling(page, '/child/exercise/listen'); const play=page.getByRole('button',{name:'播放音频',exact:true});
-  await play.focus(); await play.press('Enter'); await expect(page.getByRole('button',{name:'音频加载中',exact:true})).toBeDisabled(); release();
+  await play.focus(); await play.press('Enter'); // M33：加载中可点击取消（映射 pause），不再禁用
+  await expect(page.getByRole('button',{name:'音频加载中',exact:true})).toBeEnabled(); release();
   const pause=page.getByRole('button',{name:'暂停音频',exact:true}); await expect(pause).toBeVisible(); expect(await pause.evaluate(el=>el===document.activeElement)).toBe(true);
   await pause.press('Enter'); await expect(page.getByRole('button',{name:'继续播放音频',exact:true})).toBeFocused();
  } finally { release(); }
@@ -42,8 +44,9 @@ test('提示弹窗播报并隔离焦点，关闭后保留提示与重试反馈',
  await expect(page.getByRole('status').filter({hasText:'再试一次吧！'})).toBeVisible();
 });
 
-for (const settings of [{width:375,height:812,font:100},{width:320,height:812,font:200},{width:768,height:1024,font:100}]) {
- test(`核心页面与九题型的触摸目标、名称和布局 ${settings.width}px ${settings.font}%`, async ({page}, info)=>{
+// 200% 缩放的等效语义 = 布局视口减半（真实浏览器 Ctrl+zoom 同样缩小 CSS viewport）
+for (const settings of [{width:375,height:812,zoom:100},{width:768,height:1024,zoom:100},{width:720,height:1024,zoom:200}]) {
+ test(`核心页面与九题型的触摸目标、名称和布局 ${settings.width}px ${settings.zoom}%`, async ({page}, info)=>{
   await page.setViewportSize(settings);
   const inventory: {label:string;controls:Awaited<ReturnType<typeof controlInventory>>}[]=[];
   const inspect=async(label:string)=>{
@@ -55,7 +58,6 @@ for (const settings of [{width:375,height:812,font:100},{width:320,height:812,fo
   };
   const visit=async(path:string)=>{
    await gotoAfterSettling(page, path); await page.getByRole('heading').first().waitFor();
-   if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   };
   await visit('/child'); await inspect('儿童首页');
   for (const moduleId of ['listen','speak','story']) { await visit(`/child/module/${moduleId}`); await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeVisible(); await inspect(`${moduleId}模块首页`); }
@@ -69,10 +71,9 @@ for (const settings of [{width:375,height:812,font:100},{width:320,height:812,fo
   await installChildFixtures(page,['L001']); await visit('/child/exercise/listen?new=1');
   await page.getByRole('button',{name:'小猫',exact:true}).click(); await page.getByRole('button',{name:'完成',exact:true}).click(); await page.getByRole('button',{name:'下一题',exact:true}).click();
   await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
-  if(settings.font===200) await page.addStyleTag({content:'html {font-size:200% !important}'});
   await inspect('结果页');
   await visit('/parent'); await inspect('家长确认');
-  await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+  await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).click();
   await expect(page.getByRole('heading',{name:'今日概览',exact:true})).toBeVisible(); await inspect('家长概览');
   for (const [path,title] of [['plan','训练计划'],['history','训练历史'],['observation','家长观察'],['settings','设置']]) {
    await visit(`/parent/${path}`); await expect(page.getByRole('heading',{name:title,exact:true})).toBeVisible(); await inspect(title);
@@ -88,7 +89,7 @@ for (const preference of ['system','parent'] as const) {
   await installChildFixtures(page,['ST001']);
   if(preference==='system') await page.emulateMedia({reducedMotion:'reduce'});
   else {
-   await gotoAfterSettling(page, '/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+   await gotoAfterSettling(page, '/parent/settings'); await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).click();
    await page.getByLabel('开启动画').uncheck(); await page.getByRole('button',{name:'保存设置'}).click(); await expect(page.getByText('设置已保存')).toBeVisible();
   }
   await gotoAfterSettling(page, '/child/exercise/story'); const items=page.getByRole('listitem'); await expect(items).toHaveCount(4);
@@ -130,7 +131,7 @@ test('故事按钮移动只播报当前位置并保留焦点，拖动说明和�
 });
 
 test('取消清除后返回原按钮，不清除记录也不丢失键盘位置', async ({page})=>{
- await gotoAfterSettling(page, '/parent/settings'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+ await gotoAfterSettling(page, '/parent/settings'); await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).click();
  const trigger=page.getByRole('button',{name:'清除本地数据',exact:true}); await trigger.focus(); await trigger.press('Enter');
  const cancel=page.getByRole('button',{name:'取消',exact:true}); await cancel.focus(); await cancel.press('Enter');
  await expect(trigger).toBeFocused(); await expect(page.getByRole('group',{name:'确认清除本地数据'})).toHaveCount(0);
@@ -149,9 +150,28 @@ test('参考表达展开状态可查询，追问文本可播报', async ({ page 
 });
 
 test('家长概览的全部记录入口至少48px且键盘焦点可见', async ({ page }) => {
- await gotoAfterSettling(page, '/parent'); await page.getByLabel('3 + 4 = ?').fill('7'); await page.getByRole('button',{name:'进入家长模式'}).click();
+ await gotoAfterSettling(page, '/parent'); await solveParentGate(page); await page.getByRole('button',{name:'进入家长模式'}).click();
  const link = page.getByRole('link',{name:'查看全部记录'}); await expect(link).toBeVisible();
  const box = await link.boundingBox(); expect(box!.height).toBeGreaterThanOrEqual(48); expect(box!.width).toBeGreaterThanOrEqual(48);
  await page.keyboard.press('Tab'); await link.focus(); await expect(link).toBeFocused();
  expect(await link.evaluate(el=>getComputedStyle(el).outlineStyle)).not.toBe('none');
+});
+
+// H9/P1-1：200% 缩放等效于布局视口减半（768→384、1440→720）；角标绝对定位后标题不被挤压
+test('200% 缩放（等效视口减半）下主题卡角标不挤压标题', async ({ page }) => {
+ await installChildFixtures(page, ['L001']);
+ for (const width of [384, 720]) {
+  await page.setViewportSize({ width, height: 900 });
+  await gotoAfterSettling(page, '/child/module/listen');
+  const card = page.locator('[data-topic-id="animal_recognition"]');
+  await expect(card).toBeVisible();
+  const badge = card.locator('[class*="topicCardBadge"]');
+  const title = card.locator('[class*="topicCardTitle"]');
+  const badgeBox = await badge.boundingBox();
+  const titleBox = await title.boundingBox();
+  expect(badgeBox!.y + badgeBox!.height, `${width}px 角标应完全在标题上方`).toBeLessThanOrEqual(titleBox!.y + 2);
+  expect(titleBox!.height, `${width}px 标题保持单行不被角标挤压换行`).toBeLessThanOrEqual(34);
+  expect(titleBox!.width, `${width}px 标题完整显示不截断`).toBeGreaterThanOrEqual(70);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width}px 无横向溢出`).toBe(true);
+ }
 });

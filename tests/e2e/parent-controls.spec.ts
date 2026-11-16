@@ -1,4 +1,5 @@
 import {test,expect,type Page,type Locator} from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 import {mkdirSync} from 'node:fs';
 import {chooseParentOption} from '../fixtures/parent-select';
 
@@ -7,7 +8,7 @@ const errors=new WeakMap<Page,string[]>();
 test.beforeEach(({page})=>{const messages:string[]=[];errors.set(page,messages);page.on('pageerror',error=>messages.push(error.message));page.on('console',message=>{if(message.type()==='error')messages.push(message.text());});});
 test.afterEach(({page})=>{expect(errors.get(page)).toEqual([]);});
 async function enter(page:Page,path:string):Promise<void>{
- await page.goto(`/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
+ await page.goto(`/parent/gate?next=/parent/${path}`);await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
 async function capture(page:Page,field:Locator,width:number,name:string,engine:string):Promise<void>{
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);

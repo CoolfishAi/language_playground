@@ -1,7 +1,8 @@
 import { test, expect } from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { mkdirSync } from 'node:fs';
 import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
-for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:768,height:1024},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 页面与组件逐屏证据 ${width}x${height}`,async({page})=>{
+for (const {width,height} of [{width:320,height:700},{width:360,height:800},{width:375,height:1024},{width:430,height:932},{width:640,height:900},{width:700,height:900},{width:767,height:1024},{width:768,height:1024},{width:800,height:900},{width:1023,height:768},{width:1024,height:768},{width:1440,height:900}]) test(`Figma 页面与组件逐屏证据 ${width}x${height}`,async({page})=>{
  // This case visits all nine exercise types plus child and parent screens.
  test.slow();
  await page.setViewportSize({width,height});
@@ -33,7 +34,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
    await page.getByRole('button',{name:'排好了',exact:true}).click();
    if(q.orderRule.kind==='parent_review')await page.getByRole('button',{name:'独立完成',exact:true}).click();
   }
-  const done=page.getByRole('button',{name:/^我[说讲做]好了$/});if(q.type==='picture_order'||q.type==='dialogue')await expect(done).toBeVisible();if(await done.count()){const box=await done.boundingBox();if(width<=600){const group=await page.locator('[data-required-images]').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}if(width>=768 && q.type!=='picture_order'){const hint=await page.getByRole('button',{name:'提示',exact:true}).boundingBox();const skip=await page.getByRole('button',{name:'跳过',exact:true}).boundingBox();expect(box!.y).toBeCloseTo(hint!.y,1);expect(hint!.x).toBeGreaterThanOrEqual(box!.x+box!.width);expect(hint!.width).toBeCloseTo(skip!.width,1);if(width>=1024)expect(hint!.width).toBeGreaterThan(200);}await done.click();await capture(`${type}-parent-confirm`);}
+  const done=page.getByRole('button',{name:/^我[说讲做]好了$/});if(q.type==='picture_order'||q.type==='dialogue')await expect(done).toBeVisible();if(await done.count()){const box=await done.boundingBox();if(width<=767){const group=await page.locator('[data-required-images]').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}if(width>=768 && q.type!=='picture_order'){const hint=await page.getByRole('button',{name:'提示',exact:true}).boundingBox();const skip=await page.getByRole('button',{name:'跳过',exact:true}).boundingBox();expect(box!.y).toBeCloseTo(hint!.y,1);expect(hint!.x).toBeGreaterThanOrEqual(box!.x+box!.width);expect(hint!.width).toBeCloseTo(skip!.width,1);if(width>=1024)expect(hint!.width).toBeGreaterThan(200);}await done.click();await capture(`${type}-parent-confirm`);}
   if(q.type==='picture_select'){
    await page.getByRole('button',{name:'提示',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('hint-dialog');await page.getByRole('button',{name:'我再试试'}).click();
    await page.getByRole('link',{name:'← 返回',exact:true}).click();await expect(page.getByRole('dialog')).toBeVisible();await capture('exit-dialog');await page.getByRole('button',{name:'继续玩'}).click();
@@ -42,8 +43,8 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
    await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();await capture('result');
   }
  }
- await page.goto('/parent/gate');await expect(page.getByLabel('3 + 4 = ?')).toBeVisible();await capture('parent-gate');
- await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+ await page.goto('/parent/gate');await expect(page.locator('label',{hasText:'= ?'})).toBeVisible();await capture('parent-gate');
+ await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();
  await expect(page).toHaveURL(url=>url.pathname==='/parent');
  await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
  await expect(page.getByRole('heading',{name:'今日概览',exact:true})).toBeVisible();

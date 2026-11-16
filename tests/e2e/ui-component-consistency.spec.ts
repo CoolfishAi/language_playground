@@ -1,4 +1,5 @@
 import {test,expect} from '../fixtures/child/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 import {installChildFixtures} from '../fixtures/child/bundle';
 import {gotoAfterSettling} from '../fixtures/settled-navigation';
 import {mkdirSync} from 'node:fs';
@@ -43,13 +44,13 @@ test('按钮与图片卡片的悬停、焦点和选择状态保持布局',async(
  await page.emulateMedia({reducedMotion:'reduce'});await expect(complete).toHaveCSS('transition-duration','0s');
 });
 
-for(const width of [320,768,1440])test(`表单错误、导航、开关和弹窗尺寸 ${width}px`,async({page},info)=>{
+for(const width of [320,640,767,768,1023,1440])test(`表单错误、导航、开关和弹窗尺寸 ${width}px`,async({page},info)=>{
  await page.setViewportSize({width,height:1024});
- await page.goto('/parent/gate?next=/parent/observation');const answer=page.getByLabel('3 + 4 = ?');
- await answer.fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();
+ await page.goto('/parent/gate?next=/parent/observation');const answer=page.locator('#answer');
+ await solveParentGate(page, { wrongFirst: true });await page.getByRole('button',{name:'进入家长模式'}).click();
  await expect(answer).toHaveAttribute('aria-invalid','true');await expect(answer).toHaveCSS('border-color','rgb(145, 46, 46)');
  await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');
- await answer.fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+ await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();
  await page.getByRole('button',{name:'保存观察'}).click();const note=page.getByLabel('具体表现和补充说明');
  await expect(note).toHaveAttribute('aria-invalid','true');await expect(note).toHaveCSS('border-color','rgb(145, 46, 46)');
  await note.fill('主动邀请家人一起讲故事。');await expect(note).not.toHaveAttribute('aria-invalid','true');
@@ -70,7 +71,7 @@ for(const width of [320,768,1440])test(`表单错误、导航、开关和弹窗�
  await dialog.getByRole('button',{name:'我再试试'}).click();await expect(page.getByRole('button',{name:'提示',exact:true})).toBeFocused();
 });
 
-for(const width of [320,375,768,1440])test(`训练操作层级和区块间距 ${width}px`,async({page},info)=>{
+for(const width of [320,375,640,767,768,1023,1440])test(`训练操作层级和区块间距 ${width}px`,async({page},info)=>{
  await page.setViewportSize({width,height:1024});await gotoAfterSettling(page,'/child/exercise/L001?module=listen&new=1');
  const audio=page.locator('button[data-audio-state]');const replay=page.getByRole('button',{name:'重听',exact:true});
  const audioBox=await audio.boundingBox();const replayBox=await replay.boundingBox();expect(audioBox!.height).toBe(64);expect(replayBox!.height).toBe(64);
@@ -93,7 +94,7 @@ for(const width of [320,375,768,1440])test(`训练操作层级和区块间距 ${
  await page.screenshot({path:`output/qa/ui-components/${info.project.name}-${width}-completed.png`,fullPage:true});
 });
 
-for(const width of [320,768,1440])test(`选择、重试和完成时图片与下方主操作不抖动 ${width}px`,async({page},info)=>{
+for(const width of [320,640,767,768,1023,1440])test(`选择、重试和完成时图片与下方主操作不抖动 ${width}px`,async({page},info)=>{
  await page.setViewportSize({width,height:700});await installChildFixtures(page,['L001']);await gotoAfterSettling(page,'/child/exercise/listen');
  const cards=page.locator('[data-required-images]');
  const position=async(control:Locator)=>control.evaluate(el=>{const r=el.getBoundingClientRect();const precision=(value:number)=>Math.round(value*100)/100;return {x:precision(r.x+scrollX),y:precision(r.y+scrollY),width:precision(r.width),height:precision(r.height)};});
@@ -115,7 +116,7 @@ for(const width of [320,768,1440])test(`选择、重试和完成时图片与下�
 test('音频失败反馈从下方出现，不推移图片或主操作',async({page,fixtureMedia})=>{
  await installChildFixtures(page,['L001']);fixtureMedia.corrupt('/fixture/tone.mp3');await gotoAfterSettling(page,'/child/exercise/listen');
  const cards=page.locator('[data-required-images]');const before=await geometry(cards);const y=await cards.evaluate(el=>el.getBoundingClientRect().y+scrollY);
- await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByText('声音暂时没播出来')).toBeVisible();
+ await page.getByRole('button',{name:'播放音频',exact:true}).click();await expect(page.getByText('声音暂时没播出来', { exact: true })).toBeVisible();
  expect(await geometry(cards)).toEqual(before);expect(await cards.evaluate(el=>el.getBoundingClientRect().y+scrollY)).toBe(y);
 });
 
@@ -123,6 +124,6 @@ test('已保存结果的图片迟到失败，下一题仍然可用',async({page}
  await installChildFixtures(page,['L001']);await gotoAfterSettling(page,'/child/exercise/listen');
  const cat=page.getByRole('button',{name:'小猫',exact:true});await cat.click();await page.getByRole('button',{name:'完成',exact:true}).click();
  const next=page.getByRole('button',{name:'下一题',exact:true});await expect(next).toBeEnabled();
- await cat.locator('img').dispatchEvent('error');await expect(page.getByText('图片暂时没显示，图片加载后再作答。')).toBeVisible();await expect(next).toBeEnabled();
+ await cat.locator('img').dispatchEvent('error');await expect(page.getByText('图片暂时没显示，图片加载后再作答。', { exact: true })).toBeVisible();await expect(next).toBeEnabled();
  await next.click();await expect(page.getByRole('heading',{name:'你完成啦！'})).toBeVisible();
 });

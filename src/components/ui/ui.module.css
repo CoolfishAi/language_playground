@@ -56,12 +56,12 @@
 .emptyPage { align-items:stretch; gap:24px; padding:0; margin-top:24px; text-align:left; background:transparent; font-size:20px; }
 .emptyPage h2 { font-size:26px; font-weight:700; line-height:1.5; }
 .emptyPage .illustration { align-self:center; }
-.emptyPage .illustration img { width:100%; max-width:440px; height:220px; object-fit:contain; }
+.emptyPage .illustration img { width:100%; max-width:440px; height:auto; max-height:220px; object-fit:contain; }
 @media(min-width:1024px) {
  .emptyPage { display:grid; grid-template-columns:360px minmax(0,1fr); align-items:center; }
  .emptyPage > .illustration { grid-column:1; grid-row:1 / span 3; }
  .emptyPage > h2,.emptyPage > div:not(.illustration),.emptyPage > a,.emptyPage > button { grid-column:2; }
- .emptyPage .illustration img { width:360px; max-width:100%; height:300px; }
+ .emptyPage .illustration img { width:360px; max-width:100%; height:auto; max-height:300px; }
 }
 .illustration { max-width: 100%; }
 .container { box-sizing: content-box; max-width: var(--content-width); margin-inline: auto; padding-inline: var(--container-padding); }

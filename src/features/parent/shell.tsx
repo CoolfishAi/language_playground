@@ -11,10 +11,36 @@ const memory = { published: false, demo: false };
 function confirmed(demo = false): boolean { const scope = demo ? 'demo' : 'published'; try { return sessionStorage.getItem(demo ? 'demo-parent-confirmed' : 'parent-confirmed') === 'yes' || memory[scope]; } catch { return memory[scope]; } }
 function setConfirmed(value:boolean, demo = false): void { const scope = demo ? 'demo' : 'published'; memory[scope]=value; const key = demo ? 'demo-parent-confirmed' : 'parent-confirmed'; try { if(value) sessionStorage.setItem(key,'yes'); else sessionStorage.removeItem(key); } catch { /* memory fallback */ } }
 export function exitParent(): void { setConfirmed(false); setConfirmed(false, true); }
+function randomQuiz(): { text: string; answer: number } {
+ // M21：随机 10 以内加减法，避免固定算式被记住。
+ if (Math.random() < 0.5) {
+  const a = 1 + Math.floor(Math.random() * 9);
+  const b = 1 + Math.floor(Math.random() * (10 - a));
+  return { text: `${a} + ${b} = ?`, answer: a + b };
+ }
+ const a = 2 + Math.floor(Math.random() * 8);
+  const b = 1 + Math.floor(Math.random() * (a - 1));
+ return { text: `${a} - ${b} = ?`, answer: a - b };
+}
 function Gate({ onConfirm }: { onConfirm:()=>void }) {
  const runtime = useAppRuntime();
+ const [quiz] = useState(randomQuiz);
  const [answer,setAnswer]=useState(''); const [error,setError]=useState(false);
- function submit(e:FormEvent) { e.preventDefault(); if(answer.trim()==='7') {setConfirmed(true, runtime.demo); onConfirm();} else setError(true); }
+ const [fails,setFails]=useState(0); const [cooldown,setCooldown]=useState(0);
+ useEffect(() => {
+  if (cooldown <= 0) return;
+  const timer = window.setInterval(() => setCooldown(value => Math.max(0, value - 1)), 1000);
+  return () => window.clearInterval(timer);
+ }, [cooldown]);
+ function submit(e:FormEvent) { e.preventDefault();
+  if (cooldown > 0) return;
+  if(Number(answer.trim())===quiz.answer) {setConfirmed(true, runtime.demo); onConfirm();}
+  else {
+   setError(true);
+   const nextFails = fails + 1;
+   if (nextFails >= 3) { setFails(0); setCooldown(30); } else setFails(nextFails);
+  }
+ }
  return <ParentLayout>
   <header className={styles.header}><p className={styles.eyebrow}>{runtime.designArtwork && <FigmaDraftArtwork name="logo" className={styles.brandIcon}/>}语言小乐园</p></header>
   <section className={styles.gate}>
@@ -22,10 +48,11 @@ function Gate({ onConfirm }: { onConfirm:()=>void }) {
    <div className={styles.gateContent}>
     {runtime.designArtwork && <FigmaDraftArtwork name="gate" className={styles.gateArt}/>}
     <form onSubmit={submit}>
-     <label htmlFor="answer">3 + 4 = ?</label>
+     <label htmlFor="answer">{quiz.text}</label>
      <input id="answer" aria-invalid={error ? true : undefined} aria-describedby={error ? "answer-error" : undefined} inputMode="numeric" value={answer} onChange={e=>{setAnswer(e.target.value);setError(false);}}/>
      {error && <p id="answer-error" role="alert">答案不对，请再试一次。</p>}
-     <div className={`${styles.actions} ${styles.gateActions}`}><ChildButton type="submit">进入家长模式</ChildButton><ActionLink href={runtime.href('/child')}>返回儿童模式</ActionLink></div>
+     {cooldown > 0 && <p role="alert">尝试次数太多，请等待 {cooldown} 秒后再试。</p>}
+     <div className={`${styles.actions} ${styles.gateActions}`}><ChildButton type="submit" disabled={cooldown > 0}>{cooldown > 0 ? `请等待 ${cooldown} 秒` : '进入家长模式'}</ChildButton><ActionLink href={runtime.href('/child')}>返回儿童模式</ActionLink></div>
     </form>
    </div>
   </section><p className={styles.gateNote}>这是界面保护，不是身份认证。</p>

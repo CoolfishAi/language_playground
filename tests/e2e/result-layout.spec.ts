@@ -11,8 +11,8 @@ for (const width of [320, 700, 1024]) {
   await page.getByRole('button', { name: '完成' }).click();
   await page.getByRole('button', { name: '下一题' }).click();
   await expect(page.getByRole('heading', { name: '你完成啦！' })).toBeVisible();
-  await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
-  const reward = page.getByLabel('获得 1 颗星星').locator('..');
+  await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();
+  const reward = page.getByRole('img', {name:'获得 1 颗星星'}).locator('..');
   const rewardBox = await reward.boundingBox();
   expect(rewardBox!.height).toBeCloseTo(64, 1);
   const replay = page.getByRole('link', { name: '再玩一次' });

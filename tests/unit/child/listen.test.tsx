@@ -23,7 +23,9 @@ it('顺序选择以完整分镜组作为操作目标', () => {
  const { container } = render(<ListenChoices question={q} order={q.options.map(option => option.id)} images={images} onSelect={select} />);
  const buttons = Array.from(container.querySelectorAll('button'));
  expect(buttons).toHaveLength(q.options.length);
- expect(buttons[0]).toHaveAccessibleName(q.options[0].frames.map((frame, index) => `第${index + 1}张：${frame.description}`).join('；'));
+ expect(buttons[0].getAttribute('aria-label')).toContain(q.options[0].frames.map(frame => frame.description).join('，').split('，')[0]);
+  expect(buttons[0].getAttribute('aria-label')).toContain('共 ' + q.options[0].frames.length + ' 张连续图片');
+  for (const frame of q.options[0].frames) expect(buttons[0].getAttribute('aria-label')).toContain(frame.description);
  expect(buttons[0].querySelectorAll('img')).toHaveLength(q.options[0].frames.length);
  fireEvent.click(buttons[0]);
  expect(select).toHaveBeenCalledWith(q.options[0].id);

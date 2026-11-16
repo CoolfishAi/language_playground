@@ -21,11 +21,14 @@ test('选择错误与完成反馈具有可读文字', async ({page}) => {
  await installChildFixtures(page, ['L001']);
  await page.goto('/child/exercise/listen');
  await page.getByRole('button', {name:'小狗'}).click();
- await expect(page.getByText('再试一次吧！')).toBeVisible();
+ // 可见反馈与常驻 live region 双通道：视觉文本 + 读屏播报
+ await expect(page.locator('p[class*="retryFeedback"]')).toBeVisible();
+ await expect(page.getByRole('status')).toContainText('再试一次吧！');
  await page.getByRole('button', {name:'再试一次'}).click();
  await page.getByRole('button', {name:'小猫'}).click();
  await page.getByRole('button', {name:'完成'}).click();
  await expect(page.getByRole('status').filter({hasText:'你完成了这一题！'})).toBeVisible();
+ await expect(page.locator('div[class*="success"]')).toContainText('你完成了这一题！');
 });
 
 for (const viewport of [{width:320,height:568}, {width:768,height:1024}]) {
@@ -44,7 +47,7 @@ for (const viewport of [{width:320,height:568}, {width:768,height:1024}]) {
   expect(box!.height).toBeGreaterThanOrEqual(48);
   await page.getByRole('button', {name:'小猫'}).click();
   await page.getByRole('button', {name:'完成'}).click();
-  const star = page.getByLabel('获得 1 颗星星').locator('span').first();
+  const star = page.getByRole('img', {name:'获得 1 颗星星'}).locator('span').first();
   expect(await star.evaluate(el => getComputedStyle(el).animationName)).toBe('none');
  });
 }

@@ -27,4 +27,5 @@
  .filterButtons > * { width: 100%; }
  .fields { grid-template-columns: 1fr; }
  .card { padding: 16px; }
+ .list { grid-template-columns: 1fr; }
 }

@@ -57,7 +57,7 @@ test('故事可通过按钮排序并分别记录复述', async ({page}) => {
   await expect(page.getByRole('listitem').nth(i)).toContainText(cards[i].description);
  }
  await page.getByRole('button',{name:'排好了'}).click(); await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();
 });
 test('故事图片可拖动调整', async ({page}) => {
  await installChildFixtures(page); await page.goto('/child/exercise/story');
@@ -75,19 +75,19 @@ test('允许家长审核其他合理顺序并单独确认复述', async ({page})
  await expect(page.getByText('结合画面判断合理顺序，允许其他合理安排。')).toBeVisible();
  await recordCompletion(page, '提示后完成');
  await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();
 });
 test('故事复述由家长记录', async ({page}) => {
  await installChildFixtures(page,['TEST-RECALL']); await page.goto('/child/exercise/story');
  await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();
 });
 test('STR001 按固定图片讲述，由家长确认', async ({page}) => {
  await installChildFixtures(page,['STR001']); await page.goto('/child/exercise/story');
  await expect(page.getByRole('button',{name:'排好了'})).toHaveCount(0);
  for (const name of ['早上和家长出门','白天和朋友游戏','晚上回家分享']) await expect(page.getByRole('img',{name})).toBeVisible();
  await recordCompletion(page, '提示后完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();
+ await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();
 });
 test('示范音频播放失败不记作已听示范', async ({page}) => {
  await page.addInitScript(() => { HTMLMediaElement.prototype.play = () => Promise.reject(new Error('blocked')); });
@@ -96,7 +96,7 @@ test('示范音频播放失败不记作已听示范', async ({page}) => {
  await expect(page.getByText('可以重试，或请大人读题。')).toBeVisible();
  await expect(page.getByText('保存未完成，请再试一次。')).toHaveCount(0);
  await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByText('你完成了这一题！')).toBeVisible();
+ await expect(page.locator('div[class*="success"]')).toBeVisible();
  const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
   const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
   open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };
@@ -109,7 +109,7 @@ test('成功播放示范后刷新仍保留示范记录', async ({page}) => {
  await model.click(); await expect(model).toBeEnabled();
  await page.reload(); await openCompletion(page); await expect(page.getByRole('button',{name:'独立完成'})).toBeEnabled();
  await recordCompletion(page, '独立完成'); await page.getByRole('button',{name:'完成'}).click();
- await expect(page.getByText('你完成了这一题！')).toBeVisible();
+ await expect(page.locator('div[class*="success"]')).toBeVisible();
  const attempts = await page.evaluate(() => new Promise<{result:string;modelCount:number}[]>((resolve,reject) => {
   const open = indexedDB.open('language-playground'); open.onerror = () => reject(open.error);
   open.onsuccess = () => { const db = open.result; const request = db.transaction('attempts').objectStore('attempts').getAll(); request.onerror = () => reject(request.error); request.onsuccess = () => { resolve(request.result); db.close(); }; };

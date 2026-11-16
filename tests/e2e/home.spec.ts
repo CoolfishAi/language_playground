@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 test('首页展示儿童训练入口', async ({ page }) => {
  const errors: string[] = [];
  page.on('pageerror', error => errors.push(error.message));
@@ -26,7 +27,7 @@ test('首页模块文字遵循设计间距与手机字号', async ({ page }) => 
 test('正式家长概览显示设计中的品牌与模块插画', async ({ page }) => {
  await page.setViewportSize({ width: 1024, height: 768 });
  await page.goto('/parent/gate');
- await page.getByLabel('3 + 4 = ?').fill('7');
+ await solveParentGate(page);
  await page.getByRole('button', { name: '进入家长模式' }).click();
  await expect(page.getByRole('heading', { name: '今日概览' })).toBeVisible();
  await expect(page.locator('header img[src*="logo"]')).toBeVisible();
@@ -37,7 +38,7 @@ test('正式家长概览显示设计中的品牌与模块插画', async ({ page 
 test('家长概览操作在手机竖排并保持主次层级', async ({ page }) => {
  await page.setViewportSize({ width: 375, height: 900 });
  await page.goto('/parent/gate');
- await page.getByLabel('3 + 4 = ?').fill('7');
+ await solveParentGate(page);
  await page.getByRole('button', { name: '进入家长模式' }).click();
  const history = page.getByRole('link', { name: '查看全部记录' });
  const observation = page.getByRole('link', { name: '记录家长观察' });

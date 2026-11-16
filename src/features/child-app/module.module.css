@@ -50,7 +50,7 @@
 .hero h1 { font-size:32px; line-height:1.5; font-weight:700; }
 .hero p { font-size:20px; line-height:1.5; }
 .level { background:var(--color-primary-light); box-shadow:none; font-size:16px; }
-.emptyArt { width:min(100%,320px); height:180px; object-fit:contain; }
+.emptyArt { width:min(100%,320px); height:auto; max-height:180px; object-fit:contain; }
 .stateActions { display:flex; flex-wrap:wrap; gap:16px; }
 .stateActions > * { display:flex; align-items:center; justify-content:center; width:min(100%,300px); }
 @media(max-width:767px) { .stateActions { flex-direction:column; } .stateActions > * { width:100%; } }
@@ -66,17 +66,21 @@
 .filterSelect { flex:1; min-width:0; min-height:48px; padding:0 12px; font-size:16px; line-height:1.5; font-family:inherit; color:inherit; background-color:#fff; border:1px solid var(--color-border-subtle); border-radius:12px; }
 .filterSelect:focus-visible { outline:3px solid var(--color-focus, var(--color-primary)); outline-offset:2px; }
 
-/* 主题卡片：难度角标固定在右上角 */
+/* 主题卡片：难度角标绝对定位右上角，不挤压标题 */
 .topicCards { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr)); gap:16px; margin:12px 0 16px; min-width:0; }
-.topicCard.topicCard { position:relative; display:flex; flex-direction:column; align-items:stretch; gap:8px; min-height:0; min-width:0; padding:16px; padding-top:20px; text-align:left; line-height:1.5; }
-.topicCardRow { display:flex; align-items:baseline; justify-content:space-between; gap:12px; min-width:0; }
+.topicCard.topicCard { position:relative; display:flex; flex-direction:column; align-items:stretch; gap:8px; min-height:0; min-width:0; padding:16px; padding-top:36px; text-align:left; line-height:1.5; }
+.topicCardRow { display:flex; align-items:baseline; gap:12px; min-width:0; }
 .topicCardTitle { font-size:18px; font-weight:700; line-height:1.5; min-width:0; overflow-wrap:anywhere; }
-.topicCardBadge { flex-shrink:0; font-size:14px; font-weight:700; line-height:1.5; color:var(--color-text-muted); background:var(--color-primary-light); border-radius:999px; padding:2px 10px; white-space:nowrap; }
+.topicCardBadge { position:absolute; top:10px; right:14px; font-size:14px; font-weight:700; line-height:1.5; color:var(--color-text-muted); background:var(--color-primary-light); border-radius:999px; padding:2px 10px; white-space:nowrap; max-width:calc(100% - 28px); overflow:hidden; text-overflow:ellipsis; }
 .topicCard[data-variant="primary"] .topicCardBadge { color:inherit; background:rgba(255,255,255,0.35); }
 .topicCardMeta { font-size:14px; line-height:1.5; color:var(--color-text-muted); overflow-wrap:anywhere; }
 .topicCard[data-variant="primary"] .topicCardMeta { color:inherit; }
 
 @media(max-width:767px) {
   .topicCards { grid-template-columns:1fr; }
-  .filterGroup { flex:1 1 100%; }
+  /* 用户拍板：窄屏也坚持一排两列下拉，label 移到 select 上方 */
+  .filters { flex-wrap:nowrap; }
+  .filterGroup { flex:0 1 calc(50% - 6px); flex-direction:column; align-items:stretch; gap:4px; }
+  .filterLabel { white-space:normal; font-size:14px; }
+  .filterSelect { width:100%; min-width:0; }
 }

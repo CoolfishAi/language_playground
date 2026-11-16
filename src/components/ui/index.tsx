@@ -39,11 +39,11 @@ export function HintPanel({ title, children }: { title: string; children: ReactN
   return <section className={styles.panel} aria-label={title} tabIndex={-1}><strong>{title}</strong><div>{children}</div></section>;
 }
 export function SuccessFeedback({ children }: { children: ReactNode }): JSX.Element {
-  return <div role="status" className={styles.success}><span aria-hidden="true">✓</span> {children}</div>;
+  return <div className={styles.success}><span aria-hidden="true">✓</span> {children}</div>;
 }
 export function StarReward({ count, motionEnabled = true }: { count: number; motionEnabled?: boolean }): JSX.Element {
   const safeCount = Number.isFinite(count) ? Math.max(0, Math.floor(count)) : 0;
-  return <div className={styles.reward} data-motion={motionEnabled ? "on" : "off"} aria-label={`获得 ${safeCount} 颗星星`}><span aria-hidden="true">★</span><span aria-hidden="true"> × {safeCount}</span></div>;
+  return <div className={styles.reward} role="img" data-motion={motionEnabled ? "on" : "off"} aria-label={`获得 ${safeCount} 颗星星`}><span aria-hidden="true">★</span><span aria-hidden="true"> × {safeCount}</span></div>;
 }
 type EmptyStateProps = { title: string; description?: ReactNode; illustration?: ReactNode; action?: ReactNode; variant?: 'card'|'page' };
 export function EmptyState({ title, description, illustration, action, variant = 'card' }: EmptyStateProps): JSX.Element {

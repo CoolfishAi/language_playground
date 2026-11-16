@@ -6,10 +6,10 @@ import { AppIllustration, illustrationLibrary } from '@/components/illustrations
 import { isValidPublicAsset } from '@/lib/content/file-validation';
 
 afterEach(cleanup);
-it('loads five family scenes and five UI illustrations from real generated files', () => {
+it('loads five family scenes and six UI illustrations from real generated files', () => {
  const entries = Object.values(illustrationLibrary.images);
  expect(entries.filter(item => item.category === 'family')).toHaveLength(5);
- expect(entries.filter(item => item.category === 'ui')).toHaveLength(5);
+ expect(entries.filter(item => item.category === 'ui')).toHaveLength(6);
  for (const entry of entries) {
   expect(entry.status).toBe('draft');
   expect(isValidPublicAsset(entry.src, 'images')).toBe(true);

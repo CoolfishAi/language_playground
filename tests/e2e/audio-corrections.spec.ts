@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { createHash } from 'node:crypto';
 import { expect, test } from '../fixtures/official-test';
 import { parsePublishedBundle } from '../../src/lib/content/published-bundle';
@@ -11,7 +12,7 @@ for (const id of ['L002', 'L003', 'L004', 'L005', 'L006', 'L007']) {
   if (!question) throw new Error('Missing corrected question');
   if (question.difficulty !== 1) {
    await page.goto('/parent/gate?next=/parent/plan');
-   await page.getByLabel('3 + 4 = ?').fill('7');
+   await solveParentGate(page);
    await page.getByRole('button', { name: '进入家长模式' }).click();
    await chooseParentOption(page, page.locator('#listen-difficulty'), `L${question.difficulty}`);
    await page.getByRole('button', { name: '保存听一听', exact: true }).click();

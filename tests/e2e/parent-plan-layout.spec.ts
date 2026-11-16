@@ -1,10 +1,11 @@
 import { test, expect } from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 
 for (const { width, columns } of [{ width: 375, columns: 1 }, { width: 1024, columns: 3 }]) {
  test(`训练主题在 ${width}px 显示 ${columns} 列并支持保存`, async ({ page }) => {
   await page.setViewportSize({ width, height: 900 });
   await page.goto('/parent/plan');
-  await page.getByLabel('3 + 4 = ?').fill('7');
+  await solveParentGate(page);
   await page.getByRole('button', { name: '进入家长模式' }).click();
   const nav = page.getByRole('navigation', { name: '家长中心导航' });
   const navBox = await nav.boundingBox();

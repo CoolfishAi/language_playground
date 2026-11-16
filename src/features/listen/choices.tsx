@@ -10,7 +10,7 @@ export function ListenChoices({ question, order, images, onSelect, selectedId = 
   if (!option) return null;
   const caption = selectedId === id ? completed ? '✓ 完成啦' : '✓ 已选择' : '看一看这张图片';
   if ('imageKey' in option) return <PictureOptionCard key={id} label={option.label} hideLabel selected={selectedId === id} feedback={caption} imageSrc={images[option.imageKey]} onClick={() => onSelect(id)} disabled={disabled} />;
-  const accessibleName = option.frames.map((frame, index) => `第${index + 1}张：${frame.description}`).join('；');
+  const accessibleName = `${caption}，共 ${option.frames.length} 张连续图片：${option.frames.map((frame, index) => `第${index + 1}张 ${frame.description}`).join('，')}`;
   return <button key={id} type="button" disabled={disabled} aria-label={accessibleName} aria-pressed={selectedId === id} onClick={() => onSelect(id)} className={styles.sequence}><span className={styles.frames}>{option.frames.map((frame, index) => <span key={index} className={styles.frame}><Image unoptimized src={images[frame.imageKey]} alt="" width={800} height={600} /></span>)}</span><span className={styles.caption}>{caption}</span></button>;
  })}</div>;
 }

@@ -1,4 +1,5 @@
 import {question,startAt,finishRemainder} from '../fixtures/official-course';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { expect, test } from '../fixtures/official-test';
 
 test('缺少原生 randomUUID 时仍可开始训练、保存观察和清除本地记录', async ({ page }) => {
@@ -11,7 +12,7 @@ test('缺少原生 randomUUID 时仍可开始训练、保存观察和清除本�
  await page.getByRole('button', { name: '小猫', exact: true }).click();
  await finishRemainder(page,course,q);
  await page.goto('/parent/gate');
- await page.getByLabel('3 + 4 = ?').fill('7');
+ await solveParentGate(page);
  await page.getByRole('button', { name: '进入家长模式', exact: true }).click();
  await page.getByRole('link', { name: '家长观察', exact: true }).click();
  await page.getByLabel('具体表现和补充说明').fill('小批测试：主动描述小猫');

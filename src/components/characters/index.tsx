@@ -36,5 +36,5 @@ export function CharacterIllustration(props: CharacterIllustrationProps): React.
   case 'child-girl': artwork = characterCatalog.characters['child-girl'].poses[props.pose ?? 'portrait']; break;
   default: artwork = characterCatalog.characters[props.characterId].poses.portrait;
  }
- return <Image src={artwork.src} alt={decorative ? '' : artwork.alt} width={artwork.width} height={artwork.height} className={className} priority={priority} sizes="(max-width: 600px) 90vw, 440px" />;
+ return <Image src={artwork.src} alt={decorative ? '' : artwork.alt} width={artwork.width} height={artwork.height} className={className} priority={priority} sizes="(max-width: 767px) 90vw, 440px" />;
 }

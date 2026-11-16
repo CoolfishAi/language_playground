@@ -1,4 +1,5 @@
 import {test as base, expect, type Page} from '@playwright/test';
+import { solveParentGate } from '../fixtures/parent-gate';
 import {mkdirSync, readFileSync} from 'node:fs';
 import {installChildFixtures} from '../fixtures/child/bundle';
 import {startFixtureMediaServer, bindFixtureMedia, unbindFixtureMedia, type FixtureMediaServer} from '../fixtures/child/media-server';
@@ -33,7 +34,7 @@ for(const width of [375,1024]) {
  test(`音频失败可作答、缺失引用拒绝加载且可恢复，减少动态效果保留奖励 ${width}px`,async({page,fixtureMedia})=>{
   await page.setViewportSize({width,height:1024});await installChildFixtures(page,['L001'],true);fixtureMedia.corrupt('/fixture/tone.mp3');
   await page.goto('/child/exercise/listen');await page.getByRole('button',{name:'播放音频',exact:true}).click();
-  await expect(page.getByText('声音暂时没播出来')).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();await capture(page,width,'audio-error');
+  await expect(page.getByText('声音暂时没播出来', { exact: true })).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();await capture(page,width,'audio-error');
   const bundle=parsePublishedBundle(await(await page.request.get('/content/published.json')).json());
   await page.route('**/content/published.json',route=>route.fulfill({json:{...bundle,manifest:{...bundle.manifest,audio:{}}}}));
   await page.emulateMedia({reducedMotion:'reduce'});
@@ -42,11 +43,11 @@ for(const width of [375,1024]) {
   await expect(page.getByRole('button',{name:'再试一次',exact:true})).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toHaveCount(0);await capture(page,width,'audio-reference-missing');
   await installChildFixtures(page,['L001'],true);await page.getByRole('button',{name:'再试一次',exact:true}).click();
   await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();
-  await page.getByRole('button',{name:'小狗',exact:true}).click();await expect(page.getByText('再试一次吧！')).toBeVisible();await capture(page,width,'reduced-motion-retry');
+  await page.getByRole('button',{name:'小狗',exact:true}).click();await expect(page.getByText('再试一次吧！', { exact: true })).toBeVisible();await capture(page,width,'reduced-motion-retry');
   await page.getByRole('button',{name:'再试一次',exact:true}).click();await page.getByRole('button',{name:'小猫',exact:true}).click();
   await expect(page.getByText('✓ 已选择')).toBeVisible();await expect(page.getByText('✓ 完成啦')).toHaveCount(0);await capture(page,width,'picture-selected');
-  await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByLabel('获得 1 颗星星')).toBeVisible();await expect(page.getByText('✓ 完成啦')).toBeVisible();
-  expect(await page.getByLabel('获得 1 颗星星').locator('span').first().evaluate(el=>getComputedStyle(el).animationName)).toBe('none');await capture(page,width,'reduced-motion-completed');
+  await page.getByRole('button',{name:'完成',exact:true}).click();await expect(page.getByRole('img', {name:'获得 1 颗星星'})).toBeVisible();await expect(page.getByText('✓ 完成啦')).toBeVisible();
+  expect(await page.getByRole('img', {name:'获得 1 颗星星'}).locator('span').first().evaluate(el=>getComputedStyle(el).animationName)).toBe('none');await capture(page,width,'reduced-motion-completed');
  });
  test(`准备中和加载失败可恢复，无题和关闭模块保持不同状态 ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:1024});let release=()=>{};const gate=new Promise<void>(resolve=>{release=resolve;});let unavailable=true;
@@ -61,7 +62,7 @@ for(const width of [375,1024]) {
   await page.route('**/content/published.json',emptyRoute);
   await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'no-questions');
   await page.unroute('**/content/published.json',emptyRoute);
-  await page.goto('/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+  await page.goto('/parent/gate?next=/parent/plan');await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();
   const moduleCard=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});await moduleCard.getByLabel('开启此模块').uncheck();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
   await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,width,'module-disabled');
  });
@@ -69,7 +70,7 @@ for(const width of [375,1024]) {
   void fixtureMedia;
   await page.setViewportSize({width,height:1024});await installChildFixtures(page,['L001'],true);let available=false;
   await page.route('**/_next/image?**',route=>{const url=new URL(route.request().url());if(url.searchParams.get('url')!=='/assets/demo/l001-cat-gpt-v1.png')return route.continue();return available?route.fulfill({contentType:'image/png',body:readFileSync('public/assets/demo/l001-cat-gpt-v1.png')}):route.fulfill({contentType:'image/png',body:'fixture invalid image'});});
-  await page.goto('/child/exercise/listen');await expect(page.getByText('图片暂时没显示，图片加载后再作答。')).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toBeDisabled();await capture(page,width,'image-failure');
-  available=true;await page.getByRole('button',{name:'重新加载图片'}).click();await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();await expect(page.getByText('图片暂时没显示，图片加载后再作答。')).toHaveCount(0);await capture(page,width,'image-recovered');
+  await page.goto('/child/exercise/listen');await expect(page.getByText('图片暂时没显示，图片加载后再作答。', { exact: true })).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toBeDisabled();await capture(page,width,'image-failure');
+  available=true;await page.getByRole('button',{name:'重新加载图片'}).click();await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();await expect(page.getByText('图片暂时没显示，图片加载后再作答。', { exact: true })).toHaveCount(0);await capture(page,width,'image-recovered');
  });
 }

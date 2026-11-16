@@ -2,5 +2,5 @@
 .content > p, .content > div { flex-basis:100%; margin:0; }
 .content > p { font-size:18px; line-height:1.6; }
 .content > div > p { margin:0 0 16px; }
-@media(max-width:600px) { .content > button { flex:1 1 100%; } }
+@media(max-width:767px) { .content > button { flex:1 1 100%; } }
 .baseSentence { padding:12px; border-radius:18px; background:var(--color-primary-light); }

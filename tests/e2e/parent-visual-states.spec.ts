@@ -1,4 +1,5 @@
 import {chooseParentOption} from '../fixtures/parent-select';
+import { solveParentGate } from '../fixtures/parent-gate';
 import {chooseEmptyListenPlan} from '../fixtures/real-use-course';
 import {test,expect,type Page} from '@playwright/test';
 import {mkdirSync} from 'node:fs';
@@ -41,14 +42,14 @@ async function capture(page:Page,width:number,name:string):Promise<void>{
  mkdirSync(directory,{recursive:true});await page.screenshot({path:`${directory}/${name}.png`,fullPage:true});
 }
 async function enter(page:Page,path:string):Promise<void>{
- await page.goto(`/parent/gate?next=/parent/${path}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();
+ await page.goto(`/parent/gate?next=/parent/${path}`);await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();
  await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
 for(const width of [320,360,375,430,768,1024,1440]){
  test(`家长入口与计划状态逐屏 ${width}px`,async({page})=>{
   await page.setViewportSize({width,height:1024});await installFailures(page);
-  await page.goto('/parent/gate?next=/parent/plan');await page.getByLabel('3 + 4 = ?').fill('5');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
-  await page.getByLabel('3 + 4 = ?').fill('7');await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
+  await page.goto('/parent/gate?next=/parent/plan');await solveParentGate(page, { wrongFirst: true });await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
+  await solveParentGate(page);await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
   if(width<768){const save=page.getByRole('button',{name:'保存时间'});const box=await save.boundingBox();const group=await save.locator('..').boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);}
   for(const level of ['1','2','3','4','5']){await chooseParentOption(page,page.locator('#listen-difficulty'),`L${level}`);await capture(page,width,`plan-L${level}`);}
   await chooseEmptyListenPlan(page);

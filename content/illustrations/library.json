@@ -1,207 +1,224 @@
 {
-  "version": 1,
-  "generator": "built-in-image_gen",
-  "model": null,
-  "images": {
-    "family-sister-reading": {
-      "src": "/assets/scenes/family-sister-reading-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "和姐姐一起读绘本",
-      "category": "family",
-      "characters": [
-        "child-girl",
-        "family-sister"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly two children: reference 1 default six-year-old girl and reference 2 her ten-year-old sister (yellow cardigan blue shirt jeans side braid; visibly a taller older CHILD). Sitting together on a low sofa reading one open picture book with simple animal pictures, taking turns pointing and chatting. No adult.",
-      "sha256": "7eb0f5d82fd5b0b7d5e35dafb07eda76714d984faeecdbd618277eccfebf2777",
-      "masterSha256": "4f6f8a5300cad1f138e7f6dd0c2488aea6d68c806ecebab16a257a3279086c09",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和穿黄色开衫的姐姐一起读动物绘本",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/characters/family-sister-v1.png"
-      ]
-    },
-    "family-nini-blocks": {
-      "src": "/assets/scenes/family-nini-blocks-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "和尼尼一起搭积木",
-      "category": "family",
-      "characters": [
-        "child-girl",
-        "family-brother"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly two children reference 1 girl and reference 2 her first-grade brother Nini, blue sweater navy shorts. Cooperatively building a small colorful block bridge on a play mat, one holds a block while the other steadies the base, friendly eye contact.",
-      "sha256": "cbb7d04c36d1aaeaba8d2edf0ed800150ced8483ff1a172eea8ed52328ca26bf",
-      "masterSha256": "b3dd784e277e0bb1e99befe3b56ee21f446690e78f1ba1d3b93e83b0482fa1a9",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和尼尼合作搭积木桥",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/characters/family-brother-v1.png"
-      ]
-    },
-    "family-father-pictures": {
-      "src": "/assets/scenes/family-father-pictures-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "和爸爸一起看图说话",
-      "category": "family",
-      "characters": [
-        "child-girl",
-        "family-father"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 father, adult 38 programmer in slate blue shirt dark trousers. Seated side by side at low table with laptop showing simple picture of a tree and a bird (no code or text); father pauses and listens as girl points and describes. Screen visible at natural angle.",
-      "sha256": "0bc8c0306eb40fb6286b989875d6c016cf57a483f3351ffa0bd2a2537dfce9ec",
-      "masterSha256": "c50d130ebe6cb90f62b05fef273202e9c386f42463fc2e88c9803f1be1c17ae4",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩向爸爸描述电脑上的树和小鸟",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/characters/family-father-v1.png"
-      ]
-    },
-    "family-grandmother-listening": {
-      "src": "/assets/scenes/family-grandmother-listening-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "外婆听我说心情",
-      "category": "family",
-      "characters": [
-        "child-girl",
-        "family-grandmother"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 kind grandmother in her fifties, coral cardigan cream blouse sage pants short wavy hair. Seated on sofa at comfortable eye level; girl with slightly worried expression talks about her feelings with open hand, grandma listens with soft compassionate small smile. No forced cheering, no speech bubbles.",
-      "sha256": "39db74752b9aa086d10c0be06a4e8745436b13885a632465c9f654f462e5055b",
-      "masterSha256": "ee5c1cd9a0688e18bf7c461d020d1d82125a65c0504f6749d275ddce5ea44ebd",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "外婆耐心倾听小女孩说出担心的事情",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/characters/family-grandmother-v1.png"
-      ]
-    },
-    "family-grandfather-watering": {
-      "src": "/assets/scenes/family-grandfather-watering-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "和外公一起照顾小植物",
-      "category": "family",
-      "characters": [
-        "child-girl",
-        "family-grandfather"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 quiet kind grandfather in tan shirt cream undershirt olive trousers grey sidepart hair. In sheltered garden, both cooperate holding a small pale blue watering can to water one potted green plant; grandfather steadying can gently with quiet closed-mouth smile.",
-      "sha256": "3c61705b6f509010f9dc296b26e696cadc5e05ce4c46e01eff9a6b7df7fe9380",
-      "masterSha256": "3fb7a5b3ebf69f7ee8fe2c361da2070355cc41f26b28907ec16a13215518e92d",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和外公一起给盆栽浇水",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/characters/family-grandfather-v1.png"
-      ]
-    },
-    "ui-mascot": {
-      "src": "/assets/ui/mascot-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "小兔芽芽",
-      "category": "ui",
-      "characters": [],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Primary request: original app mascot Xiaotu Yaya: ONE small round ivory-white bunny, two long upright ears with pale pink inner ears, two dark dot eyes, little smiling mouth, peach rosy cheeks, distinctive mint-green two-leaf sprout growing between its ears. Friendly simple rounded full body sitting and waving one paw, no clothes, no other animal, no human. Centered generous cream background, readable even as small app illustration. Reference image is style guidance only; do not draw the girl.",
-      "sha256": "117b4a9dc4632b430cd479cde2e28527f051c61a7b7aacd86a50b207869b9f68",
-      "masterSha256": "6693672998082745d314f360903e0947cb76d98064512901b756dc909b6dce90",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "头顶两片绿芽、举起小爪子的小兔芽芽",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png"
-      ]
-    },
-    "ui-welcome": {
-      "src": "/assets/ui/welcome-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "欢迎一起玩",
-      "category": "ui",
-      "characters": [
-        "child-girl"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl and small bunny mascot wave hello together beside a simple open picture book. Girl seated at comfortable child scale, bunny beside her, warm welcoming smiles, no other characters.",
-      "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8",
-      "masterSha256": "578b8bc90bc7dae6ddfc7562555c3f74d9d459cd79a3033a1be32b4ec03e794a",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和小兔芽芽挥手欢迎一起玩",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/ui/mascot-v1.jpg"
-      ]
-    },
-    "ui-empty": {
-      "src": "/assets/ui/empty-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "等你来玩",
-      "category": "ui",
-      "characters": [],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Only the bunny mascot sits beside one open empty toy box, calm curious friendly expression, gently inviting next activity. No sad tears, no toys in box, no human, no question marks. Keep sprout between ears.",
-      "sha256": "e653c6b590da0eee95cc7dadc2043f0eca0e463ae6ebcb0fd708f904c89134f6",
-      "masterSha256": "267c183df724379ac7f3a3f006095ee24e34010fae8c3bd2171bcf93b53dca06",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小兔芽芽坐在空玩具箱旁边",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/ui/mascot-v1.jpg"
-      ]
-    },
-    "ui-celebration": {
-      "src": "/assets/ui/celebration-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "一起为努力击掌",
-      "category": "ui",
-      "characters": [
-        "child-girl"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl kneels and the small bunny mascot raises its paw to gently high-five her raised hand. Warm joyful expressions, no stars, numbers, trophies, badges or confetti; earned reward counts are separate UI text.",
-      "sha256": "3daf9677320b3947c47d84b5917a53b4238a9a6aee4d79b82bde03b282d1aac2",
-      "masterSha256": "ca7be22e210718ab6c72314dac56f5cfa071301592351321d0c324d9b0c8fadd",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和小兔芽芽开心地击掌",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/ui/mascot-v1.jpg"
-      ]
-    },
-    "ui-preparing": {
-      "src": "/assets/ui/preparing-v1.jpg",
-      "width": 1448,
-      "height": 1086,
-      "title": "一起准备游戏",
-      "category": "ui",
-      "characters": [
-        "child-girl"
-      ],
-      "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl and small bunny mascot sit on a mat arranging three large simple rounded puzzle pieces before play. One calm single scene with no spinning/loading symbol, no clock, no text. Keep bunny sprout and girl identity.",
-      "sha256": "b9dc6962d0816ac61439b716a55634fd2d004328ab8303cc36bb24481d3e0aa0",
-      "masterSha256": "e0471514809516f75d40d764b903995cdb1d3addb6e3c2b7a52c5320c763ac90",
-      "encoding": "JPEG quality 92, no crop or resize",
-      "alt": "小女孩和小兔芽芽一起准备拼图",
-      "status": "draft",
-      "referenceImages": [
-        "public/assets/characters/child-girl-v1.png",
-        "public/assets/ui/mascot-v1.jpg"
-      ]
-    }
+ "version": 1,
+ "generator": "built-in-image_gen",
+ "model": null,
+ "images": {
+  "family-sister-reading": {
+   "src": "/assets/scenes/family-sister-reading-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "和姐姐一起读绘本",
+   "category": "family",
+   "characters": [
+    "child-girl",
+    "family-sister"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly two children: reference 1 default six-year-old girl and reference 2 her ten-year-old sister (yellow cardigan blue shirt jeans side braid; visibly a taller older CHILD). Sitting together on a low sofa reading one open picture book with simple animal pictures, taking turns pointing and chatting. No adult.",
+   "sha256": "7eb0f5d82fd5b0b7d5e35dafb07eda76714d984faeecdbd618277eccfebf2777",
+   "masterSha256": "4f6f8a5300cad1f138e7f6dd0c2488aea6d68c806ecebab16a257a3279086c09",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和穿黄色开衫的姐姐一起读动物绘本",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/characters/family-sister-v1.png"
+   ]
+  },
+  "family-nini-blocks": {
+   "src": "/assets/scenes/family-nini-blocks-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "和尼尼一起搭积木",
+   "category": "family",
+   "characters": [
+    "child-girl",
+    "family-brother"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly two children reference 1 girl and reference 2 her first-grade brother Nini, blue sweater navy shorts. Cooperatively building a small colorful block bridge on a play mat, one holds a block while the other steadies the base, friendly eye contact.",
+   "sha256": "cbb7d04c36d1aaeaba8d2edf0ed800150ced8483ff1a172eea8ed52328ca26bf",
+   "masterSha256": "b3dd784e277e0bb1e99befe3b56ee21f446690e78f1ba1d3b93e83b0482fa1a9",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和尼尼合作搭积木桥",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/characters/family-brother-v1.png"
+   ]
+  },
+  "family-father-pictures": {
+   "src": "/assets/scenes/family-father-pictures-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "和爸爸一起看图说话",
+   "category": "family",
+   "characters": [
+    "child-girl",
+    "family-father"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 father, adult 38 programmer in slate blue shirt dark trousers. Seated side by side at low table with laptop showing simple picture of a tree and a bird (no code or text); father pauses and listens as girl points and describes. Screen visible at natural angle.",
+   "sha256": "0bc8c0306eb40fb6286b989875d6c016cf57a483f3351ffa0bd2a2537dfce9ec",
+   "masterSha256": "c50d130ebe6cb90f62b05fef273202e9c386f42463fc2e88c9803f1be1c17ae4",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩向爸爸描述电脑上的树和小鸟",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/characters/family-father-v1.png"
+   ]
+  },
+  "family-grandmother-listening": {
+   "src": "/assets/scenes/family-grandmother-listening-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "外婆听我说心情",
+   "category": "family",
+   "characters": [
+    "child-girl",
+    "family-grandmother"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 kind grandmother in her fifties, coral cardigan cream blouse sage pants short wavy hair. Seated on sofa at comfortable eye level; girl with slightly worried expression talks about her feelings with open hand, grandma listens with soft compassionate small smile. No forced cheering, no speech bubbles.",
+   "sha256": "39db74752b9aa086d10c0be06a4e8745436b13885a632465c9f654f462e5055b",
+   "masterSha256": "ee5c1cd9a0688e18bf7c461d020d1d82125a65c0504f6749d275ddce5ea44ebd",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "外婆耐心倾听小女孩说出担心的事情",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/characters/family-grandmother-v1.png"
+   ]
+  },
+  "family-grandfather-watering": {
+   "src": "/assets/scenes/family-grandfather-watering-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "和外公一起照顾小植物",
+   "category": "family",
+   "characters": [
+    "child-girl",
+    "family-grandfather"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input images: reference 1 canonical girl/style; reference 2 canonical family member identity. Exactly reference 1 girl and reference 2 quiet kind grandfather in tan shirt cream undershirt olive trousers grey sidepart hair. In sheltered garden, both cooperate holding a small pale blue watering can to water one potted green plant; grandfather steadying can gently with quiet closed-mouth smile.",
+   "sha256": "3c61705b6f509010f9dc296b26e696cadc5e05ce4c46e01eff9a6b7df7fe9380",
+   "masterSha256": "3fb7a5b3ebf69f7ee8fe2c361da2070355cc41f26b28907ec16a13215518e92d",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和外公一起给盆栽浇水",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/characters/family-grandfather-v1.png"
+   ]
+  },
+  "ui-mascot": {
+   "src": "/assets/ui/mascot-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "小兔芽芽",
+   "category": "ui",
+   "characters": [],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Primary request: original app mascot Xiaotu Yaya: ONE small round ivory-white bunny, two long upright ears with pale pink inner ears, two dark dot eyes, little smiling mouth, peach rosy cheeks, distinctive mint-green two-leaf sprout growing between its ears. Friendly simple rounded full body sitting and waving one paw, no clothes, no other animal, no human. Centered generous cream background, readable even as small app illustration. Reference image is style guidance only; do not draw the girl.",
+   "sha256": "117b4a9dc4632b430cd479cde2e28527f051c61a7b7aacd86a50b207869b9f68",
+   "masterSha256": "6693672998082745d314f360903e0947cb76d98064512901b756dc909b6dce90",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "头顶两片绿芽、举起小爪子的小兔芽芽",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png"
+   ]
+  },
+  "ui-welcome": {
+   "src": "/assets/ui/welcome-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "欢迎一起玩",
+   "category": "ui",
+   "characters": [
+    "child-girl"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl and small bunny mascot wave hello together beside a simple open picture book. Girl seated at comfortable child scale, bunny beside her, warm welcoming smiles, no other characters.",
+   "sha256": "6c9d8400b5c40721c7b3b3ad9c391628c44495daf87a5301e340fb7207c749a8",
+   "masterSha256": "578b8bc90bc7dae6ddfc7562555c3f74d9d459cd79a3033a1be32b4ec03e794a",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和小兔芽芽挥手欢迎一起玩",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/ui/mascot-v1.jpg"
+   ]
+  },
+  "ui-empty": {
+   "src": "/assets/ui/empty-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "等你来玩",
+   "category": "ui",
+   "characters": [],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Only the bunny mascot sits beside one open empty toy box, calm curious friendly expression, gently inviting next activity. No sad tears, no toys in box, no human, no question marks. Keep sprout between ears.",
+   "sha256": "e653c6b590da0eee95cc7dadc2043f0eca0e463ae6ebcb0fd708f904c89134f6",
+   "masterSha256": "267c183df724379ac7f3a3f006095ee24e34010fae8c3bd2171bcf93b53dca06",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小兔芽芽坐在空玩具箱旁边",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/ui/mascot-v1.jpg"
+   ]
+  },
+  "ui-celebration": {
+   "src": "/assets/ui/celebration-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "一起为努力击掌",
+   "category": "ui",
+   "characters": [
+    "child-girl"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl kneels and the small bunny mascot raises its paw to gently high-five her raised hand. Warm joyful expressions, no stars, numbers, trophies, badges or confetti; earned reward counts are separate UI text.",
+   "sha256": "3daf9677320b3947c47d84b5917a53b4238a9a6aee4d79b82bde03b282d1aac2",
+   "masterSha256": "ca7be22e210718ab6c72314dac56f5cfa071301592351321d0c324d9b0c8fadd",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和小兔芽芽开心地击掌",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/ui/mascot-v1.jpg"
+   ]
+  },
+  "ui-preparing": {
+   "src": "/assets/ui/preparing-v1.jpg",
+   "width": 1448,
+   "height": 1086,
+   "title": "一起准备游戏",
+   "category": "ui",
+   "characters": [
+    "child-girl"
+   ],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 4:3 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Exact canonical identities and clothes from references, natural hands and anatomy, simple uncluttered composition. Input image 1: canonical six-year-old girl identity and clothes. Input image 2: canonical sprout bunny mascot identity, ivory white fur, pink inner ears, green two-leaf sprout, peach cheeks; match this bunny exactly. Primary request: Canonical girl and small bunny mascot sit on a mat arranging three large simple rounded puzzle pieces before play. One calm single scene with no spinning/loading symbol, no clock, no text. Keep bunny sprout and girl identity.",
+   "sha256": "b9dc6962d0816ac61439b716a55634fd2d004328ab8303cc36bb24481d3e0aa0",
+   "masterSha256": "e0471514809516f75d40d764b903995cdb1d3addb6e3c2b7a52c5320c763ac90",
+   "encoding": "JPEG quality 92, no crop or resize",
+   "alt": "小女孩和小兔芽芽一起准备拼图",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/characters/child-girl-v1.png",
+    "public/assets/ui/mascot-v1.jpg"
+   ]
+  },
+  "ui-error": {
+   "src": "/assets/ui/error-v1.jpg",
+   "width": 1536,
+   "height": 1024,
+   "title": "小意外别担心",
+   "category": "ui",
+   "characters": [],
+   "prompt": "Use case: illustration-story. Asset: Language Playground children age 6 comic illustration. One single 3:2 landscape image, polished warm gouache on ivory textured paper, soft brown outlines, mint peach butter yellow palette, gentle light. No text, letters, numerals, captions, UI, watermark or logos. Primary request: Only the bunny mascot sits beside a playroom shelf with a fallen toy block, ears drooping slightly but calm reassuring gentle smile, one paw raised as if saying it is okay, inviting a grown-up to help fix it. Soft muted colors convey a small mishap calmly resolved. No sad tears, no human, no question marks. Keep sprout between ears.",
+   "sha256": "cdb3560c0ea3f381a342d8702e989fe845282721bb364baa286a44eb7c04eb49",
+   "masterSha256": "cdb3560c0ea3f381a342d8702e989fe845282721bb364baa286a44eb7c04eb49",
+   "encoding": "JPEG quality 92 (ffmpeg -q:v 2), no crop or resize",
+   "alt": "小兔芽芽坐在倒下的积木旁，示意没关系",
+   "status": "draft",
+   "referenceImages": [
+    "public/assets/ui/mascot-v1.jpg"
+   ]
   }
+ }
 }
