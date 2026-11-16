@@ -13,14 +13,16 @@ import rawManifest from '../../../content/manifest.json';
 
 it('keeps all delivered formal audio as intact drafts with truthful source and selected-voice evidence', () => {
  const manifest = manifestSchema.parse(rawManifest);
- // L031-L040 prompt audio (2026-11-16 batch) is registered in the bank but
+ // L031-L040 and S025-S034 prompt audio (2026-11-16 batch) is registered in the bank but
  // pending TTS delivery (B4, audio path undecided). Remove this filter once
  // their clips are delivered and imported.
- const pendingKeys = new Set([
-  'listen.L031.prompt.v1', 'listen.L032.prompt.v1', 'listen.L033.prompt.v1', 'listen.L034.prompt.v1', 'listen.L035.prompt.v1',
-  'listen.L036.prompt.v1', 'listen.L037.prompt.v1', 'listen.L038.prompt.v1', 'listen.L039.prompt.v1', 'listen.L040.prompt.v1',
- ]);
- const tasks = collectTasks(validateBank([...listen, ...speak, ...story]), [common.encouragement]).filter(task => !pendingKeys.has(task.key));
+ // 2026-11-16 batch (L031-L040, S025-S034) is registered in the source bank
+ // but not yet delivered: audio generation is deferred to B4. Filter by
+ // exercise ID so every prompt/followup/turn key of these questions is exempt.
+ // Remove once the batch audio is delivered and imported.
+ const pendingIds = new Set(['L031', 'L032', 'L033', 'L034', 'L035', 'L036', 'L037', 'L038', 'L039', 'L040', 'S025', 'S026', 'S027', 'S028', 'S029', 'S030', 'S031', 'S032', 'S033', 'S034']);
+ const isPending = (key: string): boolean => [...pendingIds].some(id => key.startsWith(`listen.${id}.`) || key.startsWith(`speak.${id}.`));
+ const tasks = collectTasks(validateBank([...listen, ...speak, ...story]), [common.encouragement]).filter(task => !isPending(task.key));
  expect(Object.keys(manifest.audio).sort()).toEqual(tasks.map(task => task.key).sort());
  const provenanceSchema = z.object({ audioKey: z.string(), sha256: z.string(), source: z.enum(['ai-generated-speech', 'User-delivered Doubao WAV; local MP3 conversion 2026-11-15']), provider: z.literal('doubao'), voiceId: z.string(), providerVoiceId: z.null(), model: z.null(), speed: z.null(), generatedAt: z.null(), generatedDate: z.literal('2026-11-13').nullable(), audioReviewStatus: z.literal('pending'), voiceSelection: voiceSelectionSchema });
  const provenance = readdirSync('content/audio-import-receipts').filter(name => name.endsWith('.json')).map(name => provenanceSchema.parse(JSON.parse(readFileSync(`content/audio-import-receipts/${name}`, 'utf8'))));

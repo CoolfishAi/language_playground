@@ -11,7 +11,7 @@ const current=():ReturnType<typeof parsePublishedBundle>=>parsePublishedBundle(J
 // L031-L040 (2026-11-16 batch) are in the source bank but not yet in the
 // published bundle: their audio is pending TTS delivery (B4). Declared
 // explicitly here; remove once the batch is selected and rebuilt.
-const pendingBatch=['L031','L032','L033','L034','L035','L036','L037','L038','L039','L040'] as const;
+const pendingBatch=['L031','L032','L033','L034','L035','L036','L037','L038','L039','L040','S025','S026','S027','S028','S029','S030','S031','S032','S033','S034'] as const;
 const pendingOptions={pendingExerciseIds:pendingBatch} as const;
 function withFixture(check:(root:string,bundle:ReturnType<typeof parsePublishedBundle>)=>void):void{
  const root=mkdtempSync(join(tmpdir(),'language-check-materials-'));
