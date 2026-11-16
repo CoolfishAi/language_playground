@@ -15,7 +15,7 @@ const bank=validateBank(['listen','speak','story'].flatMap(name=>{
  const rows=read(`content/question-bank/${name}.json`); if(!Array.isArray(rows))throw new Error('Invalid bank'); return rows as unknown[];
 }));
 it('preserves the two original resource-complete generalization drafts and preserves their base skill, level and assessment',()=>{
- expect(bank.filter(q=>q.mode==='teaching')).toHaveLength(72);
+ expect(bank.filter(q=>q.mode==='teaching')).toHaveLength(82);
  const variants=bank.filter(q=>['LG001','SG001'].includes(q.id));
  expect(variants.map(q=>q.id)).toEqual(['LG001','SG001']);
  expect(bank.find(q=>q.id==='STG001')).toMatchObject({mode:'generalization',difficulty:3,version:2});

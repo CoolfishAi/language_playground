@@ -8,6 +8,11 @@ import {parsePublishedBundle} from '../../../src/lib/content/published-bundle';
 import {collectReferences} from '../../../src/lib/content/assets';
 
 const current=():ReturnType<typeof parsePublishedBundle>=>parsePublishedBundle(JSON.parse(readFileSync('public/content/published.json','utf8')));
+// L031-L040 (2026-11-16 batch) are in the source bank but not yet in the
+// published bundle: their audio is pending TTS delivery (B4). Declared
+// explicitly here; remove once the batch is selected and rebuilt.
+const pendingBatch=['L031','L032','L033','L034','L035','L036','L037','L038','L039','L040'] as const;
+const pendingOptions={pendingExerciseIds:pendingBatch} as const;
 function withFixture(check:(root:string,bundle:ReturnType<typeof parsePublishedBundle>)=>void):void{
  const root=mkdtempSync(join(tmpdir(),'language-check-materials-'));
  const write=(path:string,value:string):void=>{mkdirSync(dirname(join(root,path)),{recursive:true});writeFileSync(join(root,path),value);};
@@ -30,7 +35,7 @@ function withFixture(check:(root:string,bundle:ReturnType<typeof parsePublishedB
 
 describe('正式内容只读检查材料',()=>{
  it('按当前正式资源动态生成独立空检查项、正式模块链接和版本快照',()=>{
-  const formal=current();const kit=prepareReviewKit(resolve('.'),'http://127.0.0.1:3100');
+  const formal=current();const kit=prepareReviewKit(resolve('.'),'http://127.0.0.1:3100',pendingOptions);
   expect(kit.snapshot.audio).toHaveLength(Object.keys(formal.manifest.audio).length);
   expect(kit.snapshot.questions.map(question=>({id:question.id,version:question.version}))).toEqual(formal.questions.map(question=>({id:question.id,version:question.version})));
   expect(kit.files['content-checks.csv'].split('\n')).toHaveLength(formal.questions.length*6+2);
@@ -43,8 +48,8 @@ describe('正式内容只读检查材料',()=>{
    expect(text).not.toMatch(/href="[^"]*\/demo\/|single=1|正式包仍未发布|正式批准仍由|审批门槛/);
   }
   expect(kit.files['README.md']).toContain('不作为内容使用或发布门槛');
-  expect(prepareReviewKit(resolve('.'),'http://127.0.0.1:3100').snapshot.fingerprint).toBe(kit.snapshot.fingerprint);
-  const lan=prepareReviewKit(resolve('.'),'http://192.168.110.199:3300');
+  expect(prepareReviewKit(resolve('.'),'http://127.0.0.1:3100',pendingOptions).snapshot.fingerprint).toBe(kit.snapshot.fingerprint);
+  const lan=prepareReviewKit(resolve('.'),'http://192.168.110.199:3300',pendingOptions);
   expect(lan.snapshot.fingerprint).not.toBe(kit.snapshot.fingerprint);
   expect(lan.files['index.html']).toContain('http://192.168.110.199:3300/child/module/listen');
  },60_000);

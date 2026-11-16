@@ -27,7 +27,12 @@ export interface ReviewKit {
  files: Record<string, string>;
 }
 
-export function prepareReviewKit(projectRoot: string, previewOrigin: string): ReviewKit {
+export interface PrepareReviewKitOptions {
+ /** Bank exercises present in the source bank but not yet in the published bundle (e.g. audio still pending delivery). Explicitly declared; never inferred. */
+ pendingExerciseIds?: readonly string[];
+}
+
+export function prepareReviewKit(projectRoot: string, previewOrigin: string, options: PrepareReviewKitOptions = {}): ReviewKit {
  const url = new URL(previewOrigin);
  const local = /^(localhost|127\.0\.0\.1|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+)$/.test(url.hostname);
  if (url.username || url.password || url.pathname !== '/' || url.search || url.hash || !['http:', 'https:'].includes(url.protocol) || url.protocol === 'http:' && !local) throw new Error('使用本机/私有局域网或 HTTPS 根地址');
@@ -61,7 +66,9 @@ export function prepareReviewKit(projectRoot: string, previewOrigin: string): Re
  // not write review records or turn check results into a product access gate.
  const entries = new Map(bank.map(q => [q.id, makeEntry(q, manifest, fileHash)]));
  const originals = new Map(sourceBank.map(q => [q.id, q]));
- if (sourceBank.length !== bank.length) throw new Error('正式题目与原题不一致: 数量或题号缺失');
+ const pendingIds = new Set(options.pendingExerciseIds ?? []);
+ for (const id of pendingIds) if (!originals.has(id)) throw new Error(`待接入题目不存在于源题库: ${id}`);
+ if (sourceBank.length - pendingIds.size !== bank.length) throw new Error('正式题目与原题不一致: 数量或题号缺失');
  for (const q of bank) {
   const original = originals.get(q.id);
   // makeEntry's content hash deliberately excludes status and historical review.

@@ -20,7 +20,12 @@ it('ships actual generated files with matching hashes and unchanged source exerc
   return data as unknown[];
  }));
  const artwork = artworkCatalogSchema.parse(read('content/demo/illustrations.json'));
- expect(bundle.questions.map(question => question.id).sort()).toEqual(source.map(question => question.id).sort());
+ // The demo bundle projects the selected course list onto the source bank.
+ // L031-L040 (2026-11-16 batch) are in the bank but not yet in the selection:
+ // their audio is pending delivery (B4). Once selected and rebuilt, this
+ // equality covers the full bank again.
+ const selection = z.array(z.string()).parse((read('content/demo/courses.json') as { exerciseIds: string[] }).exerciseIds);
+ expect(bundle.questions.map(question => question.id).sort()).toEqual(source.filter(question => selection.includes(question.id)).map(question => question.id).sort());
  expect(bundle.questions).toHaveLength(88);
  expect(Object.keys(bundle.manifest.images)).toHaveLength(208);
  for (const question of bundle.questions) {
@@ -46,7 +51,7 @@ it('registers every active comic as a traceable draft without approving content 
  const keys = new Set(bundle.questions.flatMap(collectReferences).filter(r => r.kind === 'images').map(r => r.key));
  expect(keys.size).toBe(208);
  expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(200);
- expect(Object.keys(manifest.images)).toHaveLength(336);
+ expect(Object.keys(manifest.images)).toHaveLength(354);
  expect(Object.values(manifest.images).filter(i => i.src.endsWith('.svg'))).toHaveLength(128);
  for (const key of keys) {
   const image = manifest.images[key];
