@@ -41,47 +41,49 @@ export class LocalDatabase extends Dexie {
         settings: "key",
       })
       .upgrade(async (tx) => {
-        await tx
-          .table("sessions")
-          .toCollection()
-          .modify((row: unknown) => {
-            const legacySnapshot = snapshotSchema
-              .omit({ revision: true })
-              .extend({ revision: z.number().int().nonnegative().optional() });
-            const legacy = z
-              .object({
-                checkpoint: legacySnapshot.optional(),
-                questionRefs: z
-                  .array(
-                    z.strictObject({
-                      id: z.string().min(1),
-                      version: z.number().int().positive(),
-                    }),
-                  )
-                  .min(1)
-                  .optional(),
+        const sessions = tx.table("sessions");
+        const legacySnapshot = snapshotSchema
+          .omit({ revision: true })
+          .extend({ revision: z.number().int().nonnegative().optional() });
+        const legacySchema = z
+          .object({
+            id: z.string().min(1).optional(),
+            checkpoint: legacySnapshot.optional(),
+            questionRefs: z
+              .array(
+                z.strictObject({
+                  id: z.string().min(1),
+                  version: z.number().int().positive(),
+                }),
+              )
+              .min(1)
+              .optional(),
+          })
+          .passthrough();
+        const rows = (await sessions.toArray()) as Array<Record<string, unknown>>;
+        for (const row of rows) {
+          const parsed = legacySchema.safeParse(row);
+          const usable =
+            parsed.success &&
+            Boolean(parsed.data.questionRefs || parsed.data.checkpoint);
+          // Isolate unrecoverable rows instead of failing the whole upgrade.
+          if (!usable) {
+            await sessions.delete(String(row.id));
+            continue;
+          }
+          const legacy = parsed.data;
+          const checkpoint = legacy.checkpoint
+            ? snapshotSchema.parse({
+                ...legacy.checkpoint,
+                revision: legacy.checkpoint.revision ?? 0,
               })
-              .passthrough()
-              .parse(row);
-            if (!legacy.questionRefs && !legacy.checkpoint)
-              throw new Error(
-                "Cannot migrate session without question references",
-              );
-            if (typeof row === "object" && row !== null) {
-              const checkpoint = legacy.checkpoint
-                ? snapshotSchema.parse({
-                    ...legacy.checkpoint,
-                    revision: legacy.checkpoint.revision ?? 0,
-                  })
-                : undefined;
-              Object.assign(row, {
-                ...(legacy.questionRefs
-                  ? {}
-                  : { questionRefs: checkpoint?.refs }),
-                ...(checkpoint ? { checkpoint } : {}),
-              });
-            }
+            : undefined;
+          await sessions.put({
+            ...row,
+            ...(legacy.questionRefs ? {} : { questionRefs: checkpoint?.refs }),
+            ...(checkpoint ? { checkpoint } : {}),
           });
+        }
         await tx
           .table("settings")
           .put({
@@ -90,7 +92,33 @@ export class LocalDatabase extends Dexie {
             updatedAt: new Date().toISOString(),
           });
       });
-    this.version(3).stores({
+    this.version(3)
+      .stores({
+        children: "id",
+        sessions: "id,childId,moduleId,startedAt,status",
+        attempts: "id,sessionId,exerciseId,[sessionId+exerciseId]",
+        observations: "id,childId,createdAt",
+        rewards: "id,&attemptId,sessionId",
+        settings: "key",
+      })
+      .upgrade(async (tx) => {
+        // Deduplicate by (sessionId, position) before the unique index is created.
+        const attempts = tx.table("attempts");
+        const seen = new Set<string>();
+        for (const row of (await attempts.toArray()) as Array<{
+          id: string;
+          sessionId: string;
+          position: number;
+        }>) {
+          const key = `${row.sessionId}:${row.position}`;
+          if (!seen.has(key)) {
+            seen.add(key);
+            continue;
+          }
+          await attempts.delete(row.id);
+        }
+      });
+    this.version(4).stores({
       attempts:
         "id,sessionId,exerciseId,[sessionId+exerciseId],&[sessionId+position]",
     });

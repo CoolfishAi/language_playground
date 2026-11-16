@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+import { solveParentGate } from '../fixtures/parent-gate';
 import { expect, test } from '../fixtures/child/test';
 import { installChildFixtures } from '../fixtures/child/bundle';
 import { gotoAfterSettling } from '../fixtures/settled-navigation';
@@ -13,13 +14,13 @@ const LISTEN_L2 = published.questions.filter(question => question.moduleId === '
 
 async function openParentThemes(page: import('@playwright/test').Page): Promise<void> {
  await page.goto('/parent/gate?next=/parent/themes');
- await page.getByLabel('3 + 4 = ?').fill('7');
+ await solveParentGate(page);
  await page.getByRole('button', { name: '进入家长模式' }).click();
  await expect(page.getByRole('heading', { name: '主题库' }).first()).toBeVisible();
  await expect(page.locator('[data-topic-id]')).toHaveCount(TOTAL);
 }
 
-for (const width of [320, 360, 375, 430, 700, 767, 768, 1024, 1440]) {
+for (const width of [320, 360, 375, 430, 640, 700, 767, 768, 800, 1023, 1024, 1440]) {
  test(`主题库全量列表与筛选控件适配 ${width}px`, async ({ page }) => {
   await page.setViewportSize({ width, height: 900 });
   await openParentThemes(page);
@@ -27,6 +28,9 @@ for (const width of [320, 360, 375, 430, 700, 767, 768, 1024, 1440]) {
   const filter = page.getByRole('group', { name: '主题分类' }).getByRole('button').first();
   const height = await filter.evaluate(element => element.getBoundingClientRect().height);
   expect(height).toBeGreaterThanOrEqual(48);
+  // H8：≤767 单列，≥768 多列
+  const listColumns = await page.locator('[data-topic-count]').evaluate(element => getComputedStyle(element).gridTemplateColumns.split(' ').length);
+  if (width <= 767) expect(listColumns).toBe(1); else expect(listColumns).toBeGreaterThan(1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
  });
 }
@@ -58,17 +62,16 @@ test('家长端按模块、难度、分类组合筛选并可清除', async ({ pa
 test('儿童模块页全量展示主题卡片，下拉筛选与不限关卡选择不改变训练入口', async ({ page }) => {
  await installChildFixtures(page, ['L001']);
  await gotoAfterSettling(page, '/child/module/listen');
- await expect(page.getByRole('button', { name: '认识物品' })).toBeVisible();
+ await expect(page.getByRole('button', { name: /^认识物品/ })).toBeVisible();
  await expect(page.getByText('当前显示 9 / 9 个主题')).toBeVisible();
  await page.getByLabel('主题分类').selectOption({ label: '动作与指令' });
- await expect(page.getByRole('button', { name: '认识动物' })).toHaveCount(0);
- await expect(page.getByRole('button', { name: '一步指令' })).toBeVisible();
+ await expect(page.getByRole('button', { name: /^认识动物/ })).toHaveCount(0);
+ await expect(page.getByRole('button', { name: /^一步指令/ })).toBeVisible();
  await page.getByLabel('主题分类').selectOption({ label: '全部分类' });
- await page.getByRole('button', { name: '认识物品' }).click();
- await expect(page.getByRole('button', { name: '认识物品' })).toHaveAttribute('aria-pressed', 'true');
- // 夹具只包含 L001（认识动物）：所选主题没有可玩内容时开始入口禁用
- await expect(page.getByRole('button', { name: '开始新游戏 →' })).toBeDisabled();
- await page.getByRole('button', { name: '认识动物' }).click();
+ // 夹具只包含 L001（认识动物）：无内容主题卡片直接禁用
+ await expect(page.getByRole('button', { name: /^认识物品/ })).toBeDisabled();
+ await page.getByRole('button', { name: /^认识动物/ }).click();
+ await expect(page.getByRole('button', { name: /^认识动物/ })).toHaveAttribute('aria-pressed', 'true');
  await expect(page.getByRole('button', { name: '开始新游戏 →' })).toBeEnabled();
  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });

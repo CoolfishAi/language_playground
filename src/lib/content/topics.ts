@@ -68,7 +68,7 @@ export interface TopicEntry {
   version: number;
   imageCount: number;
   audioCount: number;
-  availability: 'available' | 'other_level' | 'filtered_out';
+  availability: 'available' | 'other_level' | 'filtered_out' | 'paused';
 }
 
 export interface TopicPlan {
@@ -76,6 +76,7 @@ export interface TopicPlan {
   difficulty?: TopicDifficulty;
   mode?: TopicMode;
   themes?: readonly string[];
+  enabled?: boolean;
 }
 export interface TopicFilter {
   moduleId?: TopicModuleId;
@@ -116,11 +117,20 @@ export function summarizeTopicLibrary(entries: readonly TopicEntry[]): TopicSumm
 }
 
 export function availabilityOf(question: Exercise, plan: TopicPlan = {}): TopicEntry['availability'] {
+  if (plan.enabled === false) return 'paused';
   if (plan.moduleId && question.moduleId !== plan.moduleId) return 'filtered_out';
   if (plan.difficulty !== undefined && question.difficulty !== plan.difficulty) return 'other_level';
   if (plan.mode && question.mode !== plan.mode) return 'filtered_out';
   if (plan.themes?.length && !plan.themes.includes(question.skillId)) return 'filtered_out';
   return 'available';
+}
+
+/** Availability computed against each question's own module plan (used by the parent topic library). */
+export function availabilityForPlans(
+  question: Exercise,
+  plans: Partial<Record<TopicModuleId, TopicPlan>> = {},
+): TopicEntry['availability'] {
+  return availabilityOf(question, plans[question.moduleId] ?? {});
 }
 
 export function buildTopicLibrary(catalogInput: unknown, questions: readonly Exercise[], plan: TopicPlan = {}): TopicEntry[] {

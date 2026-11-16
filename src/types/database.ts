@@ -25,6 +25,8 @@ export const sessionSchema = sessionContextSchema.extend({
   activeDurationMs: z.number().int().nonnegative(),
   endedAt: time.optional(),
   checkpoint: snapshotSchema.optional(),
+  plannedDifficulty: z.number().int().min(1).max(5).optional(),
+  plannedMode: z.enum(["teaching", "generalization"]).optional(),
 });
 export const attemptRecordSchema = attemptSchema
   .extend({

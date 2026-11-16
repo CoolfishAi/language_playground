@@ -92,7 +92,10 @@ export interface LocalRepository extends TrainingRepository {
     nickname?: string;
     avatarKey?: "bear" | "cat" | "rabbit";
   }): Promise<ChildProfile>;
-  startSession(snapshot: TrainingSnapshot): Promise<TrainingSession>;
+  startSession(
+    snapshot: TrainingSnapshot,
+    plan?: { plannedDifficulty?: number; plannedMode?: string },
+  ): Promise<TrainingSession>;
   saveCheckpoint(snapshot: TrainingSnapshot): Promise<void>;
   findResumableSession(
     childId: string,
@@ -109,6 +112,11 @@ export interface LocalRepository extends TrainingRepository {
   listAttempts(
     sessionId: string,
   ): Promise<ReturnType<typeof attemptRecordSchema.parse>[]>;
+  /** Question refs actually completed (skip results excluded) for coverage tracking. */
+  listPlayedRefs(
+    childId: string,
+    moduleId: string,
+  ): Promise<{ id: string; version: number }[]>;
   listObservations(childId: string): Promise<ParentObservation[]>;
   totalStars(childId: string): Promise<number>;
   saveObservation(input: ParentObservation): Promise<ParentObservation>;
@@ -250,7 +258,7 @@ export function createLocalRepository(
         return profile;
       });
     },
-    async startSession(raw) {
+    async startSession(raw, plan) {
       const s = snapshotSchema.parse(raw);
       validSnapshot(s);
       if (
@@ -275,6 +283,8 @@ export function createLocalRepository(
             moduleId: s.moduleId,
             difficulty: s.difficulty,
             mode: s.mode,
+            plannedDifficulty: plan?.plannedDifficulty,
+            plannedMode: plan?.plannedMode,
             startedAt: s.startedAt,
             status: "in_progress",
             questionRefs: s.refs,
@@ -498,6 +508,36 @@ export function createLocalRepository(
         .parse(
           await db.attempts.where("sessionId").equals(sessionId).toArray(),
         );
+    },
+    async listPlayedRefs(childId, moduleId) {
+      const sessions = await this.listHistory(childId);
+      const relevant = sessions.filter(
+        (session) =>
+          session.status === "completed" && session.moduleId === moduleId,
+      );
+      const refs = new Map<string, { id: string; version: number }>();
+      let recorded = 0;
+      for (const session of relevant) {
+        const attempts = z
+          .array(attemptRecordSchema)
+          .parse(await db.attempts.where("sessionId").equals(session.id).toArray());
+        for (const attempt of attempts) {
+          recorded += 1;
+          if (attempt.result === "not_completed") continue;
+          refs.set(
+            `${attempt.exerciseId}:${attempt.exerciseVersion}`,
+            { id: attempt.exerciseId, version: attempt.exerciseVersion },
+          );
+        }
+      }
+      // Older databases may not have per-question attempt records; fall back to
+      // whole-session questionRefs so historical progress is not lost.
+      if (!recorded) {
+        for (const session of relevant)
+          for (const ref of session.questionRefs)
+            refs.set(`${ref.id}:${ref.version}`, ref);
+      }
+      return [...refs.values()];
     },
     async listObservations(childId) {
       return z

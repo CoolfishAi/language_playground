@@ -3,7 +3,7 @@ import Link from '@/components/navigation/link';
 import { ChildButton } from '@/components/ui';
 import type { Exercise } from '@/types/exercise';
 import { topicCatalog } from '@/config/topic-categories';
-import { buildTopicLibrary, filterTopicLibrary, modeTitles, moduleTitles, statusTitles, type TopicDifficulty, type TopicFilter, type TopicModuleId, type TopicMode } from '@/lib/content/topics';
+import { buildTopicLibrary, availabilityForPlans, filterTopicLibrary, modeTitles, moduleTitles, statusTitles, type TopicDifficulty, type TopicFilter, type TopicModuleId, type TopicMode, type TopicPlan } from '@/lib/content/topics';
 import { useMemo, useState } from 'react';
 import styles from './topic-library.module.css';
 
@@ -17,7 +17,7 @@ export function DemoCourseLinks({ questions }: { questions: readonly DemoCourse[
 const modules: TopicModuleId[] = ['listen', 'speak', 'story'];
 const levels: TopicDifficulty[] = [1, 2, 3, 4, 5];
 const modes: TopicMode[] = ['teaching', 'generalization'];
-const availabilityTitles: Record<string, string> = { available: '当前计划可玩', other_level: '当前难度不可玩', filtered_out: '当前计划未启用' };
+const availabilityTitles: Record<string, string> = { available: '当前计划可玩', other_level: '当前难度不可玩', filtered_out: '当前计划未启用', paused: '模块暂时休息' };
 
 function FilterRow({ label, allLabel, value, options, onSelect }: { label: string; allLabel: string; value: string; options: { value: string; label: string; count: number }[]; onSelect: (value: string) => void }): React.JSX.Element {
  return <fieldset className={styles.filterGroup}><legend>{label}</legend><div className={styles.filterButtons}>
@@ -25,10 +25,13 @@ function FilterRow({ label, allLabel, value, options, onSelect }: { label: strin
  </div></fieldset>;
 }
 
-/** Full topic library: all entries by default, with category and difficulty filters. */
-export function TopicLibrary({ questions, title = '主题库', description = '全量展示正式内容中的主题，可按模块、主题分类、难度和模式筛选。' }: { questions: readonly Exercise[]; title?: string; description?: string }): React.JSX.Element {
+/** Full topic library: all entries by default, with category and difficulty filters. `plans` keys availability to each module's parent plan. */
+export function TopicLibrary({ questions, plans, title = '主题库', description = '全量展示正式内容中的主题，可按模块、主题分类、难度和模式筛选。' }: { questions: readonly Exercise[]; plans?: Partial<Record<TopicModuleId, TopicPlan>>; title?: string; description?: string }): React.JSX.Element {
  const [filters, setFilters] = useState<TopicFilter>({});
- const entries = useMemo(() => buildTopicLibrary(topicCatalog, questions), [questions]);
+ const entries = useMemo(() => {
+  const built = buildTopicLibrary(topicCatalog, questions);
+  return plans ? built.map((entry, index) => ({ ...entry, availability: availabilityForPlans(questions[index], plans) })) : built;
+ }, [questions, plans]);
  const view = useMemo(() => filterTopicLibrary(entries, filters), [entries, filters]);
  const categories = useMemo(() => topicCatalog.categories.filter(category => topicCatalog.skills.some(skill => skill.categoryId === category.id && (!filters.moduleId || skill.moduleId === filters.moduleId))), [filters.moduleId]);
  const patch = (next: Partial<TopicFilter>): void => setFilters(current => ({ ...current, ...next }));

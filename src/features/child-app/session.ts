@@ -13,14 +13,14 @@ function shuffle(ids: string[]): string[] {
 export interface ChildSession {
  engine: TrainingEngine;
  store: StoreApi<TrainingState>;
- save(): Promise<void>;
+ save(force?: boolean): Promise<void>;
  change(action: () => void): Promise<void>;
  finish(): Promise<void>;
- refresh(): Promise<'active' | 'completed' | 'missing'>;
+ refresh(options?: { restore?: boolean }): Promise<'active' | 'completed' | 'missing'>;
  next(): Promise<void>;
  dispose(): void;
 }
-export async function createChildSession(repo: AppRepository, questions: Exercise[], context: TrainingSessionContext, audio: TrainingAudio, checkpoint?: TrainingSnapshot, sessionId?: string): Promise<ChildSession> {
+export async function createChildSession(repo: AppRepository, questions: Exercise[], context: TrainingSessionContext, audio: TrainingAudio, checkpoint?: TrainingSnapshot, sessionId?: string, planned?: { plannedDifficulty?: number; plannedMode?: string }): Promise<ChildSession> {
  const training = createTrainingStore({ repository: repo, audio, id: () => sessionId ?? createId(), now: () => Date.now() });
  const {engine, store} = training;
  const restore = (snapshot: TrainingSnapshot): void => {
@@ -39,7 +39,7 @@ export async function createChildSession(repo: AppRepository, questions: Exercis
     const first = questions[0];
     if ('options' in first) engine.setOptionOrder(shuffle(first.options.map(o => o.id)));
     if (first.type === 'picture_order') engine.setCardOrder(shuffle(first.cards.map(c => c.id)));
-    try { await repo.startSession(engine.snapshot()); }
+    try { await repo.startSession(engine.snapshot(), planned); }
     catch (error) {
      const winner = sessionId ? await repo.getSession(sessionId) : undefined;
      if (!winner || winner.status !== 'in_progress' || !winner.checkpoint) throw error;
@@ -53,9 +53,9 @@ export async function createChildSession(repo: AppRepository, questions: Exercis
  let finishPending: Promise<void> | undefined;
  let nextPending: Promise<void> | undefined;
  let advancing = false;
- const save = (): Promise<void> => {
+ const save = (force = false): Promise<void> => {
   const snap = engine.snapshot();
-  if (savePending?.revision === snap.revision) return savePending.promise;
+  if (!force && savePending?.revision === snap.revision) return savePending.promise;
   const promise = queue.catch(() => {}).then(() => repo.saveCheckpoint(snap));
   queue = promise;
   savePending = {revision:snap.revision,promise};
@@ -72,12 +72,14 @@ export async function createChildSession(repo: AppRepository, questions: Exercis
    void operation.finally(() => { if (finishPending === operation) finishPending = undefined; }).catch(() => {});
    return operation;
   },
-  async refresh(): Promise<'active' | 'completed' | 'missing'> {
+  async refresh(options?: { restore?: boolean }): Promise<'active' | 'completed' | 'missing'> {
    await queue.catch(() => {});
    const current = engine.snapshot(); const stored = await repo.getSession(current.sessionId);
    if (!stored || stored.status === 'abandoned') return 'missing';
    if (stored.status === 'completed') return 'completed';
    if (!stored.checkpoint || stored.childId !== current.childId || stored.moduleId !== current.moduleId) return 'missing';
+   // 忙碌时本地已有未提交作答，推迟覆盖（等下一次可见性刷新再恢复）。
+   if (options?.restore === false) return 'active';
    if (stored.checkpoint.revision > current.revision) restore(stored.checkpoint);
    return 'active';
   },

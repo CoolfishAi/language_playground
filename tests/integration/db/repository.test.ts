@@ -662,7 +662,7 @@ it("adds the session-position unique index when upgrading v2 and preserves attem
   ).rejects.toThrow();
   upgraded.close();
 });
-it("aborts migration with duplicate positions without deleting old records", async () => {
+it("dedupes duplicate positions when upgrading and keeps the first record", async () => {
   const { default: Dexie } = await import("dexie");
   const { LocalDatabase } = await import("../../../src/lib/db/dexie");
   const dbName = name();
@@ -685,10 +685,21 @@ it("aborts migration with duplicate positions without deleting old records", asy
   await old.table("attempts").bulkAdd([record, { ...record, id: "other" }]);
   old.close();
   const upgraded = new LocalDatabase(dbName);
-  await expect(upgraded.open()).rejects.toThrow();
+  await upgraded.open();
+  const rows = await upgraded.attempts.toArray();
+  expect(rows).toHaveLength(1);
+  expect(rows[0].id).toBe("a");
+  await expect(
+    upgraded.attempts.add({ ...record, id: "third" }),
+  ).rejects.toThrow();
   upgraded.close();
-  const previous = new Dexie(dbName);
-  previous.version(2).stores({
+});
+it("isolates sessions without question references instead of failing the upgrade", async () => {
+  const { default: Dexie } = await import("dexie");
+  const { LocalDatabase } = await import("../../../src/lib/db/dexie");
+  const dbName = name();
+  const old = new Dexie(dbName);
+  old.version(1).stores({
     children: "id",
     sessions: "id,childId,moduleId,startedAt,status",
     attempts: "id,sessionId,exerciseId,[sessionId+exerciseId]",
@@ -696,8 +707,36 @@ it("aborts migration with duplicate positions without deleting old records", asy
     rewards: "id,&attemptId,sessionId",
     settings: "key",
   });
-  expect(await previous.table("attempts").count()).toBe(2);
-  previous.close();
+  await old.table("sessions").bulkAdd([
+    {
+      id: "good",
+      childId: "child",
+      moduleId: "listen",
+      difficulty: 1,
+      mode: "teaching",
+      startedAt: now,
+      status: "completed",
+      questionRefs: [{ id: "q", version: 1 }],
+      activeDurationMs: 0,
+    },
+    {
+      id: "broken",
+      childId: "child",
+      moduleId: "listen",
+      difficulty: 1,
+      mode: "teaching",
+      startedAt: now,
+      status: "in_progress",
+      activeDurationMs: 0,
+    },
+  ]);
+  old.close();
+  const upgraded = new LocalDatabase(dbName);
+  await upgraded.open();
+  const ids = (await upgraded.sessions.toArray()).map((s) => s.id);
+  expect(ids).toContain("good");
+  expect(ids).not.toContain("broken");
+  upgraded.close();
 });
 it("allows new operations on an old repository after rejecting a stale write", async () => {
   const dbName = name();
@@ -717,6 +756,50 @@ it("allows new operations on an old repository after rejecting a stale write", a
   const backup = await b.exportBackup("1");
   expect(backup.sessions).toHaveLength(0);
   expect(backup.children).toHaveLength(1);
+});
+it("listPlayedRefs counts completed questions and excludes skipped ones", async () => {
+  const dbName = name();
+  const a = createLocalRepository({ name: dbName });
+  await a.getOrCreateProfile({ id: "child" });
+  await a.startSession({
+    ...snapshot,
+    sessionId: "s1",
+    attempt: { ...attempt, id: "a1", sessionId: "s1", result: null },
+  });
+  await a.finalizeAttempt({
+    attempt: { ...attempt, id: "a1", sessionId: "s1", result: "prompted" },
+    stars: 1,
+    checkpoint: { ...settled, sessionId: "s1", attempt: { ...attempt, id: "a1", sessionId: "s1", result: "prompted" } },
+  });
+  await a.startSession({
+    ...snapshot,
+    sessionId: "s2",
+    refs: [{ id: "q2", version: 1 }],
+    attempt: { ...attempt, id: "a2", sessionId: "s2", exerciseId: "q2", hintCount: 0, result: null },
+  });
+  await a.finalizeAttempt({
+    attempt: {
+      ...attempt,
+      id: "a2",
+      sessionId: "s2",
+      exerciseId: "q2",
+      hintCount: 0,
+      result: "not_completed",
+    },
+    stars: 0,
+    checkpoint: {
+      ...settled,
+      sessionId: "s2",
+      refs: [{ id: "q2", version: 1 }],
+      attempt: { ...attempt, id: "a2", sessionId: "s2", exerciseId: "q2", hintCount: 0, result: "not_completed" },
+      awardedStars: 0,
+    },
+  });
+  await a.completeSession("s1");
+  await a.completeSession("s2");
+  const refs = await a.listPlayedRefs("child", "listen");
+  expect(refs).toEqual([{ id: "q", version: 1 }]);
+  // Whole-session questionRefs would have contained q2; skipping must not.
 });
 it("rejects corrupt attempt records with null results or mismatched checkpoints", async () => {
   const { LocalDatabase } = await import("../../../src/lib/db/dexie");
