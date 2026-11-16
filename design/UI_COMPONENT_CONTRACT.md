@@ -62,12 +62,12 @@
 ## 主题库列表与筛选（2026-11-15 新增实现约束；2026-11-15 儿童端改版更新）
 
 - 主题库默认**全量**展示正式包中的主题条目，不按当前难度、训练模式或家长主题白名单隐藏；「当前计划可玩 / 当前难度不可玩 / 当前计划未启用」只作为状态字段展示（家长端）。
-- **儿童端（2026-11-15 用户决定）：不限制关卡玩法。** 模块页全量展示所有主题卡片，任何主题都可直接选中并开始；难度不再作为儿童端可玩性门槛，只在主题卡片右上角以角标标注（如 `L1`、`L1、L2`）。开始入口按「家长计划难度优先、该难度无内容时回退最低可用难度」组题；所选主题在当前计划（模式 + 主题白名单）下没有任何内容时开始入口禁用。不再展示「L{n} 关卡」横幅与「当前关卡不可玩」提示，进度区（aria-label「训练进度」）只显示已完成/还没全部玩过。
-- 儿童端主题卡片的可访问名称只保留技能主题名；主题分类、内容数与难度角标在卡片内以 `aria-hidden` 展示。模块页筛选改为**一排下拉选择框**（主题分类 + 难度，`<label>` 关联 `<select>`，最小 48px），只改变浏览可见性，不改变训练入口。
+- **儿童端（2026-11-15 用户决定；2026-11-16 口径统一）：不限制关卡玩法。** 全部主题可玩，卡片按当前可玩池计数并显示「本次可玩 N 题」（N === 训练进度 progressbar 最大值，验收 `tests/e2e/topic-playable-count.spec.ts` 逐主题断言）；完成判定使用 attempt.result !== 'not_completed'（跳过不计完成），会话记录计划与实际难度/模式；家长主题库可玩状态接入计划（available/other_level/filtered_out/paused 四态）。
+- 儿童端主题卡片 `aria-label` 为「{主题名}，难度{角标}，本次可玩 {N} 题」，可见文本即读屏内容；难度角标绝对定位右上角（不挤压标题），卡片数据一律来自当前可玩池（计划模式 + 主题白名单过滤），显示「本次可玩 N 题」，N=0 禁用；难度下拉选项由池内真实难度生成。模块页筛选为**一排下拉选择框**（主题分类 + 难度，`<label>` 关联 `<select>`，最小 48px），只改变浏览可见性，不改变训练入口；窄屏（≤767px）同样一排（label 移到 select 上方，两下拉各半排，2026-11-16 用户拍板）。卡片外层 `role="group"`，选中态有可见 ✓。
 - 家长端主题库筛选仍为 `ChildButton` + `aria-pressed` 选择控件：最小 48px，选中不等于提交；每个选项的计数基于全量题库并加 `aria-hidden`，不污染按钮可访问名称。顶部用 `role="status"` 展示「共 N 个主题 · 当前显示 M 个」，M=0 显示空态与「清除筛选」；加载失败用 `role="alert"` 与重新加载入口。
 - 家长端卡片字段固定：主题 ID 与版本、名称、模块、主题分类、技能主题、难度、模式、题型、内容状态、素材引用数、训练目标、可玩状态。不固定卡片高度，200% 文字换行不截断，长 ID 与目标使用 `overflow-wrap:anywhere`。
-- 断点：≤767px 儿童端卡片单列、筛选下拉整行；家长端筛选按钮竖排同宽、卡片单列；≥768px 卡片网格 `repeat(auto-fill,minmax(min(100%,280px),1fr))`（儿童端 `minmax(min(100%,240px),1fr)`），间距 16px，圆角复用 `--radius-card`。除 320/360/375/430/768/1024/1440px 外补查 700px 与 767/768 边界，图标切换补查 1023/1024；各宽度无横向溢出。
-- 回归入口：`tests/e2e/topic-library.spec.ts`、`tests/e2e/module-layout.spec.ts`、`tests/e2e/child-level.spec.ts`、`tests/e2e/real-use.spec.ts`（计划难度回退）、`tests/unit/content/topics.test.ts`、`tests/unit/child/module.test.tsx`、`tests/unit/child/completion.test.ts`、`tests/integration/child/topics.test.tsx`；调整列表或筛选组件时先复现并补断言，不得只在一次性报告里记录。
+- 断点：≤767px 儿童端卡片单列、筛选下拉保持一排两列（label 上移）；家长端筛选按钮竖排同宽、主题库卡片单列；≥768px 卡片网格 `repeat(auto-fill,minmax(min(100%,280px),1fr))`（儿童端 `minmax(min(100%,240px),1fr)`），间距 16px，圆角复用 `--radius-card`。断点统一 767/768（全项目无 600px 残留，2026-11-16 归位），回归矩阵补 640/800/1023；各宽度无横向溢出。
+- 回归入口：`tests/e2e/topic-library.spec.ts`、`tests/e2e/module-layout.spec.ts`、`tests/e2e/child-level.spec.ts`、`tests/e2e/topic-playable-count.spec.ts`、`tests/e2e/real-use.spec.ts`（计划难度回退）、`tests/unit/content/topics.test.ts`、`tests/unit/child/module.test.tsx`、`tests/unit/child/completion.test.ts`、`tests/integration/child/topics.test.tsx`；调整列表或筛选组件时先复现并补断言，不得只在一次性报告里记录。
 
 ## Figma 对照边界
 

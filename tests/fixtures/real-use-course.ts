@@ -1,4 +1,5 @@
 import {expect,type Page} from '@playwright/test';
+import { solveParentGate } from './parent-gate';
 import {readFileSync} from 'node:fs';
 import {parsePublishedBundle} from '../../src/lib/content/published-bundle';
 import type {Exercise} from '../../src/types/exercise';
@@ -10,7 +11,7 @@ import {chooseParentOption} from './parent-select';
 export const bank=parsePublishedBundle(JSON.parse(readFileSync('public/content/published.json','utf8')));
 
 export async function gate(page:Page,next='/parent/plan'):Promise<void>{
- await page.goto(`/parent/gate?next=${next}`);await page.getByLabel('3 + 4 = ?').fill('7');await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
+ await page.goto(`/parent/gate?next=${next}`);await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
 }
 /** Keep empty-plan coverage when new real courses fill previously unavailable levels. */
 export async function chooseEmptyListenPlan(page:Page):Promise<void>{
@@ -67,7 +68,7 @@ export async function complete(page:Page,q:Exercise,options:{playPrompt?:boolean
  }
  if(q.type==='picture_select' || q.type==='sequence_select'){
   const option=q.options.find(item=>item.id===q.acceptedOptionIds[0]);if(!option)throw new Error('Missing answer');
-  const name='frames' in option?option.frames.map((frame,i)=>`第${i+1}张：${frame.description}`).join('；'):option.label;await page.getByRole('button',{name,exact:true}).click();
+  const name='frames' in option?`看一看这张图片，共 ${option.frames.length} 张连续图片：${option.frames.map((frame,i)=>`第${i+1}张 ${frame.description}`).join('，')}`:option.label;await page.getByRole('button',{name,exact:true}).click();
  }else if(q.type==='picture_order'){
   if(q.orderRule.kind==='accepted_sequences')for(const [index,id] of q.orderRule.sequences[0].entries()){
    const card=q.cards.find(card=>card.id===id);if(!card)throw new Error('Missing actual card');

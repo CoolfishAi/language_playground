@@ -57,7 +57,7 @@
 | 计数与空态 | `matched / total` | 顶部 `role="status"` 展示「共 N 个主题 · 当前显示 M 个」；M=0 显示空态与「清除筛选」 |
 
 - 儿童端点击任意主题卡片：直接选中并允许开始（不限制关卡）；难度角标只作展示，不改变家长设置。
-- 筛选控件使用 `ChildButton`（≥48px）、`aria-pressed`，支持键盘与 reduced motion；≤767px 竖排同宽；不依赖颜色单独表达状态。
+- 筛选控件使用 `ChildButton`（≥48px）、`aria-pressed`，支持键盘与 reduced motion；≤767 窄屏同样一排（label 移到 select 上方、两下拉各半排；2026-11-16 用户拍板）。
 - 家长端加载失败显示 `role="alert"` 与「重新加载」，原有训练记录不受影响。
 
 ### 2.4 需求一验收标准

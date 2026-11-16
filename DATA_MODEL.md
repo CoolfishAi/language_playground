@@ -158,7 +158,7 @@
 | 表 | 主键与建议索引 | 核心字段 |
 |---|---|---|
 | children | id | nickname?、内置 avatarKey?、createdAt、updatedAt |
-| sessions | id；childId、moduleId、startedAt、status | difficulty、mode、questionRefs、status、activeDurationMs、endedAt?、checkpoint? |
+| sessions | id；childId、moduleId、startedAt、status | difficulty、mode、questionRefs、status、activeDurationMs、endedAt?、checkpoint? |（2026-11-16：session 增加 plannedDifficulty/plannedMode 记录计划口径；完成覆盖统计使用 listPlayedRefs（attempt.result !== not_completed），不再信任整场 questionRefs；nickname/avatarKey 死字段已删除）
 | attempts | id；sessionId、exerciseId、[sessionId+exerciseId]；唯一 [sessionId+position] | childId、exerciseVersion、position、非空 result、hintCount、replayCount、retryCount、selectedOptionId、optionOrder、cardOrder、orderResult、recallResult、completedAt、首次规范结算 checkpoint |
 | observations | id；childId、createdAt | category、note、sessionId? |
 | rewards | id；唯一 attemptId、sessionId | childId、stars、createdAt |

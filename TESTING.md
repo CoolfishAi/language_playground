@@ -40,13 +40,13 @@ lint、typecheck、production build、文档原生命令与`--check`均通过；
 | 已发现的问题 | 后续必须检查 | 对应回归入口 |
 |---|---|---|
 | 600px手机规则遗漏601～767px | 常用320/360/375/430/768/1024/1440px之外检查700px和767/768边界；播放与重听竖排同宽，主题、主操作、结果操作按手机规则排列 | `tests/e2e/unified-design.spec.ts`、`module-layout.spec.ts`、`result-layout.spec.ts` |
-| 平板128px图标挤出孤立末字 | 768px短说明默认字号单行，图标切换检查1023/1024；200%文字允许自然换行且无溢出，不靠缩字或截断通过 | `unified-design.spec.ts`、`p02-accessibility.spec.ts` |
+| 平板128px图标挤出孤立末字 | 768px短说明默认字号单行，图标切换检查1023/1024；200%文字允许自然换行且无溢出，不靠缩字或截断通过 | `unified-design.spec.ts`、`p02-accessibility.spec.ts` |（2026-11-16：200% 验收改为等效视口减半语义，768→384、1440→720；font-size 注入对 px 布局无效已弃用）
 | 旧页头padding/分隔线造成额外留白，卡片残留旧圆角 | 从可见导航边界测量24px间隔；检查16/24/32px儿童页面顶边距、24px卡片圆角和实际计算样式 | `unified-design.spec.ts`、`figma-visual.spec.ts` |
-| 奖励块重复内边距或继承1.6行高 | 默认字号实际高度64px、行高1.5、内边距只由共享组件承担；200%文字不裁切，保留真实星数 | `result-layout.spec.ts`、`ui-component-consistency.spec.ts`、`p02-accessibility.spec.ts` |
+| 奖励块重复内边距或继承1.6行高 | 默认字号实际高度64px、行高1.5、内边距只由共享组件承担；200%文字不裁切，保留真实星数 | `result-layout.spec.ts`、`ui-component-consistency.spec.ts`、`p02-accessibility.spec.ts` |（2026-11-16：200% 验收改为等效视口减半语义，768→384、1440→720；font-size 注入对 px 布局无效已弃用）
 | 截图时懒加载图片未完成解码 | 等待目标页面加载后的标志，再逐个检查可见图片；滚动触发懒加载，要求`complete && naturalWidth > 0`，需要时等待`decode()`；失败记录具体src | `figma-visual.spec.ts`、`parent-visual-states.spec.ts` |
 | 音频暂停断言收到了ended | 使用真实HTTP测试音频；需要观察瞬态时可在夹具中循环，确认暂停及续播后解除循环并等待自然结束；仍保留状态、尺寸和失败路径断言 | `ui-component-consistency.spec.ts`、`training-visual-states.spec.ts`、`child-audio.spec.ts` |
 | 浏览器favicon请求404 | 新浏览器上下文检查控制台及资源请求，单独验证`/favicon.ico`的200、图标MIME和实际解码；复用品牌素材，ICO为16/32/48px方形 | 独立浏览器预览＋HTTP/图标解码检查；不能只凭首页E2E推定已覆盖 |
-| 主题库新增筛选后按当前计划隐藏主题 | 默认全量展示；分类/难度筛选只改浏览可见性，不改训练入口难度；不可玩主题只给文字提示；`aria-pressed`、计数、空态与清除筛选可核对；一条指令工作流未交付素材时不得回填题库 | `topic-library.spec.ts`、`module-layout.spec.ts`、`tests/unit/content/topics.test.ts`、`tests/unit/workflow/topic-workflow.test.ts` |
+| 主题口径与断点（2026-11-16 统一） | 卡片按可玩池计数并显示「本次可玩 N 题」，逐主题断言卡片数字 === progressbar 最大值（`topic-playable-count.spec.ts`）；跳过不计完成；主题库可玩状态接入计划四态；筛选下拉全部视口一排；断点矩阵 [320,360,375,430,640,700,767,768,800,1023,1024,1440]，200% 缩放以等效视口减半验收（p02） | `topic-playable-count.spec.ts`、`topic-library.spec.ts`、`module-layout.spec.ts`、`figma-visual.spec.ts`、`ui-component-consistency.spec.ts`、`p02-accessibility.spec.ts`、`exercise-error-exit.spec.ts` |
 | 儿童端关卡限制改版（2026-11-15）后误判不可玩 | 儿童端所有主题卡片可直接选中并开始，难度只在卡片右上角角标；筛选为一排下拉（`<label>`+`<select>`≥48px）；开始入口按计划难度优先、无内容回退最低可用难度组题（URL 带 `level` 参数）；所选主题在当前计划下无内容时开始禁用；不再断言「L{n} 关卡」横幅与不可玩提示 | `topic-library.spec.ts`、`module-layout.spec.ts`、`child-level.spec.ts`、`real-use.spec.ts`（计划难度回退）、`demo.spec.ts`、`tests/unit/child/module.test.tsx`、`tests/unit/child/completion.test.ts`、`tests/integration/child/module-level.test.tsx` |
 
 表内未写目录的文件均位于`tests/e2e/`。调整受影响组件时先复现并补充断言，修复后运行相关用例；最终功能/UI交付仍执行本文件与AGENTS.md规定的完整检查。

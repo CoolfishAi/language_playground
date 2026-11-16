@@ -50,9 +50,9 @@
 
 音频专项制作见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)：包含当前全量语音正文、逐条生成提示词、建议文件名、试听顺序，以及未决定配音的提示和泛化候选。
 
-草稿演示入口为 `/demo`，现已覆盖全部 68 题（听一听 31、说一说 24、讲故事 13），167 个图片引用使用 159 张漫画。另补 5 张家庭互动场景与 5 张全局 UI 插画，默认儿童为 6 岁女孩，可在 `/demo/library` 查看。141 条候选语音已接入手动播放，演示记录单独存储；统一音色已确认，逐条内容听检待完成。角色设定见 [CHARACTERS.md](CHARACTERS.md)，制作提示词、来源与哈希见 [漫画台账](content/illustrations/README.md)，运行说明见 [DEMO.md](DEMO.md)。
+漫画素材与角色设定目录原先经 `/demo/library` 查看（2026-11-16 演示路由已删除）；素材台账与来源见下文链接。141 条候选语音已接入手动播放，演示记录单独存储；统一音色已确认，逐条内容听检待完成。角色设定见 [CHARACTERS.md](CHARACTERS.md)，制作提示词、来源与哈希见 [漫画台账](content/illustrations/README.md)，运行说明见 [DEMO.md](DEMO.md)。
 
-动物角色分区为 `/demo/library#animals`，包含小猫、小狗、小兔和小猫睡觉场景，可通过统一 `CharacterIllustration` 组件复用。
+动物角色素材包含小猫、小狗、小兔和小猫睡觉场景，可通过统一 `CharacterIllustration` 组件复用。
 
 ## MVP 范围
 
@@ -103,7 +103,6 @@ pnpm test:integration
 pnpm test
 pnpm validate:content
 pnpm validate:assets
-pnpm build:question-index
 pnpm build:published
 pnpm build
 pnpm exec playwright install chromium
@@ -122,15 +121,15 @@ docker run --rm --init --name language-playground-webkit -p 127.0.0.1:3900:3900 
 
 另一终端从项目根目录执行 `pnpm build` 和 `pnpm test:e2e:webkit:remote`。该入口自动管理 3100 生产服务，通过 `<loopback>` 访问本机应用，默认连接 `ws://127.0.0.1:3900/`；可用 `PLAYWRIGHT_WEBKIT_WS_ENDPOINT` 指定浏览器服务地址。日志/JSON 报告在 `output/qa/linux-webkit`，trace 在 `test-results/webkit-remote`。结束后执行 `docker stop language-playground-webkit`。升级项目 Playwright 时同步更新镜像与容器内服务版本。
 
-E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖首批 66 组及两道变体，共 68 道草稿；资源校验只检查 published 引用，当前没有发布题目，校验通过不表示正式素材已齐全。题目索引包含状态，儿童加载器只返回资源与审核均通过的 published 题目。
+E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖源题库 118 道候选题，正式包为 88 题（由 `content/demo/courses.json` 选题并做三集合断言）。`pnpm validate:assets` 校验正式包引用的真实资源，`pnpm validate:orphan` 输出未引用图片报告；构建会在题库与 courses.json 不一致时失败，不会静默丢题。
 
-`pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 的 questions 为空；新增发布内容后重新导出或构建即可更新。
+`pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 为 88 题正式内容；`pnpm build:published` 重新导出。
 
 最低系统及浏览器版本尚待确认；Next.js 当前基线为 Chrome/Edge 111、Firefox 111、Safari 16.4，不能代替目标设备实测。
 
-已收到 141 条真实 WAV，完成哈希/正文核对、文件头副本修复和 MP3 完整解码，现可在 `/demo` 点击试听。原始 AIGC 标识来源为豆包，模型与音色 ID 未知；用户已确认采用本批音色，以六段实物样本作为统一基准；逐条内容仍待听检，不标作 GPT 来源。2026-11-14 已登记到正式音频目录和 manifest，全部为 draft，支持真实来源和未知参数的离线导入。详见 [本批接收记录与听检表](content/audio-deliveries/2026-11-13/README.md)，无需 API 或密钥。
+已收到 141 条真实 WAV，完成哈希/正文核对、文件头副本修复和 MP3 完整解码，素材哈希与正文核对见交付记录。原始 AIGC 标识来源为豆包，模型与音色 ID 未知；用户已确认采用本批音色，以六段实物样本作为统一基准；逐条内容仍待听检，不标作 GPT 来源。2026-11-14 已登记到正式音频目录和 manifest，全部为 draft，支持真实来源和未知参数的离线导入。详见 [本批接收记录与听检表](content/audio-deliveries/2026-11-13/README.md)，无需 API 或密钥。
 
-旧工具的全库任务清单可用 `pnpm tts:generate --dry-run` 查看，六段候选清单用 `pnpm tts:generate --dry-run --sample` 查看；dry-run 不发服务商请求，也不生成音频。历史 Azure 适配器保留，但其真实生成命令不再是当前使用流程。MP3 制作校验需要 ffmpeg 与 ffprobe 在 PATH 中，浏览器播放无需安装它们。测试音或开发备用朗读不算正式素材，发布仍需真实资源与人工审核。
+旧工具的全库任务清单可用 `pnpm tts:generate --dry-run` 查看，六段候选清单用 `pnpm tts:generate --dry-run --sample` 查看；dry-run 不发服务商请求，也不生成音频。历史 Azure 适配器保留，但其真实生成命令不再是当前使用流程。MP3 制作校验需要 ffmpeg 与 ffprobe 在 PATH 中，浏览器播放无需安装它们。测试音或开发备用朗读不算正式素材，发布以正式包资源校验为准（无人工审核门禁，2026-11-15 项目约定）。
 
 ## 文档来源与补充范围
 
@@ -156,8 +155,8 @@ E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有�
 
 本地数据仅存在当前浏览器存储中，浏览器数据清理会造成丢失。家长设置页提供主动导出和删除；不默认上传儿童资料，不采集录音、个人照片或精确生日。
 
-家庭成员分区为 `/demo/library#family`，包含姐姐、爸爸、外婆、尼尼和外公；幼儿园角色分区为 `/demo/library#kindergarten`，先提供两位同伴与一位老师的待补资料草稿。
+家庭成员素材包含姐姐、爸爸、外婆、尼尼和外公；幼儿园角色素材先提供两位同伴与一位老师的待补资料草稿。
 
 ## 2026-11-14 内容使用方式调整
 
-依用户明确要求，本个人产品不设演示版本或人工审核发布门槛。正式构建使用现有题目及图片、音频，保留题目结构、资源文件和哈希校验；不填写虚构审核记录。旧 `/demo` 入口跳转正式儿童首页。当前内容仍由使用者自行检查和修改，既有历史审核记录只代表当时状态。
+依用户明确要求，本个人产品不设演示版本或人工审核发布门槛。正式构建使用现有题目及图片、音频，保留题目结构、资源文件和哈希校验；不填写虚构审核记录。演示路由与独立演示数据已删除（2026-11-16），应用只有正式运行时；题目索引构建链一并移除，题目状态以发布构建为准。当前内容仍由使用者自行检查和修改，既有历史审核记录只代表当时状态。
