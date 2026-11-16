@@ -2508,4 +2508,647 @@
       "option1"
     ]
   }
+,
+  {
+    "id": "L031",
+    "title": "请找到香蕉",
+    "moduleId": "listen",
+    "skillId": "object_recognition",
+    "difficulty": 1,
+    "mode": "teaching",
+    "objective": "听懂“香蕉”并在三张图片中选择香蕉。",
+    "prompt": {
+      "text": "请找到香蕉",
+      "audioKey": "listen.L031.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看这三张图片，找一找水果。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "找一找长长的、黄色的水果。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着香蕉说：这是香蕉，弯弯的黄香蕉。然后邀请孩子自己选一选。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。重听不自动算提示，额外线索记提示，指认并示范记示范。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解任务中的词语",
+        "是否需要重听或提示",
+        "是否把香蕉和其他水果混淆"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "香蕉",
+        "imageKey": "listen.L005.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小猫",
+        "imageKey": "listen.L001.option1.v1"
+      },
+      {
+        "id": "option3",
+        "label": "红球",
+        "imageKey": "listen.L011.option1.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L032",
+    "title": "哪个是大苹果？",
+    "moduleId": "listen",
+    "skillId": "attribute_comprehension",
+    "difficulty": 1,
+    "mode": "teaching",
+    "objective": "区分苹果的大小，听懂“大”并选择大苹果。",
+    "prompt": {
+      "text": "哪个是大苹果？",
+      "audioKey": "listen.L032.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，要找大的还是小的？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "比一比两只苹果，哪只更大？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长两手分别圈住两只苹果说：这只大，这只小。请孩子指一指大苹果。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。大小比较以画面为准；孩子在真实场景中指认大物件也可记录为理解表现。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解“大”的含义",
+        "是否通过对比判断大小",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "大苹果",
+        "imageKey": "listen.L032.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "小苹果",
+        "imageKey": "listen.L032.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "香蕉",
+        "imageKey": "listen.L005.option1.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L033",
+    "title": "哪个是红色的杯子？",
+    "moduleId": "listen",
+    "skillId": "attribute_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "objective": "按颜色词“红色”与物品类别找到红杯子。",
+    "prompt": {
+      "text": "哪个是红色的杯子？",
+      "audioKey": "listen.L033.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，要找什么颜色的杯子？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "三张图里，哪一张是红色的？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着红杯子说：这是红色的杯子。再指蓝杯子说：这是蓝色，不是红色。然后邀请孩子自己选。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。孩子按颜色选对但说错类别名称时，接纳其理解并自然纠正。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解颜色词“红色”",
+        "是否区分杯子和碗",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "红色杯子",
+        "imageKey": "listen.L033.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "蓝色杯子",
+        "imageKey": "listen.L033.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "蓝色碗",
+        "imageKey": "listen.L033.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L034",
+    "title": "小鸟在哪里？",
+    "moduleId": "listen",
+    "skillId": "spatial_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "objective": "理解方位短语“在树上”并选择对应画面。",
+    "prompt": {
+      "text": "小鸟在哪里？请找到小鸟在树上的那张图片。",
+      "audioKey": "listen.L034.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，小鸟在树上、笼子里，还是地上？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "找一找有树的那张图，小鸟停在哪里？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着树上的小鸟说：小鸟停在树枝上，在树上。再邀请孩子自己指。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。孩子在真实场景指认鸟的位置也可记录为理解表现。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解“在树上”",
+        "是否区分树上/笼里/地上",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "在树上",
+        "imageKey": "listen.L034.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "在笼子里",
+        "imageKey": "listen.L034.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "在地上",
+        "imageKey": "listen.L034.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L035",
+    "title": "哪张图片的球在椅子下面？",
+    "moduleId": "listen",
+    "skillId": "spatial_comprehension",
+    "difficulty": 3,
+    "mode": "teaching",
+    "objective": "理解“椅子下面”并区分球在椅下、椅上、椅旁三种位置。",
+    "prompt": {
+      "text": "哪张图片的球在椅子下面？",
+      "audioKey": "listen.L035.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听，球在椅子的哪里？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看一看三张图里球的位置，哪一张在椅子下面？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着椅子下的球说：球在椅子下面。再指另一张说：这张的球在上面，不是下面。然后邀请孩子自己选。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。可以在家里用真实的椅子和球做同样的游戏，记录孩子的实际表现。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解“下面”",
+        "是否区分下面/上面/旁边",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "variantOf": "L014",
+    "options": [
+      {
+        "id": "option1",
+        "label": "球在椅子下面",
+        "imageKey": "listen.L014.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "球在椅子上面",
+        "imageKey": "listen.L035.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "球在椅子旁边",
+        "imageKey": "listen.L035.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L036",
+    "title": "请找到在喝水的小猫",
+    "moduleId": "listen",
+    "skillId": "action_comprehension",
+    "difficulty": 2,
+    "mode": "teaching",
+    "objective": "听懂动作词“喝水”并从三个小猫动作画面中选择。",
+    "prompt": {
+      "text": "请找到在喝水的小猫。",
+      "audioKey": "listen.L036.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "看看三张图里的小猫在做什么。"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "找一找小猫嘴巴靠近水碗的那张图。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长指着喝水的小猫说：小猫在喝水。再指吃饭的图说：这只在吃饭，不是喝水。然后邀请孩子自己选。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听音选图；需要时逐步提示。可以让孩子说说自己家小动物或自己喝水的样子，帮助联系生活。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解动作词“喝水”",
+        "是否区分喝水/吃饭/睡觉",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "在喝水",
+        "imageKey": "speak.S011.scene.v2"
+      },
+      {
+        "id": "option2",
+        "label": "在吃饭",
+        "imageKey": "listen.L008.eating.v2"
+      },
+      {
+        "id": "option3",
+        "label": "在睡觉",
+        "imageKey": "listen.L008.option1.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L037",
+    "title": "把书放到桌上",
+    "moduleId": "listen",
+    "skillId": "single_instruction",
+    "difficulty": 2,
+    "mode": "teaching",
+    "objective": "听懂指令并把书实际放到桌面上，由家长观察完成方式。",
+    "prompt": {
+      "text": "请把书放到桌上。",
+      "audioKey": "listen.L037.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，要把什么放到哪里？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看桌上哪里有空的位置。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长拿起书放到桌上示范，再邀请孩子自己试一试。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "准备一本轻便的书和一张孩子够得到的桌子，在旁看护。图片只作辅助；观察孩子实际操作后按帮助程度确认。家长代放、孩子只口头说放好了不算独立完成；可以重试或暂未完成。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "孩子是否把书放到桌面上",
+        "是否需要位置提示或动作示范",
+        "先观察再操作、调整次数不影响完成"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "instruction_parent_confirm",
+    "sceneImageKey": "listen.L037.scene.v1",
+    "steps": [
+      "听指令：把书放到桌上。",
+      "孩子自己拿起书放到桌面上。",
+      "完成后家长确认：书放在桌上了。"
+    ]
+  },
+  {
+    "id": "L038",
+    "title": "天冷了出门要做什么？",
+    "moduleId": "listen",
+    "skillId": "cause_effect",
+    "difficulty": 3,
+    "mode": "teaching",
+    "objective": "联系天冷和保暖，选择出门前的合适做法。",
+    "prompt": {
+      "text": "天冷了，出门之前要做什么？",
+      "audioKey": "listen.L038.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "再听一听，天气是冷还是热？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "冷的时候穿什么能让身体暖暖的？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：天冷了，出门穿上厚外套，身体暖和不怕冷。再邀请孩子自己选择。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。现实中各家庭习惯不同（有的孩子室内有暖气、有的地区冬天很短），接纳其他合理解释，画面和答案仍以“天冷穿厚外套”为准。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "观察孩子如何理解情境和图片，不要求复述或真实操作",
+        "记录实际帮助，不按速度判断"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "穿上厚外套",
+        "imageKey": "listen.L038.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "吃冰淇淋",
+        "imageKey": "listen.L038.option3.v1"
+      },
+      {
+        "id": "option3",
+        "label": "穿短袖出门",
+        "imageKey": "listen.L038.option2.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L039",
+    "title": "在幼儿园想上厕所了怎么办？",
+    "moduleId": "listen",
+    "skillId": "social_comprehension",
+    "difficulty": 3,
+    "mode": "teaching",
+    "objective": "理解有身体需求时主动告诉老师是合适做法。",
+    "prompt": {
+      "text": "在幼儿园想上厕所了，应该怎么做？",
+      "audioKey": "listen.L039.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "想上厕所的时候，可以告诉谁？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪张图里，小朋友在告诉老师？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需示范：想上厕所要告诉老师，老师会带你去。再邀请孩子自己选择。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听题并自己选图；重听不自动算提示，额外线索记提示，指认示范记示范。可以结合孩子在园的真实经验聊一聊：有的孩子会先举手，有的会直接说出来，只要表达出“告诉老师或成人”都算理解。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "是否理解“有需求先告诉成人”",
+        "是否能联系自己的幼儿园经验",
+        "是否需要重听或提示"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "picture_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "举手告诉老师",
+        "imageKey": "listen.L039.option1.v1"
+      },
+      {
+        "id": "option2",
+        "label": "忍住继续玩",
+        "imageKey": "listen.L039.option2.v1"
+      },
+      {
+        "id": "option3",
+        "label": "躲到角落里",
+        "imageKey": "listen.L039.option3.v1"
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  },
+  {
+    "id": "L040",
+    "title": "先洗手，再吃苹果",
+    "moduleId": "listen",
+    "skillId": "two_step_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "objective": "听懂先洗手再吃苹果的顺序并选择对应图片组。",
+    "prompt": {
+      "text": "哪组图片和我说的一样？先洗手，再吃苹果。",
+      "audioKey": "listen.L040.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "听一听，先做什么，再做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看每组第一张和第二张，洗手和吃苹果的顺序对吗？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长按需指着两张图示范：“先洗手，再吃苹果。”再邀请孩子自己选择。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "先听题并自己比较每组两张图；单纯重听不自动算提示。额外线索记提示，指认并示范记示范；允许重试或结束，不按速度判断。",
+      "exampleAnswers": [],
+      "observationPoints": [
+        "听懂先洗手再吃苹果的顺序并选择对应图片组。",
+        "观察是否注意两格顺序及动作；记录实际线索和示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "type": "sequence_select",
+    "options": [
+      {
+        "id": "option1",
+        "label": "正确顺序",
+        "frames": [
+          {
+            "imageKey": "listen.L010.option1.v2",
+            "description": "洗手"
+          },
+          {
+            "imageKey": "listen.L040.eat.v1",
+            "description": "吃苹果"
+          }
+        ]
+      },
+      {
+        "id": "option2",
+        "label": "先吃苹果再洗手",
+        "frames": [
+          {
+            "imageKey": "listen.L040.eat.v1",
+            "description": "吃苹果"
+          },
+          {
+            "imageKey": "listen.L010.option1.v2",
+            "description": "洗手"
+          }
+        ]
+      },
+      {
+        "id": "option3",
+        "label": "只洗手不吃苹果",
+        "frames": [
+          {
+            "imageKey": "listen.L010.option1.v2",
+            "description": "洗手"
+          },
+          {
+            "imageKey": "listen.L023.dry-hands.v2",
+            "description": "洗完擦干手"
+          }
+        ]
+      }
+    ],
+    "acceptedOptionIds": [
+      "option1"
+    ]
+  }
 ]

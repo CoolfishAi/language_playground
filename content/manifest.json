@@ -4231,6 +4231,312 @@
         "prompt": "Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Peer when needed: 6-year-old girl short dark brown bob, pale blue tee, cream trousers. Mother: low dark brown ponytail, lavender long sleeve, cream trousers. Father: short dark brown hair, pale blue shirt, navy trousers, brown shoes. Same characters, clothes and props throughout each series. Large clear subjects, visible relevant hands and objects, simple setting, warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette. No text, letters, numbers, logos, watermark, arrows, speech bubbles or answer marks. Render ONLY the characters required by Scene; all other character descriptions are conditional and must NOT appear. Exactly girl and mother only. Art table has exactly two paintbrushes with distinct red and blue handles; mother speaks naturally, girl asks attentively. No questions symbols. Scene: 家庭画画桌，女孩与成人面对两支颜色清楚不同的画笔，成人正在正常说话，女孩自然询问；不画问号、文字或听觉障碍标志。",
         "sha256": "e1ea12fbfae1bde5e944b206710d494f66612cbeb56c6f9ea942d58562135672"
       }
+    },
+    "listen.L032.option1.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L032.option1.v1.png",
+      "alt": "一只大苹果",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/apple-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established apple and painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: exactly ONE large ripe red apple with a small green leaf and short brown stem, sitting centered on a simple pale mint ground shadow, shown at its natural large size, no other objects, no comparison targets. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "3d26185580c1e4030b72babed3222a635064adbc98f16afe5400a5d9138ef5a0"
+      }
+    },
+    "listen.L032.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L032.option2.v1.png",
+      "alt": "一只小苹果",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/apple-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established apple and painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: exactly ONE small ripe red apple with a small green leaf and short brown stem, sitting centered on a simple pale mint ground shadow, shown clearly SMALL, no other objects, no comparison targets. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "71a53faeb7914548af9604dc2fc06054fb02bdd1adbb00bfbd48f4f9c2372cfe"
+      }
+    },
+    "listen.L033.option1.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L033.option1.v1.png",
+      "alt": "一只红色杯子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/cup-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established cup and painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: exactly ONE drinking cup with a clear RED body and a simple handle on the right, centered on a simple pale mint ground shadow, no other objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "dc559efffc1b5b3fc39675a614dddf4c2d2dd36277b7d0129fa27fbf602e3650"
+      }
+    },
+    "listen.L033.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L033.option2.v1.png",
+      "alt": "一只蓝色杯子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/cup-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established cup and painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: exactly ONE drinking cup with a clear BLUE body and a simple handle on the right, centered on a simple pale mint ground shadow, no other objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "6c23e4a5d8abe10c0a473b590d9c3a60b55afc6c2513dd03e96cfde2189fe4c3"
+      }
+    },
+    "listen.L033.option3.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L033.option3.v1.png",
+      "alt": "一只蓝色碗",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/cup-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established tableware painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: exactly ONE simple child\\u0027s bowl with a clear BLUE body and no patterns, viewed slightly from the side so the round opening is visible, centered on a simple pale mint ground shadow, no other objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "e9cdf312df91869fc7fa9df435f12744ee4eb8e8e29511b5a6560b0bc37ac01a"
+      }
+    },
+    "listen.L034.option1.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L034.option1.v1.png",
+      "alt": "小鸟停在小树的树枝上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/l001-cat-gpt-v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children\\u0027s picture-book comic illustration for a 6-year-old. The reference is ONLY for painting style (soft hand-painted gouache texture, gentle clean brown outlines, pastel palette, storybook quality); do NOT copy its subject. Subject: exactly ONE friendly little blue-and-yellow songbird perched on a branch of a small green tree, the bird clearly ABOVE ground level on the branch, tree fully visible, no other animals or objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "5a1feaf6d4ad72f3a45924b2f169ad4b373c3ea374e60260e0381ebf5c93bcb0"
+      }
+    },
+    "listen.L034.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L034.option2.v1.png",
+      "alt": "小鸟在蓝色鸟笼里",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L034.option1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children\\u0027s picture-book comic illustration for a 6-year-old. The reference shows the established little songbird and painting style; keep the EXACT same bird design, colors and gouache storybook style. Subject: the same little bird now sitting INSIDE a simple pale blue birdcage with rounded bars, the cage door closed, cage sitting on a simple pale mint ground shadow, no other animals or objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "5b33d21af7ebe1f9f43043ae22086a913ead8cbb84ad1ab143eeb721a74ab14f"
+      }
+    },
+    "listen.L034.option3.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L034.option3.v1.png",
+      "alt": "小鸟站在地上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L034.option1.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children\\u0027s picture-book comic illustration for a 6-year-old. The reference shows the established little songbird and painting style; keep the EXACT same bird design, colors and gouache storybook style. Subject: the same little bird now standing on the ground on a simple pale mint floor patch, no tree, no cage, no other animals or objects. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "a46f930a0bef159e8264ccb14c7d8ae78b2a1d70c5481fae7bafc96cd46b3a2e"
+      }
+    },
+    "listen.L035.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L035.option2.v1.png",
+      "alt": "红球在椅子座面上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/l014-1-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established chair and ball painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: the same red ball now sitting clearly ON TOP of the chair seat, chair fully visible, no people, no other objects. Keep the same chair design as the reference. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "8dd591c0214c3c9a7a7d39be87517130b91a6cd7920e7251419d6678332fb986"
+      }
+    },
+    "listen.L035.option3.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L035.option3.v1.png",
+      "alt": "红球在椅子旁的地上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/l014-1-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-story. Create a polished warm children's picture-book comic illustration for a 6-year-old. The reference shows the established chair and ball painting style; keep the same gouache texture, clean brown outlines, pastel palette and storybook quality. Subject: the same red ball now sitting on the floor clearly BESIDE the chair, not under it and not on it, chair fully visible, no people, no other objects. Keep the same chair design as the reference. Generous clean margins, uncluttered warm ivory background. Landscape 4:3 composition, subject large and clear at mobile size. No letters, numbers, captions, logos, watermarks, arrows or answer markers. Not photorealistic and not an icon.",
+        "sha256": "bb6547219b00738d61af2a896449df1654eb50ff5c59059df82cd5b8736b919f"
+      }
+    },
+    "listen.L037.scene.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L037.scene.v1.png",
+      "alt": "小朋友站在低桌前，桌上放着一本合上的书",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-15/listen.LX501.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl standing in front of a low home table on which a closed storybook with a warm red cover lies flat near the table edge and a small empty tray sits nearby; she looks at the book with hands relaxed at her sides, NOT touching or lifting the book, no completed action. Simple warm home interior. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "e5ec5f50ef198704989da62290baf4acf9cf992dc986eee60030d24b7ab743ac"
+      }
+    },
+    "listen.L038.option1.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L038.option1.v1.png",
+      "alt": "小朋友穿上厚外套",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl outdoors on a cool day just put on and adjusting her thick warm ORANGE coat over her outfit, arms in the sleeves, collar up, calm comfortable expression; simple pale home-entry background. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "ebdb695a0f5d2e13607ab96ef277c033d851807a996e7ea38afc29587131ad5a"
+      }
+    },
+    "listen.L038.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L038.option2.v1.png",
+      "alt": "小朋友穿短袖背着小书包",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl outdoors on a warm sunny day wearing ONLY a thin short-sleeve T-shirt, holding the straps of a small backpack, cheerful and comfortable; simple pale outdoor background with a light sun hint in the sky, no other characters. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "b330de89e397ce1c660bfd31d107705ad1075cf3f5ccdb5865e38ae039c18546"
+      }
+    },
+    "listen.L038.option3.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L038.option3.v1.png",
+      "alt": "小朋友坐在长椅上吃冰淇淋",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl happily eating a red popsicle ice cream, holding the stick with one hand, small happy smile, sitting on a simple pale bench; no other characters, no table. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "e8e33b1dd36883849b155b47343937c8b6a9aa6864d214409536c8c7ac9323f2"
+      }
+    },
+    "listen.L039.option1.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L039.option1.v1.png",
+      "alt": "小朋友举手告诉老师想上厕所",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the girl raising one hand and quietly telling the kneeling teacher she needs the toilet; adult woman teacher: warm gentle young woman, dark brown low bun, soft lavender cardigan over cream top, long beige skirt, kneeling to the child\\u0027s height, listening kindly; simple kindergarten room corner background, calm positive mood, no toilet shown. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "103f18486a2008b0613bf399d8e2d0d89473c958d7b52b212204605d03ba3432"
+      }
+    },
+    "listen.L039.option2.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L039.option2.v1.png",
+      "alt": "小朋友忍住留在座位继续玩拼图",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl staying at her seat and continuing to play with a wooden puzzle, expression mildly uncomfortable but staying in place, NOT going anywhere; simple kindergarten room background, no other characters. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "2214e6f2baa78638dc43ca859f52c6fbfd37e103d504b92ed00bd4854dbed9ee"
+      }
+    },
+    "listen.L039.option3.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L039.option3.v1.png",
+      "alt": "小朋友躲在书架后",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl hiding half behind a tall bookshelf in a corner, clutching her hands together, looking out nervously, NOT calling any adult; simple kindergarten room corner background, no other characters, gentle non-scary mood. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "bc9769ed1adf789f73a98860f6262452b8decd1e9a4a09bc3f596b6ebc6f8840"
+      }
+    },
+    "listen.L040.eat.v1": {
+      "src": "/assets/coverage-2026-11-16/listen.L040.eat.v1.png",
+      "alt": "小朋友双手拿着苹果咬了一口",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. Reference ONLY for canonical girl identity and painting style. Girl age 6: dark brown twin LOW pigtails with mint ties, wispy bangs, mint tee with cream trim, peach shorts, cream sneakers. Subject: the same girl sitting at a low table taking a clear bite from a whole red apple she holds with both hands, one visible bite mark on the apple, happy calm expression; clean warm home background, no other characters. Warm painted gouache paper, clean brown outlines, soft cream mint peach pale blue palette, visible relevant hands. No text, letters, numbers, logos, watermarks, arrows or answer markers.",
+        "sha256": "b7379aea00ca40acf56fd4214ff38be6b1397f39b9723ebb5a4917b7692856d8"
+      }
     }
   },
   "audio": {
