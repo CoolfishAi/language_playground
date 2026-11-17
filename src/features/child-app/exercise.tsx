@@ -33,7 +33,7 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const inputMethod = useRef<'pointer'|'keyboard'>('keyboard');
  const trainingRoot = useRef<HTMLElement | null>(null);
  const [imageFailures, setImageFailures] = useState<{ attemptId: string; images: HTMLImageElement[] }>({ attemptId: '', images: [] });
- const [imageNonce, setImageNonce] = useState(0);  const [loadAttempt, setLoadAttempt] = useState(0); const [loadRetryable, setLoadRetryable] = useState(false); const [errorRestartable, setErrorRestartable] = useState(false); const [errorKind, setErrorKind] = useState<'network'|'content'|null>(null);
+ const [imageNonce, setImageNonce] = useState(0); const [loadAttempt, setLoadAttempt] = useState(0); const [loadRetryable, setLoadRetryable] = useState(false); const [errorRestartable, setErrorRestartable] = useState(false); const [errorKind, setErrorKind] = useState<'network'|'content'|null>(null);
  const [exitOpen, setExitOpen] = useState(false); const [exitError, setExitError] = useState('');
  const [hintOpen, setHintOpen] = useState(false);
  const [saveFailureDismissed,setSaveFailureDismissed] = useState(false);
@@ -157,9 +157,9 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  </div>
 
 
- <ActionGroup data-answer-actions className={exerciseStyles.supportActions}>
- {q.type === 'dialogue' && state.phase !== 'reviewing' && attempt.dialogueTurn < q.dialogueTurns.length - 1 && <ChildButton className={exerciseStyles.openPrimaryAction} disabled={busy || imageBlocked} onClick={() => { player.stop(); change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.dialogueTurn(attempt.dialogueTurn + 1); }); }}>下一回合</ChildButton>}
  {q.type === 'instruction_parent_confirm' && <ol className={exerciseStyles.steps} aria-label="指令步骤">{q.steps.map((step, index) => <li key={index}>{step}</li>)}</ol>}
+  <ActionGroup data-answer-actions className={exerciseStyles.supportActions}>
+ {q.type === 'dialogue' && state.phase !== 'reviewing' && attempt.dialogueTurn < q.dialogueTurns.length - 1 && <ChildButton className={exerciseStyles.openPrimaryAction} disabled={busy || imageBlocked} onClick={() => { player.stop(); change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.dialogueTurn(attempt.dialogueTurn + 1); }); }}>下一回合</ChildButton>}
   {q.type === 'instruction_parent_confirm' && state.phase !== 'reviewing' && <ParentConfirm key={attempt.id} completionLabel="我做好了" disabled={busy || imageBlocked} onConfirm={confirm} />}
  {q.moduleId === 'speak' && state.phase !== 'reviewing' && (q.type !== 'dialogue' || attempt.dialogueTurn === q.dialogueTurns.length - 1) && <ParentConfirm key={attempt.id} completionLabel="我说好了" disabled={busy || imageBlocked} onConfirm={confirm} />}
  {q.type === 'picture_order' && <>{state.phase !== 'reviewing' && <ChildButton className={exerciseStyles.openPrimaryAction} disabled={busy || imageBlocked} onClick={() => change(() => { if (session.engine.getState().phase !== 'answering') session.engine.answer(); session.engine.order(attempt.cardOrder); })}>排好了</ChildButton>}{state.phase === 'reviewing' && attempt.orderResult === null && q.orderRule.kind === 'parent_review' && <ParentConfirm disabled={busy || imageBlocked} onConfirm={result => change(() => session.engine.confirmOrder(result))} />}{attempt.orderResult !== null && attempt.result === null && <ParentConfirm key={`${attempt.id}-recall`} completionLabel="我讲好了" disabled={busy || imageBlocked} onConfirm={confirm} />}</>}
