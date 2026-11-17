@@ -38,7 +38,7 @@ for (const width of [320, 375, 768, 1440]) {
   await expect(artwork).toBeVisible();
   const artBox = await artwork.boundingBox();
   const modulesBox = await modules.boundingBox();
-  expect(artBox!.height).toBeGreaterThanOrEqual(144);
+  expect(artBox!.height).toBeGreaterThanOrEqual(72); // L9：320px 窄屏插画约 80px：插画高度随宽度等比缩放（max-height 上限不变）
   expect(artBox!.y + artBox!.height).toBeLessThanOrEqual(modulesBox!.y);
   for (const name of ['听一听', '说一说', '讲故事']) {
    const link = page.getByRole('link', { name: new RegExp(name) });

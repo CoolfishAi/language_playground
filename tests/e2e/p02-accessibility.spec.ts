@@ -47,6 +47,7 @@ test('提示弹窗播报并隔离焦点，关闭后保留提示与重试反馈',
 // 200% 缩放的等效语义 = 布局视口减半（真实浏览器 Ctrl+zoom 同样缩小 CSS viewport）
 for (const settings of [{width:375,height:812,zoom:100},{width:768,height:1024,zoom:100},{width:720,height:1024,zoom:200}]) {
  test(`核心页面与九题型的触摸目标、名称和布局 ${settings.width}px ${settings.zoom}%`, async ({page}, info)=>{
+  test.setTimeout(90_000); // 遍历核心页面与九题型，并发下 30s 不足
   await page.setViewportSize(settings);
   const inventory: {label:string;controls:Awaited<ReturnType<typeof controlInventory>>}[]=[];
   const inspect=async(label:string)=>{
@@ -108,6 +109,7 @@ test('确认、结算和下一题的键盘焦点沿当前训练流程前进', as
 });
 
 test('故事按钮移动只播报当前位置并保留焦点，拖动说明和播报使用中文', async ({ page }) => {
+  test.setTimeout(90_000); // 多步拖动+播报断言，并发下 30s 不足
  await page.setViewportSize({width:375,height:900});
  await installChildFixtures(page, ['ST001']); await gotoAfterSettling(page, '/child/exercise/story');
  const items = page.getByRole('listitem'); await expect(items).toHaveCount(4);

@@ -32,8 +32,8 @@ export async function configure(page:Page,q:Exercise,options:{start?:boolean}={}
  for(const theme of trainingModules[q.moduleId].skills)await section.getByRole('checkbox',{name:theme.title,exact:true}).setChecked(theme.id===q.skillId);
  for(const theme of trainingModules[q.moduleId].skills)await expect(section.getByRole('checkbox',{name:theme.title,exact:true})).toBeChecked({checked:theme.id===q.skillId});await page.getByRole('button',{name:`保存${trainingModules[q.moduleId].title}`,exact:true}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
  await page.getByRole('link',{name:'返回儿童模式',exact:true}).click();
- await expect(page).toHaveURL(url=>url.pathname==='/child');
  await expect(page.getByRole('status')).toContainText('今天完成');
+ await expect(page).toHaveURL(url=>url.pathname==='/child',{timeout:15_000});
  await page.getByRole('link',{name:new RegExp(trainingModules[q.moduleId].title)}).click();
  await expect(page).toHaveURL(url=>url.pathname===`/child/module/${q.moduleId}`);
  if(options.start!==false){

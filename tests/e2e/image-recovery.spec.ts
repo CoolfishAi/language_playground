@@ -19,9 +19,7 @@ test('教学图片失败后持续阻止作答，重试失败可再次重试并�
  const bytes = readFileSync('public/assets/demo/l001-cat-gpt-v1.png');
  let available = false;
  let requests = 0;
- await page.route('**/_next/image?**', async route => {
-  const url = new URL(route.request().url());
-  if (!(url.searchParams.get('url') ?? '').startsWith('/assets/demo/l001-cat-gpt-v1.png')) return route.continue();
+ await page.route(url => url.pathname === '/assets/demo/l001-cat-gpt-v1.png', async route => {
   requests++;
   if (!available) return route.abort('failed');
   await route.fulfill({status:200, contentType:'image/png', headers:{'cache-control':'no-store'}, body:bytes});

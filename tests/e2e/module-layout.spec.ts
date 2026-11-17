@@ -13,7 +13,7 @@ for (const width of [320, 360, 375, 430, 640, 700, 767, 768, 800, 1023, 1024, 14
   await expect(start).toBeVisible();
   // M1/P0-4：筛选下拉所有视口一排展示（label 在 select 上方，两个下拉同一行）
   const category = page.getByLabel('主题分类');
-  const level = page.getByLabel('难度');
+  const level = page.getByLabel('难度', { exact: true });
   const categoryBox = await category.boundingBox();
   const levelBox = await level.boundingBox();
   expect(Math.abs(categoryBox!.y - levelBox!.y)).toBeLessThan(8);

@@ -21,7 +21,8 @@ test('语音按钮在加载、播放、暂停、结束时保持 Figma 尺寸',as
  const before=await geometry(audio);const release=fixtureMedia.hold('/fixture/tone.mp3');
  try{
   await audio.click();await expect(audio).toHaveAttribute('data-audio-state','loading');
-  await expect(audio).toBeDisabled();await expect(audio).toHaveCSS('opacity','1');expect(await geometry(audio)).toEqual(before);
+  await expect(audio).toBeEnabled(); // M33：加载中可点击取消
+  await expect(audio).toHaveCSS('opacity','1');expect(await geometry(audio)).toEqual(before);
  }finally{release();}
  await expect(audio).toHaveAttribute('data-audio-state','playing');expect(await geometry(audio)).toEqual(before);
  await audio.click();await expect(audio).toHaveAttribute('data-audio-state','paused');expect(await geometry(audio)).toEqual(before);

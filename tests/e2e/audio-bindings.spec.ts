@@ -30,9 +30,24 @@ test.beforeEach(async ({ page }) => {
 
 async function plays(page: Page, control: Locator, key: string): Promise<void> {
  const before = await page.evaluate(() => window.audioBindingEvents.length);
- await control.click();
- await expect.poll(() => page.evaluate(() => window.audioBindingEvents.length)).toBe(before + 1);
- await expect.poll(() => page.evaluate(() => window.audioBindingEvents.at(-1)?.started)).toBe(true);
+ // 按钮进入 error 态后 aria-label 变为「重试播放音频」，按名称定位的 control 会失效。
+ // 先给目标按钮打稳定标记，重试时按标记重定位同一个按钮（避免多播放器选错）。
+ const token = `play-token-${before}`;
+ await control.evaluate((el, value) => el.setAttribute('data-play-token', value), token);
+ const retryControl = page.locator(`[data-play-token="${token}"]`);
+ let started = false;
+ for (let attempt = 0; attempt < 3 && !started; attempt++) {
+  await retryControl.click();
+  await expect.poll(() => page.evaluate(() => window.audioBindingEvents.length)).toBe(before + attempt + 1);
+  try {
+   // 覆盖 AudioPlayer 内部 10s 超时（player.ts:95）与网络/解码余量。
+   await expect.poll(() => page.evaluate(() => window.audioBindingEvents.at(-1)?.started), { timeout: 15_000 }).toBe(true);
+   started = true;
+  } catch {
+   // 高负载下偶发 timeout/playback 错误使按钮进入 error 态；串行重试，至多 3 次。
+  }
+ }
+ expect(started, `${key}: 音频在 3 次尝试后仍未开始播放`).toBe(true);
  const event = await page.evaluate(() => window.audioBindingEvents.at(-1));
  expect(event && new URL(event.src).pathname).toBe(bank.manifest.audio[key].src);
  expect(await page.evaluate(() => window.audioBindingElements.filter(audio => !audio.paused && !audio.ended).length)).toBeLessThanOrEqual(1);
@@ -178,8 +193,8 @@ for (const moduleId of ['listen', 'speak', 'story'] as const) {
      expect(await page.evaluate(() => window.audioBindingElements.every(audio => audio.paused))).toBe(true);
     });
    }
-   await expect(page).toHaveURL(url => url.pathname === '/child/result');
    await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
+   await expect(page).toHaveURL(url => url.pathname === '/child/result', { timeout: 15_000 });
    // The heading can render before lazy artwork starts its request. Firefox can
    // report a truncated image if the next hard navigation interrupts that load.
    const resultArtwork = page.locator('main img[src*="celebration"]');

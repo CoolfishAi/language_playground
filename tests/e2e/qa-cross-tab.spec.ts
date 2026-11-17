@@ -44,7 +44,8 @@ test('清除后旧标签页不能恢复或重新写入旧场次', async ({page, 
  await page.getByRole('button', {name:'小猫'}).click();
  await expect(page.getByRole('alert').filter({hasText:'保存未完成'})).toBeVisible();
  expect(await rows(page, 'sessions')).toHaveLength(0); expect(await rows(page, 'attempts')).toHaveLength(0); expect(await rows(page, 'rewards')).toHaveLength(0);
- await page.goto(oldUrl); await expect(page.getByText('当前游戏无法继续，请返回重新开始。')).toBeVisible();
+ await page.goto(oldUrl.replace('&new=1','')); // 恢复路径（无 new=1）不得重建
+  await expect(page.getByText('当前游戏无法继续，请返回重新开始。')).toBeVisible();
  // H6：不可重试错误主区必须有可操作出口（重新开始 + 返回首页），且不出现网络重试按钮
  await expect(page.getByRole('button', {name:'重新开始'})).toBeVisible();
  await expect(page.getByRole('link', {name:'返回首页'})).toBeVisible();

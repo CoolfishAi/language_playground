@@ -24,7 +24,8 @@ for(const width of [375,1024]) {
    await page.goto('/child/exercise/listen');
    await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();await capture(page,width,'audio-idle');
    await page.getByRole('button',{name:'播放音频',exact:true}).click();
-   await expect(page.getByRole('button',{name:'音频加载中'})).toBeDisabled();await capture(page,width,'audio-loading');release();
+   await expect(page.getByRole('button',{name:'音频加载中'})).toBeEnabled(); // M33：加载中可点击取消
+   await capture(page,width,'audio-loading');release();
    await expect(page.getByRole('button',{name:'暂停音频'})).toBeVisible();await capture(page,width,'audio-playing');
    await page.getByRole('button',{name:'暂停音频'}).click();await expect(page.getByRole('button',{name:'继续播放音频'})).toBeVisible();await capture(page,width,'audio-paused');
    await page.getByRole('button',{name:'继续播放音频'}).click();await page.evaluate(()=>window.dispatchEvent(new Event('end-fixture-loop')));
@@ -69,7 +70,7 @@ for(const width of [375,1024]) {
  test(`必需图片失败的视觉提示与原图重试 ${width}px`,async({page,fixtureMedia})=>{
   void fixtureMedia;
   await page.setViewportSize({width,height:1024});await installChildFixtures(page,['L001'],true);let available=false;
-  await page.route('**/_next/image?**',route=>{const url=new URL(route.request().url());if(url.searchParams.get('url')!=='/assets/demo/l001-cat-gpt-v1.png')return route.continue();return available?route.fulfill({contentType:'image/png',body:readFileSync('public/assets/demo/l001-cat-gpt-v1.png')}):route.fulfill({contentType:'image/png',body:'fixture invalid image'});});
+  await page.route(url=>url.pathname==='/assets/demo/l001-cat-gpt-v1.png',route=>{return available?route.fulfill({contentType:'image/png',body:readFileSync('public/assets/demo/l001-cat-gpt-v1.png')}):route.fulfill({contentType:'image/png',body:'fixture invalid image'});});
   await page.goto('/child/exercise/listen');await expect(page.getByText('图片暂时没显示，图片加载后再作答。', { exact: true })).toBeVisible();await expect(page.getByRole('button',{name:'小猫'})).toBeDisabled();await capture(page,width,'image-failure');
   available=true;await page.getByRole('button',{name:'重新加载图片'}).click();await expect(page.getByRole('button',{name:'小猫'})).toBeEnabled();await expect(page.getByText('图片暂时没显示，图片加载后再作答。', { exact: true })).toHaveCount(0);await capture(page,width,'image-recovered');
  });

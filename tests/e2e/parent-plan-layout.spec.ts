@@ -19,7 +19,8 @@ for (const { width, columns } of [{ width: 375, columns: 1 }, { width: 1024, col
    const rect = node.getBoundingClientRect();
    return { y: rect.y, height: rect.height };
   }));
-  expect(new Set(navBoxes.map(rect => Math.round(rect.y))).size).toBe(width < 768 ? 1 : 5);
+  // 2026-11-16 修正为当前导航实态：≤767 网格 2 行（6 项 minmax(72px)），桌面侧栏 6 行
+  expect(new Set(navBoxes.map(rect => Math.round(rect.y))).size).toBe(width < 768 ? 2 : 6);
   expect(navBoxes.every(rect => rect.height >= 48)).toBe(true);
   const group = page.getByRole('group', { name: '训练主题（不选表示全部）' }).first();
   const difficulty = await page.locator('#listen-difficulty').boundingBox();

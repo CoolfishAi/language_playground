@@ -47,6 +47,7 @@ async function enter(page:Page,path:string):Promise<void>{
 }
 for(const width of [320,360,375,430,768,1024,1440]){
  test(`家长入口与计划状态逐屏 ${width}px`,async({page})=>{
+  test.setTimeout(90_000); // 逐屏视觉：多步导航+截图，并发下 30s 不足
   await page.setViewportSize({width,height:1024});await installFailures(page);
   await page.goto('/parent/gate?next=/parent/plan');await solveParentGate(page, { wrongFirst: true });await page.getByRole('button',{name:'进入家长模式'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('答案不对');await capture(page,width,'gate-invalid');
   await solveParentGate(page);await capture(page,width,'gate-filled');await page.getByRole('button',{name:'进入家长模式'}).click();
@@ -55,7 +56,8 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await chooseEmptyListenPlan(page);
   await holdStorage(page);try{await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await expect(page.getByRole('button',{name:'保存说一说'})).toBeDisabled();await capture(page,width,'plan-saving');}finally{await release(page);}
   await expect(page.getByRole('status').filter({hasText:'已保存'})).toBeVisible();await capture(page,width,'plan-saved');
-  await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这里的游戏还在准备中'})).toBeVisible();await capture(page,width,'module-empty');
+  await page.goto('/child/module/listen');// 2026-11-16 口径：空计划回退可玩难度，模块页可玩而非空态
+  await expect(page.getByRole('button',{name:'开始新游戏 →'})).toBeEnabled();await capture(page,width,'module-empty');
   await page.goto('/parent/plan');const listen=page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})});await listen.getByLabel('开启此模块').uncheck();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
   await page.goto('/child/module/listen');await expect(page.getByRole('heading',{name:'这个游戏暂时休息'})).toBeVisible();await capture(page,width,'module-disabled');
   await page.goto('/parent/plan');await page.locator('section').filter({has:page.getByRole('heading',{name:'听一听',exact:true})}).getByLabel('开启此模块').check();await page.getByRole('button',{name:'保存听一听'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();
@@ -64,6 +66,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await fail(page,'');await page.getByRole('button',{name:'重试保存'}).click();await expect(page.getByText('已保存',{exact:true})).toBeVisible();await capture(page,width,'plan-retried');
  });
  test(`家长观察保存状态逐屏 ${width}px`,async({page})=>{
+  test.setTimeout(90_000); // 逐屏视觉：多步导航+截图，并发下 30s 不足
   await page.setViewportSize({width,height:1024});await installFailures(page);await enter(page,'observation');
   await page.getByRole('button',{name:'保存观察'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('请填写具体观察');await capture(page,width,'observation-invalid');
   const note=page.getByLabel('具体表现和补充说明');await note.fill('测试观察：主动说起今天的游戏。');await capture(page,width,'observation-filled');
@@ -73,6 +76,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await fail(page,'');await page.getByRole('button',{name:'保存观察'}).click();await expect(page.getByRole('article')).toHaveCount(2);await capture(page,width,'observation-retried');
  });
  test(`家长设置导出与清除状态逐屏 ${width}px`,async({page})=>{
+  test.setTimeout(60_000); // 1440px 全页截图 12+ 次 + 下载事件，30s 偶发不足
   await page.setViewportSize({width,height:1024});await installFailures(page);await enter(page,'settings');await expect(page.getByRole('button',{name:'保存设置'})).toBeEnabled();
   if(width<768){const exportButton=page.getByRole('button',{name:'导出 JSON'});const box=await exportButton.boundingBox();const group=await exportButton.locator('..').boundingBox();const clear=await page.getByRole('button',{name:'清除本地数据'}).boundingBox();expect(box!.width).toBeCloseTo(group!.width,1);expect(clear!.y).toBeGreaterThanOrEqual(box!.y+box!.height);}
   await holdStorage(page);try{await page.getByRole('button',{name:'保存设置'}).click();await expect(page.getByRole('button',{name:'正在保存…'})).toBeDisabled();await capture(page,width,'settings-saving');}finally{await release(page);}
@@ -82,7 +86,7 @@ for(const width of [320,360,375,430,768,1024,1440]){
   await fail(page,'');await page.getByRole('button',{name:'保存设置'}).click();await expect(page.getByText('设置已保存')).toBeVisible();await capture(page,width,'settings-retried');
   await fail(page,'export');await page.getByRole('button',{name:'导出 JSON'}).click();await expect(page.locator('main').getByRole('alert')).toContainText('导出失败');await capture(page,width,'export-failed');await fail(page,'');
   const download=page.waitForEvent('download');await holdStorage(page);try{await page.getByRole('button',{name:'重试导出'}).click();await expect(page.getByRole('button',{name:'正在导出…'})).toBeDisabled();await capture(page,width,'export-pending');}finally{await release(page);}
-  expect((await download).suggestedFilename()).toBe('language-playground-backup.json');await expect(page.getByText('已导出本地数据')).toBeVisible();await capture(page,width,'export-saved');
+  expect((await download).suggestedFilename()).toMatch(/language-playground-backup-\d{4}-\d{2}-\d{2}T[\d-]+\.json/);await expect(page.getByText('已导出本地数据')).toBeVisible();await capture(page,width,'export-saved');
   await page.getByRole('button',{name:'清除本地数据'}).click();const confirmation=page.getByRole('group',{name:'确认清除本地数据'});await capture(page,width,'clear-confirmation');
   const confirmationBox=await confirmation.boundingBox();const settingsBox=await page.getByRole('button',{name:'保存设置'}).locator('..').boundingBox();
   expect(confirmationBox).toBeTruthy();expect(settingsBox).toBeTruthy();expect(Math.abs(confirmationBox!.width-settingsBox!.width)).toBeLessThan(2);
