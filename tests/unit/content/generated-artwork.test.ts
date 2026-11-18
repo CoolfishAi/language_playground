@@ -26,8 +26,8 @@ it('ships actual generated files with matching hashes and unchanged source exerc
  // equality covers the full bank again.
  const selection = z.array(z.string()).parse((read('content/demo/courses.json') as { exerciseIds: string[] }).exerciseIds);
  expect(bundle.questions.map(question => question.id).sort()).toEqual(source.filter(question => selection.includes(question.id)).map(question => question.id).sort());
- expect(bundle.questions).toHaveLength(88);
- expect(Object.keys(bundle.manifest.images)).toHaveLength(208);
+ expect(bundle.questions).toHaveLength(208);
+ expect(Object.keys(bundle.manifest.images)).toHaveLength(300);
  for (const question of bundle.questions) {
   expect(question).toEqual({...source.find(item => item.id === question.id)!, review: undefined, status: 'published'});
   for (const ref of collectReferences(question).filter(ref => ref.kind === 'images')) {
@@ -49,9 +49,9 @@ it('registers every active comic as a traceable draft without approving content 
  const ledger = ledgerSchema.parse(read('content/reviews/ledger.json'));
  const bundle = parsePublishedBundle(read('public/content/published.json'));
  const keys = new Set(bundle.questions.flatMap(collectReferences).filter(r => r.kind === 'images').map(r => r.key));
- expect(keys.size).toBe(208);
- expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(200);
- expect(Object.keys(manifest.images)).toHaveLength(393);
+ expect(keys.size).toBe(300);
+ expect(new Set([...keys].map(key => manifest.images[key].src)).size).toBe(292);
+ expect(Object.keys(manifest.images)).toHaveLength(428);
  expect(Object.values(manifest.images).filter(i => i.src.endsWith('.svg'))).toHaveLength(128);
  for (const key of keys) {
   const image = manifest.images[key];
@@ -62,7 +62,7 @@ it('registers every active comic as a traceable draft without approving content 
  const checks = publicChecks('public');
  const historical = bundle.questions.filter(q => ledger.entries.some(e => e.id === q.id));
  expect(historical).toHaveLength(ledger.entries.length);
- expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id))).toHaveLength(18);
+ expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id))).toHaveLength(138);
  expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id)).map(q => q.id)).toEqual(expect.arrayContaining(['LG002','LG003','SG002','STG001','STX501','LG501']));
  for (const q of historical) {
   const entry = ledger.entries.find(e => e.id === q.id)!;
@@ -70,5 +70,5 @@ it('registers every active comic as a traceable draft without approving content 
   expect(entry.conclusion).toBe('pending'); expect(entry.review).toBeNull();
   expect(Object.values(entry.checks).every(c => c.status === 'pending')).toBe(true);
  }
- expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(88);
+ expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(208);
 }, 30000);

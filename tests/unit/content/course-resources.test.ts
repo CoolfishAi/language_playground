@@ -9,7 +9,7 @@ const bundle = parsePublishedBundle(JSON.parse(readFileSync('public/content/publ
 
 it('maps every formal question and real resource, including corrected audio sources', () => {
   const doc = generateCourseResources(bundle);
-  expect(doc).toContain('88 道课程题目');
+  expect(doc).toContain('208 道课程题目');
   expect(doc).toContain('172 个音频键');
   for (const q of bundle.questions) {
     expect(doc).toContain(`### ${q.id}`);
@@ -17,7 +17,10 @@ it('maps every formal question and real resource, including corrected audio sour
     if ('options' in q) for (const option of q.options) expect(doc).toContain(option.label);
     for (const ref of collectReferences(q)) {
       expect(doc).toContain(ref.key);
-      expect(doc).toContain(`./public${bundle.manifest[ref.kind]![ref.key].src}`);
+      const asset = bundle.manifest[ref.kind]?.[ref.key];
+      // Pending TTS keys are listed as "待生成" in the document without a file link.
+      if (asset) expect(doc).toContain(`./public${asset.src}`);
+      else if (ref.kind === 'audio') expect(doc).toContain('待生成');
     }
   }
   expect(doc).toContain(`./public${bundle.manifest.audio['listen.L002.prompt.v1'].src}`);

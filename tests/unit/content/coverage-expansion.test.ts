@@ -53,7 +53,7 @@ describe('delivered coverage production inputs', () => {
     expect(planned.filter(q => q.difficulty === 5)).toHaveLength(6);
     const future = [...planned, ...existingStory];
     const all = bank;
-    expect(all).toHaveLength(118);
+    expect(all).toHaveLength(208);
     for (const moduleId of ['listen', 'speak', 'story']) for (const mode of ['teaching', 'generalization']) for (const difficulty of [1, 2, 3, 4, 5]) {
       expect(all.some(q => q.moduleId === moduleId && q.mode === mode && q.difficulty === difficulty), `${moduleId}/${mode}/L${difficulty}`).toBe(true);
     }

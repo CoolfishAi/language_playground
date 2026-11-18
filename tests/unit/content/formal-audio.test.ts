@@ -20,7 +20,15 @@ it('keeps all delivered formal audio as intact drafts with truthful source and s
  // but not yet delivered: audio generation is deferred to B4. Filter by
  // exercise ID so every prompt/followup/turn key of these questions is exempt.
  // Remove once the batch audio is delivered and imported.
- const pendingIds = new Set(['L031', 'L032', 'L033', 'L034', 'L035', 'L036', 'L037', 'L038', 'L039', 'L040', 'S025', 'S026', 'S027', 'S028', 'S029', 'S030', 'S031', 'S032', 'S033', 'S034', 'ST013', 'ST014', 'ST015', 'ST016', 'ST017', 'ST018', 'ST019', 'ST020', 'ST021', 'ST022']);
+ const pendingIds = new Set<string>([
+  'L031', 'L032', 'L033', 'L034', 'L035', 'L036', 'L037', 'L038', 'L039', 'L040',
+  'S025', 'S026', 'S027', 'S028', 'S029', 'S030', 'S031', 'S032', 'S033', 'S034',
+  'ST013', 'ST014', 'ST015', 'ST016', 'ST017', 'ST018', 'ST019', 'ST020', 'ST021', 'ST022',
+  // 2026-11-17 batch (90 exercises), audio deferred to Doubao delivery
+  ...Array.from({ length: 30 }, (_, i) => 'L' + String(41 + i).padStart(3, '0')),
+  ...Array.from({ length: 30 }, (_, i) => 'S' + String(35 + i).padStart(3, '0')),
+  ...Array.from({ length: 30 }, (_, i) => 'ST' + String(23 + i).padStart(3, '0')),
+ ]);
  const isPending = (key: string): boolean => [...pendingIds].some(id => key.startsWith(`listen.${id}.`) || key.startsWith(`speak.${id}.`) || key.startsWith(`story.${id}.`));
  const tasks = collectTasks(validateBank([...listen, ...speak, ...story]), [common.encouragement]).filter(task => !isPending(task.key));
  expect(Object.keys(manifest.audio).sort()).toEqual(tasks.map(task => task.key).sort());

@@ -88,10 +88,10 @@ describe('deployment public asset inventory',()=>{
   const result=spawnSync(process.execPath,['--experimental-strip-types',script],{cwd:root,encoding:'utf8',timeout:15000});
   expect(result.status).toBe(1);expect(readdirSync(outside)).toEqual([]);
  }),20000);
- it('covers the real 88-question catalog without WAV, source SVG or delivery archives',()=>{
+ it('covers the real 208-question catalog without WAV, source SVG or delivery archives',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
-  expect(report.summary).toMatchObject({publishedQuestions:88});
+  expect(report.summary).toMatchObject({publishedQuestions:208});
   expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(172);
   expect(report.runtime.some(file=>/\.(wav|zip)$|\/assets\/images\//i.test(file.src))).toBe(false);
   expect(report.runtime.filter(file=>/stg001-garden-/.test(file.src))).toHaveLength(4);

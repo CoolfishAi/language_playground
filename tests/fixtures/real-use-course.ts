@@ -42,6 +42,10 @@ export async function configure(page:Page,q:Exercise,options:{start?:boolean}={}
  }
  return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.mode===q.mode && item.skillId===q.skillId);
 }
+/** True when the prompt audio clip has been delivered and registered in the formal bundle. */
+export function hasAudio(q: Exercise): boolean {
+ return Boolean(bank.manifest.audio[q.prompt.audioKey]);
+}
 export async function ready(page:Page,q:Exercise):Promise<void>{
  await expect(page.getByRole('heading',{level:1,name:q.prompt.text,exact:true})).toBeVisible();
  let expectedImages=q.prompt.imageKey?1:0;
@@ -54,17 +58,23 @@ export async function ready(page:Page,q:Exercise):Promise<void>{
  for(const image of await images.all()){
   await image.scrollIntoViewIfNeeded();await expect.poll(()=>image.evaluate(el=>el instanceof HTMLImageElement && el.complete && el.naturalWidth>0)).toBe(true);
  }
- await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();
+ if(hasAudio(q)) await expect(page.getByRole('button',{name:'播放音频',exact:true})).toBeVisible();
+ else {
+  // Pending TTS delivery: the child-facing fallback must be visible and the
+  // audio control reported as missing, but the exercise stays fully answerable.
+  await expect(page.getByRole('button',{name:'音频资源缺失',exact:true})).toBeVisible();
+  await expect(page.getByText('音频暂缺',{exact:true})).toBeVisible();
+ }
 }
 export async function complete(page:Page,q:Exercise,options:{playPrompt?:boolean}={}):Promise<void>{
  await ready(page,q);
- if(options.playPrompt){
+ if(options.playPrompt && hasAudio(q)){
   await page.getByRole('button',{name:'播放音频',exact:true}).click();
   await expect(page.getByRole('button',{name:'暂停音频',exact:true})).toBeVisible();
   await page.getByRole('button',{name:'暂停音频',exact:true}).click();
   await expect(page.getByRole('button',{name:'继续播放音频',exact:true})).toBeVisible();
   await page.getByRole('button',{name:'继续播放音频',exact:true}).click();
-  await expect(page.getByRole('button',{name:'重播音频',exact:true})).toBeVisible({timeout:bank.manifest.audio[q.prompt.audioKey].durationMs+15_000});
+  await expect(page.getByRole('button',{name:'重播音频',exact:true})).toBeVisible({timeout:(bank.manifest.audio[q.prompt.audioKey]?.durationMs ?? 0)+15_000});
  }
  if(q.type==='picture_select' || q.type==='sequence_select'){
   const option=q.options.find(item=>item.id===q.acceptedOptionIds[0]);if(!option)throw new Error('Missing answer');

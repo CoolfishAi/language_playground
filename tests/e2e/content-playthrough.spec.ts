@@ -8,7 +8,7 @@ import {bank,complete,configure,exportData,gate,ready} from '../fixtures/real-us
 import {contentCourses,contentFingerprint,questionReference} from '../fixtures/content-coverage';
 
 const backupSchema=z.object({formatVersion:z.literal(1),sessions:z.array(sessionSchema),attempts:z.array(attemptRecordSchema),rewards:z.array(rewardSchema),settings:z.array(settingRecordSchema)});
-type QuestionEvidence=ReturnType<typeof questionReference>&{attemptId:string;position:number;result:string;stars:number;promptAudioKey:string;promptPlayback:'started-paused-resumed-ended'};
+type QuestionEvidence=ReturnType<typeof questionReference>&{attemptId:string;position:number;result:string;stars:number;promptAudioKey:string;promptPlayback:'started-paused-resumed-ended'|'audio-pending'};
 interface CourseEvidence{
  key:string;
  sessionId:string;
@@ -26,7 +26,7 @@ interface CourseEvidence{
 for(const moduleId of ['listen','speak','story'] as const)test(`正式全库：${moduleId}全部题目从家长计划到整场、刷新、历史和导出`,async({page,browserName},info)=>{
  const courses=contentCourses(bank.questions,moduleId);
  const target=bank.questions.filter(question=>question.moduleId===moduleId);
- const audioMs=target.reduce((sum,question)=>sum+bank.manifest.audio[question.prompt.audioKey].durationMs,0);
+ const audioMs=target.reduce((sum,question)=>sum+(bank.manifest.audio[question.prompt.audioKey]?.durationMs ?? 0),0);
  test.setTimeout(120_000+audioMs+target.length*15_000);
  expect(target.length,'Each formal module must have playable content').toBeGreaterThan(0);
  const sortedTarget=target.map(questionReference).sort((a,b)=>a.id.localeCompare(b.id));
@@ -86,7 +86,7 @@ for(const moduleId of ['listen','speak','story'] as const)test(`正式全库：$
      const attempt=attempts[position];
      expect(attempt).toMatchObject({position,result:'independent',stars:question.rewardStars,exerciseId:question.id,exerciseVersion:question.version});
      expect(backup.rewards.filter(reward=>reward.attemptId===attempt.id)).toEqual([expect.objectContaining({sessionId,stars:question.rewardStars})]);
-     row.questions.push({...questionReference(question),attemptId:attempt.id,position,result:attempt.result,stars:attempt.stars,promptAudioKey:question.prompt.audioKey,promptPlayback:'started-paused-resumed-ended'});
+     row.questions.push({...questionReference(question),attemptId:attempt.id,position,result:attempt.result,stars:attempt.stars,promptAudioKey:question.prompt.audioKey,promptPlayback:bank.manifest.audio[question.prompt.audioKey]?'started-paused-resumed-ended':'audio-pending'});
     }
     const settings=backup.settings.find(item=>item.key==='preferences');
     expect(settings?.value.modules[moduleId]).toMatchObject({enabled:true,difficulty:questions[0].difficulty,mode:questions[0].mode,themes:[questions[0].skillId]});row.checks.themeIsolation=true;
