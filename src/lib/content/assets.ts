@@ -18,13 +18,22 @@ export function collectReferences(q: Exercise): ResourceReference[] {
   if (q.type === 'dialogue') for (const turn of q.dialogueTurns) if (turn.role !== 'child') add('audio', turn.audioKey);
   return refs;
 }
-export function validateAssets(exercises: Exercise[], manifest: Manifest, fileExists: (src: string, kind: ResourceKind) => boolean): string[] {
+export interface ValidateAssetsOptions {
+  /**
+   * Pending audio delivery: audio references whose key has no manifest entry are
+   * tolerated (the runtime shows a "音频暂缺" fallback). Image/animation references
+   * remain strict. Default false keeps every caller fully strict.
+   */
+  allowMissingAudio?: boolean;
+}
+export function validateAssets(exercises: Exercise[], manifest: Manifest, fileExists: (src: string, kind: ResourceKind) => boolean, options: ValidateAssetsOptions = {}): string[] {
   const errors: string[] = [];
   for (const q of exercises) if (q.status === 'published') for (const ref of collectReferences(q)) {
     const resource = manifest[ref.kind]?.[ref.key];
     const label = `${ref.exerciseId}: ${ref.kind} ${ref.key}`;
-    if (!resource) errors.push(`${label}: missing manifest entry`);
-    else if (resource.status !== 'published') errors.push(`${label}: resource is not published`);
+    if (!resource) {
+      if (!(options.allowMissingAudio && ref.kind === 'audio')) errors.push(`${label}: missing manifest entry`);
+    } else if (resource.status !== 'published') errors.push(`${label}: resource is not published`);
     else if (!fileExists(resource.src, ref.kind)) errors.push(`${label}: missing or invalid file ${resource.src}`);
   }
   return errors;

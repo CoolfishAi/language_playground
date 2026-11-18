@@ -103,7 +103,10 @@ export function ExercisePage({ moduleId, exerciseId = moduleId, sessionId, theme
  const retryImages = (): void => { setImageFailures(current => ({ attemptId: current.attemptId, images: [] })); setImageNonce(value => value + 1); };
   const images = Object.fromEntries(Object.entries(bundle.manifest.images).map(([key, value]) => [key, imageNonce ? `${value.src}${value.src.includes('?') ? '&' : '?'}lp_image_retry=${imageNonce}` : value.src]));
  const change = (fn: () => void): void => { void run(() => session.change(fn), () => session.save()); };
- const hasPromptAudio = !runtime.demo || Boolean(bundle.manifest.audio[q.prompt.audioKey]);
+ // The official bundle ships exercises whose audio is still pending TTS delivery.
+ // Only treat the prompt as audible when the clip is actually registered; otherwise
+ // the missing-audio fallback is shown and a parent can read the prompt aloud.
+ const hasPromptAudio = Boolean(bundle.manifest.audio[q.prompt.audioKey]);
  const modelKey = 'modelAudioKey' in q ? q.modelAudioKey : undefined;
  const modelState = audio?.key === modelKey ? audio?.status : 'idle';
  const playModel = (): void => {

@@ -1544,8 +1544,7 @@
     "modelAudioKey": "story.STG001.model.v1",
     "recallPrompt": "请用自己的话讲讲这个故事。",
     "assessmentMode": "auto_order_parent_recall"
-  }
-,
+  },
   {
     "id": "ST013",
     "title": "刷牙",
@@ -2326,5 +2325,2093 @@
     "modelStory": "上次我在幼儿园和好朋友一起搭积木，我们搭了一座高塔，塔搭好后我们还一起收拾了玩具。",
     "modelAudioKey": "story.ST022.model.v1",
     "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST023",
+    "title": "讲讲幼儿园的一天",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着幼儿园场景图，回忆并讲述自己的一天。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：你在幼儿园的一天做了什么？",
+      "audioKey": "story.ST023.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在做什么？你有过一样的经历吗？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说早上做了什么，再说后来玩了什么。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“早上我上幼儿园，后来和朋友玩游戏，中午一起吃饭。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "我在幼儿园和朋友搭积木，还一起吃饭",
+        "早上做早操，后来画画"
+      ],
+      "observationPoints": [
+        "是否说出人物、事件或感受",
+        "是否能按简单顺序组织",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S013.scene.v1",
+        "description": "幼儿园里小朋友活动"
+      }
+    ],
+    "modelStory": "早上我去幼儿园，先和朋友搭积木，后来我们一起吃饭，下午还画了画，这一天很开心。",
+    "modelAudioKey": "story.ST023.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST024",
+    "title": "讲讲周末出游",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着出游场景图，回忆并讲述一次外出经历。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：周末你和家人去了哪里，做了什么？",
+      "audioKey": "story.ST024.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的人在做什么？你想起了哪次出游？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说去了哪里，再说做了什么，最后说开不开心。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“周末我和妈妈去公园放风筝，风很大，风筝飞得很高，我很开心。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "周末去公园放风筝，很开心",
+        "我和家人去游乐场玩了一天"
+      ],
+      "observationPoints": [
+        "是否说出地点和事件",
+        "是否能加入感受",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S030.scene.v1",
+        "description": "公园里放风筝"
+      }
+    ],
+    "modelStory": "周末我和妈妈去公园放风筝，风一吹，风筝飞得高高的，我拉着线跑，玩得特别开心。",
+    "modelAudioKey": "story.ST024.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST025",
+    "title": "讲讲一次帮助别人",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 5,
+    "mode": "generalization",
+    "type": "story_recall",
+    "objective": "看着互助场景图，回忆并讲述自己帮助他人的经历。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：你有没有帮助过别人？发生了什么？",
+      "audioKey": "story.ST025.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在帮谁？你帮助过别人吗？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说你帮了谁，再说说你怎么帮的，对方怎么回应。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“有一次朋友摔倒了，我扶他起来，还去叫了老师，他对我说谢谢。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "我扶起摔倒的朋友，还叫了老师",
+        "我帮同学捡起掉落的玩具"
+      ],
+      "observationPoints": [
+        "是否说出帮助的对象和行动",
+        "是否能表达结果或感受",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S023.scene.v1",
+        "description": "朋友摔倒，小朋友上前帮助"
+      }
+    ],
+    "modelStory": "有一次朋友摔倒了，我赶紧过去扶他起来，还跑去叫老师，老师来了帮他处理好，朋友对我说谢谢，我心里暖暖的。",
+    "modelAudioKey": "story.ST025.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST026",
+    "title": "讲讲游戏的约定",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着同伴游戏图，讲述与朋友相处、轮流等待的故事。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：和朋友一起玩时，你们是怎么商量、怎么轮流的？",
+      "audioKey": "story.ST026.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里两个小朋友在玩什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "他们都想玩的时候，可以怎么办？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“我们都想玩球，就商量轮流玩，一人玩一会儿，玩得很开心。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "我们轮流玩球，一人玩一会儿",
+        "我们商量好一起搭积木"
+      ],
+      "observationPoints": [
+        "是否说出交友或轮流的过程",
+        "是否能表达约定或结果",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S022.scene.v1",
+        "description": "两个小朋友都想玩"
+      }
+    ],
+    "modelStory": "我和朋友都想玩同一个玩具，我们没有抢，而是商量好轮流玩，他玩一会儿轮到我，我们都玩得很开心。",
+    "modelAudioKey": "story.ST026.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST027",
+    "title": "讲讲为什么难过",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着情绪场景图，讲述一件让自己难过的事及原因。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：你有过难过的时候吗？为什么难过？后来怎么样了？",
+      "audioKey": "story.ST027.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友怎么了？你难过过吗？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说为什么难过，再说后来谁安慰了你。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“我的画纸破了，很难过，朋友安慰我，我们重新画了一张。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "玩具坏了很难过，后来爸爸修好了",
+        "画纸破了我很难过，朋友陪我"
+      ],
+      "observationPoints": [
+        "是否说出难过的原因",
+        "是否能表达后来如何变好",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S017.scene.v2",
+        "description": "小朋友难过，同伴陪伴"
+      }
+    ],
+    "modelStory": "有一次我的画纸破了，我心里很难过，朋友走过来关心我，陪我重新画了一张，我又开心起来了。",
+    "modelAudioKey": "story.ST027.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST028",
+    "title": "讲讲找不到东西怎么办",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着找物场景图，讲述一次寻找丢失物品的经历。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：你有没有找不到东西的时候？后来是怎么找到的？",
+      "audioKey": "story.ST028.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在找什么？你丢过东西吗？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说找不到什么，再说去哪里找、谁帮忙。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“我的球不见了，我在椅子下面找到了，以后用完就收好。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "球不见了，我在椅子下找到",
+        "找不到玩具，请妈妈一起找"
+      ],
+      "observationPoints": [
+        "是否说出问题与寻找过程",
+        "是否能表达解决办法",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S012.scene.v2",
+        "description": "小朋友找球"
+      }
+    ],
+    "modelStory": "我的球找不到了，我就去经常玩的地方找，还在椅子下面看了看，最后在沙发底下找到了，我以后用完就把它收好。",
+    "modelAudioKey": "story.ST028.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST029",
+    "title": "讲讲一起搭积木",
+    "moduleId": "story",
+    "skillId": "cooperative_sequence",
+    "difficulty": 4,
+    "mode": "generalization",
+    "type": "story_recall",
+    "objective": "看着合作场景图，讲述与同伴分工合作完成一件事的过程。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：你和别人一起完成过什么？你们是怎么合作的？",
+      "audioKey": "story.ST029.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在合作做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说你们要做什么，再说各自做什么，最后说结果。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“我们一起搭积木城堡，我递积木，他来搭，最后搭好了一座大城堡。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "一起搭城堡，我递积木他搭",
+        "一起收拾玩具，很快收好了"
+      ],
+      "observationPoints": [
+        "是否说出合作的事件和分工",
+        "是否能表达结果",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S006.scene.v2",
+        "description": "两个小朋友一起搭积木"
+      }
+    ],
+    "modelStory": "我和朋友一起搭积木城堡，我负责递积木，他负责往上搭，我们配合得很好，最后搭成了一座高高的城堡，特别开心。",
+    "modelAudioKey": "story.ST029.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST030",
+    "title": "讲讲怎么洗手",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着洗手场景图，讲述洗手的步骤。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：洗手的时候要先做什么，再做什么？",
+      "audioKey": "story.ST030.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "第一步是什么？后来呢？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先打开水龙头打湿手，再打肥皂搓一搓，最后冲干净擦干。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "先开水龙头，再搓手，最后擦干",
+        "打湿手，打洗手液，冲干净"
+      ],
+      "observationPoints": [
+        "是否说出洗手的步骤",
+        "是否能按顺序表达",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST001.card1.v2",
+        "description": "打开水龙头"
+      }
+    ],
+    "modelStory": "洗手时，我先打开水龙头把手打湿，再打上洗手液搓出泡泡，然后用清水冲干净，最后用毛巾把手擦干。",
+    "modelAudioKey": "story.ST030.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST031",
+    "title": "讲讲种子长大",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "generalization",
+    "type": "story_recall",
+    "objective": "看着植物场景图，讲述种子发芽长大的过程。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：种子是怎么长成小苗的？",
+      "audioKey": "story.ST031.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里长出了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先要把种子放哪里？后来怎么照顾它？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先把种子放进花盆，浇上水，晒晒太阳，过了几天就长出小芽了。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "种下种子浇水，后来发芽了",
+        "放在花盆里，晒太阳就长出来了"
+      ],
+      "observationPoints": [
+        "是否说出种植和生长过程",
+        "是否能表达因果关系",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST002.card4.v2",
+        "description": "花盆里长出小芽"
+      }
+    ],
+    "modelStory": "我把一粒种子放进花盆，盖上土浇了水，还让它晒太阳，过了许多天，花盆里长出了一株绿绿的小芽，我特别高兴。",
+    "modelAudioKey": "story.ST031.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST032",
+    "title": "讲讲生日聚会",
+    "moduleId": "story",
+    "skillId": "event_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着生日场景图，讲述生日聚会的过程。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：生日聚会上都做了什么？",
+      "audioKey": "story.ST032.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里大家在做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先做什么，再做什么，最后做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“大家先唱歌，然后我吹蜡烛，最后一起吃蛋糕。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "唱歌吹蜡烛吃蛋糕",
+        "客人来了，一起庆祝生日"
+      ],
+      "observationPoints": [
+        "是否说出聚会的主要活动",
+        "是否能按简单顺序组织",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST021.card2.v1",
+        "description": "客人来了一起唱歌"
+      }
+    ],
+    "modelStory": "生日那天，家里摆好了蛋糕，客人们来了大家一起唱生日歌，我许愿吹灭蜡烛，最后我们在一起分享蛋糕，非常开心。",
+    "modelAudioKey": "story.ST032.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST033",
+    "title": "讲讲轮流玩",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "story_recall",
+    "objective": "看着轮流场景图，讲述同伴间轮流等待的故事。",
+    "prompt": {
+      "text": "看看这张图片。请讲一讲：大家都想玩的时候，是怎么轮流的？",
+      "audioKey": "story.ST033.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "谁先玩？另一个人做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“我们都想玩，就说好一人玩一会儿，先是他玩，然后轮到我。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "轮流玩，一人一会儿",
+        "我先等一等，然后轮到我"
+      ],
+      "observationPoints": [
+        "是否说出轮流的安排",
+        "是否能表达等待或交换",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST009.card2.v2",
+        "description": "提出轮流建议"
+      }
+    ],
+    "modelStory": "我们都想玩同一个玩具，就商量好轮流玩，他先玩一会儿，我在旁边等一等，然后换我玩，最后我们还交换了玩具，都很开心。",
+    "modelAudioKey": "story.ST033.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST034",
+    "title": "讲讲开心的事",
+    "moduleId": "story",
+    "skillId": "experience_narrative",
+    "difficulty": 5,
+    "mode": "generalization",
+    "type": "story_recall",
+    "objective": "看着游玩场景图，讲述一件自己经历过的开心事。",
+    "prompt": {
+      "text": "看看这张图片。请用自己的话讲一讲：你最开心的一次游玩是什么样的？",
+      "audioKey": "story.ST034.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "图片里的小朋友在玩什么？你玩过吗？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先说和谁去、去哪里，再说做了什么，最后说为什么开心。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“上次我和朋友去游乐场荡秋千，荡得高高的，风从耳边吹过，我特别开心。”再邀请孩子讲。"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "倾听孩子讲真实经历或看图讲述，不代答、不虚构事件；孩子只说出片段也算表达。按需追问帮助组织；记录实际额外帮助。",
+      "exampleAnswers": [
+        "去游乐场荡秋千很开心",
+        "和好朋友在公园玩得很高兴"
+      ],
+      "observationPoints": [
+        "是否说出人物、地点、事件",
+        "是否能表达开心的原因",
+        "是否需要追问或示范"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "speak.S034.scene.v1",
+        "description": "小朋友在游乐场荡秋千"
+      }
+    ],
+    "modelStory": "上一次我和好朋友去游乐场，我最喜欢荡秋千，坐上去越荡越高，风从耳边吹过，我笑得合不拢嘴，那是我最开心的一天。",
+    "modelAudioKey": "story.ST034.model.v1",
+    "assessmentMode": "parent_review"
+  },
+  {
+    "id": "ST035",
+    "title": "饭前要洗手",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序排列洗手的四张图片并讲一讲为什么饭前要洗手。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲：为什么吃饭前要洗手？",
+      "audioKey": "story.ST035.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "第一张发生了什么？后来呢？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看哪张在前、哪张在后。"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先打开水龙头，再打湿双手搓洗，然后冲洗，最后擦干。洗干净手吃饭才卫生。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "先开水龙头，打湿双手，涂洗手液搓手，最后冲洗擦干；这样吃饭才卫生"
+      ],
+      "observationPoints": [
+        "是否能排出洗手顺序",
+        "是否能讲出饭前洗手的原因",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST001.card1.v2",
+        "description": "打开水龙头"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST001.card2.v2",
+        "description": "打湿双手"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST001.card3.v2",
+        "description": "涂洗手液搓手"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST001.card4.v2",
+        "description": "冲洗关水擦干"
+      }
+    ],
+    "modelStory": "小朋友吃饭前先打开水龙头，把双手打湿，再涂上洗手液仔细搓洗，然后用清水冲洗干净，最后用毛巾擦干双手，这样吃饭才卫生。",
+    "modelAudioKey": "story.ST035.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请讲一讲洗手的顺序，为什么要饭前洗手？",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST036",
+    "title": "穿鞋出门",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序排列穿鞋出门的三张图片并尝试讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "audioKey": "story.ST036.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "第一张发生了什么？后来呢？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看先穿鞋还是先出门？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先准备好鞋子，再穿好鞋子，最后和家长一起出门。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "先准备鞋子，再穿好鞋子，最后和家长一起出门"
+      ],
+      "observationPoints": [
+        "是否能排出先后顺序",
+        "是否能讲出三件事",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST003.card1.v2",
+        "description": "准备鞋子"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST003.card2.v2",
+        "description": "穿好鞋子"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST003.card3.v2",
+        "description": "和家长一起出门"
+      }
+    ],
+    "modelStory": "早上出门前，小朋友先准备好自己的鞋子，坐在椅子上把鞋子穿好，最后拉着家长的手一起高高兴兴地出门。",
+    "modelAudioKey": "story.ST036.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲穿鞋出门。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST037",
+    "title": "整理书包",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序排列整理书包的四张图片并尝试讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "audioKey": "story.ST037.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "第一张发生了什么？后来呢？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看看先做什么、再做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先看今天需要什么，再整理书本，然后放好水杯，最后检查关好书包。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "看需要的物品，整理书本，放好水杯，检查关好书包"
+      ],
+      "observationPoints": [
+        "是否能排出整理顺序",
+        "是否能讲出四个步骤",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST011.card1.v2",
+        "description": "看今天需要的物品"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST011.card2.v2",
+        "description": "整理书本"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST011.card3.v2",
+        "description": "放好水杯"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST011.card4.v2",
+        "description": "检查并关好书包"
+      }
+    ],
+    "modelStory": "小朋友整理书包时，先看看今天需要带什么东西，再把书本一本本整理好放进书包，接着放好水杯，最后检查一遍并把书包关好。",
+    "modelAudioKey": "story.ST037.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么整理书包。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST038",
+    "title": "下雨了撑伞",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按因果顺序排列下雨撑伞的四张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲下雨了怎么办。",
+      "audioKey": "story.ST038.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么？为什么要有后面的动作？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "看到下雨后，先做什么、再做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先看到外面下雨，再拿好雨伞，然后和家长撑伞出门，到了以后收好伞。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "看见下雨，拿好雨伞，撑伞出门，到达后收伞"
+      ],
+      "observationPoints": [
+        "是否能排出因果顺序",
+        "是否理解为什么撑伞",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST006.card1.v2",
+        "description": "看见外面下雨"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST006.card2.v2",
+        "description": "拿好雨伞"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST006.card3.v2",
+        "description": "和家长撑伞出门"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST006.card4.v2",
+        "description": "到达后收伞"
+      }
+    ],
+    "modelStory": "小朋友看见外面下起了雨，赶紧拿好雨伞，和家长一起撑着伞出门，到了目的地以后把雨伞收好，身上一点也没有淋湿。",
+    "modelAudioKey": "story.ST038.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲下雨了怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST039",
+    "title": "积木塔倒了重新搭",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按过程排列积木塔倒了又重新搭好的四张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲积木塔倒了怎么办。",
+      "audioKey": "story.ST039.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么？中间出了什么问题？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来怎么解决的？结果怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先搭积木塔，塔倒了，然后把大积木放底下稳稳地搭，最后搭好高塔开心拍手。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "搭积木塔，塔倒了，重新用大积木垫底稳稳搭，最后搭好高塔"
+      ],
+      "observationPoints": [
+        "是否能排出问题解决的顺序",
+        "是否说出为什么重新搭",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST018.card1.v1",
+        "description": "搭积木塔"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST018.card2.v1",
+        "description": "塔倒了"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST018.card3.v1",
+        "description": "重新用大积木垫底搭"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST018.card4.v1",
+        "description": "搭好高塔开心拍手"
+      }
+    ],
+    "modelStory": "小朋友先搭起一座积木塔，没想到塔一下子倒了，他没有放弃，重新把大积木放在底下稳稳地往上搭，最后搭成了一座高高的塔，开心地拍起手来。",
+    "modelAudioKey": "story.ST039.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲积木塔倒了以后怎么做的。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST040",
+    "title": "一起搭城堡",
+    "moduleId": "story",
+    "skillId": "cooperative_sequence",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合作顺序排列一起搭城堡的四张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲小朋友怎么一起搭城堡。",
+      "audioKey": "story.ST040.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始他们做了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "中间怎么分工、怎么调整？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先一起商量，再分工搭建，然后共同调整，最后一起欣赏城堡。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "一起商量，分工搭建，共同调整，欣赏城堡"
+      ],
+      "observationPoints": [
+        "是否能排出合作顺序",
+        "是否说出分工合作的过程",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST008.card1.v2",
+        "description": "一起商量"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST008.card2.v2",
+        "description": "分工搭建"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST008.card3.v2",
+        "description": "共同调整"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST008.card4.v2",
+        "description": "欣赏城堡"
+      }
+    ],
+    "modelStory": "两个小朋友一起搭城堡，他们先商量好怎么搭，再分工合作搭建，然后一起调整细节，最后欣赏漂亮的城堡，非常开心。",
+    "modelAudioKey": "story.ST040.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲小朋友怎么合作搭城堡。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST041",
+    "title": "轮流玩玩具",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按社交顺序排列轮流玩玩具的四张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲大家怎么轮流玩。",
+      "audioKey": "story.ST041.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始发生了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "他们想了什么办法？最后怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“两人都想玩，有人提出轮流，一人玩一人等，最后还交换了玩具。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "两人都想玩，提出轮流建议，一人玩一人等待，最后交换玩具"
+      ],
+      "observationPoints": [
+        "是否能排出社交顺序",
+        "是否说出轮流和交换",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST009.card1.v2",
+        "description": "两人都想玩"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST009.card2.v2",
+        "description": "提出轮流建议"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST009.card3.v2",
+        "description": "一人玩一人等待"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.ST009.card4.v2",
+        "description": "交换玩具"
+      }
+    ],
+    "modelStory": "两个小朋友都想玩同一个玩具，他们没有争抢，而是提出轮流玩的建议，一个人玩的时候另一个人在旁边等一等，最后还开心地交换了玩具。",
+    "modelAudioKey": "story.ST041.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲大家怎么轮流玩。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST042",
+    "title": "野餐遇到小雨",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 4,
+    "mode": "generalization",
+    "type": "picture_order",
+    "objective": "按过程排列野餐遇雨去凉亭的五张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲野餐时遇到小雨怎么办。",
+      "audioKey": "story.ST042.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始在做什么？后来天气怎么了？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "他们想了什么办法？最后怎么做的？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先铺好野餐垫，后来下小雨，大家商量去凉亭，把东西搬进去避雨，雨停后收好东西回家。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "铺好野餐垫，开始下雨，商量去凉亭，搬进凉亭避雨，雨停收好回家"
+      ],
+      "observationPoints": [
+        "是否能排出五张顺序",
+        "是否说出解决问题的过程",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.STX501.card1.v1",
+        "description": "铺好野餐垫"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.STX501.card2.v1",
+        "description": "开始下小雨"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.STX501.card3.v1",
+        "description": "商量去凉亭"
+      },
+      {
+        "id": "card4",
+        "imageKey": "story.STX501.card4.v1",
+        "description": "搬进凉亭避雨"
+      },
+      {
+        "id": "card5",
+        "imageKey": "story.STX501.card5.v1",
+        "description": "雨停收好回家"
+      }
+    ],
+    "modelStory": "一家人在公园野餐，先铺好野餐垫，没想到下起了小雨，大家商量着去附近的凉亭，把东西搬进凉亭里避雨，雨停以后收好东西开开心心地回家。",
+    "modelAudioKey": "story.ST042.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3",
+          "card4",
+          "card5"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲野餐遇到小雨怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST043",
+    "title": "整理床铺",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序排列整理床铺的三张图片并尝试讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲早上怎么整理床铺。",
+      "audioKey": "story.ST043.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "第一张发生了什么？后来呢？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先叠什么？再做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先把被子铺平，再叠好被子，最后把枕头摆整齐。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "把被子铺平，叠好被子，摆好枕头"
+      ],
+      "observationPoints": [
+        "是否能排出整理顺序",
+        "是否能讲出三个步骤",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST043.card1.v1",
+        "description": "把皱皱的被子铺平"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST043.card2.v1",
+        "description": "把被子对折叠整齐"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST043.card3.v1",
+        "description": "把枕头摆放在床头"
+      }
+    ],
+    "modelStory": "早上起床后，小朋友先把皱巴巴的被子铺平，再把被子对折叠整齐，最后把枕头摆放在床头，床铺一下子变得整整齐齐。",
+    "modelAudioKey": "story.ST043.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么整理床铺。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST044",
+    "title": "自己穿衣服",
+    "moduleId": "story",
+    "skillId": "daily_sequence",
+    "difficulty": 1,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合理顺序排列自己穿衣服的三张图片并尝试讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲怎么自己穿衣服。",
+      "audioKey": "story.ST044.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "第一张拿了什么？后来呢？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "先伸手做什么？最后做什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先拿起衣服，再把胳膊伸进袖子，最后把衣服拉平整。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "拿起衣服，把胳膊伸进袖子，把衣服拉整齐"
+      ],
+      "observationPoints": [
+        "是否能排出穿衣顺序",
+        "是否能讲出三个步骤",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST044.card1.v1",
+        "description": "拿起上衣准备穿"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST044.card2.v1",
+        "description": "把胳膊伸进袖子"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST044.card3.v1",
+        "description": "把衣服拉平整穿好"
+      }
+    ],
+    "modelStory": "小朋友自己穿衣服，先拿起上衣准备好，再把胳膊伸进袖子里，最后把衣服拉得平平整整，穿好后特别有成就感。",
+    "modelAudioKey": "story.ST044.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么自己穿衣服。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST045",
+    "title": "花盆打翻了",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按因果顺序排列花盆打翻后扶正的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲花盆打翻了怎么办。",
+      "audioKey": "story.ST045.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么意外？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来怎么补救的？结果怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“花盆被碰倒了，小朋友扶起花盆，把土重新填好，花又站直了。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "花盆被打翻，扶起花盆，重新填土扶正"
+      ],
+      "observationPoints": [
+        "是否能排出因果顺序",
+        "是否说出补救办法",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST045.card1.v1",
+        "description": "花盆被碰倒，土撒出来"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST045.card2.v1",
+        "description": "小朋友扶起花盆"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST045.card3.v1",
+        "description": "把土填回，花重新站直"
+      }
+    ],
+    "modelStory": "花盆不小心被碰倒了，土撒了一地，小朋友赶紧扶起花盆，把撒出来的土重新填回去，轻轻扶正，花又直直地站好了。",
+    "modelAudioKey": "story.ST045.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲花盆打翻后怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST046",
+    "title": "牛奶洒了擦干净",
+    "moduleId": "story",
+    "skillId": "cause_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按因果顺序排列牛奶洒了又擦干净的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲牛奶洒了怎么办。",
+      "audioKey": "story.ST046.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来用什么擦？结果怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“牛奶杯被碰倒，牛奶洒在桌上，小朋友拿抹布把桌子擦干净。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "牛奶杯被碰倒洒出牛奶，拿抹布擦，桌子擦干净"
+      ],
+      "observationPoints": [
+        "是否能排出因果顺序",
+        "是否说出清理办法",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST046.card1.v1",
+        "description": "牛奶杯被碰倒，牛奶洒在桌上"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST046.card2.v1",
+        "description": "小朋友拿来抹布"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST046.card3.v1",
+        "description": "把桌面擦得干干净净"
+      }
+    ],
+    "modelStory": "牛奶杯不小心被碰倒，牛奶洒在了桌面上，小朋友拿来抹布，仔细地把桌子擦了一遍，最后桌面被擦得干干净净。",
+    "modelAudioKey": "story.ST046.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲牛奶洒了怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST047",
+    "title": "玩具够不到请人帮忙",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 4,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按过程排列玩具够不到后请人帮忙的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲玩具够不到怎么办。",
+      "audioKey": "story.ST047.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先遇到了什么困难？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "后来请谁帮忙？结果怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“玩具掉到柜子上面够不到，小朋友请大人帮忙，大人拿下来，小朋友说谢谢。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "玩具够不到，请大人帮忙，拿到玩具并说谢谢"
+      ],
+      "observationPoints": [
+        "是否能排出解决顺序",
+        "是否说出请人帮忙",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST047.card1.v1",
+        "description": "玩具掉在高处，小朋友够不到"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST047.card2.v1",
+        "description": "小朋友请大人来帮忙"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST047.card3.v1",
+        "description": "大人拿下玩具，小朋友开心地道谢"
+      }
+    ],
+    "modelStory": "玩具掉到了高高的柜子上，小朋友怎么够都够不到，于是请大人来帮忙，大人把玩具拿了下来，小朋友开心地接过玩具并说了谢谢。",
+    "modelAudioKey": "story.ST047.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲玩具够不到怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST048",
+    "title": "在商场走散了",
+    "moduleId": "story",
+    "skillId": "problem_solution",
+    "difficulty": 4,
+    "mode": "generalization",
+    "type": "picture_order",
+    "objective": "按过程排列在商场走散后找工作人员的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲在商场和爸爸妈妈走散了怎么办。",
+      "audioKey": "story.ST048.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么事？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "小朋友是怎么做的？最后怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“在商场找不到爸爸妈妈了，小朋友待在原地，请穿制服的阿姨帮忙广播，最后见到了爸爸妈妈。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "和爸爸妈妈走散，待在原地找工作人员帮忙，见到家人"
+      ],
+      "observationPoints": [
+        "是否能排出解决顺序",
+        "是否说出正确的求助方式",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST048.card1.v1",
+        "description": "在商场与爸爸妈妈走散"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST048.card2.v1",
+        "description": "待在原地请工作人员帮忙"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST048.card3.v1",
+        "description": "工作人员帮忙找到爸爸妈妈"
+      }
+    ],
+    "modelStory": "小朋友在商场里和爸爸妈妈走散了，他没有乱跑，而是待在原地，请穿制服的工作人员帮忙，最后工作人员帮他找到了爸爸妈妈。",
+    "modelAudioKey": "story.ST048.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲走散了怎么办。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST049",
+    "title": "一起做手工",
+    "moduleId": "story",
+    "skillId": "cooperative_sequence",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按合作顺序排列一起做手工的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲小朋友怎么一起做手工。",
+      "audioKey": "story.ST049.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始他们做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "怎么分工合作？最后做出了什么？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“先一起准备彩纸和胶水，再一个剪一个贴，最后做出漂亮的贴画。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "准备材料，一个剪一个贴合作完成，做出漂亮贴画"
+      ],
+      "observationPoints": [
+        "是否能排出合作顺序",
+        "是否说出分工的过程",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST049.card1.v1",
+        "description": "一起准备彩纸、剪刀和胶水"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST049.card2.v1",
+        "description": "一个剪图形，一个涂胶水贴上"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST049.card3.v1",
+        "description": "一起完成一幅漂亮的贴画"
+      }
+    ],
+    "modelStory": "两个小朋友一起做手工，他们先准备好彩纸、剪刀和胶水，再一个人剪图形、一个人涂胶水往上贴，最后一起完成了一幅漂亮的贴画。",
+    "modelAudioKey": "story.ST049.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么一起做手工。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST050",
+    "title": "分享零食给朋友",
+    "moduleId": "story",
+    "skillId": "social_narrative",
+    "difficulty": 3,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按社交顺序排列分享零食的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲小朋友怎么和朋友分享零食。",
+      "audioKey": "story.ST050.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "先发生了什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "小朋友怎么做的？朋友有什么反应？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“小朋友拿出好吃的饼干，分给朋友一半，朋友说谢谢，两个人一起开心地吃。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "拿出零食，分给朋友，朋友道谢一起分享"
+      ],
+      "observationPoints": [
+        "是否能排出分享顺序",
+        "是否说出分享和回应",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST050.card1.v1",
+        "description": "小朋友拿出一包好吃的饼干"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST050.card2.v1",
+        "description": "把饼干分给旁边的好朋友"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST050.card3.v1",
+        "description": "朋友笑着道谢，两人一起分享"
+      }
+    ],
+    "modelStory": "小朋友拿出一包好吃的饼干，主动分给旁边的好朋友一半，朋友笑着对他说谢谢，两个人坐在一起开心地分享零食。",
+    "modelAudioKey": "story.ST050.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么和朋友分享。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST051",
+    "title": "第一次骑自行车",
+    "moduleId": "story",
+    "skillId": "event_sequence",
+    "difficulty": 2,
+    "mode": "teaching",
+    "type": "picture_order",
+    "objective": "按事件顺序排列第一次骑自行车的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲第一次骑自行车。",
+      "audioKey": "story.ST051.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始怎么样？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "中间发生了什么？最后成功了吗？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“一开始有点害怕，爸爸在后面扶着，练了一会儿就会自己骑了，特别开心。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "一开始害怕，爸爸扶着练习，最后学会自己骑"
+      ],
+      "observationPoints": [
+        "是否能排出事件顺序",
+        "是否能讲出经过和结果",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST051.card1.v1",
+        "description": "小朋友第一次骑上自行车，有点紧张"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST051.card2.v1",
+        "description": "爸爸在后面扶着，小朋友练习骑"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST051.card3.v1",
+        "description": "小朋友自己骑起来，开心地笑了"
+      }
+    ],
+    "modelStory": "小朋友第一次骑自行车，一开始有点紧张，爸爸在后面扶着车帮他练习，骑了一会儿他就能自己骑了，开心地笑了起来。",
+    "modelAudioKey": "story.ST051.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲第一次骑自行车。",
+    "assessmentMode": "auto_order_parent_recall"
+  },
+  {
+    "id": "ST052",
+    "title": "准备生日惊喜",
+    "moduleId": "story",
+    "skillId": "event_sequence",
+    "difficulty": 4,
+    "mode": "generalization",
+    "type": "picture_order",
+    "objective": "按事件顺序排列准备生日惊喜的三张图片并讲述。",
+    "prompt": {
+      "text": "请把图片排好，再讲一讲大家怎么准备生日惊喜。",
+      "audioKey": "story.ST052.prompt.v1"
+    },
+    "hints": [
+      {
+        "level": 1,
+        "type": "text",
+        "text": "一开始大家在做什么？"
+      },
+      {
+        "level": 2,
+        "type": "text",
+        "text": "怎么偷偷准备的？最后怎么样？"
+      },
+      {
+        "level": 3,
+        "type": "example",
+        "text": "家长可示范：“大家悄悄商量，一起布置房间藏好礼物，寿星来了大家跳出来祝福，非常惊喜。”"
+      }
+    ],
+    "parentGuide": {
+      "instruction": "分别观察排序和讲述；示范不是唯一答案，不强制逐字复述。记录排序和讲述各自需要的帮助。",
+      "exampleAnswers": [
+        "悄悄商量准备，布置房间藏好礼物，跳出来祝福寿星"
+      ],
+      "observationPoints": [
+        "是否能排出事件顺序",
+        "是否说出准备和惊喜的过程",
+        "排序和讲述各需什么帮助"
+      ]
+    },
+    "rewardStars": 1,
+    "version": 1,
+    "status": "draft",
+    "cards": [
+      {
+        "id": "card1",
+        "imageKey": "story.ST052.card1.v1",
+        "description": "几个小朋友悄悄商量准备惊喜"
+      },
+      {
+        "id": "card2",
+        "imageKey": "story.ST052.card2.v1",
+        "description": "一起布置房间，藏好礼物"
+      },
+      {
+        "id": "card3",
+        "imageKey": "story.ST052.card3.v1",
+        "description": "寿星进门，大家跳出来祝福"
+      }
+    ],
+    "modelStory": "几个小朋友想给同伴一个生日惊喜，他们先悄悄商量好，再一起布置房间并把礼物藏起来，等寿星一进门，大家跳出来送上祝福，寿星又惊又喜。",
+    "modelAudioKey": "story.ST052.model.v1",
+    "orderRule": {
+      "kind": "accepted_sequences",
+      "sequences": [
+        [
+          "card1",
+          "card2",
+          "card3"
+        ]
+      ]
+    },
+    "recallPrompt": "请按顺序讲讲怎么准备生日惊喜。",
+    "assessmentMode": "auto_order_parent_recall"
   }
 ]

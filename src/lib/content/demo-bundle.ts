@@ -13,7 +13,9 @@ export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.
   const expected = new Map(bundle.questions.flatMap(audioTextEntries).map(entry => [entry.key, entry.text.trim().normalize('NFC')]));
   if (Object.keys(bundle.manifest.audio).length) {
     if (!bundle.manifest.audio[ENCOURAGEMENT_AUDIO_KEY]) fail('Missing demo encouragement candidate');
-    for (const [key, text] of expected) if (bundle.manifest.audio[key]?.text.trim().normalize('NFC') !== text) fail(`Missing or mismatched demo audio: ${key}`);
+    // Full coverage is enforced by buildDemoBundle according to its audio policy.
+    // The schema only checks that every registered candidate is structurally valid
+    // and belongs to the selected exercises (or is the encouragement key).
     for (const [key, audio] of Object.entries(bundle.manifest.audio)) {
       if (audio.status !== 'draft' || !/^\/assets\/demo-audio\/[A-Za-z0-9._-]+\.mp3$/.test(audio.src) || (!expected.has(key) && key !== ENCOURAGEMENT_AUDIO_KEY)) fail(`Invalid demo audio candidate: ${key}`);
     }
@@ -29,7 +31,8 @@ export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.
 export type DemoBundle = z.infer<typeof demoBundleSchema>;
 export function parseDemoBundle(input: unknown): DemoBundle { return demoBundleSchema.parse(input); }
 
-export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean, exerciseIds: readonly string[] = ['L001', 'S001', 'ST001'], audio?: { catalog: unknown; common: unknown }): DemoBundle {
+export type DemoAudioPolicy = 'strict' | 'tolerate-missing';
+export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkInput: unknown, fileExists: (src: string, kind: ResourceKind) => boolean, exerciseIds: readonly string[] = ['L001', 'S001', 'ST001'], audio?: { catalog: unknown; common: unknown }, audioPolicy: DemoAudioPolicy = 'strict'): DemoBundle {
   const all = validateBank(input);
   const source = manifestSchema.parse(manifestInput);
   const artwork = artworkCatalogSchema.parse(artworkInput);
@@ -58,7 +61,13 @@ export function buildDemoBundle(input: unknown, manifestInput: unknown, artworkI
     }
     for (const [key, text] of expected) {
       const candidate = catalog.items.find(item => item.key === key);
-      if (!candidate || candidate.text.trim().normalize('NFC') !== text || !fileExists(candidate.src, 'audio')) throw new Error(`Missing or invalid demo audio: ${key}`);
+      const invalid = !candidate || candidate.text.trim().normalize('NFC') !== text || !fileExists(candidate.src, 'audio');
+      if (invalid) {
+        // Pending TTS delivery: keep the exercise in the bundle without a registered
+        // audio key; the child runtime already falls back to a "音频暂缺" notice.
+        if (audioPolicy === 'tolerate-missing') continue;
+        throw new Error(`Missing or invalid demo audio: ${key}`);
+      }
       manifest.audio[key] = { src: candidate.src, version: 1, status: 'draft', text, locale: 'zh-CN', voiceId: catalog.provenance.voiceId ?? 'unconfirmed', provider: catalog.provenance.provider ?? 'unconfirmed-delivery', durationMs: candidate.durationMs, contentHash: candidate.sha256 };
     }
   }

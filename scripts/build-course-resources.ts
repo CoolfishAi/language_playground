@@ -72,7 +72,13 @@ export function generateCourseResources(input: unknown): string {
     lines.push('', '#### 音频与逐字文案', '', '| 用途 | 朗读原文 | audioKey | 文件 | 时长 |', '|---|---|---|---|---|');
     for (const row of audioRows) {
       const asset = manifest.audio[row.key];
-      if (!asset || normalized(asset.text) !== normalized(row.text)) throw new Error(`Audio text mismatch: ${row.key}`);
+      if (!asset) {
+        // Audio clip still in production: keep the key and exact wording in the
+        // document so the delivery list stays auditable; runtime shows a fallback.
+        lines.push(`| ${md(row.role)} | ${md(row.text)} | ${md(row.key)} | 待生成 | — |`);
+        continue;
+      }
+      if (normalized(asset.text) !== normalized(row.text)) throw new Error(`Audio text mismatch: ${row.key}`);
       lines.push(`| ${md(row.role)} | ${md(row.text)} | ${md(row.key)} | ${fileLink(asset.src, '试听MP3')} | ${(asset.durationMs / 1000).toFixed(2)}秒 |`);
     }
     lines.push('', '#### 提示与其他训练文案', '', '| 用途 | 原文 |', '|---|---|');

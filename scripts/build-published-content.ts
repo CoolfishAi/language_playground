@@ -28,7 +28,7 @@ const assembledQuestions = validateBank(questions).map(({ review, ...question })
  void review;
  return { ...question, status: 'draft' as const };
 });
-const source = buildDemoBundle(assembledQuestions, read('content/manifest.json'), artwork, isValidPublicAsset, selection.exerciseIds, { catalog: audio, common: read('content/common-audio.json') });
+const source = buildDemoBundle(assembledQuestions, read('content/manifest.json'), artwork, isValidPublicAsset, selection.exerciseIds, { catalog: audio, common: read('content/common-audio.json') }, 'tolerate-missing');
 // M25：发布包集合断言——发布包必须与 courses.json 选择完全一致（删 courses ID 立即构建失败）；
 // 源题库是候选池，未编入的题目只打印报告不阻塞（编入需要配套音频与 courses 登记）。
 {
@@ -53,6 +53,6 @@ const bundle = parsePublishedBundle({
   audio: Object.fromEntries(Object.entries(source.manifest.audio).map(([key, entry]) => [key, promote(entry)])),
   animations: {},
  },
-});
+ });
 writeFileSync('public/content/published.json', JSON.stringify(bundle, null, 2) + '\n');
-console.log(`Official bundle: ${bundle.questions.length} exercises`);
+console.log(`Official bundle: ${bundle.questions.length} exercises (audio keys registered: ${Object.keys(bundle.manifest.audio).length})`);

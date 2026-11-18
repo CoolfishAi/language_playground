@@ -5200,6 +5200,601 @@
         "prompt": "Use case: illustration-story. Create ONE landscape 4:3 picture-book comic illustration, NOT a multi-panel page. The reference is card 1 of the BIRTHDAY PARTY series; keep the EXACT same girl, clothes, setting, props and gouache storybook style. Series card of 4. Subject: everyone now sharing slices of the cake on small plates around the low table, the same girl handing a slice to a guest, all smiling warmly together No text, letters, numbers, logos, watermarks, arrows or answer markers.",
         "sha256": "723e0bb6f098cf9ae67ef993e1fd459a67b8470a9d93bfda44a5365318ad5fb2"
       }
+    },
+    "listen.L059.scene.v1": {
+      "src": "/assets/coverage-2026-11-17/listen.L059.scene.v1.png",
+      "alt": "客厅低桌与地上的红球（任务准备场景）",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-scene. Cozy living room with a low table, a red ball on the floor, task-setup scene before picking up. Warm gouache comic style.",
+        "sha256": "8fa3503748155105a54e4241ae2b65e51b8bd7bf73b9fa82eeda61eaf089c970"
+      }
+    },
+    "speak.S050.scene.v1": {
+      "src": "/assets/coverage-2026-11-17/speak.S050.scene.v1.png",
+      "alt": "小女孩雨中打伞",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/speak.S030.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-scene. A girl holding an umbrella in light rain. Warm gouache comic style.",
+        "sha256": "53e3a13722692b4ef8a26fa56522800868e9029b264c3e438a2cba5d916fe4d2"
+      }
+    },
+    "speak.S061.scene.v1": {
+      "src": "/assets/coverage-2026-11-17/speak.S061.scene.v1.png",
+      "alt": "小朋友和大人在斑马线牵手",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/speak.S030.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-scene. A girl holding an adult hand at a pedestrian crossing. Warm gouache comic style.",
+        "sha256": "7d07e3b85f3a70178368484de989862eb073e586d8ff4bb1ce110a6b83f6a200"
+      }
+    },
+    "speak.S062.scene.v1": {
+      "src": "/assets/coverage-2026-11-17/speak.S062.scene.v1.png",
+      "alt": "小朋友不小心打翻杯子准备擦干",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/listen.L037.scene.v1.png"
+        ],
+        "prompt": "Use case: illustration-scene. A girl accidentally knocked over a cup and reaching for a cloth. Warm gouache comic style.",
+        "sha256": "3f379dce1084467f18d1c3d3c5c36280db137d0fc3bd38922e7df263ce09e162"
+      }
+    },
+    "speak.S063.scene.v1": {
+      "src": "/assets/coverage-2026-11-17/speak.S063.scene.v1.png",
+      "alt": "小朋友平静解释误会",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "referenceImages": [
+          "/assets/demo/s022-scene-comic-v1.jpg"
+        ],
+        "prompt": "Use case: illustration-scene. A girl calmly explaining to a friend over scattered toys. Warm gouache comic style.",
+        "sha256": "ef64e87f93578cb8850523e49de0911a5022f3910fcda01db6295341e22d1fb8"
+      }
+    },
+    "story.ST043.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST043.card1.v1.png",
+      "alt": "把皱巴巴的被子铺平",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3 making bed: girl smoothing a wrinkled quilt. Warm gouache comic style.",
+        "sha256": "b005b15b36e3187972af1980173b69d913465e6bb24708e8ac155c5412f59c0b",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST043.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST043.card2.v1.png",
+      "alt": "把被子对折叠整齐",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3 making bed: girl folding the quilt in half. Warm gouache comic style.",
+        "sha256": "7c4216c28e7cf867db5108e44d81d88652f62bef216125c0aaf83eabbd28d346",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST043.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST043.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST043.card3.v1.png",
+      "alt": "把枕头摆放在床头",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3 making bed: girl placing pillow at head of bed. Warm gouache comic style.",
+        "sha256": "b4865e315f07275de05fb1357eab5663259623e27ae69d23874902e52aa14993",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST043.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST044.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST044.card1.v1.png",
+      "alt": "拿起上衣准备穿",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3 dressing: girl holding a shirt about to put on. Warm gouache comic style.",
+        "sha256": "386de27677e9e054dc506eb2b4d25593ee865739205b0c8b680b1117b266c574",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST044.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST044.card2.v1.png",
+      "alt": "把胳膊伸进袖子",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3 dressing: girl sliding arms into sleeves. Warm gouache comic style.",
+        "sha256": "480ccf86824db7137520031a7457acb8f6a30ed8f1ab5a4b89b070e6d7f8f24c",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST044.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST044.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST044.card3.v1.png",
+      "alt": "把衣服拉平整穿好",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3 dressing: girl smoothing the worn shirt proudly. Warm gouache comic style.",
+        "sha256": "980e7f2c6b3f618fe8b5fa9af81287b43085749fa070fffd568908efeb011d3d",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST044.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST045.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST045.card1.v1.png",
+      "alt": "花盆被碰倒土撒出来",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: knocked-over flower pot with spilled soil. Warm gouache comic style.",
+        "sha256": "3e2b411d9f3167c50b96b023b13ba6bd923b72030c5d055a50ffcada609a46fe",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST045.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST045.card2.v1.png",
+      "alt": "小朋友扶起花盆",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: girl picking up the fallen pot. Warm gouache comic style.",
+        "sha256": "a2d653b58e230b335698299415e30632123612d558c56591a470dfe55ef6c01d",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST045.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST045.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST045.card3.v1.png",
+      "alt": "把土填回花重新站直",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: pot upright, plant standing straight again. Warm gouache comic style.",
+        "sha256": "178c94834fb60699a39f9172efaeb1f940aca02235b4e5609bc4b5972b248f18",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST045.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST046.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST046.card1.v1.png",
+      "alt": "牛奶杯被碰倒洒在桌上",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: knocked-over milk glass, milk on table. Warm gouache comic style.",
+        "sha256": "4389fd73f1eeaa4d5c953fb2837641890615f1323948b611d678428fa097f180",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST046.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST046.card2.v1.png",
+      "alt": "小朋友拿来抹布",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: girl reaching with a cleaning cloth. Warm gouache comic style.",
+        "sha256": "d9b84283c3565e06dd1ea8bd1cf67373c93437f316a7da2166d62bfac278f9b4",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST046.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST046.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST046.card3.v1.png",
+      "alt": "把桌面擦得干干净净",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: table wiped clean, girl smiling. Warm gouache comic style.",
+        "sha256": "b4a1bd157f6e9f3a63a3e7e62bba9ee42c777c0cd3f0a877386d0ba4653c7263",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST046.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST047.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST047.card1.v1.png",
+      "alt": "玩具掉到高处够不到",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: ball on high shelf, girl stretching unable to reach. Warm gouache comic style.",
+        "sha256": "3f6e6a43ba6fd4410eb914e0f97019a8552513c9863c9554b518770b5ca9e1e1",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST047.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST047.card2.v1.png",
+      "alt": "小朋友请大人帮忙",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: girl asking an adult for help. Warm gouache comic style.",
+        "sha256": "d2c83727c5e14a91fe03db0c0bc0cb66358aa13162d3a711d901dd3eb3e6d1d7",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST047.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST047.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST047.card3.v1.png",
+      "alt": "大人拿下玩具小朋友道谢",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: adult hands down ball, girl thanks happily. Warm gouache comic style.",
+        "sha256": "86c18fe58f85cb4e77a5994fb49e68ff3a7ce9b38c9ee38e0a0a2913ba54c166",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST047.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST048.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST048.card1.v1.png",
+      "alt": "在商场与爸爸妈妈走散",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: girl worried in a shopping mall, parents not beside her. Warm gouache comic style.",
+        "sha256": "74a475b70e3f8269d1925dd2c33aee992e28e0c9d286a34c7726467563ba465b",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST048.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST048.card2.v1.png",
+      "alt": "待在原地请工作人员帮忙",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: girl asking a staff member at info desk for help. Warm gouache comic style.",
+        "sha256": "4d4d98af3c131debc4c6423e17f16457a04b677edb8da09c028317a1320387a7",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST048.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST048.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST048.card3.v1.png",
+      "alt": "工作人员帮忙找到爸爸妈妈",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: girl reunited with parents happily. Warm gouache comic style.",
+        "sha256": "98d3949d82f5222d54ecc6bc58d13548adb214d66b9a13f4ed5a4543dcbedbc3",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST048.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST049.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST049.card1.v1.png",
+      "alt": "一起准备彩纸剪刀胶水",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: two children preparing craft materials. Warm gouache comic style.",
+        "sha256": "2484a5a95d066d880b6989b7df1e219b751f2ff15111c2d35d90192c6de9aee2",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST049.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST049.card2.v1.png",
+      "alt": "一个剪图形一个涂胶水",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: two children cooperating on a collage. Warm gouache comic style.",
+        "sha256": "e4ce2170cfd1b4652d6afa2b7428f9248462fdc543880debc6c256710a5395a2",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST049.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST049.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST049.card3.v1.png",
+      "alt": "一起完成漂亮贴画",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: two children proudly showing finished collage. Warm gouache comic style.",
+        "sha256": "46927aa57c211f9bdc8d31c917e2e5ea191f588f1493180038ebaf169a95144f",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST049.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST050.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST050.card1.v1.png",
+      "alt": "小朋友拿出一包饼干",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: girl holding a pack of cookies with friend. Warm gouache comic style.",
+        "sha256": "fe8c0b2c315f82052c15e9b4e2864b53be86eae3a84850badca15c7c87399a0a",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST050.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST050.card2.v1.png",
+      "alt": "把饼干分给好朋友",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: girl offering cookies to friend. Warm gouache comic style.",
+        "sha256": "06bc2226ad55ac28500a4bf5536387cf2cfd32d14fc3a7dce0cfad08f723a8ab",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST050.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST050.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST050.card3.v1.png",
+      "alt": "朋友道谢一起分享",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: two friends eating cookies together happily. Warm gouache comic style.",
+        "sha256": "5b01a1e4374ddaf5aa136a5618da6c8cfc275ee611bd197666af3f7739f2b6af",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST050.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST051.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST051.card1.v1.png",
+      "alt": "第一次骑自行车有点紧张",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: girl on a bicycle with training wheels, nervous. Warm gouache comic style.",
+        "sha256": "506cfea019cdc2786eaa343f1f3c4c433df0117cf024598ef9d744e92c537bb0",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST051.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST051.card2.v1.png",
+      "alt": "爸爸扶着练习骑",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: parent holding bike seat as girl pedals. Warm gouache comic style.",
+        "sha256": "1d0ea783ab3358f4483104fa9452cc6782de63bf7f212f3d5c48f1eb58f5e5ca",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST051.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST051.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST051.card3.v1.png",
+      "alt": "自己骑起来开心笑了",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: girl riding independently, beaming. Warm gouache comic style.",
+        "sha256": "43ec1a1f53baa28781f916ec78a14dee1a821e04a3ce02e6dd736588a1a17a1c",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST051.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST052.card1.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST052.card1.v1.png",
+      "alt": "几个小朋友悄悄商量准备惊喜",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 1/3: children whispering planning a birthday surprise. Warm gouache comic style.",
+        "sha256": "28226865ac97823714d6a20ec3c953d748cdd615f396b55da8a503f1b8225413",
+        "referenceImages": [
+          "/assets/coverage-2026-11-16/story.ST021.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST052.card2.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST052.card2.v1.png",
+      "alt": "一起布置房间藏好礼物",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 2/3: children decorating room and hiding a gift. Warm gouache comic style.",
+        "sha256": "9921b6feffae0e745d4ad1b9138cbf57f626c31bc85b714e44a107d2ef679536",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST052.card1.v1.png"
+        ]
+      }
+    },
+    "story.ST052.card3.v1": {
+      "src": "/assets/coverage-2026-11-17/story.ST052.card3.v1.png",
+      "alt": "寿星进门大家跳出来祝福",
+      "width": 1536,
+      "height": 1024,
+      "version": 1,
+      "status": "draft",
+      "artwork": {
+        "generator": "built-in-image_gen",
+        "model": null,
+        "prompt": "Use case: illustration-story. Series 3/3: friends popping out to surprise the birthday child. Warm gouache comic style.",
+        "sha256": "c8df3d739bd2a860afa07d8079e3b7768c0cbaf491f4d6ce30ec38750086d109",
+        "referenceImages": [
+          "/assets/coverage-2026-11-17/story.ST052.card1.v1.png"
+        ]
+      }
     }
   },
   "audio": {
