@@ -3,7 +3,7 @@ import type { Exercise } from '../../src/lib/content/schema.ts';
 import { audioTextEntries } from '../../src/lib/content/audio-text.ts';
 /** Project voice identifier; sample-set IDs are not provider voice identifiers. */
 export interface AudioAssetIdentity { locale: 'zh-CN'; voiceId: string }
-export interface TtsRequest extends AudioAssetIdentity { text: string; speed: number; format: 'mp3' }
+export interface TtsRequest extends AudioAssetIdentity { text: string; speed: number; format: 'mp3' | 'wav' }
 export interface TtsOutput { bytes: Uint8Array; contentType: string; providerRequestId?: string }
 export interface TtsProvider { readonly id: string; synthesize(request: TtsRequest): Promise<TtsOutput> }
 export interface Task { key: string; text: string }

@@ -12,7 +12,7 @@ import type { Exercise } from '../src/lib/content/schema.ts';
 const md = (text: string): string => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replace(/[\\`*_[\]{}|]/g, '\\$&').replace(/\r?\n/g, '<br>');
 const normalized = (text: string): string => text.trim().normalize('NFC');
 function fileLink(src: string, label: string): string {
-  if (!/^\/assets\/[A-Za-z0-9/._-]+\.(png|jpe?g|mp3)$/.test(src) || src.split('/').some(part => part === '.' || part === '..')) throw new Error(`Unsafe resource path: ${src}`);
+  if (!/^\/assets\/[A-Za-z0-9/._-]+\.(png|jpe?g|mp3|wav)$/.test(src) || src.split('/').some(part => part === '.' || part === '..')) throw new Error(`Unsafe resource path: ${src}`);
   return `[${label}](./public${src})`;
 }
 interface Binding { role: string; text: string; key: string }

@@ -1,5 +1,6 @@
 import type { Task, TtsProvider, TtsRequest, TtsOutput } from './core.ts';
 import { taskHash } from './core.ts';
+import { audioFormatOf } from './quality.ts';
 
 export interface QualityResult { durationMs: number }
 export interface BatchStore {
@@ -62,7 +63,7 @@ export async function generateBatch(tasks: Task[], options: BatchOptions): Promi
         });
         const output = await Promise.race([options.provider.synthesize(request), timeout]);
         if (options.signal?.aborted) break;
-        if (!output.bytes.length || output.contentType !== 'audio/mpeg') throw new Error('Invalid output');
+        if (!output.bytes.length || audioFormatOf(output.contentType) === null) throw new Error('Invalid output');
         const quality = await options.validate(output);
         if (!Number.isSafeInteger(quality.durationMs) || quality.durationMs <= 0) throw new Error('Invalid duration');
         if (options.signal?.aborted) break;

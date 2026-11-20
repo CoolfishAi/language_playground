@@ -12,7 +12,7 @@ const correctionsSchema = z.strictObject({
  })).default([]).refine(items => new Set(items.map(item => item.key)).size === items.length, 'Duplicate text correction keys'),
  edits: z.array(z.strictObject({
   key: z.string().min(1), sourceSha256: z.string().regex(/^[a-f0-9]{64}$/),
-  src: z.string().regex(/^\/assets\/demo-audio\/[A-Za-z0-9._-]+\.mp3$/),
+  src: z.string().regex(/^\/assets\/(demo-audio|audio)\/[A-Za-z0-9/._-]+\.(mp3|wav)$/),
   sha256: z.string().regex(/^[a-f0-9]{64}$/), durationMs: z.number().int().positive(),
   removedStartMs: z.number().int().nonnegative(), removedEndMs: z.number().int().positive(),
  })).default([]).refine(items => new Set(items.map(item => item.key)).size === items.length, 'Duplicate edited keys'),

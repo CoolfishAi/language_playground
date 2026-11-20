@@ -3,7 +3,7 @@ import { collectReferences, type ResourceKind } from './assets.ts';
 import { exerciseSchema, manifestSchema, validateBank } from './schema.ts';
 import { audioTextEntries } from './audio-text.ts';
 import { commonAudioSchema, ENCOURAGEMENT_AUDIO_KEY } from './common-audio.ts';
-import { demoAudioCatalogSchema } from './demo-audio.ts';
+import { demoAudioCatalogSchema, demoAudioSrcSchema } from './demo-audio.ts';
 import { artworkCatalogSchema, generatedImagePathSchema, matchesRegisteredArtwork } from './artwork.ts';
 
 export const demoCourseSelectionSchema = z.strictObject({ version: z.literal(1), exerciseIds: z.array(z.string().min(1)).min(1).refine(ids => new Set(ids).size === ids.length, 'Duplicate demo exercise IDs') });
@@ -17,7 +17,7 @@ export const demoBundleSchema = z.strictObject({ version: z.literal(1), kind: z.
     // The schema only checks that every registered candidate is structurally valid
     // and belongs to the selected exercises (or is the encouragement key).
     for (const [key, audio] of Object.entries(bundle.manifest.audio)) {
-      if (audio.status !== 'draft' || !/^\/assets\/demo-audio\/[A-Za-z0-9._-]+\.mp3$/.test(audio.src) || (!expected.has(key) && key !== ENCOURAGEMENT_AUDIO_KEY)) fail(`Invalid demo audio candidate: ${key}`);
+      if (audio.status !== 'draft' || !demoAudioSrcSchema.safeParse(audio.src).success || (!expected.has(key) && key !== ENCOURAGEMENT_AUDIO_KEY)) fail(`Invalid demo audio candidate: ${key}`);
     }
   }
   for (const q of bundle.questions) {

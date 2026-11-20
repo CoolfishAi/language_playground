@@ -2,7 +2,8 @@ import { z } from 'zod';
 
 const text = z.string().trim().min(1);
 const sha256 = z.string().regex(/^[a-f0-9]{64}$/);
-const items = z.array(z.strictObject({ audioKey: z.string().regex(/^(common|listen|speak|story)\.[A-Za-z0-9._-]+\.v[1-9][0-9]*$/), text, file: text, sha256 })).min(1);
+const file = text.refine(value => /\.(mp3|wav)$/i.test(value), 'Audio delivery must be a .mp3 or .wav file');
+const items = z.array(z.strictObject({ audioKey: z.string().regex(/^(common|listen|speak|story)\.[A-Za-z0-9._-]+\.v[1-9][0-9]*$/), text, file, sha256 })).min(1);
 export const audioDeliverySchema = z.discriminatedUnion('schemaVersion', [
  z.strictObject({ schemaVersion: z.literal(1), source: z.literal('GPT'), provider: text, voiceId: text, speed: z.number().finite().positive(), generatedAt: z.iso.datetime(), items }),
  z.strictObject({ schemaVersion: z.literal(2), source: text, provider: text, model: text.nullable(), voiceId: text.nullable(), speed: z.number().finite().positive().nullable(), generatedAt: z.iso.datetime().nullable(), generatedDate: z.iso.date().nullable(), voiceSelection: z.strictObject({ file: text, sha256 }), items }),

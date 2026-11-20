@@ -7,7 +7,7 @@ import { commonAudioSchema } from '../../src/lib/content/common-audio.ts';
 import { collectTasks, taskHash, type AudioAssetIdentity, type Task, type TtsOutput } from './core.ts';
 import type { QualityResult } from './batch.ts';
 import { FileBatchStore } from './file-store.ts';
-import { validateMp3 } from './quality.ts';
+import { validateAudio, contentTypeOf, audioFormatOf, type AudioFormat } from './quality.ts';
 import { audioDeliverySchema, voiceSelectionSchema, type VoiceSelection } from './delivery-schema.ts';
 
 const digest = (value: string | Uint8Array): string => createHash('sha256').update(value).digest('hex');
@@ -22,8 +22,15 @@ async function deliveryFile(root: string, file: string, extension: string): Prom
  return readFile(actual);
 }
 
+/** WAV and MP3 deliveries are both accepted; the file extension must match the real container. */
+function deliveryFormat(file: string): AudioFormat {
+ const format = audioFormatOf(file);
+ if (!format) throw new Error(`Unsupported audio delivery format: ${file}`);
+ return format;
+}
+
 /** Preflight all items before any manifest or asset write. */
-export async function prepareAudioDelivery(raw:unknown, tasks:Task[], directory:string, validate:(output:TtsOutput)=>Promise<QualityResult> = validateMp3):Promise<PreparedAudio[]> {
+export async function prepareAudioDelivery(raw:unknown, tasks:Task[], directory:string, validate:(output:TtsOutput)=>Promise<QualityResult> = validateAudio):Promise<PreparedAudio[]> {
  const receipt=audioDeliverySchema.parse(raw);
  const expected=new Map<string,string>();
  for(const task of tasks) {
@@ -51,12 +58,13 @@ export async function prepareAudioDelivery(raw:unknown, tasks:Task[], directory:
   seen.add(item.audioKey);
   const text=item.text.trim().normalize('NFC');
   if(expected.get(item.audioKey)!==text) throw new Error(`Audio text or key mismatch: ${item.audioKey}`);
-  const bytes=await deliveryFile(root,item.file,'.mp3'); const contentHash=digest(bytes);
+  const format = deliveryFormat(item.file);
+  const bytes=await deliveryFile(root,item.file,`.${format}`); const contentHash=digest(bytes);
   if(contentHash!==item.sha256) throw new Error(`Audio checksum mismatch: ${item.audioKey}`);
-  const output:TtsOutput={bytes,contentType:'audio/mpeg'}; const quality=await validate(output);
+  const output:TtsOutput={bytes,contentType:contentTypeOf(format)}; const quality=await validate(output);
   if(!Number.isSafeInteger(quality.durationMs) || quality.durationMs<1) throw new Error(`Invalid duration: ${item.audioKey}`);
   const request:AudioAssetIdentity={locale:'zh-CN',voiceId:projectVoiceId};
-  const hash = receipt.schemaVersion === 1 ? taskHash({text,...request,speed:receipt.speed,format:'mp3',provider:receipt.provider}) : digest(JSON.stringify(['file-import-v2',text,request,receipt.source,receipt.provider,receipt.model,receipt.voiceId,receipt.speed,receipt.generatedAt,receipt.generatedDate,selection]));
+  const hash = receipt.schemaVersion === 1 ? taskHash({text,...request,speed:receipt.speed,format,provider:receipt.provider}) : digest(JSON.stringify(['file-import-v2',text,request,receipt.source,receipt.provider,receipt.model,receipt.voiceId,receipt.speed,receipt.generatedAt,receipt.generatedDate,selection]));
   return {task:{key:item.audioKey,text},request,output,quality,hash,contentHash,source:receipt.source,provider:receipt.provider,model:receipt.schemaVersion === 2 ? receipt.model : null,providerVoiceId:receipt.voiceId,speed:receipt.speed,generatedAt:receipt.generatedAt,generatedDate:receipt.schemaVersion === 2 ? receipt.generatedDate : null,voiceSelection:selection};
  };
  for (let offset = 0; offset < receipt.items.length; offset += 4) result.push(...await Promise.all(receipt.items.slice(offset, offset + 4).map(prepare)));
