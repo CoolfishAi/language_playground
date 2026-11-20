@@ -7,13 +7,13 @@ export interface ContentCourse {
  questions:Exercise[];
 }
 
-/** Group every formal question by the exact filters exposed in the parent plan. */
+/** Group every formal question by the exact filters exposed in the parent plan (模式只决定顺序，不进分组键). */
 export function contentCourses(questions:readonly Exercise[],moduleId:ModuleId):ContentCourse[]{
  const groups=new Map<string,Exercise[]>();
  for(const question of questions){
   if(question.moduleId!==moduleId)continue;
   if(!trainingModules[moduleId].skills.some(skill=>skill.id===question.skillId))throw new Error(`Formal question ${question.id} has no parent theme: ${question.skillId}`);
-  const key=[moduleId,question.difficulty,question.mode,question.skillId].join(':');
+  const key=[moduleId,question.difficulty,question.skillId].join(':');
   const group=groups.get(key)??[];group.push(question);groups.set(key,group);
  }
  return [...groups].map(([key,questions])=>({key,questions}));

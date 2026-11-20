@@ -106,7 +106,8 @@ export function createTrainingEngine(ports: TrainingPorts): TrainingEngine {
     ports.audio.stop();
   };
   const validPermutation = (ids: string[], expected: string[]): boolean => ids.length === expected.length && new Set(ids).size === ids.length && ids.every(id => expected.includes(id));
-  const matchesContext = (q: Exercise, context: TrainingSessionContext): boolean => q.moduleId === context.moduleId && q.difficulty === context.difficulty && q.mode === context.mode;
+  // 2026-11-20：一局内可同时包含教学题与泛化题，会话模式只记录首题模式，不再逐题校验。
+  const matchesContext = (q: Exercise, context: TrainingSessionContext): boolean => q.moduleId === context.moduleId && q.difficulty === context.difficulty;
   return {
     getState: (): TrainingState => state,
     subscribe: (fn: () => void): (() => void) => {

@@ -7,7 +7,7 @@ import { useRouter } from 'next/navigation';
 import { ActionLink, ChildButton, EmptyState, ResponsiveContainer } from '@/components/ui';
 import { trainingModules } from '@/config/training-modules';
 import { categoriesOfModule, categoryOfSkill, categoryTitle } from '@/config/topic-categories';
-import { effectiveLevel, playableCount, playablePool, skillLevels } from '@/lib/content/playable-pool';
+import { effectiveLevel, playablePool, skillLevels } from '@/lib/content/playable-pool';
 import { useAppRuntime } from './runtime';
 import type { ModuleId } from '@/types/exercise';
 import { hasCoverage, type LevelQuestion } from './completion';
@@ -55,8 +55,9 @@ export function ModuleView({ moduleId, status, onRetry, onAbandon, questions = [
   </fieldset><p className={moduleStyles.caption} role="status">当前显示 {visibleSkills.length} / {info.skills.length} 个主题</p><div className={moduleStyles.themes}><ChildButton variant={selectedTheme === '' ? 'primary' : 'secondary'} aria-pressed={selectedTheme === ''} onClick={() => setTheme('')}>全部主题</ChildButton></div><div className={moduleStyles.topicCards} role="group" aria-label="主题卡片">{visibleSkills.map(skill => {
    const pool = skillPool(skill.id);
    const levelText = skillLevels(pool, skill.id).map(level => `L${level}`).join('、') || '暂无';
-   const cardLevel = effectiveLevel(pool, preferredLevel);
-   const count = cardLevel === undefined ? 0 : playableCount(pool, skill.id, cardLevel);
+   // 卡片计数 = 该主题在当前可玩池内所有难度档的题数之和（2026-11-18 用户决定），
+   // 与「一局只玩当前难度档」解耦；实际开局难度仍由 effectiveLevel(activePool, preferredLevel) 决定。
+   const count = pool.length;
    const selected = selectedTheme === skill.id;
    return <ChildButton key={skill.id} className={moduleStyles.topicCard} variant={selected ? 'primary' : 'secondary'} aria-pressed={selected} aria-label={`${skill.title}，难度${levelText}，本次可玩 ${count} 题`} disabled={count === 0} data-playable-count={count} data-topic-id={skill.id} onClick={() => selectSkill(skill.id)}><span className={moduleStyles.topicCardRow}><span className={moduleStyles.topicCardTitle}>{selected ? '✓ ' : ''}{skill.title}</span><span className={moduleStyles.topicCardBadge}>{levelText}</span></span><span className={moduleStyles.topicCardMeta}>{categoryTitle(categoryOfSkill(skill.id))} · 本次可玩 {count} 题</span></ChildButton>;
   })}</div>{resume && <p className={moduleStyles.resumeNotice}>还有一场游戏没玩完</p>}<div className={moduleStyles.actions}>{resume && <ActionLink href={runtime.href(`/child/exercise/${encodeURIComponent(resume.exerciseId)}?module=${moduleId}&session=${encodeURIComponent(resume.sessionId)}`)} variant="primary">继续上次游戏 →</ActionLink>}{questions.length > 0 && <ChildButton variant={resume ? 'secondary' : 'primary'} disabled={!startQuestion} onClick={startGame}>开始新游戏 →</ChildButton>}</div></>}{runtime.demo && (status === 'ready' || status === 'empty') && <DemoCourseLinks questions={demoQuestions} />}</ResponsiveContainer></main>;

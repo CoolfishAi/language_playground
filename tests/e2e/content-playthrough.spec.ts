@@ -48,7 +48,8 @@ for(const moduleId of ['listen','speak','story'] as const)test(`正式全库：$
   for(const course of courses){
    await test.step(course.key,async()=>{
     const questions=await configure(page,course.questions[0]);
-    expect(questions.map(questionReference)).toEqual(course.questions.map(questionReference));
+    // 2026-11-20：一局同时包含计划模式与另一模式的题，会话按「计划模式在前」排序；此处只比较题目集合。
+    expect([...questions.map(questionReference)].sort((a,b)=>a.id.localeCompare(b.id))).toEqual([...course.questions.map(questionReference)].sort((a,b)=>a.id.localeCompare(b.id)));
     const sessionId=new URL(page.url()).searchParams.get('session');
     if(!sessionId)throw new Error('The real start button did not create a session URL');
     const row:CourseEvidence={key:course.key,sessionId,questionRefs:questions.map(questionReference),questions:[],checks:{result:false,resultReload:false,home:false,history:false,historyReload:false,export:false,themeIsolation:false}};

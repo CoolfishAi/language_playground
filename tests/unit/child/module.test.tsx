@@ -58,10 +58,11 @@ describe('模块页面', () => {
   fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
   expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/L101\?module=listen&session=.+&new=1&level=2&theme=object_recognition$/));
  });
- it('卡片计数跟随所选主题的可玩级别，与开始会话一致', () => {
+ it('卡片计数显示主题所有难度档题数，开局仍按当前难度档', () => {
   render(<ModuleView moduleId="listen" status="ready" questions={[{id:'A1',version:1,skillId:'animal_recognition',difficulty:1},{id:'A2',version:1,skillId:'animal_recognition',difficulty:1},{id:'B1',version:1,skillId:'object_recognition',difficulty:2},{id:'B2',version:1,skillId:'object_recognition',difficulty:2},{id:'B3',version:1,skillId:'object_recognition',difficulty:3}]} />);
   expect(screen.getByRole('button',{name:/^认识动物/})).toHaveAttribute('data-playable-count','2');
-  expect(screen.getByRole('button',{name:/^认识物品/})).toHaveAttribute('data-playable-count','2');
+  // 认识物品跨 L2(2题)/L3(1题)，卡片显示 3 题；一局仍取最低档 L2 的 B1 开始。
+  expect(screen.getByRole('button',{name:/^认识物品/})).toHaveAttribute('data-playable-count','3');
   fireEvent.click(screen.getByRole('button',{name:/^认识物品/}));
   fireEvent.click(screen.getByRole('button',{name:'开始新游戏 →'}));
   expect(push).toHaveBeenCalledWith(expect.stringMatching(/^\/child\/exercise\/B1\?module=listen&session=.+&new=1&level=2&theme=object_recognition$/));

@@ -70,7 +70,7 @@ describe('主题库全量展示与筛选', () => {
   const planned = buildTopicLibrary(catalog, questions, plan);
   expect(planned).toHaveLength(BASELINE.total);
   expect(planned.filter(entry => entry.availability === 'available')).toHaveLength(
-   countQuestions(question => question.moduleId === 'listen' && question.difficulty === 1 && question.mode === 'teaching'));
+   countQuestions(question => question.moduleId === 'listen' && question.difficulty === 1));
   expect(availabilityOf(questions[0], { difficulty: 5 })).toBe('other_level');
   expect(availabilityOf(questions[0], { themes: ['other_skill'] })).toBe('filtered_out');
  });

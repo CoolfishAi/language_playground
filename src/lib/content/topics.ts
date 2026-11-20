@@ -120,7 +120,7 @@ export function availabilityOf(question: Exercise, plan: TopicPlan = {}): TopicE
   if (plan.enabled === false) return 'paused';
   if (plan.moduleId && question.moduleId !== plan.moduleId) return 'filtered_out';
   if (plan.difficulty !== undefined && question.difficulty !== plan.difficulty) return 'other_level';
-  if (plan.mode && question.mode !== plan.mode) return 'filtered_out';
+  // 2026-11-20：训练模式只决定出题顺序，不再把另一种模式的题标为不可玩。
   if (plan.themes?.length && !plan.themes.includes(question.skillId)) return 'filtered_out';
   return 'available';
 }

@@ -40,7 +40,8 @@ export async function configure(page:Page,q:Exercise,options:{start?:boolean}={}
   await page.getByRole('button',{name:'开始新游戏 →',exact:true}).click();
   await expect(page).toHaveURL(url=>url.pathname.startsWith('/child/exercise/'));
  }
- return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.mode===q.mode && item.skillId===q.skillId);
+ // 2026-11-20：一局同时包含计划模式与另一模式的题，计划模式的题排在前面，故期望列表也按同序返回。
+ return bank.questions.filter(item=>item.moduleId===q.moduleId && item.difficulty===q.difficulty && item.skillId===q.skillId).sort((a,b)=>Number(b.mode===q.mode)-Number(a.mode===q.mode));
 }
 /** True when the prompt audio clip has been delivered and registered in the formal bundle. */
 export function hasAudio(q: Exercise): boolean {

@@ -21,7 +21,7 @@ describe('delivery 10 parent regression with isolated data', () => {
   fireEvent.click(screen.getByRole('button', {name:'保存时间'}));
   await screen.findByText('每日时间已保存');
   chooseParentOption(screen.getByLabelText('建议难度', {selector:'#speak-difficulty'}),'L4');
-  chooseParentOption(screen.getByLabelText('训练模式', {selector:'#speak-mode'}),'泛化模式');
+  chooseParentOption(screen.getByLabelText('优先模式', {selector:'#speak-mode'}),'泛化模式');
   fireEvent.click(screen.getByLabelText('主动提问'));
   fireEvent.click(screen.getByRole('button', {name:'保存说一说'}));
   await vi.waitFor(async () => expect((await r.readSettings()).modules.speak.mode).toBe('generalization'));

@@ -2,8 +2,10 @@ import { readFileSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 import { effectiveLevel, playableCount, playablePool } from '../../src/lib/content/playable-pool';
 
-// P0-1 验收：24 个主题逐一断言「卡片数字 === progressbar 最大值」，
-// 三方一致：卡片 data-playable-count === 会话题数 === playable-pool 计算值。
+// P0-1 验收（2026-11-18 口径更新）：24 个主题逐一断言
+// 「卡片数字 === 该主题全部难度档题数之和」（cardExpected）。
+// 一局仍只玩当前难度档，故 progressbar 最大值 === 当前难度档题数（sessionExpected），
+// 两者分开校验，不再要求相等。
 const published = JSON.parse(readFileSync('public/content/published.json', 'utf8')) as {
  questions: { id: string; moduleId: 'listen'|'speak'|'story'; skillId: string; difficulty: number; mode: string; version: number }[];
 };
@@ -18,21 +20,22 @@ for (const skill of catalog.skills) {
   const pool = playablePool(published.questions, skill.moduleId, { mode: plan.mode, themes: [] });
   const skillPool = pool.filter(question => question.skillId === skill.id);
   const level = effectiveLevel(skillPool, plan.difficulty);
-  const expected = level === undefined ? 0 : playableCount(skillPool, skill.id, level);
+  const cardExpected = skillPool.length;
+  const sessionExpected = level === undefined ? 0 : playableCount(skillPool, skill.id, level);
   await page.goto(`/child/module/${skill.moduleId}`);
   const card = page.locator(`[data-topic-id="${skill.id}"]`);
   await expect(card).toBeVisible();
-  if (expected === 0) {
+  if (cardExpected === 0) {
    await expect(card).toBeDisabled();
    expect(Number(await card.getAttribute('data-playable-count'))).toBe(0);
    return;
   }
-  expect(Number(await card.getAttribute('data-playable-count'))).toBe(expected);
+  expect(Number(await card.getAttribute('data-playable-count'))).toBe(cardExpected);
   await card.click();
   await page.getByRole('button', { name: '开始新游戏 →' }).click();
   const progress = page.getByRole('progressbar', { name: '训练进度' });
   await expect(progress).toBeVisible();
-  expect(Number(await progress.getAttribute('aria-valuemax'))).toBe(expected);
+  expect(Number(await progress.getAttribute('aria-valuemax'))).toBe(sessionExpected);
  });
 }
 
