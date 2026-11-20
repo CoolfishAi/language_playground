@@ -92,10 +92,12 @@ describe('deployment public asset inventory',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
   expect(report.summary).toMatchObject({publishedQuestions:208});
-  expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(172);
+  // 2026-11-18 课程侧补齐 194 条运行时 MP3 后，发布包运行时音频为 430 条（429 个题库 audioKey + common.encourage.v1）
+  expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(430);
   expect(report.runtime.some(file=>/\.(wav|zip)$|\/assets\/images\//i.test(file.src))).toBe(false);
   expect(report.runtime.filter(file=>/stg001-garden-/.test(file.src))).toHaveLength(4);
-  expect(report.excluded.filter(file=>file.reason==='original-audio')).toHaveLength(172);
+  // 2026-11-17 两批补齐后，原始交付 WAV 共 430 个（429 个题库 audioKey + common.encourage.v1）
+  expect(report.excluded.filter(file=>file.reason==='original-audio')).toHaveLength(430);
   expect(report.sources).toHaveLength(4); // M24：demo.json 移除后为 4 个清单来源
   expect(readFileSync('content/reviews/ledger.json')).toEqual(ledger);
  },20000);

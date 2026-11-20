@@ -20,7 +20,8 @@ it('binds all 31 delivered originals, converted files and measured transcripts t
   expect(delivery).toHaveLength(31);
   expect(batch.imported).toHaveLength(31);
   expect(verification.items).toHaveLength(31);
-  expect(Object.keys(published.manifest.audio)).toHaveLength(172);
+  // 2026-11-18 课程侧补齐 batch90 后，发布包登记全部 430 个音频键（429 个题库键 + common.encourage.v1）
+  expect(Object.keys(published.manifest.audio)).toHaveLength(430);
   expect(hash(readFileSync(batch.archive.file))).toBe(batch.archive.sha256);
   expect(hash(readFileSync(batch.voiceSelection))).toBe(batch.voiceSelectionSha256);
   for (const file of batch.deliveryManifests) expect(hash(readFileSync(file.file))).toBe(file.sha256);
