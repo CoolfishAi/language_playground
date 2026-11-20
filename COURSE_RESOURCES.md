@@ -1,6 +1,6 @@
 # 课程文案与图片音频资源对照
 
-当前正式题库共 208 道课程题目、300 个图片键、172 个音频键。共享资源按键去重统计，同一文件可供多题使用。
+当前正式题库共 208 道课程题目、300 个图片键、430 个音频键。共享资源按键去重统计，同一文件可供多题使用。
 
 供家长与内容维护者按题号查找完整文案和实际使用的素材。图片文件可点击查看，MP3可点击打开或下载；课程中的排序规则与参考表达仅供维护核对，开放表达不要求唯一答案。
 
@@ -4383,7 +4383,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到香蕉 | listen.L031.prompt.v1 | 待生成 | — |
+| 题干 | 请找到香蕉 | listen.L031.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L031.prompt.v1-6ac87ceaf4aa-v1.mp3) | 1.83秒 |
 
 #### 提示与其他训练文案
 
@@ -4429,7 +4429,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪个是大苹果？ | listen.L032.prompt.v1 | 待生成 | — |
+| 题干 | 哪个是大苹果？ | listen.L032.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L032.prompt.v1-08be4169ab00-v1.mp3) | 2.53秒 |
 
 #### 提示与其他训练文案
 
@@ -4475,7 +4475,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪个是红色的杯子？ | listen.L033.prompt.v1 | 待生成 | — |
+| 题干 | 哪个是红色的杯子？ | listen.L033.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L033.prompt.v1-96ca4aa3c2ba-v1.mp3) | 3.63秒 |
 
 #### 提示与其他训练文案
 
@@ -4521,7 +4521,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 小鸟在哪里？请找到小鸟在树上的那张图片。 | listen.L034.prompt.v1 | 待生成 | — |
+| 题干 | 小鸟在哪里？请找到小鸟在树上的那张图片。 | listen.L034.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L034.prompt.v1-5c859bb11853-v1.mp3) | 7.84秒 |
 
 #### 提示与其他训练文案
 
@@ -4567,7 +4567,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪张图片的球在椅子下面？ | listen.L035.prompt.v1 | 待生成 | — |
+| 题干 | 哪张图片的球在椅子下面？ | listen.L035.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L035.prompt.v1-19a010a5bb40-v1.mp3) | 4.83秒 |
 
 #### 提示与其他训练文案
 
@@ -4614,7 +4614,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到在喝水的小猫。 | listen.L036.prompt.v1 | 待生成 | — |
+| 题干 | 请找到在喝水的小猫。 | listen.L036.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L036.prompt.v1-0d9c4655f891-v1.mp3) | 3.11秒 |
 
 #### 提示与其他训练文案
 
@@ -4658,7 +4658,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把书放到桌上。 | listen.L037.prompt.v1 | 待生成 | — |
+| 题干 | 请把书放到桌上。 | listen.L037.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L037.prompt.v1-7b9e137f76ab-v1.mp3) | 2.33秒 |
 
 #### 提示与其他训练文案
 
@@ -4703,7 +4703,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 天冷了，出门之前要做什么？ | listen.L038.prompt.v1 | 待生成 | — |
+| 题干 | 天冷了，出门之前要做什么？ | listen.L038.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L038.prompt.v1-08ff9d26504b-v1.mp3) | 4.44秒 |
 
 #### 提示与其他训练文案
 
@@ -4748,7 +4748,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 在幼儿园想上厕所了，应该怎么做？ | listen.L039.prompt.v1 | 待生成 | — |
+| 题干 | 在幼儿园想上厕所了，应该怎么做？ | listen.L039.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L039.prompt.v1-955db00f894d-v1.mp3) | 4.62秒 |
 
 #### 提示与其他训练文案
 
@@ -4797,7 +4797,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先洗手，再吃苹果。 | listen.L040.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先洗手，再吃苹果。 | listen.L040.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L040.prompt.v1-597209fd9e92-v1.mp3) | 6.03秒 |
 
 #### 提示与其他训练文案
 
@@ -4842,7 +4842,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到小鱼。 | listen.L041.prompt.v1 | 待生成 | — |
+| 题干 | 请找到小鱼。 | listen.L041.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L041.prompt.v1-02bdba79732e-v1.mp3) | 1.60秒 |
 
 #### 提示与其他训练文案
 
@@ -4888,7 +4888,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到小鸟。 | listen.L042.prompt.v1 | 待生成 | — |
+| 题干 | 请找到小鸟。 | listen.L042.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L042.prompt.v1-c5b019c7549b-v1.mp3) | 1.97秒 |
 
 #### 提示与其他训练文案
 
@@ -4934,7 +4934,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到杯子。 | listen.L043.prompt.v1 | 待生成 | — |
+| 题干 | 请找到杯子。 | listen.L043.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L043.prompt.v1-88835b84b85d-v1.mp3) | 1.70秒 |
 
 #### 提示与其他训练文案
 
@@ -4980,7 +4980,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到黄色的球。 | listen.L044.prompt.v1 | 待生成 | — |
+| 题干 | 请找到黄色的球。 | listen.L044.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L044.prompt.v1-e9f5dda08a7f-v1.mp3) | 2.25秒 |
 
 #### 提示与其他训练文案
 
@@ -5026,7 +5026,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到最小的积木。 | listen.L045.prompt.v1 | 待生成 | — |
+| 题干 | 请找到最小的积木。 | listen.L045.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L045.prompt.v1-a622a0d85074-v1.mp3) | 2.27秒 |
 
 #### 提示与其他训练文案
 
@@ -5072,7 +5072,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 谁在跑步？请找到跑步的图片。 | listen.L046.prompt.v1 | 待生成 | — |
+| 题干 | 谁在跑步？请找到跑步的图片。 | listen.L046.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L046.prompt.v1-9871bda01b75-v1.mp3) | 4.73秒 |
 
 #### 提示与其他训练文案
 
@@ -5118,7 +5118,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 谁在画画？请找到画画的图片。 | listen.L047.prompt.v1 | 待生成 | — |
+| 题干 | 谁在画画？请找到画画的图片。 | listen.L047.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L047.prompt.v1-7907f577e68a-v1.mp3) | 5.15秒 |
 
 #### 提示与其他训练文案
 
@@ -5164,7 +5164,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 谁在洗脸？请找到洗脸的图片。 | listen.L048.prompt.v1 | 待生成 | — |
+| 题干 | 谁在洗脸？请找到洗脸的图片。 | listen.L048.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L048.prompt.v1-c5ffb70946af-v1.mp3) | 4.63秒 |
 
 #### 提示与其他训练文案
 
@@ -5210,7 +5210,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪张图片的书在桌子上面？ | listen.L049.prompt.v1 | 待生成 | — |
+| 题干 | 哪张图片的书在桌子上面？ | listen.L049.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L049.prompt.v1-30f79974a012-v1.mp3) | 3.01秒 |
 
 #### 提示与其他训练文案
 
@@ -5256,7 +5256,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪张图片的小熊在床上？ | listen.L050.prompt.v1 | 待生成 | — |
+| 题干 | 哪张图片的小熊在床上？ | listen.L050.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L050.prompt.v1-1d967b3ce52f-v1.mp3) | 2.76秒 |
 
 #### 提示与其他训练文案
 
@@ -5302,7 +5302,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪张图片的球在椅子下面？ | listen.L051.prompt.v1 | 待生成 | — |
+| 题干 | 哪张图片的球在椅子下面？ | listen.L051.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L051.prompt.v1-9983c433de69-v1.mp3) | 3.76秒 |
 
 #### 提示与其他训练文案
 
@@ -5348,7 +5348,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪个是大苹果？ | listen.L052.prompt.v1 | 待生成 | — |
+| 题干 | 哪个是大苹果？ | listen.L052.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L052.prompt.v1-3edadb87d2d3-v1.mp3) | 2.00秒 |
 
 #### 提示与其他训练文案
 
@@ -5394,7 +5394,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 地上洒了水，可以怎么办？请找到合适的图片。 | listen.L053.prompt.v1 | 待生成 | — |
+| 题干 | 地上洒了水，可以怎么办？请找到合适的图片。 | listen.L053.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L053.prompt.v1-cda15e9ec101-v1.mp3) | 6.41秒 |
 
 #### 提示与其他训练文案
 
@@ -5440,7 +5440,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 朋友摔倒了，你应该怎么做？请找到合适的图片。 | listen.L054.prompt.v1 | 待生成 | — |
+| 题干 | 朋友摔倒了，你应该怎么做？请找到合适的图片。 | listen.L054.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L054.prompt.v1-105a922d7243-v1.mp3) | 7.06秒 |
 
 #### 提示与其他训练文案
 
@@ -5486,7 +5486,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 想玩别人的玩具，应该怎么问？请找到合适的图片。 | listen.L055.prompt.v1 | 待生成 | — |
+| 题干 | 想玩别人的玩具，应该怎么问？请找到合适的图片。 | listen.L055.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L055.prompt.v1-f579421ef1ab-v1.mp3) | 7.30秒 |
 
 #### 提示与其他训练文案
 
@@ -5532,7 +5532,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 在超市和爸爸妈妈走散了，应该怎么办？请找到安全的图片。 | listen.L056.prompt.v1 | 待生成 | — |
+| 题干 | 在超市和爸爸妈妈走散了，应该怎么办？请找到安全的图片。 | listen.L056.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L056.prompt.v1-adaf6755d53a-v1.mp3) | 8.75秒 |
 
 #### 提示与其他训练文案
 
@@ -5576,7 +5576,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把小熊放到椅子上。 | listen.L057.prompt.v1 | 待生成 | — |
+| 题干 | 请把小熊放到椅子上。 | listen.L057.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L057.prompt.v1-983179df2cb9-v1.mp3) | 2.75秒 |
 
 #### 提示与其他训练文案
 
@@ -5619,7 +5619,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把红色积木放进盒子里。 | listen.L058.prompt.v1 | 待生成 | — |
+| 题干 | 请把红色积木放进盒子里。 | listen.L058.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L058.prompt.v1-7308f0e19364-v1.mp3) | 3.51秒 |
 
 #### 提示与其他训练文案
 
@@ -5662,7 +5662,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把球捡起来，放到桌上。 | listen.L059.prompt.v1 | 待生成 | — |
+| 题干 | 请把球捡起来，放到桌上。 | listen.L059.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L059.prompt.v1-bcbe99bd4360-v1.mp3) | 3.09秒 |
 
 #### 提示与其他训练文案
 
@@ -5710,7 +5710,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先洗手，再擦干手。 | listen.L060.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先洗手，再擦干手。 | listen.L060.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L060.prompt.v1-cb19b328d8ac-v1.mp3) | 5.73秒 |
 
 #### 提示与其他训练文案
 
@@ -5759,7 +5759,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先穿鞋，再出门。 | listen.L061.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先穿鞋，再出门。 | listen.L061.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L061.prompt.v1-f7d8f90a76af-v1.mp3) | 5.55秒 |
 
 #### 提示与其他训练文案
 
@@ -5808,7 +5808,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先拿起红积木，再把红积木放进盒子。 | listen.L062.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先拿起红积木，再把红积木放进盒子。 | listen.L062.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L062.prompt.v1-739baee7c01e-v1.mp3) | 7.82秒 |
 
 #### 提示与其他训练文案
 
@@ -5857,7 +5857,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先把书放到桌上，再拿起球。 | listen.L063.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先把书放到桌上，再拿起球。 | listen.L063.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L063.prompt.v1-0c8a0ef7da45-v1.mp3) | 6.58秒 |
 
 #### 提示与其他训练文案
 
@@ -5906,7 +5906,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 哪组图片和我说的一样？先给小猫倒水，再把水碗放到地上。 | listen.L064.prompt.v1 | 待生成 | — |
+| 题干 | 哪组图片和我说的一样？先给小猫倒水，再把水碗放到地上。 | listen.L064.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L064.prompt.v1-2d5f4ac69b4d-v1.mp3) | 7.73秒 |
 
 #### 提示与其他训练文案
 
@@ -5952,7 +5952,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到香蕉。 | listen.L065.prompt.v1 | 待生成 | — |
+| 题干 | 请找到香蕉。 | listen.L065.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L065.prompt.v1-44b0b869e841-v1.mp3) | 2.26秒 |
 
 #### 提示与其他训练文案
 
@@ -5998,7 +5998,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请找到红色的球。 | listen.L066.prompt.v1 | 待生成 | — |
+| 题干 | 请找到红色的球。 | listen.L066.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L066.prompt.v1-a7f4a3c5a252-v1.mp3) | 1.96秒 |
 
 #### 提示与其他训练文案
 
@@ -6044,7 +6044,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 谁在睡觉？请找到睡觉的图片。 | listen.L067.prompt.v1 | 待生成 | — |
+| 题干 | 谁在睡觉？请找到睡觉的图片。 | listen.L067.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L067.prompt.v1-8642a19ed828-v1.mp3) | 4.91秒 |
 
 #### 提示与其他训练文案
 
@@ -6090,7 +6090,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 太阳很大的时候，带什么可以遮阳？请找到合适的图片。 | listen.L068.prompt.v1 | 待生成 | — |
+| 题干 | 太阳很大的时候，带什么可以遮阳？请找到合适的图片。 | listen.L068.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L068.prompt.v1-1a0677bfef31-v1.mp3) | 7.82秒 |
 
 #### 提示与其他训练文案
 
@@ -6136,7 +6136,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 在幼儿园想上厕所了，应该怎么做？请找到合适的图片。 | listen.L069.prompt.v1 | 待生成 | — |
+| 题干 | 在幼儿园想上厕所了，应该怎么做？请找到合适的图片。 | listen.L069.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L069.prompt.v1-b62abc51ad3c-v1.mp3) | 7.71秒 |
 
 #### 提示与其他训练文案
 
@@ -6180,7 +6180,7 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把书合上，放放好。 | listen.L070.prompt.v1 | 待生成 | — |
+| 题干 | 请把书合上，放放好。 | listen.L070.prompt.v1 | [试听MP3](./public/assets/demo-audio/listen.L070.prompt.v1-a5cdd8f3ce8d-v1.mp3) | 3.44秒 |
 
 #### 提示与其他训练文案
 
@@ -6223,9 +6223,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小狗在做什么？ | speak.S025.prompt.v1 | 待生成 | — |
-| 追问1 | 小狗在哪里玩球？ | speak.S025.followup1.v1 | 待生成 | — |
-| 追问2 | 它看起来开心吗？为什么这样想？ | speak.S025.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小狗在做什么？ | speak.S025.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S025.prompt.v1-150cefa90e78-v1.mp3) | 5.04秒 |
+| 追问1 | 小狗在哪里玩球？ | speak.S025.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S025.followup1.v1-f4f9d2f6799e-v1.mp3) | 3.53秒 |
+| 追问2 | 它看起来开心吗？为什么这样想？ | speak.S025.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S025.followup2.v1-4056903ae75f-v1.mp3) | 4.44秒 |
 
 #### 提示与其他训练文案
 
@@ -6270,9 +6270,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，妈妈在厨房做什么？ | speak.S026.prompt.v1 | 待生成 | — |
-| 追问1 | 锅里可能在做什么好吃的？ | speak.S026.followup1.v1 | 待生成 | — |
-| 追问2 | 你能帮妈妈做什么小事？ | speak.S026.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，妈妈在厨房做什么？ | speak.S026.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S026.prompt.v1-eeeb4edad6f0-v1.mp3) | 5.33秒 |
+| 追问1 | 锅里可能在做什么好吃的？ | speak.S026.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S026.followup1.v1-defe55e7a4c2-v1.mp3) | 4.13秒 |
+| 追问2 | 你能帮妈妈做什么小事？ | speak.S026.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S026.followup2.v1-3145dd5fe72c-v1.mp3) | 4.13秒 |
 
 #### 提示与其他训练文案
 
@@ -6317,9 +6317,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小猫在喝水。 | speak.S027.prompt.v1 | 待生成 | — |
-| 追问1 | 小猫在哪里喝水？ | speak.S027.followup1.v1 | 待生成 | — |
-| 追问2 | 它什么时候可能口渴？ | speak.S027.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小猫在喝水。 | speak.S027.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S027.prompt.v1-d68df1fb97df-v1.mp3) | 5.54秒 |
+| 追问1 | 小猫在哪里喝水？ | speak.S027.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S027.followup1.v1-0d9a910a8957-v1.mp3) | 2.82秒 |
+| 追问2 | 它什么时候可能口渴？ | speak.S027.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S027.followup2.v1-acd6a1f2a964-v1.mp3) | 3.24秒 |
 
 #### 提示与其他训练文案
 
@@ -6365,9 +6365,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小朋友搭积木。 | speak.S028.prompt.v1 | 待生成 | — |
-| 追问1 | 他们在搭什么？ | speak.S028.followup1.v1 | 待生成 | — |
-| 追问2 | 积木倒了可以怎么办？ | speak.S028.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小朋友搭积木。 | speak.S028.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S028.prompt.v1-2bc970611af3-v1.mp3) | 5.04秒 |
+| 追问1 | 他们在搭什么？ | speak.S028.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S028.followup1.v1-8397019c3bd8-v1.mp3) | 2.53秒 |
+| 追问2 | 积木倒了可以怎么办？ | speak.S028.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S028.followup2.v1-3ef805b66007-v1.mp3) | 3.03秒 |
 
 #### 提示与其他训练文案
 
@@ -6413,9 +6413,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 你最喜欢吃什么水果？为什么？ | speak.S029.prompt.v1 | 待生成 | — |
-| 追问1 | 它是什么味道的？ | speak.S029.followup1.v1 | 待生成 | — |
-| 追问2 | 你上次吃它是什么时候？ | speak.S029.followup2.v1 | 待生成 | — |
+| 题干 | 你最喜欢吃什么水果？为什么？ | speak.S029.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S029.prompt.v1-9c2b26813d60-v1.mp3) | 3.94秒 |
+| 追问1 | 它是什么味道的？ | speak.S029.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S029.followup1.v1-f679dd1b5869-v1.mp3) | 3.03秒 |
+| 追问2 | 你上次吃它是什么时候？ | speak.S029.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S029.followup2.v1-c150ea962451-v1.mp3) | 4.05秒 |
 
 #### 提示与其他训练文案
 
@@ -6459,9 +6459,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 周末你做了什么？讲给爸爸妈妈听听。 | speak.S030.prompt.v1 | 待生成 | — |
-| 追问1 | 和谁一起去的？ | speak.S030.followup1.v1 | 待生成 | — |
-| 追问2 | 你最喜欢哪个部分？ | speak.S030.followup2.v1 | 待生成 | — |
+| 题干 | 周末你做了什么？讲给爸爸妈妈听听。 | speak.S030.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S030.prompt.v1-f9282356af7b-v1.mp3) | 6.35秒 |
+| 追问1 | 和谁一起去的？ | speak.S030.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S030.followup1.v1-9e652b3350f7-v1.mp3) | 2.74秒 |
+| 追问2 | 你最喜欢哪个部分？ | speak.S030.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S030.followup2.v1-9a8fb685dfad-v1.mp3) | 2.82秒 |
 
 #### 提示与其他训练文案
 
@@ -6506,11 +6506,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：收到礼物时说什么。 | speak.S031.prompt.v1 | 待生成 | — |
-| 追问1 | 打开后你可以说什么？ | speak.S031.followup1.v1 | 待生成 | — |
-| 追问2 | 想谢对方的时候怎么说？ | speak.S031.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 朋友送了你一份礼物。 | speak.S031.turn1.v1 | 待生成 | — |
-| 对话第3回合（系统） | 你打开礼物，里面是你喜欢的小汽车。 | speak.S031.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：收到礼物时说什么。 | speak.S031.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S031.prompt.v1-26200337047e-v1.mp3) | 4.83秒 |
+| 追问1 | 打开后你可以说什么？ | speak.S031.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S031.followup1.v1-734eb0ecb2ee-v1.mp3) | 3.81秒 |
+| 追问2 | 想谢对方的时候怎么说？ | speak.S031.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S031.followup2.v1-d551d1d0cd8f-v1.mp3) | 3.63秒 |
+| 对话第1回合（系统） | 朋友送了你一份礼物。 | speak.S031.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S031.turn1.v1-0edcf4ec86e9-v1.mp3) | 3.53秒 |
+| 对话第3回合（系统） | 你打开礼物，里面是你喜欢的小汽车。 | speak.S031.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S031.turn3.v1-abf78625625c-v1.mp3) | 5.04秒 |
 
 #### 提示与其他训练文案
 
@@ -6558,11 +6558,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：想上厕所怎么告诉老师。 | speak.S032.prompt.v1 | 待生成 | — |
-| 追问1 | 如果老师正在帮别的小朋友，你可以怎么办？ | speak.S032.followup1.v1 | 待生成 | — |
-| 追问2 | 上完厕所后记得做什么？ | speak.S032.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 上课的时候，你想上厕所了。 | speak.S032.turn1.v1 | 待生成 | — |
-| 对话第3回合（系统） | 老师点点头，让你快去快回。 | speak.S032.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：想上厕所怎么告诉老师。 | speak.S032.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S032.prompt.v1-3dad2630b54a-v1.mp3) | 6.03秒 |
+| 追问1 | 如果老师正在帮别的小朋友，你可以怎么办？ | speak.S032.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S032.followup1.v1-20283ef71a0c-v1.mp3) | 7.03秒 |
+| 追问2 | 上完厕所后记得做什么？ | speak.S032.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S032.followup2.v1-1496cc353eab-v1.mp3) | 4.05秒 |
+| 对话第1回合（系统） | 上课的时候，你想上厕所了。 | speak.S032.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S032.turn1.v1-99cb9bf355cf-v1.mp3) | 4.23秒 |
+| 对话第3回合（系统） | 老师点点头，让你快去快回。 | speak.S032.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S032.turn3.v1-5b5ae46ec7e8-v1.mp3) | 4.05秒 |
 
 #### 提示与其他训练文案
 
@@ -6610,9 +6610,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 积木塔倒了，为什么会倒？可以怎么办？ | speak.S033.prompt.v1 | 待生成 | — |
-| 追问1 | 这次为什么倒了？ | speak.S033.followup1.v1 | 待生成 | — |
-| 追问2 | 下次怎么搭会更稳？ | speak.S033.followup2.v1 | 待生成 | — |
+| 题干 | 积木塔倒了，为什么会倒？可以怎么办？ | speak.S033.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S033.prompt.v1-0b3bebf67a89-v1.mp3) | 7.03秒 |
+| 追问1 | 这次为什么倒了？ | speak.S033.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S033.followup1.v1-bb485dc37f49-v1.mp3) | 2.33秒 |
+| 追问2 | 下次怎么搭会更稳？ | speak.S033.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S033.followup2.v1-3ad0f3452e82-v1.mp3) | 3.03秒 |
 
 #### 提示与其他训练文案
 
@@ -6656,9 +6656,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 今天最开心的事是什么？为什么开心？ | speak.S034.prompt.v1 | 待生成 | — |
-| 追问1 | 为什么这件事让你开心？ | speak.S034.followup1.v1 | 待生成 | — |
-| 追问2 | 明天还想做什么？ | speak.S034.followup2.v1 | 待生成 | — |
+| 题干 | 今天最开心的事是什么？为什么开心？ | speak.S034.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S034.prompt.v1-6ea934e873e9-v1.mp3) | 6.61秒 |
+| 追问1 | 为什么这件事让你开心？ | speak.S034.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S034.followup1.v1-162e1d8c0a38-v1.mp3) | 3.74秒 |
+| 追问2 | 明天还想做什么？ | speak.S034.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S034.followup2.v1-d5076458940f-v1.mp3) | 3.03秒 |
 
 #### 提示与其他训练文案
 
@@ -6703,9 +6703,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小猫在做什么？ | speak.S035.prompt.v1 | 待生成 | — |
-| 追问1 | 小猫在哪里睡觉？ | speak.S035.followup1.v1 | 待生成 | — |
-| 追问2 | 它睡得香不香？怎么看出来的？ | speak.S035.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小猫在做什么？ | speak.S035.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S035.prompt.v1-672a8c805ca2-v1.mp3) | 4.84秒 |
+| 追问1 | 小猫在哪里睡觉？ | speak.S035.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S035.followup1.v1-c9578b7a09c4-v1.mp3) | 2.28秒 |
+| 追问2 | 它睡得香不香？怎么看出来的？ | speak.S035.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S035.followup2.v1-35e32e2242b6-v1.mp3) | 4.05秒 |
 
 #### 提示与其他训练文案
 
@@ -6750,9 +6750,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小朋友在做什么？ | speak.S036.prompt.v1 | 待生成 | — |
-| 追问1 | 她在哪里跳绳？ | speak.S036.followup1.v1 | 待生成 | — |
-| 追问2 | 她跳得怎么样？ | speak.S036.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小朋友在做什么？ | speak.S036.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S036.prompt.v1-00fcacb5885d-v1.mp3) | 5.24秒 |
+| 追问1 | 她在哪里跳绳？ | speak.S036.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S036.followup1.v1-23951d1ca77b-v1.mp3) | 1.75秒 |
+| 追问2 | 她跳得怎么样？ | speak.S036.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S036.followup2.v1-61b4ad8c7d3e-v1.mp3) | 1.96秒 |
 
 #### 提示与其他训练文案
 
@@ -6797,9 +6797,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说妈妈在做什么？ | speak.S037.prompt.v1 | 待生成 | — |
-| 追问1 | 妈妈在厨房做什么？ | speak.S037.followup1.v1 | 待生成 | — |
-| 追问2 | 你平时会帮妈妈做什么？ | speak.S037.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说妈妈在做什么？ | speak.S037.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S037.prompt.v1-dc53b00c4c71-v1.mp3) | 4.27秒 |
+| 追问1 | 妈妈在厨房做什么？ | speak.S037.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S037.followup1.v1-4b9e5f1a1eb4-v1.mp3) | 2.49秒 |
+| 追问2 | 你平时会帮妈妈做什么？ | speak.S037.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S037.followup2.v1-3cb3219ed30c-v1.mp3) | 3.29秒 |
 
 #### 提示与其他训练文案
 
@@ -6844,9 +6844,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小朋友在做什么？ | speak.S038.prompt.v1 | 待生成 | — |
-| 追问1 | 他在吃什么水果？ | speak.S038.followup1.v1 | 待生成 | — |
-| 追问2 | 苹果是什么味道的？ | speak.S038.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小朋友在做什么？ | speak.S038.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S038.prompt.v1-7f9f74c553bf-v1.mp3) | 4.26秒 |
+| 追问1 | 他在吃什么水果？ | speak.S038.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S038.followup1.v1-a694f844f1a8-v1.mp3) | 1.80秒 |
+| 追问2 | 苹果是什么味道的？ | speak.S038.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S038.followup2.v1-8481ab4441f4-v1.mp3) | 1.87秒 |
 
 #### 提示与其他训练文案
 
@@ -6891,9 +6891,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小女孩在做什么？ | speak.S039.prompt.v1 | 待生成 | — |
-| 追问1 | 她在画什么？ | speak.S039.followup1.v1 | 待生成 | — |
-| 追问2 | 你喜欢画画吗？ | speak.S039.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小女孩在做什么？ | speak.S039.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S039.prompt.v1-b031714f7d24-v1.mp3) | 4.75秒 |
+| 追问1 | 她在画什么？ | speak.S039.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S039.followup1.v1-c536ae464d2a-v1.mp3) | 1.48秒 |
+| 追问2 | 你喜欢画画吗？ | speak.S039.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S039.followup2.v1-68a46b463f24-v1.mp3) | 1.65秒 |
 
 #### 提示与其他训练文案
 
@@ -6938,9 +6938,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小狗在跑。 | speak.S040.prompt.v1 | 待生成 | — |
-| 追问1 | 小狗在哪里跑？ | speak.S040.followup1.v1 | 待生成 | — |
-| 追问2 | 它跑得开心吗？ | speak.S040.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小狗在跑。 | speak.S040.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S040.prompt.v1-e800acd3c88d-v1.mp3) | 5.24秒 |
+| 追问1 | 小狗在哪里跑？ | speak.S040.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S040.followup1.v1-928a8b183dac-v1.mp3) | 2.03秒 |
+| 追问2 | 它跑得开心吗？ | speak.S040.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S040.followup2.v1-b2fa53ac25d3-v1.mp3) | 1.63秒 |
 
 #### 提示与其他训练文案
 
@@ -6986,9 +6986,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小朋友在搭积木。 | speak.S041.prompt.v1 | 待生成 | — |
-| 追问1 | 他和谁一起搭？ | speak.S041.followup1.v1 | 待生成 | — |
-| 追问2 | 他们搭成了什么？ | speak.S041.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小朋友在搭积木。 | speak.S041.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S041.prompt.v1-95938a2ffcb2-v1.mp3) | 5.75秒 |
+| 追问1 | 他和谁一起搭？ | speak.S041.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S041.followup1.v1-279a9af04a67-v1.mp3) | 2.25秒 |
+| 追问2 | 他们搭成了什么？ | speak.S041.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S041.followup2.v1-471fdd75bbdb-v1.mp3) | 2.26秒 |
 
 #### 提示与其他训练文案
 
@@ -7034,9 +7034,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小朋友在吃苹果。 | speak.S042.prompt.v1 | 待生成 | — |
-| 追问1 | 他在哪里吃苹果？ | speak.S042.followup1.v1 | 待生成 | — |
-| 追问2 | 苹果好吃吗？ | speak.S042.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小朋友在吃苹果。 | speak.S042.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S042.prompt.v1-01e4afa3f77d-v1.mp3) | 4.57秒 |
+| 追问1 | 他在哪里吃苹果？ | speak.S042.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S042.followup1.v1-3f52442b5f1e-v1.mp3) | 2.18秒 |
+| 追问2 | 苹果好吃吗？ | speak.S042.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S042.followup2.v1-53fcff3008fb-v1.mp3) | 1.76秒 |
 
 #### 提示与其他训练文案
 
@@ -7082,9 +7082,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小朋友在洗手。 | speak.S043.prompt.v1 | 待生成 | — |
-| 追问1 | 在哪里洗手？ | speak.S043.followup1.v1 | 待生成 | — |
-| 追问2 | 洗完手要做什么？ | speak.S043.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小朋友在洗手。 | speak.S043.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S043.prompt.v1-fcef203db843-v1.mp3) | 5.25秒 |
+| 追问1 | 在哪里洗手？ | speak.S043.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S043.followup1.v1-43c4ff3a1ed1-v1.mp3) | 1.41秒 |
+| 追问2 | 洗完手要做什么？ | speak.S043.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S043.followup2.v1-15b74ea98e25-v1.mp3) | 2.23秒 |
 
 #### 提示与其他训练文案
 
@@ -7130,9 +7130,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 把这句话说长一点：小朋友在画画。 | speak.S044.prompt.v1 | 待生成 | — |
-| 追问1 | 他用什么画？ | speak.S044.followup1.v1 | 待生成 | — |
-| 追问2 | 画的是什么？ | speak.S044.followup2.v1 | 待生成 | — |
+| 题干 | 把这句话说长一点：小朋友在画画。 | speak.S044.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S044.prompt.v1-147872f42e14-v1.mp3) | 5.24秒 |
+| 追问1 | 他用什么画？ | speak.S044.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S044.followup1.v1-94716b8e13cb-v1.mp3) | 1.34秒 |
+| 追问2 | 画的是什么？ | speak.S044.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S044.followup2.v1-a61d06caad48-v1.mp3) | 1.52秒 |
 
 #### 提示与其他训练文案
 
@@ -7178,9 +7178,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 你喜欢什么玩具？为什么？ | speak.S045.prompt.v1 | 待生成 | — |
-| 追问1 | 这个玩具怎么玩？ | speak.S045.followup1.v1 | 待生成 | — |
-| 追问2 | 你上次玩它是什么时候？ | speak.S045.followup2.v1 | 待生成 | — |
+| 题干 | 你喜欢什么玩具？为什么？ | speak.S045.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S045.prompt.v1-4230248f5793-v1.mp3) | 3.51秒 |
+| 追问1 | 这个玩具怎么玩？ | speak.S045.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S045.followup1.v1-0f7e4e79a30f-v1.mp3) | 1.97秒 |
+| 追问2 | 你上次玩它是什么时候？ | speak.S045.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S045.followup2.v1-ebeb67d45c95-v1.mp3) | 2.54秒 |
 
 #### 提示与其他训练文案
 
@@ -7225,9 +7225,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 讲讲你今天做了什么？ | speak.S046.prompt.v1 | 待生成 | — |
-| 追问1 | 今天早上做了什么？ | speak.S046.followup1.v1 | 待生成 | — |
-| 追问2 | 今天最开心的是什么？ | speak.S046.followup2.v1 | 待生成 | — |
+| 题干 | 讲讲你今天做了什么？ | speak.S046.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S046.prompt.v1-e6f6f36150e2-v1.mp3) | 2.26秒 |
+| 追问1 | 今天早上做了什么？ | speak.S046.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S046.followup1.v1-f3fa2364f1b6-v1.mp3) | 2.34秒 |
+| 追问2 | 今天最开心的是什么？ | speak.S046.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S046.followup2.v1-716e2f7032d7-v1.mp3) | 3.00秒 |
 
 #### 提示与其他训练文案
 
@@ -7272,9 +7272,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 周末你去了哪里？做了什么？ | speak.S047.prompt.v1 | 待生成 | — |
-| 追问1 | 和谁一起去的？ | speak.S047.followup1.v1 | 待生成 | — |
-| 追问2 | 那里好不好玩？ | speak.S047.followup2.v1 | 待生成 | — |
+| 题干 | 周末你去了哪里？做了什么？ | speak.S047.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S047.prompt.v1-71f77137f987-v1.mp3) | 3.55秒 |
+| 追问1 | 和谁一起去的？ | speak.S047.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S047.followup1.v1-2f6030c58d95-v1.mp3) | 2.03秒 |
+| 追问2 | 那里好不好玩？ | speak.S047.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S047.followup2.v1-c978ae873794-v1.mp3) | 1.75秒 |
 
 #### 提示与其他训练文案
 
@@ -7319,9 +7319,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 你喜欢和小伙伴玩什么？为什么？ | speak.S048.prompt.v1 | 待生成 | — |
-| 追问1 | 你们怎么玩？ | speak.S048.followup1.v1 | 待生成 | — |
-| 追问2 | 玩的时候开心吗？ | speak.S048.followup2.v1 | 待生成 | — |
+| 题干 | 你喜欢和小伙伴玩什么？为什么？ | speak.S048.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S048.prompt.v1-f87dc4421af9-v1.mp3) | 5.39秒 |
+| 追问1 | 你们怎么玩？ | speak.S048.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S048.followup1.v1-1b44f20603a1-v1.mp3) | 1.33秒 |
+| 追问2 | 玩的时候开心吗？ | speak.S048.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S048.followup2.v1-8cd09f43fffe-v1.mp3) | 2.44秒 |
 
 #### 提示与其他训练文案
 
@@ -7366,9 +7366,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 为什么吃饭前要洗手？ | speak.S049.prompt.v1 | 待生成 | — |
-| 追问1 | 手上有细菌会怎样？ | speak.S049.followup1.v1 | 待生成 | — |
-| 追问2 | 什么时候还要洗手？ | speak.S049.followup2.v1 | 待生成 | — |
+| 题干 | 为什么吃饭前要洗手？ | speak.S049.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S049.prompt.v1-e09706efd467-v1.mp3) | 3.24秒 |
+| 追问1 | 手上有细菌会怎样？ | speak.S049.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S049.followup1.v1-5147584e8220-v1.mp3) | 2.24秒 |
+| 追问2 | 什么时候还要洗手？ | speak.S049.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S049.followup2.v1-77e53904013d-v1.mp3) | 3.74秒 |
 
 #### 提示与其他训练文案
 
@@ -7413,9 +7413,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 为什么下雨的时候要打伞？ | speak.S050.prompt.v1 | 待生成 | — |
-| 追问1 | 淋湿了会怎么样？ | speak.S050.followup1.v1 | 待生成 | — |
-| 追问2 | 除了打伞还能怎么办？ | speak.S050.followup2.v1 | 待生成 | — |
+| 题干 | 为什么下雨的时候要打伞？ | speak.S050.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S050.prompt.v1-65e46bd8a368-v1.mp3) | 3.44秒 |
+| 追问1 | 淋湿了会怎么样？ | speak.S050.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S050.followup1.v1-8ef25cd5ed9b-v1.mp3) | 2.48秒 |
+| 追问2 | 除了打伞还能怎么办？ | speak.S050.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S050.followup2.v1-8c8956e32ad9-v1.mp3) | 2.76秒 |
 
 #### 提示与其他训练文案
 
@@ -7460,9 +7460,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 你最喜欢的玩具找不到了，可以怎么办？ | speak.S051.prompt.v1 | 待生成 | — |
-| 追问1 | 你会去哪里找？ | speak.S051.followup1.v1 | 待生成 | — |
-| 追问2 | 找不到可以怎么办？ | speak.S051.followup2.v1 | 待生成 | — |
+| 题干 | 你最喜欢的玩具找不到了，可以怎么办？ | speak.S051.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S051.prompt.v1-af0f56f584c5-v1.mp3) | 4.07秒 |
+| 追问1 | 你会去哪里找？ | speak.S051.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S051.followup1.v1-d6465a7e3f77-v1.mp3) | 1.56秒 |
+| 追问2 | 找不到可以怎么办？ | speak.S051.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S051.followup2.v1-ad840ff420be-v1.mp3) | 1.89秒 |
 
 #### 提示与其他训练文案
 
@@ -7507,9 +7507,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 你和好朋友都想玩同一个玩具，可以怎么办？ | speak.S052.prompt.v1 | 待生成 | — |
-| 追问1 | 轮流玩怎么安排？ | speak.S052.followup1.v1 | 待生成 | — |
-| 追问2 | 抢玩具会发生什么？ | speak.S052.followup2.v1 | 待生成 | — |
+| 题干 | 你和好朋友都想玩同一个玩具，可以怎么办？ | speak.S052.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S052.prompt.v1-c0e2ea168e6f-v1.mp3) | 5.79秒 |
+| 追问1 | 轮流玩怎么安排？ | speak.S052.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S052.followup1.v1-8a5d3559b73d-v1.mp3) | 2.24秒 |
+| 追问2 | 抢玩具会发生什么？ | speak.S052.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S052.followup2.v1-1842eb32be96-v1.mp3) | 3.30秒 |
 
 #### 提示与其他训练文案
 
@@ -7554,11 +7554,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：想借别人的玩具时怎么说。 | speak.S053.prompt.v1 | 待生成 | — |
-| 追问1 | 借之前要先说什么？ | speak.S053.followup1.v1 | 待生成 | — |
-| 追问2 | 玩完要怎么做？ | speak.S053.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 你想玩同伴手里的小汽车。 | speak.S053.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 同伴说：好呀，不过要小心一点哦。 | speak.S053.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：想借别人的玩具时怎么说。 | speak.S053.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S053.prompt.v1-1a379863302b-v1.mp3) | 6.24秒 |
+| 追问1 | 借之前要先说什么？ | speak.S053.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S053.followup1.v1-513187cafef2-v1.mp3) | 2.34秒 |
+| 追问2 | 玩完要怎么做？ | speak.S053.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S053.followup2.v1-6e7d1c69350f-v1.mp3) | 2.70秒 |
+| 对话第1回合（系统） | 你想玩同伴手里的小汽车。 | speak.S053.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S053.turn1.v1-8d11473cb00f-v1.mp3) | 3.74秒 |
+| 对话第3回合（家长） | 同伴说：好呀，不过要小心一点哦。 | speak.S053.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S053.turn3.v1-7b3b3f8682c1-v1.mp3) | 5.59秒 |
 
 #### 提示与其他训练文案
 
@@ -7607,11 +7607,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：想加入别人的游戏时怎么说。 | speak.S054.prompt.v1 | 待生成 | — |
-| 追问1 | 加入前要怎么说？ | speak.S054.followup1.v1 | 待生成 | — |
-| 追问2 | 一起玩时要注意什么？ | speak.S054.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 两个小朋友正在一起搭积木，你也想玩。 | speak.S054.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 小朋友说：好呀，你来搭这一边吧。 | speak.S054.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：想加入别人的游戏时怎么说。 | speak.S054.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S054.prompt.v1-639c9884bebf-v1.mp3) | 6.08秒 |
+| 追问1 | 加入前要怎么说？ | speak.S054.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S054.followup1.v1-9b86c84774de-v1.mp3) | 2.04秒 |
+| 追问2 | 一起玩时要注意什么？ | speak.S054.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S054.followup2.v1-c4424ea2d1de-v1.mp3) | 3.11秒 |
+| 对话第1回合（系统） | 两个小朋友正在一起搭积木，你也想玩。 | speak.S054.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S054.turn1.v1-71d5c8ae2377-v1.mp3) | 5.05秒 |
+| 对话第3回合（家长） | 小朋友说：好呀，你来搭这一边吧。 | speak.S054.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S054.turn3.v1-0d3f64675695-v1.mp3) | 3.91秒 |
 
 #### 提示与其他训练文案
 
@@ -7660,11 +7660,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：朋友难过时说什么。 | speak.S055.prompt.v1 | 待生成 | — |
-| 追问1 | 你可以先问什么？ | speak.S055.followup1.v1 | 待生成 | — |
-| 追问2 | 朋友不想说怎么办？ | speak.S055.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 你的朋友低着头，看起来很难过。 | speak.S055.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 朋友说：我的画纸破了，有点难过。 | speak.S055.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：朋友难过时说什么。 | speak.S055.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S055.prompt.v1-a2444d37db25-v1.mp3) | 5.31秒 |
+| 追问1 | 你可以先问什么？ | speak.S055.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S055.followup1.v1-ffe56b446b95-v1.mp3) | 1.64秒 |
+| 追问2 | 朋友不想说怎么办？ | speak.S055.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S055.followup2.v1-f899ec53557e-v1.mp3) | 2.04秒 |
+| 对话第1回合（系统） | 你的朋友低着头，看起来很难过。 | speak.S055.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S055.turn1.v1-88b98795dd01-v1.mp3) | 4.45秒 |
+| 对话第3回合（家长） | 朋友说：我的画纸破了，有点难过。 | speak.S055.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S055.turn3.v1-05783f92ce95-v1.mp3) | 4.29秒 |
 
 #### 提示与其他训练文案
 
@@ -7713,11 +7713,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：朋友摔倒了怎么说、怎么做。 | speak.S056.prompt.v1 | 待生成 | — |
-| 追问1 | 你先问什么？ | speak.S056.followup1.v1 | 待生成 | — |
-| 追问2 | 为什么要叫老师？ | speak.S056.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 你的朋友跑着跑着摔倒了。 | speak.S056.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 朋友说：我的膝盖有点疼。 | speak.S056.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：朋友摔倒了怎么说、怎么做。 | speak.S056.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S056.prompt.v1-6a18e1cb7d79-v1.mp3) | 6.80秒 |
+| 追问1 | 你先问什么？ | speak.S056.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S056.followup1.v1-b45a66cf2d21-v1.mp3) | 1.52秒 |
+| 追问2 | 为什么要叫老师？ | speak.S056.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S056.followup2.v1-3a68b2a209f1-v1.mp3) | 2.90秒 |
+| 对话第1回合（系统） | 你的朋友跑着跑着摔倒了。 | speak.S056.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S056.turn1.v1-fa074ddec2b0-v1.mp3) | 3.25秒 |
+| 对话第3回合（家长） | 朋友说：我的膝盖有点疼。 | speak.S056.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S056.turn3.v1-73da97d8d920-v1.mp3) | 2.76秒 |
 
 #### 提示与其他训练文案
 
@@ -7766,11 +7766,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：大家都要玩，排队等待时怎么说。 | speak.S057.prompt.v1 | 待生成 | — |
-| 追问1 | 等待的时候可以做什么？ | speak.S057.followup1.v1 | 待生成 | — |
-| 追问2 | 插队好不好？ | speak.S057.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 滑梯前排了好长的队，你也想玩。 | speak.S057.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 前面的人说：快轮到你啦。 | speak.S057.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：大家都要玩，排队等待时怎么说。 | speak.S057.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S057.prompt.v1-4037514c8b04-v1.mp3) | 5.71秒 |
+| 追问1 | 等待的时候可以做什么？ | speak.S057.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S057.followup1.v1-1bc104ebb62d-v1.mp3) | 2.96秒 |
+| 追问2 | 插队好不好？ | speak.S057.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S057.followup2.v1-51e348118134-v1.mp3) | 1.28秒 |
+| 对话第1回合（系统） | 滑梯前排了好长的队，你也想玩。 | speak.S057.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S057.turn1.v1-7f637c454976-v1.mp3) | 4.99秒 |
+| 对话第3回合（家长） | 前面的人说：快轮到你啦。 | speak.S057.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S057.turn3.v1-b8a2ed401f72-v1.mp3) | 3.77秒 |
 
 #### 提示与其他训练文案
 
@@ -7819,11 +7819,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：没听懂别人的话时怎么说。 | speak.S058.prompt.v1 | 待生成 | — |
-| 追问1 | 怎么说比较有礼貌？ | speak.S058.followup1.v1 | 待生成 | — |
-| 追问2 | 听懂了可以怎么回应？ | speak.S058.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 老师刚说了一件事，你没太听清楚。 | speak.S058.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 老师又慢慢说了一遍。 | speak.S058.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：没听懂别人的话时怎么说。 | speak.S058.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S058.prompt.v1-dc9baeac96f2-v1.mp3) | 5.23秒 |
+| 追问1 | 怎么说比较有礼貌？ | speak.S058.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S058.followup1.v1-e9fa93cae7e4-v1.mp3) | 2.63秒 |
+| 追问2 | 听懂了可以怎么回应？ | speak.S058.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S058.followup2.v1-c5b6e3efdcda-v1.mp3) | 2.39秒 |
+| 对话第1回合（系统） | 老师刚说了一件事，你没太听清楚。 | speak.S058.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S058.turn1.v1-92ff30b7b49f-v1.mp3) | 5.03秒 |
+| 对话第3回合（家长） | 老师又慢慢说了一遍。 | speak.S058.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S058.turn3.v1-a4a4eaaedbb2-v1.mp3) | 2.64秒 |
 
 #### 提示与其他训练文案
 
@@ -7872,9 +7872,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 讲讲一次让你很开心的事情，好吗？ | speak.S059.prompt.v1 | 待生成 | — |
-| 追问1 | 这件事发生在哪里？ | speak.S059.followup1.v1 | 待生成 | — |
-| 追问2 | 为什么那么开心？ | speak.S059.followup2.v1 | 待生成 | — |
+| 题干 | 讲讲一次让你很开心的事情，好吗？ | speak.S059.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S059.prompt.v1-546474803b88-v1.mp3) | 4.99秒 |
+| 追问1 | 这件事发生在哪里？ | speak.S059.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S059.followup1.v1-ea1182cbf426-v1.mp3) | 2.55秒 |
+| 追问2 | 为什么那么开心？ | speak.S059.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S059.followup2.v1-47a3577eee00-v1.mp3) | 1.75秒 |
 
 #### 提示与其他训练文案
 
@@ -7919,9 +7919,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小朋友们在做什么？ | speak.S060.prompt.v1 | 待生成 | — |
-| 追问1 | 他们在搭什么？ | speak.S060.followup1.v1 | 待生成 | — |
-| 追问2 | 合作的时候要怎么样？ | speak.S060.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小朋友们在做什么？ | speak.S060.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S060.prompt.v1-b59bd73d0fcd-v1.mp3) | 5.06秒 |
+| 追问1 | 他们在搭什么？ | speak.S060.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S060.followup1.v1-33fc22e685b0-v1.mp3) | 2.03秒 |
+| 追问2 | 合作的时候要怎么样？ | speak.S060.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S060.followup2.v1-4904ea8fd12c-v1.mp3) | 2.51秒 |
 
 #### 提示与其他训练文案
 
@@ -7966,9 +7966,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 为什么过马路要牵着大人的手？ | speak.S061.prompt.v1 | 待生成 | — |
-| 追问1 | 马路上有什么危险？ | speak.S061.followup1.v1 | 待生成 | — |
-| 追问2 | 过马路还要看什么？ | speak.S061.followup2.v1 | 待生成 | — |
+| 题干 | 为什么过马路要牵着大人的手？ | speak.S061.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S061.prompt.v1-3d21c4b035ce-v1.mp3) | 3.51秒 |
+| 追问1 | 马路上有什么危险？ | speak.S061.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S061.followup1.v1-0eb70a8d44be-v1.mp3) | 3.01秒 |
+| 追问2 | 过马路还要看什么？ | speak.S061.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S061.followup2.v1-334330cd67f3-v1.mp3) | 2.46秒 |
 
 #### 提示与其他训练文案
 
@@ -8013,9 +8013,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 如果你不小心做错了事，比如打翻了别人的东西，可以怎么办？ | speak.S062.prompt.v1 | 待生成 | — |
-| 追问1 | 道歉要说清楚什么？ | speak.S062.followup1.v1 | 待生成 | — |
-| 追问2 | 还能怎么补救？ | speak.S062.followup2.v1 | 待生成 | — |
+| 题干 | 如果你不小心做错了事，比如打翻了别人的东西，可以怎么办？ | speak.S062.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S062.prompt.v1-c0027f608b60-v1.mp3) | 8.69秒 |
+| 追问1 | 道歉要说清楚什么？ | speak.S062.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S062.followup1.v1-407538a595de-v1.mp3) | 2.94秒 |
+| 追问2 | 还能怎么补救？ | speak.S062.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S062.followup2.v1-7df11151619b-v1.mp3) | 1.64秒 |
 
 #### 提示与其他训练文案
 
@@ -8060,11 +8060,11 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 我们来聊一聊：被别人误会了怎么说。 | speak.S063.prompt.v1 | 待生成 | — |
-| 追问1 | 解释时语气要怎么样？ | speak.S063.followup1.v1 | 待生成 | — |
-| 追问2 | 说清楚后可以怎么做？ | speak.S063.followup2.v1 | 待生成 | — |
-| 对话第1回合（系统） | 同伴以为是你弄乱了积木，其实不是你。 | speak.S063.turn1.v1 | 待生成 | — |
-| 对话第3回合（家长） | 同伴说：那到底是谁呀？ | speak.S063.turn3.v1 | 待生成 | — |
+| 题干 | 我们来聊一聊：被别人误会了怎么说。 | speak.S063.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S063.prompt.v1-fcc53564dcf2-v1.mp3) | 5.02秒 |
+| 追问1 | 解释时语气要怎么样？ | speak.S063.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S063.followup1.v1-67f1beeda1a6-v1.mp3) | 2.76秒 |
+| 追问2 | 说清楚后可以怎么做？ | speak.S063.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S063.followup2.v1-978fa569dc47-v1.mp3) | 2.92秒 |
+| 对话第1回合（系统） | 同伴以为是你弄乱了积木，其实不是你。 | speak.S063.turn1.v1 | [试听MP3](./public/assets/demo-audio/speak.S063.turn1.v1-b9c59b72a53a-v1.mp3) | 4.77秒 |
+| 对话第3回合（家长） | 同伴说：那到底是谁呀？ | speak.S063.turn3.v1 | [试听MP3](./public/assets/demo-audio/speak.S063.turn3.v1-0ca5dc0c5a5d-v1.mp3) | 2.85秒 |
 
 #### 提示与其他训练文案
 
@@ -8113,9 +8113,9 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片，说说小朋友们在做什么？ | speak.S064.prompt.v1 | 待生成 | — |
-| 追问1 | 他们可能在说什么？ | speak.S064.followup1.v1 | 待生成 | — |
-| 追问2 | 和朋友聊天要注意什么？ | speak.S064.followup2.v1 | 待生成 | — |
+| 题干 | 看看这张图片，说说小朋友们在做什么？ | speak.S064.prompt.v1 | [试听MP3](./public/assets/demo-audio/speak.S064.prompt.v1-e4ab0088e1fa-v1.mp3) | 5.84秒 |
+| 追问1 | 他们可能在说什么？ | speak.S064.followup1.v1 | [试听MP3](./public/assets/demo-audio/speak.S064.followup1.v1-d3a68c712746-v1.mp3) | 2.71秒 |
+| 追问2 | 和朋友聊天要注意什么？ | speak.S064.followup2.v1 | [试听MP3](./public/assets/demo-audio/speak.S064.followup2.v1-7ffa1c1e2d18-v1.mp3) | 3.18秒 |
 
 #### 提示与其他训练文案
 
@@ -8163,8 +8163,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲刷牙。 | story.ST013.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友先在卫生间挤好牙膏，认真刷牙，然后用水漱口，最后用毛巾擦干嘴巴。 | story.ST013.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲刷牙。 | story.ST013.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST013.prompt.v1-9b2b2e4dacb0-v1.mp3) | 5.54秒 |
+| 示范故事 | 小朋友先在卫生间挤好牙膏，认真刷牙，然后用水漱口，最后用毛巾擦干嘴巴。 | story.ST013.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST013.model.v1-0b817a597a43-v1.mp3) | 11.21秒 |
 
 #### 提示与其他训练文案
 
@@ -8212,8 +8212,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲吃香蕉。 | story.ST014.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友先拿起香蕉，剥开皮吃掉香蕉，最后把香蕉皮扔进垃圾桶。 | story.ST014.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲吃香蕉。 | story.ST014.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST014.prompt.v1-089bc7b908fe-v1.mp3) | 5.72秒 |
+| 示范故事 | 小朋友先拿起香蕉，剥开皮吃掉香蕉，最后把香蕉皮扔进垃圾桶。 | story.ST014.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST014.model.v1-eebdadce5bf7-v1.mp3) | 9.85秒 |
 
 #### 提示与其他训练文案
 
@@ -8262,8 +8262,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲下雨收衣服。 | story.ST015.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友在阳台晾好衣服，天边出现了乌云，眼看要下雨了，她赶紧把衣服收进屋，和妈妈一起把衣服叠好。 | story.ST015.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲下雨收衣服。 | story.ST015.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST015.prompt.v1-8703b35a5f70-v1.mp3) | 6.43秒 |
+| 示范故事 | 小朋友在阳台晾好衣服，天边出现了乌云，眼看要下雨了，她赶紧把衣服收进屋，和妈妈一起把衣服叠好。 | story.ST015.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST015.model.v1-3442e96e081d-v1.mp3) | 13.04秒 |
 
 #### 提示与其他训练文案
 
@@ -8311,8 +8311,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲浇浇小花。 | story.ST016.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友给花苞浇了水，阳光晒在植物上，过了几天，花苞开了两朵粉红色的花。 | story.ST016.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲浇浇小花。 | story.ST016.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST016.prompt.v1-7eccea307c86-v1.mp3) | 5.54秒 |
+| 示范故事 | 小朋友给花苞浇了水，阳光晒在植物上，过了几天，花苞开了两朵粉红色的花。 | story.ST016.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST016.model.v1-3ceba1638d66-v1.mp3) | 9.35秒 |
 
 #### 提示与其他训练文案
 
@@ -8361,8 +8361,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲风筝挂树上了。 | story.ST017.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友放风筝的时候，风筝挂到了树上。她请公园管理员叔叔帮忙，叔叔用长杆把风筝取了下来，小朋友又开心地玩了起来。 | story.ST017.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲风筝挂树上了。 | story.ST017.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST017.prompt.v1-03c621249ac2-v1.mp3) | 5.04秒 |
+| 示范故事 | 小朋友放风筝的时候，风筝挂到了树上。她请公园管理员叔叔帮忙，叔叔用长杆把风筝取了下来，小朋友又开心地玩了起来。 | story.ST017.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST017.model.v1-1be607c33947-v1.mp3) | 20.14秒 |
 
 #### 提示与其他训练文案
 
@@ -8411,8 +8411,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲积木塔倒了。 | story.ST018.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友搭积木塔，塔倒了。她重新把大积木放在底下，稳稳地往上搭，最后搭好了高高的塔，开心地拍起手来。 | story.ST018.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲积木塔倒了。 | story.ST018.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST018.prompt.v1-fea6581ebde4-v1.mp3) | 6.03秒 |
+| 示范故事 | 小朋友搭积木塔，塔倒了。她重新把大积木放在底下，稳稳地往上搭，最后搭好了高高的塔，开心地拍起手来。 | story.ST018.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST018.model.v1-b07f2772446f-v1.mp3) | 13.04秒 |
 
 #### 提示与其他训练文案
 
@@ -8461,8 +8461,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲新朋友一起玩。 | story.ST019.prompt.v1 | 待生成 | — |
-| 示范故事 | 新朋友站在旁边，想一起玩又有点不好意思。小朋友发现了，笑着招手邀请她。两个人一起搭积木，搭好后开心地击掌。 | story.ST019.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲新朋友一起玩。 | story.ST019.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST019.prompt.v1-b623ab9de84d-v1.mp3) | 6.53秒 |
+| 示范故事 | 新朋友站在旁边，想一起玩又有点不好意思。小朋友发现了，笑着招手邀请她。两个人一起搭积木，搭好后开心地击掌。 | story.ST019.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST019.model.v1-7e73e2fad566-v1.mp3) | 16.54秒 |
 
 #### 提示与其他训练文案
 
@@ -8511,8 +8511,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲一起抬小桌子。 | story.ST020.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友一个人推不动小桌子，她请来同学帮忙。两个人一个一边，一起把桌子抬到窗边摆好，开心地击掌。 | story.ST020.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲一起抬小桌子。 | story.ST020.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST020.prompt.v1-21ef8b0a65aa-v1.mp3) | 5.93秒 |
+| 示范故事 | 小朋友一个人推不动小桌子，她请来同学帮忙。两个人一个一边，一起把桌子抬到窗边摆好，开心地击掌。 | story.ST020.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST020.model.v1-f442447985f5-v1.mp3) | 14.42秒 |
 
 #### 提示与其他训练文案
 
@@ -8561,8 +8561,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲生日聚会。 | story.ST021.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友过生日：先在桌上摆好蛋糕和盘子，客人来了大家一起唱歌，她吹灭蜡烛，最后大家分享蛋糕，都很开心。 | story.ST021.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲生日聚会。 | story.ST021.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST021.prompt.v1-f562a79166e6-v1.mp3) | 5.54秒 |
+| 示范故事 | 小朋友过生日：先在桌上摆好蛋糕和盘子，客人来了大家一起唱歌，她吹灭蜡烛，最后大家分享蛋糕，都很开心。 | story.ST021.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST021.model.v1-8bed124e571b-v1.mp3) | 13.53秒 |
 
 #### 提示与其他训练文案
 
@@ -8608,8 +8608,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请用自己的话讲一讲：你在幼儿园和谁一起玩？玩的时候发生了什么？ | story.ST022.prompt.v1 | 待生成 | — |
-| 示范故事 | 上次我在幼儿园和好朋友一起搭积木，我们搭了一座高塔，塔搭好后我们还一起收拾了玩具。 | story.ST022.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请用自己的话讲一讲：你在幼儿园和谁一起玩？玩的时候发生了什么？ | story.ST022.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST022.prompt.v1-22e51a0b6ec0-v1.mp3) | 11.13秒 |
+| 示范故事 | 上次我在幼儿园和好朋友一起搭积木，我们搭了一座高塔，塔搭好后我们还一起收拾了玩具。 | story.ST022.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST022.model.v1-3d6063ba9299-v1.mp3) | 11.55秒 |
 
 #### 提示与其他训练文案
 
@@ -8653,8 +8653,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：你在幼儿园的一天做了什么？ | story.ST023.prompt.v1 | 待生成 | — |
-| 示范故事 | 早上我去幼儿园，先和朋友搭积木，后来我们一起吃饭，下午还画了画，这一天很开心。 | story.ST023.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：你在幼儿园的一天做了什么？ | story.ST023.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST023.prompt.v1-61dc073733ba-v1.mp3) | 7.29秒 |
+| 示范故事 | 早上我去幼儿园，先和朋友搭积木，后来我们一起吃饭，下午还画了画，这一天很开心。 | story.ST023.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST023.model.v1-36052abd3dde-v1.mp3) | 9.94秒 |
 
 #### 提示与其他训练文案
 
@@ -8699,8 +8699,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：周末你和家人去了哪里，做了什么？ | story.ST024.prompt.v1 | 待生成 | — |
-| 示范故事 | 周末我和妈妈去公园放风筝，风一吹，风筝飞得高高的，我拉着线跑，玩得特别开心。 | story.ST024.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：周末你和家人去了哪里，做了什么？ | story.ST024.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST024.prompt.v1-f342e9f149f6-v1.mp3) | 9.35秒 |
+| 示范故事 | 周末我和妈妈去公园放风筝，风一吹，风筝飞得高高的，我拉着线跑，玩得特别开心。 | story.ST024.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST024.model.v1-37f121124a52-v1.mp3) | 12.25秒 |
 
 #### 提示与其他训练文案
 
@@ -8745,8 +8745,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：你有没有帮助过别人？发生了什么？ | story.ST025.prompt.v1 | 待生成 | — |
-| 示范故事 | 有一次朋友摔倒了，我赶紧过去扶他起来，还跑去叫老师，老师来了帮他处理好，朋友对我说谢谢，我心里暖暖的。 | story.ST025.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：你有没有帮助过别人？发生了什么？ | story.ST025.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST025.prompt.v1-7e0627d17621-v1.mp3) | 8.60秒 |
+| 示范故事 | 有一次朋友摔倒了，我赶紧过去扶他起来，还跑去叫老师，老师来了帮他处理好，朋友对我说谢谢，我心里暖暖的。 | story.ST025.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST025.model.v1-699bcdb30a4b-v1.mp3) | 12.91秒 |
 
 #### 提示与其他训练文案
 
@@ -8791,8 +8791,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：和朋友一起玩时，你们是怎么商量、怎么轮流的？ | story.ST026.prompt.v1 | 待生成 | — |
-| 示范故事 | 我和朋友都想玩同一个玩具，我们没有抢，而是商量好轮流玩，他玩一会儿轮到我，我们都玩得很开心。 | story.ST026.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：和朋友一起玩时，你们是怎么商量、怎么轮流的？ | story.ST026.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST026.prompt.v1-6566072321fe-v1.mp3) | 9.11秒 |
+| 示范故事 | 我和朋友都想玩同一个玩具，我们没有抢，而是商量好轮流玩，他玩一会儿轮到我，我们都玩得很开心。 | story.ST026.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST026.model.v1-43f23a0b22d7-v1.mp3) | 12.72秒 |
 
 #### 提示与其他训练文案
 
@@ -8837,8 +8837,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：你有过难过的时候吗？为什么难过？后来怎么样了？ | story.ST027.prompt.v1 | 待生成 | — |
-| 示范故事 | 有一次我的画纸破了，我心里很难过，朋友走过来关心我，陪我重新画了一张，我又开心起来了。 | story.ST027.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：你有过难过的时候吗？为什么难过？后来怎么样了？ | story.ST027.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST027.prompt.v1-e18156b23760-v1.mp3) | 7.26秒 |
+| 示范故事 | 有一次我的画纸破了，我心里很难过，朋友走过来关心我，陪我重新画了一张，我又开心起来了。 | story.ST027.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST027.model.v1-4e68262ab719-v1.mp3) | 9.38秒 |
 
 #### 提示与其他训练文案
 
@@ -8883,8 +8883,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：你有没有找不到东西的时候？后来是怎么找到的？ | story.ST028.prompt.v1 | 待生成 | — |
-| 示范故事 | 我的球找不到了，我就去经常玩的地方找，还在椅子下面看了看，最后在沙发底下找到了，我以后用完就把它收好。 | story.ST028.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：你有没有找不到东西的时候？后来是怎么找到的？ | story.ST028.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST028.prompt.v1-aae6291bd994-v1.mp3) | 8.41秒 |
+| 示范故事 | 我的球找不到了，我就去经常玩的地方找，还在椅子下面看了看，最后在沙发底下找到了，我以后用完就把它收好。 | story.ST028.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST028.model.v1-e2647f51d6ee-v1.mp3) | 10.23秒 |
 
 #### 提示与其他训练文案
 
@@ -8929,8 +8929,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：你和别人一起完成过什么？你们是怎么合作的？ | story.ST029.prompt.v1 | 待生成 | — |
-| 示范故事 | 我和朋友一起搭积木城堡，我负责递积木，他负责往上搭，我们配合得很好，最后搭成了一座高高的城堡，特别开心。 | story.ST029.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：你和别人一起完成过什么？你们是怎么合作的？ | story.ST029.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST029.prompt.v1-d781a5e8dd15-v1.mp3) | 6.45秒 |
+| 示范故事 | 我和朋友一起搭积木城堡，我负责递积木，他负责往上搭，我们配合得很好，最后搭成了一座高高的城堡，特别开心。 | story.ST029.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST029.model.v1-368efc55a6cb-v1.mp3) | 9.02秒 |
 
 #### 提示与其他训练文案
 
@@ -8975,8 +8975,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：洗手的时候要先做什么，再做什么？ | story.ST030.prompt.v1 | 待生成 | — |
-| 示范故事 | 洗手时，我先打开水龙头把手打湿，再打上洗手液搓出泡泡，然后用清水冲干净，最后用毛巾把手擦干。 | story.ST030.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：洗手的时候要先做什么，再做什么？ | story.ST030.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST030.prompt.v1-143ebe628a46-v1.mp3) | 7.96秒 |
+| 示范故事 | 洗手时，我先打开水龙头把手打湿，再打上洗手液搓出泡泡，然后用清水冲干净，最后用毛巾把手擦干。 | story.ST030.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST030.model.v1-66c2fe74fa50-v1.mp3) | 10.77秒 |
 
 #### 提示与其他训练文案
 
@@ -9021,8 +9021,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：种子是怎么长成小苗的？ | story.ST031.prompt.v1 | 待生成 | — |
-| 示范故事 | 我把一粒种子放进花盆，盖上土浇了水，还让它晒太阳，过了许多天，花盆里长出了一株绿绿的小芽，我特别高兴。 | story.ST031.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：种子是怎么长成小苗的？ | story.ST031.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST031.prompt.v1-43859cfec7d0-v1.mp3) | 9.18秒 |
+| 示范故事 | 我把一粒种子放进花盆，盖上土浇了水，还让它晒太阳，过了许多天，花盆里长出了一株绿绿的小芽，我特别高兴。 | story.ST031.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST031.model.v1-add1789a821f-v1.mp3) | 10.22秒 |
 
 #### 提示与其他训练文案
 
@@ -9067,8 +9067,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：生日聚会上都做了什么？ | story.ST032.prompt.v1 | 待生成 | — |
-| 示范故事 | 生日那天，家里摆好了蛋糕，客人们来了大家一起唱生日歌，我许愿吹灭蜡烛，最后我们在一起分享蛋糕，非常开心。 | story.ST032.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：生日聚会上都做了什么？ | story.ST032.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST032.prompt.v1-9c2202408926-v1.mp3) | 6.83秒 |
+| 示范故事 | 生日那天，家里摆好了蛋糕，客人们来了大家一起唱生日歌，我许愿吹灭蜡烛，最后我们在一起分享蛋糕，非常开心。 | story.ST032.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST032.model.v1-4224e7bd39d2-v1.mp3) | 10.74秒 |
 
 #### 提示与其他训练文案
 
@@ -9113,8 +9113,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请讲一讲：大家都想玩的时候，是怎么轮流的？ | story.ST033.prompt.v1 | 待生成 | — |
-| 示范故事 | 我们都想玩同一个玩具，就商量好轮流玩，他先玩一会儿，我在旁边等一等，然后换我玩，最后我们还交换了玩具，都很开心。 | story.ST033.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请讲一讲：大家都想玩的时候，是怎么轮流的？ | story.ST033.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST033.prompt.v1-01e697e46008-v1.mp3) | 7.55秒 |
+| 示范故事 | 我们都想玩同一个玩具，就商量好轮流玩，他先玩一会儿，我在旁边等一等，然后换我玩，最后我们还交换了玩具，都很开心。 | story.ST033.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST033.model.v1-effcb91d1e03-v1.mp3) | 9.07秒 |
 
 #### 提示与其他训练文案
 
@@ -9159,8 +9159,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 看看这张图片。请用自己的话讲一讲：你最开心的一次游玩是什么样的？ | story.ST034.prompt.v1 | 待生成 | — |
-| 示范故事 | 上一次我和好朋友去游乐场，我最喜欢荡秋千，坐上去越荡越高，风从耳边吹过，我笑得合不拢嘴，那是我最开心的一天。 | story.ST034.model.v1 | 待生成 | — |
+| 题干 | 看看这张图片。请用自己的话讲一讲：你最开心的一次游玩是什么样的？ | story.ST034.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST034.prompt.v1-c7f34a0eef4d-v1.mp3) | 6.53秒 |
+| 示范故事 | 上一次我和好朋友去游乐场，我最喜欢荡秋千，坐上去越荡越高，风从耳边吹过，我笑得合不拢嘴，那是我最开心的一天。 | story.ST034.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST034.model.v1-72acb485c310-v1.mp3) | 9.22秒 |
 
 #### 提示与其他训练文案
 
@@ -9208,8 +9208,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲：为什么吃饭前要洗手？ | story.ST035.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友吃饭前先打开水龙头，把双手打湿，再涂上洗手液仔细搓洗，然后用清水冲洗干净，最后用毛巾擦干双手，这样吃饭才卫生。 | story.ST035.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲：为什么吃饭前要洗手？ | story.ST035.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST035.prompt.v1-a7128438ba5c-v1.mp3) | 2.94秒 |
+| 示范故事 | 小朋友吃饭前先打开水龙头，把双手打湿，再涂上洗手液仔细搓洗，然后用清水冲洗干净，最后用毛巾擦干双手，这样吃饭才卫生。 | story.ST035.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST035.model.v1-228f2e2a1865-v1.mp3) | 12.73秒 |
 
 #### 提示与其他训练文案
 
@@ -9257,8 +9257,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲穿鞋出门。 | story.ST036.prompt.v1 | 待生成 | — |
-| 示范故事 | 早上出门前，小朋友先准备好自己的鞋子，坐在椅子上把鞋子穿好，最后拉着家长的手一起高高兴兴地出门。 | story.ST036.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲穿鞋出门。 | story.ST036.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST036.prompt.v1-963d68b196f2-v1.mp3) | 2.50秒 |
+| 示范故事 | 早上出门前，小朋友先准备好自己的鞋子，坐在椅子上把鞋子穿好，最后拉着家长的手一起高高兴兴地出门。 | story.ST036.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST036.model.v1-be9657a5e65b-v1.mp3) | 8.85秒 |
 
 #### 提示与其他训练文案
 
@@ -9307,8 +9307,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲整理书包。 | story.ST037.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友整理书包时，先看看今天需要带什么东西，再把书本一本本整理好放进书包，接着放好水杯，最后检查一遍并把书包关好。 | story.ST037.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲整理书包。 | story.ST037.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST037.prompt.v1-1f89a12cb3b6-v1.mp3) | 2.54秒 |
+| 示范故事 | 小朋友整理书包时，先看看今天需要带什么东西，再把书本一本本整理好放进书包，接着放好水杯，最后检查一遍并把书包关好。 | story.ST037.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST037.model.v1-0ddc13cce710-v1.mp3) | 11.21秒 |
 
 #### 提示与其他训练文案
 
@@ -9357,8 +9357,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲下雨了怎么办。 | story.ST038.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友看见外面下起了雨，赶紧拿好雨伞，和家长一起撑着伞出门，到了目的地以后把雨伞收好，身上一点也没有淋湿。 | story.ST038.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲下雨了怎么办。 | story.ST038.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST038.prompt.v1-ad0cc4b712d8-v1.mp3) | 5.23秒 |
+| 示范故事 | 小朋友看见外面下起了雨，赶紧拿好雨伞，和家长一起撑着伞出门，到了目的地以后把雨伞收好，身上一点也没有淋湿。 | story.ST038.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST038.model.v1-6e6151ab7d69-v1.mp3) | 12.91秒 |
 
 #### 提示与其他训练文案
 
@@ -9407,8 +9407,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲积木塔倒了怎么办。 | story.ST039.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友先搭起一座积木塔，没想到塔一下子倒了，他没有放弃，重新把大积木放在底下稳稳地往上搭，最后搭成了一座高高的塔，开心地拍起手来。 | story.ST039.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲积木塔倒了怎么办。 | story.ST039.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST039.prompt.v1-b7787749bb15-v1.mp3) | 2.24秒 |
+| 示范故事 | 小朋友先搭起一座积木塔，没想到塔一下子倒了，他没有放弃，重新把大积木放在底下稳稳地往上搭，最后搭成了一座高高的塔，开心地拍起手来。 | story.ST039.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST039.model.v1-aa262a2e7d82-v1.mp3) | 8.24秒 |
 
 #### 提示与其他训练文案
 
@@ -9457,8 +9457,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲小朋友怎么一起搭城堡。 | story.ST040.prompt.v1 | 待生成 | — |
-| 示范故事 | 两个小朋友一起搭城堡，他们先商量好怎么搭，再分工合作搭建，然后一起调整细节，最后欣赏漂亮的城堡，非常开心。 | story.ST040.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲小朋友怎么一起搭城堡。 | story.ST040.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST040.prompt.v1-5703b1475b4e-v1.mp3) | 2.52秒 |
+| 示范故事 | 两个小朋友一起搭城堡，他们先商量好怎么搭，再分工合作搭建，然后一起调整细节，最后欣赏漂亮的城堡，非常开心。 | story.ST040.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST040.model.v1-a97179802d84-v1.mp3) | 9.77秒 |
 
 #### 提示与其他训练文案
 
@@ -9507,8 +9507,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲大家怎么轮流玩。 | story.ST041.prompt.v1 | 待生成 | — |
-| 示范故事 | 两个小朋友都想玩同一个玩具，他们没有争抢，而是提出轮流玩的建议，一个人玩的时候另一个人在旁边等一等，最后还开心地交换了玩具。 | story.ST041.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲大家怎么轮流玩。 | story.ST041.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST041.prompt.v1-a74eb940d602-v1.mp3) | 3.31秒 |
+| 示范故事 | 两个小朋友都想玩同一个玩具，他们没有争抢，而是提出轮流玩的建议，一个人玩的时候另一个人在旁边等一等，最后还开心地交换了玩具。 | story.ST041.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST041.model.v1-3c4f25504e90-v1.mp3) | 15.27秒 |
 
 #### 提示与其他训练文案
 
@@ -9558,8 +9558,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲野餐时遇到小雨怎么办。 | story.ST042.prompt.v1 | 待生成 | — |
-| 示范故事 | 一家人在公园野餐，先铺好野餐垫，没想到下起了小雨，大家商量着去附近的凉亭，把东西搬进凉亭里避雨，雨停以后收好东西开开心心地回家。 | story.ST042.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲野餐时遇到小雨怎么办。 | story.ST042.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST042.prompt.v1-138ea93ef7b6-v1.mp3) | 4.26秒 |
+| 示范故事 | 一家人在公园野餐，先铺好野餐垫，没想到下起了小雨，大家商量着去附近的凉亭，把东西搬进凉亭里避雨，雨停以后收好东西开开心心地回家。 | story.ST042.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST042.model.v1-8cfa6eb2ccd8-v1.mp3) | 11.73秒 |
 
 #### 提示与其他训练文案
 
@@ -9607,8 +9607,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲早上怎么整理床铺。 | story.ST043.prompt.v1 | 待生成 | — |
-| 示范故事 | 早上起床后，小朋友先把皱巴巴的被子铺平，再把被子对折叠整齐，最后把枕头摆放在床头，床铺一下子变得整整齐齐。 | story.ST043.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲早上怎么整理床铺。 | story.ST043.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST043.prompt.v1-1ec14a615fe8-v1.mp3) | 4.32秒 |
+| 示范故事 | 早上起床后，小朋友先把皱巴巴的被子铺平，再把被子对折叠整齐，最后把枕头摆放在床头，床铺一下子变得整整齐齐。 | story.ST043.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST043.model.v1-072462d42b8f-v1.mp3) | 11.06秒 |
 
 #### 提示与其他训练文案
 
@@ -9656,8 +9656,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲怎么自己穿衣服。 | story.ST044.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友自己穿衣服，先拿起上衣准备好，再把胳膊伸进袖子里，最后把衣服拉得平平整整，穿好后特别有成就感。 | story.ST044.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲怎么自己穿衣服。 | story.ST044.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST044.prompt.v1-aabe3f608b07-v1.mp3) | 4.32秒 |
+| 示范故事 | 小朋友自己穿衣服，先拿起上衣准备好，再把胳膊伸进袖子里，最后把衣服拉得平平整整，穿好后特别有成就感。 | story.ST044.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST044.model.v1-8f0803120d5f-v1.mp3) | 10.84秒 |
 
 #### 提示与其他训练文案
 
@@ -9705,8 +9705,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲花盆打翻了怎么办。 | story.ST045.prompt.v1 | 待生成 | — |
-| 示范故事 | 花盆不小心被碰倒了，土撒了一地，小朋友赶紧扶起花盆，把撒出来的土重新填回去，轻轻扶正，花又直直地站好了。 | story.ST045.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲花盆打翻了怎么办。 | story.ST045.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST045.prompt.v1-f600ddb0ff02-v1.mp3) | 2.72秒 |
+| 示范故事 | 花盆不小心被碰倒了，土撒了一地，小朋友赶紧扶起花盆，把撒出来的土重新填回去，轻轻扶正，花又直直地站好了。 | story.ST045.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST045.model.v1-923edf9e9c77-v1.mp3) | 9.73秒 |
 
 #### 提示与其他训练文案
 
@@ -9754,8 +9754,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲牛奶洒了怎么办。 | story.ST046.prompt.v1 | 待生成 | — |
-| 示范故事 | 牛奶杯不小心被碰倒，牛奶洒在了桌面上，小朋友拿来抹布，仔细地把桌子擦了一遍，最后桌面被擦得干干净净。 | story.ST046.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲牛奶洒了怎么办。 | story.ST046.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST046.prompt.v1-64716e629178-v1.mp3) | 5.13秒 |
+| 示范故事 | 牛奶杯不小心被碰倒，牛奶洒在了桌面上，小朋友拿来抹布，仔细地把桌子擦了一遍，最后桌面被擦得干干净净。 | story.ST046.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST046.model.v1-dcb78d31cddb-v1.mp3) | 7.82秒 |
 
 #### 提示与其他训练文案
 
@@ -9803,8 +9803,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲玩具够不到怎么办。 | story.ST047.prompt.v1 | 待生成 | — |
-| 示范故事 | 玩具掉到了高高的柜子上，小朋友怎么够都够不到，于是请大人来帮忙，大人把玩具拿了下来，小朋友开心地接过玩具并说了谢谢。 | story.ST047.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲玩具够不到怎么办。 | story.ST047.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST047.prompt.v1-230614692699-v1.mp3) | 2.64秒 |
+| 示范故事 | 玩具掉到了高高的柜子上，小朋友怎么够都够不到，于是请大人来帮忙，大人把玩具拿了下来，小朋友开心地接过玩具并说了谢谢。 | story.ST047.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST047.model.v1-3091df580adb-v1.mp3) | 9.53秒 |
 
 #### 提示与其他训练文案
 
@@ -9852,8 +9852,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲在商场和爸爸妈妈走散了怎么办。 | story.ST048.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友在商场里和爸爸妈妈走散了，他没有乱跑，而是待在原地，请穿制服的工作人员帮忙，最后工作人员帮他找到了爸爸妈妈。 | story.ST048.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲在商场和爸爸妈妈走散了怎么办。 | story.ST048.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST048.prompt.v1-65ce1b9a082a-v1.mp3) | 4.64秒 |
+| 示范故事 | 小朋友在商场里和爸爸妈妈走散了，他没有乱跑，而是待在原地，请穿制服的工作人员帮忙，最后工作人员帮他找到了爸爸妈妈。 | story.ST048.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST048.model.v1-34f150b42cd1-v1.mp3) | 9.31秒 |
 
 #### 提示与其他训练文案
 
@@ -9901,8 +9901,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲小朋友怎么一起做手工。 | story.ST049.prompt.v1 | 待生成 | — |
-| 示范故事 | 两个小朋友一起做手工，他们先准备好彩纸、剪刀和胶水，再一个人剪图形、一个人涂胶水往上贴，最后一起完成了一幅漂亮的贴画。 | story.ST049.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲小朋友怎么一起做手工。 | story.ST049.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST049.prompt.v1-3f68bd8e6c74-v1.mp3) | 3.23秒 |
+| 示范故事 | 两个小朋友一起做手工，他们先准备好彩纸、剪刀和胶水，再一个人剪图形、一个人涂胶水往上贴，最后一起完成了一幅漂亮的贴画。 | story.ST049.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST049.model.v1-1757e467d6f0-v1.mp3) | 10.21秒 |
 
 #### 提示与其他训练文案
 
@@ -9950,8 +9950,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲小朋友怎么和朋友分享零食。 | story.ST050.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友拿出一包好吃的饼干，主动分给旁边的好朋友一半，朋友笑着对他说谢谢，两个人坐在一起开心地分享零食。 | story.ST050.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲小朋友怎么和朋友分享零食。 | story.ST050.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST050.prompt.v1-4793f8d0add6-v1.mp3) | 2.90秒 |
+| 示范故事 | 小朋友拿出一包好吃的饼干，主动分给旁边的好朋友一半，朋友笑着对他说谢谢，两个人坐在一起开心地分享零食。 | story.ST050.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST050.model.v1-b7d1ea2e3a4a-v1.mp3) | 9.52秒 |
 
 #### 提示与其他训练文案
 
@@ -9999,8 +9999,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲第一次骑自行车。 | story.ST051.prompt.v1 | 待生成 | — |
-| 示范故事 | 小朋友第一次骑自行车，一开始有点紧张，爸爸在后面扶着车帮他练习，骑了一会儿他就能自己骑了，开心地笑了起来。 | story.ST051.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲第一次骑自行车。 | story.ST051.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST051.prompt.v1-43028f9a5798-v1.mp3) | 5.82秒 |
+| 示范故事 | 小朋友第一次骑自行车，一开始有点紧张，爸爸在后面扶着车帮他练习，骑了一会儿他就能自己骑了，开心地笑了起来。 | story.ST051.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST051.model.v1-cea2a27e5076-v1.mp3) | 11.41秒 |
 
 #### 提示与其他训练文案
 
@@ -10048,8 +10048,8 @@
 
 | 用途 | 朗读原文 | audioKey | 文件 | 时长 |
 |---|---|---|---|---|
-| 题干 | 请把图片排好，再讲一讲大家怎么准备生日惊喜。 | story.ST052.prompt.v1 | 待生成 | — |
-| 示范故事 | 几个小朋友想给同伴一个生日惊喜，他们先悄悄商量好，再一起布置房间并把礼物藏起来，等寿星一进门，大家跳出来送上祝福，寿星又惊又喜。 | story.ST052.model.v1 | 待生成 | — |
+| 题干 | 请把图片排好，再讲一讲大家怎么准备生日惊喜。 | story.ST052.prompt.v1 | [试听MP3](./public/assets/demo-audio/story.ST052.prompt.v1-136722abd297-v1.mp3) | 5.04秒 |
+| 示范故事 | 几个小朋友想给同伴一个生日惊喜，他们先悄悄商量好，再一起布置房间并把礼物藏起来，等寿星一进门，大家跳出来送上祝福，寿星又惊又喜。 | story.ST052.model.v1 | [试听MP3](./public/assets/demo-audio/story.ST052.model.v1-aa4f4d42a19c-v1.mp3) | 13.02秒 |
 
 #### 提示与其他训练文案
 

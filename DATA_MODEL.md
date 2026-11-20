@@ -84,6 +84,8 @@
 
 `src` 指向项目实际文件。音频使用 `audioKey` 间接解析，不把厂商 URL 或 API Key 写入题库。音频生成缓存参数与质量校验见 [TTS_GUIDE.md](TTS_GUIDE.md)。
 
+音频登记口径（2026-11-19 起，详见 [音频流水线规范](AUDIO_PIPELINE.md)）：`src` 为运行时 MP3 `/assets/demo-audio/<audioKey>-<sha256 前12位>-v1.mp3`，与 `content/demo/audio.json` 指向同一文件；`contentHash` 与 `durationMs` 取该 MP3 的 sha256 与实测时长；`status: draft` 是历史制作标记，不阻塞正式发布。WAV 只作为交付原始件留在 `public/assets/audio/`，不作为运行时资源。
+
 本文不提供虚构 src 示例。缺少资源时以 draft 记录缺口；脚本必须报告键、引用题目和预期资源类型。
 
 ## 5. 单题示例（未绑定素材的草稿）

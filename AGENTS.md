@@ -298,6 +298,8 @@ components 负责可复用 UI。
 
 语音资源必须使用 audioKey 引用。
 
+音频格式与流水线以 [音频流水线规范](AUDIO_PIPELINE.md) 为准：交付可给 WAV 或 MP3，进入课程的一律由本地 ffmpeg 自动转成 44.1 kHz / 单声道 / 96 kbps MP3，WAV 不进运行时；新批次用 `pnpm audio:sync-delivery <delivery-manifest.json> --apply` 转码并登记 `content/demo/audio.json` 与 `content/manifest.json`，再跑 `pnpm docs:resources`；禁止改扩展名冒充格式。
+
 禁止：
 
 - 在浏览器中直接调用 TTS 服务商 API。
