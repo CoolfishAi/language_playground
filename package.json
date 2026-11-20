@@ -28,6 +28,7 @@
     "tts:generate": "node --experimental-strip-types scripts/tts/generate.ts",
     "audio:prepare-demo": "node --experimental-strip-types scripts/tts/prepare-demo-audio.ts",
     "audio:prepare-import": "node --experimental-strip-types scripts/tts/prepare-import.ts",
+    "audio:sync-delivery": "node --experimental-strip-types scripts/tts/sync-delivery-audio.ts",
     "images:register": "node --experimental-strip-types scripts/illustrations/register-comics.ts",
     "release:inventory": "node --experimental-strip-types scripts/release/public-inventory.ts",
     "qa:prepare-review": "node --experimental-strip-types scripts/qa/prepare-review-kit.ts",
