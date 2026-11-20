@@ -2283,6 +2283,4782 @@
         "durationMs": 9800,
         "deliveryBatch": "2026-11-15"
       }
+    },
+    {
+      "key": "listen.L031.prompt.v1",
+      "text": "请找到香蕉",
+      "src": "/assets/demo-audio/listen.L031.prompt.v1-6ac87ceaf4aa-v1.mp3",
+      "sha256": "50af606ef020fb2be1ae80683188456039235a232fe9f6f28ebf82a327bc68ed",
+      "durationMs": 1829,
+      "source": {
+        "file": "/assets/audio/listen/listen.L031.prompt.v1.wav",
+        "sha256": "6ac87ceaf4aa7cc0a43a7e2b24ae0e2a4f26b31eea53ab71b01b66a2eee5eaba",
+        "url": "file:///assets/audio/listen/listen.L031.prompt.v1.wav",
+        "durationMs": 1780,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L032.prompt.v1",
+      "text": "哪个是大苹果？",
+      "src": "/assets/demo-audio/listen.L032.prompt.v1-08be4169ab00-v1.mp3",
+      "sha256": "c6f85a8a59d21e5091a348e2bc1139882b459a8ac2dfcb7fb208b7850b56b004",
+      "durationMs": 2534,
+      "source": {
+        "file": "/assets/audio/listen/listen.L032.prompt.v1.wav",
+        "sha256": "08be4169ab000b34882a16ba73b0ad4c3e637d6a73df52cba82d087a386cf553",
+        "url": "file:///assets/audio/listen/listen.L032.prompt.v1.wav",
+        "durationMs": 2500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L033.prompt.v1",
+      "text": "哪个是红色的杯子？",
+      "src": "/assets/demo-audio/listen.L033.prompt.v1-96ca4aa3c2ba-v1.mp3",
+      "sha256": "e1f5ed21b107433dc9b0d80e4ffd3d6bdf573b91106ae032eb5369e1a4cbeaee",
+      "durationMs": 3631,
+      "source": {
+        "file": "/assets/audio/listen/listen.L033.prompt.v1.wav",
+        "sha256": "96ca4aa3c2ba807f28a9bd96197cbc8a6814e8584007b613b39e734b2521731c",
+        "url": "file:///assets/audio/listen/listen.L033.prompt.v1.wav",
+        "durationMs": 3580,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L034.prompt.v1",
+      "text": "小鸟在哪里？请找到小鸟在树上的那张图片。",
+      "src": "/assets/demo-audio/listen.L034.prompt.v1-5c859bb11853-v1.mp3",
+      "sha256": "5da9800519089bb3a7f7f0bf25ce6c1e912f6915b5560738aa29206b0320bac4",
+      "durationMs": 7837,
+      "source": {
+        "file": "/assets/audio/listen/listen.L034.prompt.v1.wav",
+        "sha256": "5c859bb118536de45e3e4922f70048aa42d4cc6df37a27bbceab603993a4b476",
+        "url": "file:///assets/audio/listen/listen.L034.prompt.v1.wav",
+        "durationMs": 7800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L035.prompt.v1",
+      "text": "哪张图片的球在椅子下面？",
+      "src": "/assets/demo-audio/listen.L035.prompt.v1-19a010a5bb40-v1.mp3",
+      "sha256": "1fdfeb8fd6ae87a3d53828c0caa545b90e8b563c8428678c85ddc9d93a88ebff",
+      "durationMs": 4833,
+      "source": {
+        "file": "/assets/audio/listen/listen.L035.prompt.v1.wav",
+        "sha256": "19a010a5bb40332c589b815fee30ac2ebb86c96d9649bf99951ffa3ad09e5a5a",
+        "url": "file:///assets/audio/listen/listen.L035.prompt.v1.wav",
+        "durationMs": 4800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L036.prompt.v1",
+      "text": "请找到在喝水的小猫。",
+      "src": "/assets/demo-audio/listen.L036.prompt.v1-0d9c4655f891-v1.mp3",
+      "sha256": "0d93d5501f683b6bf636817f26215ee0c028adfc148aa405a72a028f424c908c",
+      "durationMs": 3109,
+      "source": {
+        "file": "/assets/audio/listen/listen.L036.prompt.v1.wav",
+        "sha256": "0d9c4655f8914ba7b735e5bbc768315aa9e01cbb2368290f8fc94df0cdc39e2e",
+        "url": "file:///assets/audio/listen/listen.L036.prompt.v1.wav",
+        "durationMs": 3080,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L037.prompt.v1",
+      "text": "请把书放到桌上。",
+      "src": "/assets/demo-audio/listen.L037.prompt.v1-7b9e137f76ab-v1.mp3",
+      "sha256": "8517379f1bd77381f3bdeb9ab30190da3e3be3513f321172e3b06590f6d3fb6b",
+      "durationMs": 2325,
+      "source": {
+        "file": "/assets/audio/listen/listen.L037.prompt.v1.wav",
+        "sha256": "7b9e137f76ab049b1be4d64ff1eafda1dc368c8e8b9696e0268d8c96c6184cf1",
+        "url": "file:///assets/audio/listen/listen.L037.prompt.v1.wav",
+        "durationMs": 2280,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L038.prompt.v1",
+      "text": "天冷了，出门之前要做什么？",
+      "src": "/assets/demo-audio/listen.L038.prompt.v1-08ff9d26504b-v1.mp3",
+      "sha256": "843e2966bc0a6ac6edae940160550faadcdacebb97952cec2f54066f7b1d7251",
+      "durationMs": 4441,
+      "source": {
+        "file": "/assets/audio/listen/listen.L038.prompt.v1.wav",
+        "sha256": "08ff9d26504bcf6008e2b259fd9706886ddfd8a7a5148828959d4fcf13134953",
+        "url": "file:///assets/audio/listen/listen.L038.prompt.v1.wav",
+        "durationMs": 4400,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L039.prompt.v1",
+      "text": "在幼儿园想上厕所了，应该怎么做？",
+      "src": "/assets/demo-audio/listen.L039.prompt.v1-955db00f894d-v1.mp3",
+      "sha256": "41f6ea265bbf718ecf485797e51bf2eba11842e587fb80bf7712a2208a42e45c",
+      "durationMs": 4624,
+      "source": {
+        "file": "/assets/audio/listen/listen.L039.prompt.v1.wav",
+        "sha256": "955db00f894dbdd8b8ea804e4041e4a5a6f12f6aa7fe0a7bc2e2b348113779bd",
+        "url": "file:///assets/audio/listen/listen.L039.prompt.v1.wav",
+        "durationMs": 4580,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L040.prompt.v1",
+      "text": "哪组图片和我说的一样？先洗手，再吃苹果。",
+      "src": "/assets/demo-audio/listen.L040.prompt.v1-597209fd9e92-v1.mp3",
+      "sha256": "1b623869b667b8f5b236b9b8c971575a3524ec278e23e256c9ff8c109678d056",
+      "durationMs": 6034,
+      "source": {
+        "file": "/assets/audio/listen/listen.L040.prompt.v1.wav",
+        "sha256": "597209fd9e9238884246a67eaafa678dda6a7be34da2433577646a034bdf5295",
+        "url": "file:///assets/audio/listen/listen.L040.prompt.v1.wav",
+        "durationMs": 6000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S025.followup1.v1",
+      "text": "小狗在哪里玩球？",
+      "src": "/assets/demo-audio/speak.S025.followup1.v1-f4f9d2f6799e-v1.mp3",
+      "sha256": "18ae1a97788111ff099b51a1f0ec2fcd72c92743dc6529111f6fc72645c75887",
+      "durationMs": 3527,
+      "source": {
+        "file": "/assets/audio/speak/speak.S025.followup1.v1.wav",
+        "sha256": "f4f9d2f6799eac8fc9a40c6049c3538c3013a895735889fcf5cedeaadcb05c24",
+        "url": "file:///assets/audio/speak/speak.S025.followup1.v1.wav",
+        "durationMs": 3500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S025.followup2.v1",
+      "text": "它看起来开心吗？为什么这样想？",
+      "src": "/assets/demo-audio/speak.S025.followup2.v1-4056903ae75f-v1.mp3",
+      "sha256": "b6cf2bd046dc0f985af20752fe144ab19d0990169ceb49c6859208d705e61fd4",
+      "durationMs": 4441,
+      "source": {
+        "file": "/assets/audio/speak/speak.S025.followup2.v1.wav",
+        "sha256": "4056903ae75ffce3e4a8aea1fbc71e798cc08d138b08881f971c6d1704692020",
+        "url": "file:///assets/audio/speak/speak.S025.followup2.v1.wav",
+        "durationMs": 4400,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S025.prompt.v1",
+      "text": "看看这张图片，说说小狗在做什么？",
+      "src": "/assets/demo-audio/speak.S025.prompt.v1-150cefa90e78-v1.mp3",
+      "sha256": "404ed092e23ddaf63c2920e1ab110b26efa6941ace11c26748a548c1e7df0962",
+      "durationMs": 5042,
+      "source": {
+        "file": "/assets/audio/speak/speak.S025.prompt.v1.wav",
+        "sha256": "150cefa90e78c842a1e072f3bb589d5bf3c6e8c0df7ebf5b39f5c739072ad9dc",
+        "url": "file:///assets/audio/speak/speak.S025.prompt.v1.wav",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S026.followup1.v1",
+      "text": "锅里可能在做什么好吃的？",
+      "src": "/assets/demo-audio/speak.S026.followup1.v1-defe55e7a4c2-v1.mp3",
+      "sha256": "51fb78e4c3dfa2ea7844b37bebcc81bf691b020a3f686e83939674c0c86bd64b",
+      "durationMs": 4127,
+      "source": {
+        "file": "/assets/audio/speak/speak.S026.followup1.v1.wav",
+        "sha256": "defe55e7a4c2ce78385b16ea128bcb1a6cc31b4e87349bd738dc61c9033d8fae",
+        "url": "file:///assets/audio/speak/speak.S026.followup1.v1.wav",
+        "durationMs": 4080,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S026.followup2.v1",
+      "text": "你能帮妈妈做什么小事？",
+      "src": "/assets/demo-audio/speak.S026.followup2.v1-3145dd5fe72c-v1.mp3",
+      "sha256": "8d2cac4fdfe66f2182a6bc12ae5f23a9197c484e8ff6e0574286f2a405791124",
+      "durationMs": 4127,
+      "source": {
+        "file": "/assets/audio/speak/speak.S026.followup2.v1.wav",
+        "sha256": "3145dd5fe72cfec60925ccab26d4f314528eaaf6260534b56bd6a7d5c19c9bf1",
+        "url": "file:///assets/audio/speak/speak.S026.followup2.v1.wav",
+        "durationMs": 4080,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S026.prompt.v1",
+      "text": "看看这张图片，妈妈在厨房做什么？",
+      "src": "/assets/demo-audio/speak.S026.prompt.v1-eeeb4edad6f0-v1.mp3",
+      "sha256": "c532e0be71e032daa017874df718996f8eea1d3815ab272e2925b8548dc334ef",
+      "durationMs": 5329,
+      "source": {
+        "file": "/assets/audio/speak/speak.S026.prompt.v1.wav",
+        "sha256": "eeeb4edad6f0c9d2e0efc81fa76b3de3cf0fbe539c15072d3eae5099524fcab1",
+        "url": "file:///assets/audio/speak/speak.S026.prompt.v1.wav",
+        "durationMs": 5300,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S027.followup1.v1",
+      "text": "小猫在哪里喝水？",
+      "src": "/assets/demo-audio/speak.S027.followup1.v1-0d9a910a8957-v1.mp3",
+      "sha256": "4aea1a27a1e398041104fa13c16e44803351fc7aa991e59ae70f042249940e98",
+      "durationMs": 2821,
+      "source": {
+        "file": "/assets/audio/speak/speak.S027.followup1.v1.wav",
+        "sha256": "0d9a910a8957346386353c46662f320e127536e22c92144c6ef30c119cba4d9e",
+        "url": "file:///assets/audio/speak/speak.S027.followup1.v1.wav",
+        "durationMs": 2780,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S027.followup2.v1",
+      "text": "它什么时候可能口渴？",
+      "src": "/assets/demo-audio/speak.S027.followup2.v1-acd6a1f2a964-v1.mp3",
+      "sha256": "b56331daf10fe013d85b6d583536b9df619e5477782fad4c701d4ee1ac36bf25",
+      "durationMs": 3239,
+      "source": {
+        "file": "/assets/audio/speak/speak.S027.followup2.v1.wav",
+        "sha256": "acd6a1f2a9645bd11d9d7b6009ab8064a29ac78965679ea7e67b4a522f73e8bc",
+        "url": "file:///assets/audio/speak/speak.S027.followup2.v1.wav",
+        "durationMs": 3200,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S027.prompt.v1",
+      "text": "把这句话说长一点：小猫在喝水。",
+      "src": "/assets/demo-audio/speak.S027.prompt.v1-d68df1fb97df-v1.mp3",
+      "sha256": "ad710d11a179fc6c844e1ebe5fd0635874a8e2a52d69109360ed923bfe09b911",
+      "durationMs": 5538,
+      "source": {
+        "file": "/assets/audio/speak/speak.S027.prompt.v1.wav",
+        "sha256": "d68df1fb97df53e55ee47833b6ed191653f732e5ff2dba10e524eb0324dd30c8",
+        "url": "file:///assets/audio/speak/speak.S027.prompt.v1.wav",
+        "durationMs": 5500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S028.followup1.v1",
+      "text": "他们在搭什么？",
+      "src": "/assets/demo-audio/speak.S028.followup1.v1-8397019c3bd8-v1.mp3",
+      "sha256": "24b227bd3cc51f961738d031a52b939b1d93f614150483cc41a95860e72c4b56",
+      "durationMs": 2534,
+      "source": {
+        "file": "/assets/audio/speak/speak.S028.followup1.v1.wav",
+        "sha256": "8397019c3bd82998aab0a39aaca624ad8dfea84487ff02f8e178584d45ef9f56",
+        "url": "file:///assets/audio/speak/speak.S028.followup1.v1.wav",
+        "durationMs": 2500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S028.followup2.v1",
+      "text": "积木倒了可以怎么办？",
+      "src": "/assets/demo-audio/speak.S028.followup2.v1-3ef805b66007-v1.mp3",
+      "sha256": "bcf0c7bfeffcb4eb9efdf73fc24b74dc015ada2468cf4d45924275a9aaa2b6a8",
+      "durationMs": 3030,
+      "source": {
+        "file": "/assets/audio/speak/speak.S028.followup2.v1.wav",
+        "sha256": "3ef805b660079227669e49633c06030249a8809aca531553602e32aa04dc973e",
+        "url": "file:///assets/audio/speak/speak.S028.followup2.v1.wav",
+        "durationMs": 3000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S028.prompt.v1",
+      "text": "把这句话说长一点：小朋友搭积木。",
+      "src": "/assets/demo-audio/speak.S028.prompt.v1-2bc970611af3-v1.mp3",
+      "sha256": "e6c96c3d56dbb3550547529dc53c779c381a6f6a2750e2e035b5b12d93648a46",
+      "durationMs": 5042,
+      "source": {
+        "file": "/assets/audio/speak/speak.S028.prompt.v1.wav",
+        "sha256": "2bc970611af32f6501350a22d422c1e4a4683b094a7d3d021979845b7a98c156",
+        "url": "file:///assets/audio/speak/speak.S028.prompt.v1.wav",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S029.followup1.v1",
+      "text": "它是什么味道的？",
+      "src": "/assets/demo-audio/speak.S029.followup1.v1-f679dd1b5869-v1.mp3",
+      "sha256": "d7e98b0772fcf9a0eddeaa54b89b42e71a822a67ef95be7f81e88b1ab392ca91",
+      "durationMs": 3030,
+      "source": {
+        "file": "/assets/audio/speak/speak.S029.followup1.v1.wav",
+        "sha256": "f679dd1b5869b4404eeac211f4a624c752ecb355b7e4ad5c23c7ca49ae64d806",
+        "url": "file:///assets/audio/speak/speak.S029.followup1.v1.wav",
+        "durationMs": 3000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S029.followup2.v1",
+      "text": "你上次吃它是什么时候？",
+      "src": "/assets/demo-audio/speak.S029.followup2.v1-c150ea962451-v1.mp3",
+      "sha256": "cab168867d23502ad33ded7f015793fac25205eb784343e96d807cf66e20d4ba",
+      "durationMs": 4049,
+      "source": {
+        "file": "/assets/audio/speak/speak.S029.followup2.v1.wav",
+        "sha256": "c150ea9624511460615dd5133cba23f5389263fb65834391d4c7e66351a4293f",
+        "url": "file:///assets/audio/speak/speak.S029.followup2.v1.wav",
+        "durationMs": 4000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S029.prompt.v1",
+      "text": "你最喜欢吃什么水果？为什么？",
+      "src": "/assets/demo-audio/speak.S029.prompt.v1-9c2b26813d60-v1.mp3",
+      "sha256": "59ccd521ca7d8c80f8a80565dbb64dbe5cbfe25782d3773f6b2f6dde57abb8a3",
+      "durationMs": 3944,
+      "source": {
+        "file": "/assets/audio/speak/speak.S029.prompt.v1.wav",
+        "sha256": "9c2b26813d60cda6c8c91c9260b1965bfbdaf261b3d8c33a225ee35cfc146294",
+        "url": "file:///assets/audio/speak/speak.S029.prompt.v1.wav",
+        "durationMs": 3900,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S030.followup1.v1",
+      "text": "和谁一起去的？",
+      "src": "/assets/demo-audio/speak.S030.followup1.v1-9e652b3350f7-v1.mp3",
+      "sha256": "a899cdc6a5ed0b650020614f9545b6a15f2a6a933a724ddf5e9ab21b505383ae",
+      "durationMs": 2743,
+      "source": {
+        "file": "/assets/audio/speak/speak.S030.followup1.v1.wav",
+        "sha256": "9e652b3350f7bf38ee529d51f1471229d2b16b145f68dc519618367bdc67186c",
+        "url": "file:///assets/audio/speak/speak.S030.followup1.v1.wav",
+        "durationMs": 2700,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S030.followup2.v1",
+      "text": "你最喜欢哪个部分？",
+      "src": "/assets/demo-audio/speak.S030.followup2.v1-9a8fb685dfad-v1.mp3",
+      "sha256": "8dd16981447e57ebf705271bd550f259140233370ab9e394437a9478942b3c62",
+      "durationMs": 2821,
+      "source": {
+        "file": "/assets/audio/speak/speak.S030.followup2.v1.wav",
+        "sha256": "9a8fb685dfadc56f84f48e51e9aafffff04c7da71b132af892a2aa14b4cd9e48",
+        "url": "file:///assets/audio/speak/speak.S030.followup2.v1.wav",
+        "durationMs": 2780,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S030.prompt.v1",
+      "text": "周末你做了什么？讲给爸爸妈妈听听。",
+      "src": "/assets/demo-audio/speak.S030.prompt.v1-f9282356af7b-v1.mp3",
+      "sha256": "baa3b24670878213bf3f5d961340cda66370926622fe1f06e28730eeabc1fac6",
+      "durationMs": 6348,
+      "source": {
+        "file": "/assets/audio/speak/speak.S030.prompt.v1.wav",
+        "sha256": "f9282356af7b3660e8f8d123a082c7a9205c20d931d74982990c4701a932a9da",
+        "url": "file:///assets/audio/speak/speak.S030.prompt.v1.wav",
+        "durationMs": 6300,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S031.followup1.v1",
+      "text": "打开后你可以说什么？",
+      "src": "/assets/demo-audio/speak.S031.followup1.v1-734eb0ecb2ee-v1.mp3",
+      "sha256": "06cd0989f5ccd7533cc1ae6ced4d6084cecb97d7fc0736e5329e3109b31cabe2",
+      "durationMs": 3814,
+      "source": {
+        "file": "/assets/audio/speak/speak.S031.followup1.v1.wav",
+        "sha256": "734eb0ecb2ee4cfee4fc6aad83b831184aac41b9c55d41738af5dcbedea99b61",
+        "url": "file:///assets/audio/speak/speak.S031.followup1.v1.wav",
+        "durationMs": 3780,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S031.followup2.v1",
+      "text": "想谢对方的时候怎么说？",
+      "src": "/assets/demo-audio/speak.S031.followup2.v1-d551d1d0cd8f-v1.mp3",
+      "sha256": "f44bdbdde6f771de8bf92cfd30b7d9ebefefd7ad1c28c4264fd3507d3b49fde2",
+      "durationMs": 3631,
+      "source": {
+        "file": "/assets/audio/speak/speak.S031.followup2.v1.wav",
+        "sha256": "d551d1d0cd8f53c82e02dd2a4c455c47c971f5f56ac5ff061c483b5d044c863e",
+        "url": "file:///assets/audio/speak/speak.S031.followup2.v1.wav",
+        "durationMs": 3580,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S031.prompt.v1",
+      "text": "我们来聊一聊：收到礼物时说什么。",
+      "src": "/assets/demo-audio/speak.S031.prompt.v1-26200337047e-v1.mp3",
+      "sha256": "f61d36e911e55d6862fdb6d15369e2d042cf9a2c06f523bf6015ca5a0f894333",
+      "durationMs": 4833,
+      "source": {
+        "file": "/assets/audio/speak/speak.S031.prompt.v1.wav",
+        "sha256": "26200337047efd7362313617edf25a84e109b995168ad4e624f39d507d247ea4",
+        "url": "file:///assets/audio/speak/speak.S031.prompt.v1.wav",
+        "durationMs": 4800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S031.turn1.v1",
+      "text": "朋友送了你一份礼物。",
+      "src": "/assets/demo-audio/speak.S031.turn1.v1-0edcf4ec86e9-v1.mp3",
+      "sha256": "a0e3888765caec0f45af7ea4d489f15cc0ecc640528895dace3b11ca30fa4431",
+      "durationMs": 3527,
+      "source": {
+        "file": "/assets/audio/speak/speak.S031.turn1.v1.wav",
+        "sha256": "0edcf4ec86e9f35f1b3a298d074fbb7c3ee9efca9af4d4bef7afac0d17c2d104",
+        "url": "file:///assets/audio/speak/speak.S031.turn1.v1.wav",
+        "durationMs": 3500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S031.turn3.v1",
+      "text": "你打开礼物，里面是你喜欢的小汽车。",
+      "src": "/assets/demo-audio/speak.S031.turn3.v1-abf78625625c-v1.mp3",
+      "sha256": "1af05c424f494d344f26caadbf7744f58d4b679c16d1d518cd6365ae2bd0ec2b",
+      "durationMs": 5042,
+      "source": {
+        "file": "/assets/audio/speak/speak.S031.turn3.v1.wav",
+        "sha256": "abf78625625c54ed8221fe4e0322b79eb16302c8d2fe448e3eff8e00875e3067",
+        "url": "file:///assets/audio/speak/speak.S031.turn3.v1.wav",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S032.followup1.v1",
+      "text": "如果老师正在帮别的小朋友，你可以怎么办？",
+      "src": "/assets/demo-audio/speak.S032.followup1.v1-20283ef71a0c-v1.mp3",
+      "sha256": "b9c7a812e921cd3740beb0f55ce56dafceeb48477e7c0aaaec67bf65850ec48b",
+      "durationMs": 7027,
+      "source": {
+        "file": "/assets/audio/speak/speak.S032.followup1.v1.wav",
+        "sha256": "20283ef71a0c02cc7215e2c462f257a19f7adc857c8ea5314f4a5ebd578ce572",
+        "url": "file:///assets/audio/speak/speak.S032.followup1.v1.wav",
+        "durationMs": 7000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S032.followup2.v1",
+      "text": "上完厕所后记得做什么？",
+      "src": "/assets/demo-audio/speak.S032.followup2.v1-1496cc353eab-v1.mp3",
+      "sha256": "e19c8130063ff5cff747292853d1e2f2155e6447629bc9a687ab68ff6d70f442",
+      "durationMs": 4049,
+      "source": {
+        "file": "/assets/audio/speak/speak.S032.followup2.v1.wav",
+        "sha256": "1496cc353eabf6528d7860f469e60c812ac4ddca7f4f0402d93198a695d59f61",
+        "url": "file:///assets/audio/speak/speak.S032.followup2.v1.wav",
+        "durationMs": 4000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S032.prompt.v1",
+      "text": "我们来聊一聊：想上厕所怎么告诉老师。",
+      "src": "/assets/demo-audio/speak.S032.prompt.v1-3dad2630b54a-v1.mp3",
+      "sha256": "ee7728890c40a1ea02102933d7f41030794925bf9b52d998708f0673252fd0f1",
+      "durationMs": 6034,
+      "source": {
+        "file": "/assets/audio/speak/speak.S032.prompt.v1.wav",
+        "sha256": "3dad2630b54ab229fc548f69c5e4b755fb1ba390732fc0a2680e88f442b02af2",
+        "url": "file:///assets/audio/speak/speak.S032.prompt.v1.wav",
+        "durationMs": 6000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S032.turn1.v1",
+      "text": "上课的时候，你想上厕所了。",
+      "src": "/assets/demo-audio/speak.S032.turn1.v1-99cb9bf355cf-v1.mp3",
+      "sha256": "92e437f7f40d010e598bedeac602bfb51cb1cb2cf9b806099b0262c925315af9",
+      "durationMs": 4232,
+      "source": {
+        "file": "/assets/audio/speak/speak.S032.turn1.v1.wav",
+        "sha256": "99cb9bf355cfea7602625e6ebd74909acd48c13f2c3269fe2ccb812ba7686d39",
+        "url": "file:///assets/audio/speak/speak.S032.turn1.v1.wav",
+        "durationMs": 4180,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S032.turn3.v1",
+      "text": "老师点点头，让你快去快回。",
+      "src": "/assets/demo-audio/speak.S032.turn3.v1-5b5ae46ec7e8-v1.mp3",
+      "sha256": "937aba9d81da64230fa33039b2bb909398a6e0a476e943d38425ba73e740b7d2",
+      "durationMs": 4049,
+      "source": {
+        "file": "/assets/audio/speak/speak.S032.turn3.v1.wav",
+        "sha256": "5b5ae46ec7e8c3e58fdf6fa7d3ba61815edbec6edf6128618047124d4c170712",
+        "url": "file:///assets/audio/speak/speak.S032.turn3.v1.wav",
+        "durationMs": 4000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S033.followup1.v1",
+      "text": "这次为什么倒了？",
+      "src": "/assets/demo-audio/speak.S033.followup1.v1-bb485dc37f49-v1.mp3",
+      "sha256": "aa65340ca301a414065e93c31617d903d3661a28496091ae0394206342037ba4",
+      "durationMs": 2325,
+      "source": {
+        "file": "/assets/audio/speak/speak.S033.followup1.v1.wav",
+        "sha256": "bb485dc37f49e76c1b7da3389fa56d40857d52f3a4ac967a716eaee43165a63f",
+        "url": "file:///assets/audio/speak/speak.S033.followup1.v1.wav",
+        "durationMs": 2280,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S033.followup2.v1",
+      "text": "下次怎么搭会更稳？",
+      "src": "/assets/demo-audio/speak.S033.followup2.v1-3ad0f3452e82-v1.mp3",
+      "sha256": "bb6763300ba571bb800e4897fcfbda17cfe539d299971ce7924169bf912d9d1f",
+      "durationMs": 3030,
+      "source": {
+        "file": "/assets/audio/speak/speak.S033.followup2.v1.wav",
+        "sha256": "3ad0f3452e82a3ea9958e82a21bcad560c22bcfc576abca1ab21e551f2c98e5e",
+        "url": "file:///assets/audio/speak/speak.S033.followup2.v1.wav",
+        "durationMs": 3000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S033.prompt.v1",
+      "text": "积木塔倒了，为什么会倒？可以怎么办？",
+      "src": "/assets/demo-audio/speak.S033.prompt.v1-0b3bebf67a89-v1.mp3",
+      "sha256": "a22fb51953fdbacdde8118e53e6039903bddb15b3c1a9f2f7d4f587abac11e4c",
+      "durationMs": 7027,
+      "source": {
+        "file": "/assets/audio/speak/speak.S033.prompt.v1.wav",
+        "sha256": "0b3bebf67a896f70eeee5aef43f9fac761e16a0506a59be73375ca867f541149",
+        "url": "file:///assets/audio/speak/speak.S033.prompt.v1.wav",
+        "durationMs": 7000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S034.followup1.v1",
+      "text": "为什么这件事让你开心？",
+      "src": "/assets/demo-audio/speak.S034.followup1.v1-162e1d8c0a38-v1.mp3",
+      "sha256": "d63fa094f8d6dde790247b22c5e1ad5b55e6b0ba45b85ba11477d8efc1b6a000",
+      "durationMs": 3736,
+      "source": {
+        "file": "/assets/audio/speak/speak.S034.followup1.v1.wav",
+        "sha256": "162e1d8c0a38d3d651f6a47d0e9a9d04e62eeacaaed4994ce299da786b891609",
+        "url": "file:///assets/audio/speak/speak.S034.followup1.v1.wav",
+        "durationMs": 3700,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S034.followup2.v1",
+      "text": "明天还想做什么？",
+      "src": "/assets/demo-audio/speak.S034.followup2.v1-d5076458940f-v1.mp3",
+      "sha256": "9cbd25a97756bb985c8b3f1f59bd078c489a822790d224cce0ea6f6ede7ceaec",
+      "durationMs": 3030,
+      "source": {
+        "file": "/assets/audio/speak/speak.S034.followup2.v1.wav",
+        "sha256": "d5076458940f4565279a70eb48b0ac97db1287070121f29b606af6e44267a2e3",
+        "url": "file:///assets/audio/speak/speak.S034.followup2.v1.wav",
+        "durationMs": 3000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S034.prompt.v1",
+      "text": "今天最开心的事是什么？为什么开心？",
+      "src": "/assets/demo-audio/speak.S034.prompt.v1-6ea934e873e9-v1.mp3",
+      "sha256": "eddfde95e10988b92b22221ce5dee6e06e99e91b797d7a55d485ecf77e72a0df",
+      "durationMs": 6609,
+      "source": {
+        "file": "/assets/audio/speak/speak.S034.prompt.v1.wav",
+        "sha256": "6ea934e873e97b60d06ae2c68ac42e5e516bcfdb8a4eaa4a45004ad9e8576132",
+        "url": "file:///assets/audio/speak/speak.S034.prompt.v1.wav",
+        "durationMs": 6580,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST013.model.v1",
+      "text": "小朋友先在卫生间挤好牙膏，认真刷牙，然后用水漱口，最后用毛巾擦干嘴巴。",
+      "src": "/assets/demo-audio/story.ST013.model.v1-0b817a597a43-v1.mp3",
+      "sha256": "15b6abe4866da4226d7431071ff4c77d853cdd74d234a661c6a2139bb08958e7",
+      "durationMs": 11207,
+      "source": {
+        "file": "/assets/audio/story/story.ST013.model.v1.wav",
+        "sha256": "0b817a597a43ad1b3011b40ed2607a9dc341b0292fff7a6a7d333c8dcad91d93",
+        "url": "file:///assets/audio/story/story.ST013.model.v1.wav",
+        "durationMs": 11180,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST013.prompt.v1",
+      "text": "请把图片排好，再讲一讲刷牙。",
+      "src": "/assets/demo-audio/story.ST013.prompt.v1-9b2b2e4dacb0-v1.mp3",
+      "sha256": "e3f7dbbd7281c5211cd75d1900c40a3cbbfe12761c7fe53755ea67bb5b89d920",
+      "durationMs": 5538,
+      "source": {
+        "file": "/assets/audio/story/story.ST013.prompt.v1.wav",
+        "sha256": "9b2b2e4dacb00a0cdede53a4355c619a24cc5abe60e2dd315facfc51c6520731",
+        "url": "file:///assets/audio/story/story.ST013.prompt.v1.wav",
+        "durationMs": 5500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST014.model.v1",
+      "text": "小朋友先拿起香蕉，剥开皮吃掉香蕉，最后把香蕉皮扔进垃圾桶。",
+      "src": "/assets/demo-audio/story.ST014.model.v1-eebdadce5bf7-v1.mp3",
+      "sha256": "0c63d05af15f9fa95da2e6135da54eedb017df45f526c985980a7cadc26a4046",
+      "durationMs": 9848,
+      "source": {
+        "file": "/assets/audio/story/story.ST014.model.v1.wav",
+        "sha256": "eebdadce5bf76ebdde1f430bcf9ca39280af7b14697f9c4515f637e7f1b55a5b",
+        "url": "file:///assets/audio/story/story.ST014.model.v1.wav",
+        "durationMs": 9800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST014.prompt.v1",
+      "text": "请把图片排好，再讲一讲吃香蕉。",
+      "src": "/assets/demo-audio/story.ST014.prompt.v1-089bc7b908fe-v1.mp3",
+      "sha256": "e5be1326f261df6803bc98f1b8eb7fbefba3580578689ed47991f4f3fac9b52f",
+      "durationMs": 5721,
+      "source": {
+        "file": "/assets/audio/story/story.ST014.prompt.v1.wav",
+        "sha256": "089bc7b908fe4e25aa2e0f3b88e1cb3a7fa431e850b070955f18c87c84499b3a",
+        "url": "file:///assets/audio/story/story.ST014.prompt.v1.wav",
+        "durationMs": 5680,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST015.model.v1",
+      "text": "小朋友在阳台晾好衣服，天边出现了乌云，眼看要下雨了，她赶紧把衣服收进屋，和妈妈一起把衣服叠好。",
+      "src": "/assets/demo-audio/story.ST015.model.v1-3442e96e081d-v1.mp3",
+      "sha256": "d8805aca43666876dcbeef654674823cc770da79915d81ac71e9f3fa0e90a07b",
+      "durationMs": 13035,
+      "source": {
+        "file": "/assets/audio/story/story.ST015.model.v1.wav",
+        "sha256": "3442e96e081d3aee9fe88312c20cdb43a3eefebca68c6b250f9d8cdcf65a7f8e",
+        "url": "file:///assets/audio/story/story.ST015.model.v1.wav",
+        "durationMs": 13000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST015.prompt.v1",
+      "text": "请把图片排好，再讲一讲下雨收衣服。",
+      "src": "/assets/demo-audio/story.ST015.prompt.v1-8703b35a5f70-v1.mp3",
+      "sha256": "128aad37ac89b54023e7d1b379178b2cd688e3ab5f8ff883080b5b4f252e4a91",
+      "durationMs": 6426,
+      "source": {
+        "file": "/assets/audio/story/story.ST015.prompt.v1.wav",
+        "sha256": "8703b35a5f70cb83ba9ec9e43d90f13303a29c302cc472dd450b33b815f746cd",
+        "url": "file:///assets/audio/story/story.ST015.prompt.v1.wav",
+        "durationMs": 6400,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST016.model.v1",
+      "text": "小朋友给花苞浇了水，阳光晒在植物上，过了几天，花苞开了两朵粉红色的花。",
+      "src": "/assets/demo-audio/story.ST016.model.v1-3ceba1638d66-v1.mp3",
+      "sha256": "3918301ebe38329fb20300894fee92f5781eb3ecd428540cd87097ee20b8779f",
+      "durationMs": 9352,
+      "source": {
+        "file": "/assets/audio/story/story.ST016.model.v1.wav",
+        "sha256": "3ceba1638d662660e28599a5535b7a67f5063cfda17ed342bd948314d6261916",
+        "url": "file:///assets/audio/story/story.ST016.model.v1.wav",
+        "durationMs": 9300,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST016.prompt.v1",
+      "text": "请把图片排好，再讲一讲浇浇小花。",
+      "src": "/assets/demo-audio/story.ST016.prompt.v1-7eccea307c86-v1.mp3",
+      "sha256": "93d92c7a95e8ae2c8927b52f7239fd41dea3a8faffd103c6de6bdc7962eff188",
+      "durationMs": 5538,
+      "source": {
+        "file": "/assets/audio/story/story.ST016.prompt.v1.wav",
+        "sha256": "7eccea307c86c49e422ed5219b38fa11888fa806924e885f50f61ef3ab4495ef",
+        "url": "file:///assets/audio/story/story.ST016.prompt.v1.wav",
+        "durationMs": 5500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST017.model.v1",
+      "text": "小朋友放风筝的时候，风筝挂到了树上。她请公园管理员叔叔帮忙，叔叔用长杆把风筝取了下来，小朋友又开心地玩了起来。",
+      "src": "/assets/demo-audio/story.ST017.model.v1-1be607c33947-v1.mp3",
+      "sha256": "853c0263e53026384c7961e9758865df1dc6b3880ada297236b3ac8c17443512",
+      "durationMs": 20140,
+      "source": {
+        "file": "/assets/audio/story/story.ST017.model.v1.wav",
+        "sha256": "1be607c33947e4b77d9072e3afa2d0772093285276264e204e0d14b93144c863",
+        "url": "file:///assets/audio/story/story.ST017.model.v1.wav",
+        "durationMs": 20100,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST017.prompt.v1",
+      "text": "请把图片排好，再讲一讲风筝挂树上了。",
+      "src": "/assets/demo-audio/story.ST017.prompt.v1-03c621249ac2-v1.mp3",
+      "sha256": "45c8436eaed089d34faeccee8cc112583a0d4fc866f1b2e016c2b7a1192b6668",
+      "durationMs": 5042,
+      "source": {
+        "file": "/assets/audio/story/story.ST017.prompt.v1.wav",
+        "sha256": "03c621249ac22a87f2225caa38cd4d6b9533d2f82d2e11278dfe127dca10d16e",
+        "url": "file:///assets/audio/story/story.ST017.prompt.v1.wav",
+        "durationMs": 5000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST018.model.v1",
+      "text": "小朋友搭积木塔，塔倒了。她重新把大积木放在底下，稳稳地往上搭，最后搭好了高高的塔，开心地拍起手来。",
+      "src": "/assets/demo-audio/story.ST018.model.v1-b07f2772446f-v1.mp3",
+      "sha256": "4ff59d5e445bd1768a06d37c97eb6760105bab5bf52d530200720b4f75f0d3f4",
+      "durationMs": 13035,
+      "source": {
+        "file": "/assets/audio/story/story.ST018.model.v1.wav",
+        "sha256": "b07f2772446ffffc408e3f1e623230169cd190222cd698af2b4046fc784889f7",
+        "url": "file:///assets/audio/story/story.ST018.model.v1.wav",
+        "durationMs": 13000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST018.prompt.v1",
+      "text": "请把图片排好，再讲一讲积木塔倒了。",
+      "src": "/assets/demo-audio/story.ST018.prompt.v1-fea6581ebde4-v1.mp3",
+      "sha256": "822e2150ff9f7c13ca7140f76725cc7da1e33f55f34452bf791e622a5e51cdfb",
+      "durationMs": 6034,
+      "source": {
+        "file": "/assets/audio/story/story.ST018.prompt.v1.wav",
+        "sha256": "fea6581ebde481dac963257fadb366ef517efb7b7eede15e4a9d5428bcacef41",
+        "url": "file:///assets/audio/story/story.ST018.prompt.v1.wav",
+        "durationMs": 6000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST019.model.v1",
+      "text": "新朋友站在旁边，想一起玩又有点不好意思。小朋友发现了，笑着招手邀请她。两个人一起搭积木，搭好后开心地击掌。",
+      "src": "/assets/demo-audio/story.ST019.model.v1-7e73e2fad566-v1.mp3",
+      "sha256": "3b4dad67199980a85fc9f3f52b510f5d91a172b028c580ee8412732c675052b3",
+      "durationMs": 16536,
+      "source": {
+        "file": "/assets/audio/story/story.ST019.model.v1.wav",
+        "sha256": "7e73e2fad566d5fb4506194f877e61055dfc2dcaef7700a1900c42372eef8cad",
+        "url": "file:///assets/audio/story/story.ST019.model.v1.wav",
+        "durationMs": 16500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST019.prompt.v1",
+      "text": "请把图片排好，再讲一讲新朋友一起玩。",
+      "src": "/assets/demo-audio/story.ST019.prompt.v1-b623ab9de84d-v1.mp3",
+      "sha256": "cb0583781983e1896fa119a37eb30c3a34e68711548c7aa70da3cf4822fe47c6",
+      "durationMs": 6531,
+      "source": {
+        "file": "/assets/audio/story/story.ST019.prompt.v1.wav",
+        "sha256": "b623ab9de84d5f0a2a181967c7b13dff0fcef3566467dbd7943ea8c963f84aba",
+        "url": "file:///assets/audio/story/story.ST019.prompt.v1.wav",
+        "durationMs": 6500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST020.model.v1",
+      "text": "小朋友一个人推不动小桌子，她请来同学帮忙。两个人一个一边，一起把桌子抬到窗边摆好，开心地击掌。",
+      "src": "/assets/demo-audio/story.ST020.model.v1-f442447985f5-v1.mp3",
+      "sha256": "23025308bea8bf5b46e4baba2780d43b91562b4f97f2a5432086dac12505e458",
+      "durationMs": 14420,
+      "source": {
+        "file": "/assets/audio/story/story.ST020.model.v1.wav",
+        "sha256": "f442447985f5e4b5d6f9cd70cfc870a34b0fd73b3a0d4e24437ecc174f4ab551",
+        "url": "file:///assets/audio/story/story.ST020.model.v1.wav",
+        "durationMs": 14380,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST020.prompt.v1",
+      "text": "请把图片排好，再讲一讲一起抬小桌子。",
+      "src": "/assets/demo-audio/story.ST020.prompt.v1-21ef8b0a65aa-v1.mp3",
+      "sha256": "ec9f362fda07d63d3dfceb58723b0201ffdd233551434a8b0e84730506363fdc",
+      "durationMs": 5930,
+      "source": {
+        "file": "/assets/audio/story/story.ST020.prompt.v1.wav",
+        "sha256": "21ef8b0a65aa569845c3c91e0c45f2c335382a9975c56504d83f76be163863ca",
+        "url": "file:///assets/audio/story/story.ST020.prompt.v1.wav",
+        "durationMs": 5900,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST021.model.v1",
+      "text": "小朋友过生日：先在桌上摆好蛋糕和盘子，客人来了大家一起唱歌，她吹灭蜡烛，最后大家分享蛋糕，都很开心。",
+      "src": "/assets/demo-audio/story.ST021.model.v1-8bed124e571b-v1.mp3",
+      "sha256": "c49bf2ddee292c76f547937de7fd257532e982a65cf7829a58ae74c47cc148d3",
+      "durationMs": 13531,
+      "source": {
+        "file": "/assets/audio/story/story.ST021.model.v1.wav",
+        "sha256": "8bed124e571bee3d0307bc5a66454d8f9fc42b14501ed5d9782a837f8ec62e0a",
+        "url": "file:///assets/audio/story/story.ST021.model.v1.wav",
+        "durationMs": 13500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST021.prompt.v1",
+      "text": "请把图片排好，再讲一讲生日聚会。",
+      "src": "/assets/demo-audio/story.ST021.prompt.v1-f562a79166e6-v1.mp3",
+      "sha256": "340f3f853eff5748e1b6eab2cc76501e067aaaeafb93fabd390596b4c3d9072b",
+      "durationMs": 5538,
+      "source": {
+        "file": "/assets/audio/story/story.ST021.prompt.v1.wav",
+        "sha256": "f562a79166e6600af8a276946d2ab54173d3755fe03d26317063201ade848fca",
+        "url": "file:///assets/audio/story/story.ST021.prompt.v1.wav",
+        "durationMs": 5500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST022.model.v1",
+      "text": "上次我在幼儿园和好朋友一起搭积木，我们搭了一座高塔，塔搭好后我们还一起收拾了玩具。",
+      "src": "/assets/demo-audio/story.ST022.model.v1-3d6063ba9299-v1.mp3",
+      "sha256": "df8987a46f8f2ece983259e0d17e8158f32e3f0f64651f9cb22a061a585d85b1",
+      "durationMs": 11546,
+      "source": {
+        "file": "/assets/audio/story/story.ST022.model.v1.wav",
+        "sha256": "3d6063ba9299a0d420fe2fc73b0f39a5d6b4650df9a24cc7555024acbb5e60c0",
+        "url": "file:///assets/audio/story/story.ST022.model.v1.wav",
+        "durationMs": 11500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST022.prompt.v1",
+      "text": "看看这张图片。请用自己的话讲一讲：你在幼儿园和谁一起玩？玩的时候发生了什么？",
+      "src": "/assets/demo-audio/story.ST022.prompt.v1-22e51a0b6ec0-v1.mp3",
+      "sha256": "b9a8b7d4ca0bbb020f61380a5fa30ee59a4576de32a92cc94718c60d39d6597f",
+      "durationMs": 11128,
+      "source": {
+        "file": "/assets/audio/story/story.ST022.prompt.v1.wav",
+        "sha256": "22e51a0b6ec0f7ec75ffe27c94c3d378ce93d68f363d1ba53c7236dd5d7edb82",
+        "url": "file:///assets/audio/story/story.ST022.prompt.v1.wav",
+        "durationMs": 11100,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L041.prompt.v1",
+      "text": "请找到小鱼。",
+      "src": "/assets/demo-audio/listen.L041.prompt.v1-02bdba79732e-v1.mp3",
+      "sha256": "fa187017f685a19a0294d4abddfc5259ad8a44df2f5b450b31222c3b491b4448",
+      "durationMs": 1600,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L041.prompt.v1.wav",
+        "sha256": "02bdba79732e54f29147a25c499f75e7dcbbe0d832f5b901acb62ea81fb0801c",
+        "url": "https://aka.doubaocdn.com/s/wFPuMGrjdc",
+        "durationMs": 1600,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L042.prompt.v1",
+      "text": "请找到小鸟。",
+      "src": "/assets/demo-audio/listen.L042.prompt.v1-c5b019c7549b-v1.mp3",
+      "sha256": "b67a06800fc54c8a52cd2ef7ccae99b5e665917b71e323690a8e6035b80a3899",
+      "durationMs": 1970,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L042.prompt.v1.wav",
+        "sha256": "c5b019c7549b0a1719b180038ef2a914d20a549950b480174cf657c98ae09cd0",
+        "url": "https://aka.doubaocdn.com/s/GxHbKe9u8d",
+        "durationMs": 1970,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L043.prompt.v1",
+      "text": "请找到杯子。",
+      "src": "/assets/demo-audio/listen.L043.prompt.v1-88835b84b85d-v1.mp3",
+      "sha256": "7798b04a067d2e8b888c423030ac6171738a7f149bdcf34ba407aa75b16ea658",
+      "durationMs": 1700,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L043.prompt.v1.wav",
+        "sha256": "88835b84b85da5b914376c2ae3de2badab7706c06657d8edf9716a36d2fe330d",
+        "url": "https://aka.doubaocdn.com/s/wKo9B41qjA",
+        "durationMs": 1700,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L044.prompt.v1",
+      "text": "请找到黄色的球。",
+      "src": "/assets/demo-audio/listen.L044.prompt.v1-e9f5dda08a7f-v1.mp3",
+      "sha256": "5898336ac3389efb4a324b53b89320815b83e6215dbdfda50a0f8877b9a9abf1",
+      "durationMs": 2250,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L044.prompt.v1.wav",
+        "sha256": "e9f5dda08a7fe635acad9c26bf033555b15782e41289be2a0ede420f9a3b6483",
+        "url": "https://aka.doubaocdn.com/s/OUNMQm6QWK",
+        "durationMs": 2250,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L045.prompt.v1",
+      "text": "请找到最小的积木。",
+      "src": "/assets/demo-audio/listen.L045.prompt.v1-a622a0d85074-v1.mp3",
+      "sha256": "fde337bffcf2b37fa87aeb774e9aad3a49dc173e40a19fbbb37f4422afe737da",
+      "durationMs": 2270,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L045.prompt.v1.wav",
+        "sha256": "a622a0d85074391fb7b9964654eb877f7bcf62a3ebd2a83c908637905123bd6c",
+        "url": "https://aka.doubaocdn.com/s/3XxGMjZnKC",
+        "durationMs": 2270,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L046.prompt.v1",
+      "text": "谁在跑步？请找到跑步的图片。",
+      "src": "/assets/demo-audio/listen.L046.prompt.v1-9871bda01b75-v1.mp3",
+      "sha256": "856c48359ae7c5f16e7b3c2d32f8ca4c08194402f70789ef1517a99f5ae7910c",
+      "durationMs": 4730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L046.prompt.v1.wav",
+        "sha256": "9871bda01b75026894c63144d7417bd839f71142cfd5f7c0e66c8f8ce6d79064",
+        "url": "https://aka.doubaocdn.com/s/VQlYvmivQi",
+        "durationMs": 4730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L047.prompt.v1",
+      "text": "谁在画画？请找到画画的图片。",
+      "src": "/assets/demo-audio/listen.L047.prompt.v1-7907f577e68a-v1.mp3",
+      "sha256": "daa1319bf9e6d063550e6662f6db537407fc489a68a990c7200ceb9ea060e589",
+      "durationMs": 5150,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L047.prompt.v1.wav",
+        "sha256": "7907f577e68a67c9f1f3d615a5ef29e735b014d284d2b8998713101ac6876bf0",
+        "url": "https://aka.doubaocdn.com/s/yrHrSbruzE",
+        "durationMs": 5150,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L048.prompt.v1",
+      "text": "谁在洗脸？请找到洗脸的图片。",
+      "src": "/assets/demo-audio/listen.L048.prompt.v1-c5ffb70946af-v1.mp3",
+      "sha256": "9fbf4517df0b4cd4133e51dc0e826d0d54df4d97f0c909cd04d1e103233d3ab7",
+      "durationMs": 4630,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L048.prompt.v1.wav",
+        "sha256": "c5ffb70946af92911ffbab61c52c42eca94a0dfc50f1e0babceb9ee432e0c685",
+        "url": "https://aka.doubaocdn.com/s/iIQfMTzGTV",
+        "durationMs": 4630,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L049.prompt.v1",
+      "text": "哪张图片的书在桌子上面？",
+      "src": "/assets/demo-audio/listen.L049.prompt.v1-30f79974a012-v1.mp3",
+      "sha256": "b4ba4eebc206fcb426ee420a0696016d43159cde8ab0eb616251af23f1a2c34d",
+      "durationMs": 3010,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L049.prompt.v1.wav",
+        "sha256": "30f79974a0120845228d0a58609e180787cbee1de43f4545549d7f74248856fe",
+        "url": "https://aka.doubaocdn.com/s/Wju12IaKRT",
+        "durationMs": 3010,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L050.prompt.v1",
+      "text": "哪张图片的小熊在床上？",
+      "src": "/assets/demo-audio/listen.L050.prompt.v1-1d967b3ce52f-v1.mp3",
+      "sha256": "c6b00492aabd02861e9cfd9b287d9d1615fd3d466af467bd796d79367481e5b8",
+      "durationMs": 2760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L050.prompt.v1.wav",
+        "sha256": "1d967b3ce52f65b7e84476cde175246126b0c8caad265361dfe8ff93f2a0b46a",
+        "url": "https://aka.doubaocdn.com/s/yfOo6UNHZM",
+        "durationMs": 2760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L051.prompt.v1",
+      "text": "哪张图片的球在椅子下面？",
+      "src": "/assets/demo-audio/listen.L051.prompt.v1-9983c433de69-v1.mp3",
+      "sha256": "bf42b6dffd28de1b033c1934be7cff3e2fc1c4594081750a3372108bffe12d90",
+      "durationMs": 3760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L051.prompt.v1.wav",
+        "sha256": "9983c433de6971c9b2427afff6df845186e1b152ff27748ddc447b75b32beb72",
+        "url": "https://aka.doubaocdn.com/s/qJiMM05gmD",
+        "durationMs": 3760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L052.prompt.v1",
+      "text": "哪个是大苹果？",
+      "src": "/assets/demo-audio/listen.L052.prompt.v1-3edadb87d2d3-v1.mp3",
+      "sha256": "9880e82397a362f3829c6127222885e43fab56e7eaf91cdd4e23d866a2dcec0e",
+      "durationMs": 2000,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L052.prompt.v1.wav",
+        "sha256": "3edadb87d2d30d24a73d639cd897b2a512c56545e46356a3bdf4b6d74aca761c",
+        "url": "https://aka.doubaocdn.com/s/fllX3qSIJY",
+        "durationMs": 2000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L053.prompt.v1",
+      "text": "地上洒了水，可以怎么办？请找到合适的图片。",
+      "src": "/assets/demo-audio/listen.L053.prompt.v1-cda15e9ec101-v1.mp3",
+      "sha256": "6a80c04a24a8fc87015fb1b77f1b6e29e7f84dd114f879593aa86a37603ff6d6",
+      "durationMs": 6410,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L053.prompt.v1.wav",
+        "sha256": "cda15e9ec101b8242d91ce98b5c50a7d95ed3375459d600826c6e6f64f5decf8",
+        "url": "https://aka.doubaocdn.com/s/3KPA61MkJd",
+        "durationMs": 6410,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L054.prompt.v1",
+      "text": "朋友摔倒了，你应该怎么做？请找到合适的图片。",
+      "src": "/assets/demo-audio/listen.L054.prompt.v1-105a922d7243-v1.mp3",
+      "sha256": "7a9507bec88c4216cfe1cd344bc5c3b9144a1ad8d49aa39ec84deac87f92c2a6",
+      "durationMs": 7060,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L054.prompt.v1.wav",
+        "sha256": "105a922d7243bb6df45b5523b4962bb23ca3021424c646ca25bec46fe770e2cc",
+        "url": "https://aka.doubaocdn.com/s/zlDD9jLHCV",
+        "durationMs": 7060,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L055.prompt.v1",
+      "text": "想玩别人的玩具，应该怎么问？请找到合适的图片。",
+      "src": "/assets/demo-audio/listen.L055.prompt.v1-f579421ef1ab-v1.mp3",
+      "sha256": "5da29e0637c6c99eeaa1c7e0be23be3cec9569b567553847624201b484bd3d6d",
+      "durationMs": 7300,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L055.prompt.v1.wav",
+        "sha256": "f579421ef1ab4e3a8a10f7210b4942ea8b2bf1ba579a1e9a67e36d26ecb76378",
+        "url": "https://aka.doubaocdn.com/s/ePZW3RcUQi",
+        "durationMs": 7300,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L056.prompt.v1",
+      "text": "在超市和爸爸妈妈走散了，应该怎么办？请找到安全的图片。",
+      "src": "/assets/demo-audio/listen.L056.prompt.v1-adaf6755d53a-v1.mp3",
+      "sha256": "5b9be9f8f7e3976c0fe994a5367c868812fc96dc0407e551824e24f8148ef382",
+      "durationMs": 8750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L056.prompt.v1.wav",
+        "sha256": "adaf6755d53a39082d1ed3b3e33e448a2a7fa93ec67e93d01aca27758c129d88",
+        "url": "https://aka.doubaocdn.com/s/X0a4xVpEUt",
+        "durationMs": 8750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L057.prompt.v1",
+      "text": "请把小熊放到椅子上。",
+      "src": "/assets/demo-audio/listen.L057.prompt.v1-983179df2cb9-v1.mp3",
+      "sha256": "a84b823cd2648ca4543efa95a97c9a2896eb03a4a7a483e0cb07bba6f199703d",
+      "durationMs": 2750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L057.prompt.v1.wav",
+        "sha256": "983179df2cb9284465ad62654a9f8bac2dc0f73078ab806579cd6f14140143ae",
+        "url": "https://aka.doubaocdn.com/s/hYJlh18MTL",
+        "durationMs": 2750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L058.prompt.v1",
+      "text": "请把红色积木放进盒子里。",
+      "src": "/assets/demo-audio/listen.L058.prompt.v1-7308f0e19364-v1.mp3",
+      "sha256": "b64a1e70ab7829642dc5d5b777fb18bcee4d64ceb31c8ec0429abfa5a611e510",
+      "durationMs": 3510,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L058.prompt.v1.wav",
+        "sha256": "7308f0e193643459368101603afc7b8fae6b538d55f25a0967d71d926ac4fd48",
+        "url": "https://aka.doubaocdn.com/s/SBD25r1Tgx",
+        "durationMs": 3510,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L059.prompt.v1",
+      "text": "请把球捡起来，放到桌上。",
+      "src": "/assets/demo-audio/listen.L059.prompt.v1-bcbe99bd4360-v1.mp3",
+      "sha256": "88c03504ac5a7f00dd3171b74d68dfbf97fbc4f064a4238e00d41635875d70ab",
+      "durationMs": 3090,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L059.prompt.v1.wav",
+        "sha256": "bcbe99bd4360e5874ae636b052acb1bfb0f1529fb2c8e6da2df752e98ba51856",
+        "url": "https://aka.doubaocdn.com/s/DHkJNOu3OL",
+        "durationMs": 3090,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L060.prompt.v1",
+      "text": "哪组图片和我说的一样？先洗手，再擦干手。",
+      "src": "/assets/demo-audio/listen.L060.prompt.v1-cb19b328d8ac-v1.mp3",
+      "sha256": "a81bd127644f60f402f9c1828f6e7c6a932061e03c9d243d6c6ee7c3f555e1cb",
+      "durationMs": 5730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L060.prompt.v1.wav",
+        "sha256": "cb19b328d8ac77cc436e754b418e9eb60691e67186060b4133c3a0020d9f7a1a",
+        "url": "https://aka.doubaocdn.com/s/HnNeR0EJFM",
+        "durationMs": 5730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L061.prompt.v1",
+      "text": "哪组图片和我说的一样？先穿鞋，再出门。",
+      "src": "/assets/demo-audio/listen.L061.prompt.v1-f7d8f90a76af-v1.mp3",
+      "sha256": "735f3f85501cf444c1f5b1e189cc91cb8a36663a94d0fbc3ddb39859e635b67d",
+      "durationMs": 5550,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L061.prompt.v1.wav",
+        "sha256": "f7d8f90a76af374aa8cf95182304f7450aac0757e32ff10711a392094cae73c1",
+        "url": "https://aka.doubaocdn.com/s/n2o2VvigB8",
+        "durationMs": 5550,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L062.prompt.v1",
+      "text": "哪组图片和我说的一样？先拿起红积木，再把红积木放进盒子。",
+      "src": "/assets/demo-audio/listen.L062.prompt.v1-739baee7c01e-v1.mp3",
+      "sha256": "06efde4031165768a5bbb860c7bdf6b575c2e2987ed57170a5ae4078c6cff544",
+      "durationMs": 7820,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L062.prompt.v1.wav",
+        "sha256": "739baee7c01ebc62f8aab90b43c810f8354f8f0a63a6e20c873258d751103d72",
+        "url": "https://aka.doubaocdn.com/s/JziVZr2HkU",
+        "durationMs": 7820,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L063.prompt.v1",
+      "text": "哪组图片和我说的一样？先把书放到桌上，再拿起球。",
+      "src": "/assets/demo-audio/listen.L063.prompt.v1-0c8a0ef7da45-v1.mp3",
+      "sha256": "47a4ffc5b83e19396e7e38842b3fd74e9d9dd488c185fce0bbf1762c1a44153a",
+      "durationMs": 6580,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L063.prompt.v1.wav",
+        "sha256": "0c8a0ef7da455f355a99734543a60196bc097d7eb8276154d4f9e57b3ff00a00",
+        "url": "https://aka.doubaocdn.com/s/2d56n0eWYT",
+        "durationMs": 6580,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L064.prompt.v1",
+      "text": "哪组图片和我说的一样？先给小猫倒水，再把水碗放到地上。",
+      "src": "/assets/demo-audio/listen.L064.prompt.v1-2d5f4ac69b4d-v1.mp3",
+      "sha256": "b96ce9552e638a9da826616c140b1e0215a9ad8821c8f20054a061777dc0048d",
+      "durationMs": 7730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L064.prompt.v1.wav",
+        "sha256": "2d5f4ac69b4d22687d514a61e49ee649d2c694ba2e6d41b97cd58b5fa1d853ab",
+        "url": "https://aka.doubaocdn.com/s/9S0GV975BE",
+        "durationMs": 7730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L065.prompt.v1",
+      "text": "请找到香蕉。",
+      "src": "/assets/demo-audio/listen.L065.prompt.v1-44b0b869e841-v1.mp3",
+      "sha256": "e10bd7e2178a77bbd9c67b15cca8db85939bdf2d43208092cec71efcd7cc80df",
+      "durationMs": 2260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L065.prompt.v1.wav",
+        "sha256": "44b0b869e8416100478533a2e29f053693904f6ec1c2a59ee653ddb00e60c34d",
+        "url": "https://aka.doubaocdn.com/s/tGsOR4QRvq",
+        "durationMs": 2260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L066.prompt.v1",
+      "text": "请找到红色的球。",
+      "src": "/assets/demo-audio/listen.L066.prompt.v1-a7f4a3c5a252-v1.mp3",
+      "sha256": "5b7b64d6cd659ccd1d38b5184e0208f2b62a32d18fb08717855272e8eaf9458f",
+      "durationMs": 1960,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L066.prompt.v1.wav",
+        "sha256": "a7f4a3c5a25259ca9c1dffd974759510efe90702e255cb53f7d525d877342df2",
+        "url": "https://aka.doubaocdn.com/s/UUXOTdPlVn",
+        "durationMs": 1960,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L067.prompt.v1",
+      "text": "谁在睡觉？请找到睡觉的图片。",
+      "src": "/assets/demo-audio/listen.L067.prompt.v1-8642a19ed828-v1.mp3",
+      "sha256": "863b022bca15a931e17b17227258fe1504a7b79c3e15dc2dfcc6758fa8685a91",
+      "durationMs": 4910,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L067.prompt.v1.wav",
+        "sha256": "8642a19ed82878a17d9b8702bdc991129b9e84cccf039c44100a00760514d009",
+        "url": "https://aka.doubaocdn.com/s/SPr4VMISfI",
+        "durationMs": 4910,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L068.prompt.v1",
+      "text": "太阳很大的时候，带什么可以遮阳？请找到合适的图片。",
+      "src": "/assets/demo-audio/listen.L068.prompt.v1-1a0677bfef31-v1.mp3",
+      "sha256": "f9b4d586f2325b1f030195dbdc71afd23ec17f0236900d9afaa5346bfb618ee3",
+      "durationMs": 7820,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L068.prompt.v1.wav",
+        "sha256": "1a0677bfef3186b3c16f82b77c9be01322120091dec94715e4796d6c4bdee182",
+        "url": "https://aka.doubaocdn.com/s/LGzVee8dIF",
+        "durationMs": 7820,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L069.prompt.v1",
+      "text": "在幼儿园想上厕所了，应该怎么做？请找到合适的图片。",
+      "src": "/assets/demo-audio/listen.L069.prompt.v1-b62abc51ad3c-v1.mp3",
+      "sha256": "1e7a52d3a7a4518f7466c8677c530724e1272dc33508ff35b01c2fd3235adb3b",
+      "durationMs": 7710,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L069.prompt.v1.wav",
+        "sha256": "b62abc51ad3cb75498350b2477291d9e1f013bc1123daac9cce0a89175a9b9db",
+        "url": "https://aka.doubaocdn.com/s/dEavgqkuv7",
+        "durationMs": 7710,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "listen.L070.prompt.v1",
+      "text": "请把书合上，放放好。",
+      "src": "/assets/demo-audio/listen.L070.prompt.v1-a5cdd8f3ce8d-v1.mp3",
+      "sha256": "8883eee60450036dcc9c0811fccf561383b0ad650aab944825fcfba111bc8c35",
+      "durationMs": 3440,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/listen/listen.L070.prompt.v1.wav",
+        "sha256": "a5cdd8f3ce8ddbf47969182275e9e8d039175acdc8d89d301e27e4021140b04c",
+        "url": "https://aka.doubaocdn.com/s/ULDnUdJB0U",
+        "durationMs": 3440,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S035.followup1.v1",
+      "text": "小猫在哪里睡觉？",
+      "src": "/assets/demo-audio/speak.S035.followup1.v1-c9578b7a09c4-v1.mp3",
+      "sha256": "0ad52a2636a18cf727f8c08d03e35452a96c874f3040d983c3dc64fa3333e24d",
+      "durationMs": 2280,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S035.followup1.v1.wav",
+        "sha256": "c9578b7a09c464a327139e845043389a28b88b5bb55a2244560df5e6f4916194",
+        "url": "https://aka.doubaocdn.com/s/FmIqMiSyxs",
+        "durationMs": 2280,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S035.followup2.v1",
+      "text": "它睡得香不香？怎么看出来的？",
+      "src": "/assets/demo-audio/speak.S035.followup2.v1-35e32e2242b6-v1.mp3",
+      "sha256": "dd2e114ab647f53d3b9724fdead39e673fd96cabbecf88b6f6b684c65733079f",
+      "durationMs": 4050,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S035.followup2.v1.wav",
+        "sha256": "35e32e2242b6eec95ec1099a740684a17f747cac5ff8bc67a29b89092772ac8e",
+        "url": "https://aka.doubaocdn.com/s/37RUG1tgl3",
+        "durationMs": 4050,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S035.prompt.v1",
+      "text": "看看这张图片，说说小猫在做什么？",
+      "src": "/assets/demo-audio/speak.S035.prompt.v1-672a8c805ca2-v1.mp3",
+      "sha256": "0e0f3e57d3e69e586d85d0fe319397e6d10812d6997561ae095307acb3bda30f",
+      "durationMs": 4840,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S035.prompt.v1.wav",
+        "sha256": "672a8c805ca23481fe647756fc84909c45dd44fecc839afd0da0b51efb60de18",
+        "url": "https://aka.doubaocdn.com/s/ZkqmHfHvDl",
+        "durationMs": 4840,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S036.followup1.v1",
+      "text": "她在哪里跳绳？",
+      "src": "/assets/demo-audio/speak.S036.followup1.v1-23951d1ca77b-v1.mp3",
+      "sha256": "cbf6c17d4b2ad3617b5ac509ad660edbb4cbf725f24eefee0f0f08dc0ef81483",
+      "durationMs": 1750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S036.followup1.v1.wav",
+        "sha256": "23951d1ca77bc4c125fceb56e2ce956883e2ec05e721db4fa2c1db756870ef80",
+        "url": "https://aka.doubaocdn.com/s/A8pGLhyKEZ",
+        "durationMs": 1750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S036.followup2.v1",
+      "text": "她跳得怎么样？",
+      "src": "/assets/demo-audio/speak.S036.followup2.v1-61b4ad8c7d3e-v1.mp3",
+      "sha256": "8de79f57d2f172168bf75974184294f62de1801b068d9500d4599547d7027409",
+      "durationMs": 1960,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S036.followup2.v1.wav",
+        "sha256": "61b4ad8c7d3ea86cb6f75050f3a0f8aab05a8f5e75dcca9f872c16ac27f862f7",
+        "url": "https://aka.doubaocdn.com/s/j1Eij7mtcp",
+        "durationMs": 1960,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S036.prompt.v1",
+      "text": "看看这张图片，说说小朋友在做什么？",
+      "src": "/assets/demo-audio/speak.S036.prompt.v1-00fcacb5885d-v1.mp3",
+      "sha256": "12f2b887782466f38c7f7598d7fb1f0389ece862902648054249e77fc37588eb",
+      "durationMs": 5240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S036.prompt.v1.wav",
+        "sha256": "00fcacb5885d4a98381be3012afdaf797869b81ff77913f13688cd0e1ea98814",
+        "url": "https://aka.doubaocdn.com/s/plZtSijhJF",
+        "durationMs": 5240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S037.followup1.v1",
+      "text": "妈妈在厨房做什么？",
+      "src": "/assets/demo-audio/speak.S037.followup1.v1-4b9e5f1a1eb4-v1.mp3",
+      "sha256": "2826921dbcb828528bff75bc9e631ee5d246f890281f0071ab9c1b6cac58e848",
+      "durationMs": 2490,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S037.followup1.v1.wav",
+        "sha256": "4b9e5f1a1eb4de4521dd3ad7ee47d106e75a7ebc4b9e77053fbc8174b6a43cd5",
+        "url": "https://aka.doubaocdn.com/s/caxf2NMYi0",
+        "durationMs": 2490,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S037.followup2.v1",
+      "text": "你平时会帮妈妈做什么？",
+      "src": "/assets/demo-audio/speak.S037.followup2.v1-3cb3219ed30c-v1.mp3",
+      "sha256": "d1a2c4c5cd7544f213a7473ea25fd6ef4e44674a4e25724a6aba9d34fb991e16",
+      "durationMs": 3290,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S037.followup2.v1.wav",
+        "sha256": "3cb3219ed30cc46efdd8a165d29b3850e8a0a17f0505f0aa350ce4cbbe4d2327",
+        "url": "https://aka.doubaocdn.com/s/LGLS3uRAbK",
+        "durationMs": 3290,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S037.prompt.v1",
+      "text": "看看这张图片，说说妈妈在做什么？",
+      "src": "/assets/demo-audio/speak.S037.prompt.v1-dc53b00c4c71-v1.mp3",
+      "sha256": "ee6b82b8f93d806bcfe88c5c8ff57fda22167a76069c489b0de1049bf5fd0305",
+      "durationMs": 4270,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S037.prompt.v1.wav",
+        "sha256": "dc53b00c4c714c82196859f4989cd2d5a78365ec8f25013f760308a7fb7deaf6",
+        "url": "https://aka.doubaocdn.com/s/vVcvoO8fz6",
+        "durationMs": 4270,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S038.followup1.v1",
+      "text": "他在吃什么水果？",
+      "src": "/assets/demo-audio/speak.S038.followup1.v1-a694f844f1a8-v1.mp3",
+      "sha256": "9a64290e9d2d4ae17ca5d296c247b2f0fed3ad60e8b06815b3468906babb1a98",
+      "durationMs": 1800,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S038.followup1.v1.wav",
+        "sha256": "a694f844f1a894b093a2218be2e0eda167720a267bdae51936d4670ae65e4b32",
+        "url": "https://aka.doubaocdn.com/s/3Qgsh11dDg",
+        "durationMs": 1800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S038.followup2.v1",
+      "text": "苹果是什么味道的？",
+      "src": "/assets/demo-audio/speak.S038.followup2.v1-8481ab4441f4-v1.mp3",
+      "sha256": "9033548a65982981f96b201b472ccd6ebd88c4ab6bc69945528e17ca5120ff92",
+      "durationMs": 1870,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S038.followup2.v1.wav",
+        "sha256": "8481ab4441f4806f87e5c37fbde74da86cf738474da4f260e9a38b0091ef5922",
+        "url": "https://aka.doubaocdn.com/s/PxXvWgJt5D",
+        "durationMs": 1870,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S038.prompt.v1",
+      "text": "看看这张图片，说说小朋友在做什么？",
+      "src": "/assets/demo-audio/speak.S038.prompt.v1-7f9f74c553bf-v1.mp3",
+      "sha256": "00b19683c8b04c188f0a3fca4dc0ae362569edf86bf43ede8bb15a1edcad8abc",
+      "durationMs": 4260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S038.prompt.v1.wav",
+        "sha256": "7f9f74c553bf760796c839584768de2e5b26e515dccd46edd90987ce338dc5af",
+        "url": "https://aka.doubaocdn.com/s/QeVcEC2yQC",
+        "durationMs": 4260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S039.followup1.v1",
+      "text": "她在画什么？",
+      "src": "/assets/demo-audio/speak.S039.followup1.v1-c536ae464d2a-v1.mp3",
+      "sha256": "953a3a585a68962606f9e894e6b0decd3479e6c2a1deb732cfe2b1a1710fe32f",
+      "durationMs": 1480,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S039.followup1.v1.wav",
+        "sha256": "c536ae464d2a3b17a417f10ff9889e5dd469749455207bff8381035a32673329",
+        "url": "https://aka.doubaocdn.com/s/JpyLp35EIg",
+        "durationMs": 1480,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S039.followup2.v1",
+      "text": "你喜欢画画吗？",
+      "src": "/assets/demo-audio/speak.S039.followup2.v1-68a46b463f24-v1.mp3",
+      "sha256": "057ead0b3a9565dad24921a540a06fbf996da1aa6c868bf2e1d8bfe8eca04cc0",
+      "durationMs": 1650,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S039.followup2.v1.wav",
+        "sha256": "68a46b463f24e61d4a88de546449ca6918dccdb7eba2f60e9ccbf194608885a9",
+        "url": "https://aka.doubaocdn.com/s/9OHJGLP6C4",
+        "durationMs": 1650,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S039.prompt.v1",
+      "text": "看看这张图片，说说小女孩在做什么？",
+      "src": "/assets/demo-audio/speak.S039.prompt.v1-b031714f7d24-v1.mp3",
+      "sha256": "8f180afd3c2aa1934cb5c002a89186e5c618cd121d94e50b79b831b93bd60859",
+      "durationMs": 4750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S039.prompt.v1.wav",
+        "sha256": "b031714f7d24c434e6a342aa10f3d7d0ffd9432b93e87d59e26ba1b8cb8a3c9b",
+        "url": "https://aka.doubaocdn.com/s/xyvPBkaOJQ",
+        "durationMs": 4750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S040.followup1.v1",
+      "text": "小狗在哪里跑？",
+      "src": "/assets/demo-audio/speak.S040.followup1.v1-928a8b183dac-v1.mp3",
+      "sha256": "73993114acbd7d91c909c777db7de59384027cfd50b697dc4694d3f42046878c",
+      "durationMs": 2030,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S040.followup1.v1.wav",
+        "sha256": "928a8b183daca79b1ba1c02fddcd55aca2a46983eb0d84c3afd4f44bb9466b13",
+        "url": "https://aka.doubaocdn.com/s/ieCmYZE6z3",
+        "durationMs": 2030,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S040.followup2.v1",
+      "text": "它跑得开心吗？",
+      "src": "/assets/demo-audio/speak.S040.followup2.v1-b2fa53ac25d3-v1.mp3",
+      "sha256": "cc2ae203b6cee670123b3d5f866b6a55101785c7792468cdfa7738d41604523d",
+      "durationMs": 1630,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S040.followup2.v1.wav",
+        "sha256": "b2fa53ac25d3e0c1607e09498bf90e45afecec249ee9ef5f725ab533b4d4204d",
+        "url": "https://aka.doubaocdn.com/s/U7hxvYBvG1",
+        "durationMs": 1630,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S040.prompt.v1",
+      "text": "把这句话说长一点：小狗在跑。",
+      "src": "/assets/demo-audio/speak.S040.prompt.v1-e800acd3c88d-v1.mp3",
+      "sha256": "84e2f0d20c90117b545b07e3d117434658816f4f0e56dccbb8201648869e5a06",
+      "durationMs": 5240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S040.prompt.v1.wav",
+        "sha256": "e800acd3c88da70b5cb6b8cf3dfa43efd4f03c1148d66a3b589cbdd8b8dcc7be",
+        "url": "https://aka.doubaocdn.com/s/LdhnoYe3fl",
+        "durationMs": 5240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S041.followup1.v1",
+      "text": "他和谁一起搭？",
+      "src": "/assets/demo-audio/speak.S041.followup1.v1-279a9af04a67-v1.mp3",
+      "sha256": "8496b04668211a6f41f343433cd1de558ca354bafc6ce0fd58fd4550821f9d53",
+      "durationMs": 2250,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S041.followup1.v1.wav",
+        "sha256": "279a9af04a674f3deb4b5fa396433abfb064061e497f56e3aceb3d53088c63b3",
+        "url": "https://aka.doubaocdn.com/s/2rybVA6AXX",
+        "durationMs": 2250,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S041.followup2.v1",
+      "text": "他们搭成了什么？",
+      "src": "/assets/demo-audio/speak.S041.followup2.v1-471fdd75bbdb-v1.mp3",
+      "sha256": "906daa02f8f3e96f5311d3f955d219a52a1cc69ed2cf581f0d0f9e570149a716",
+      "durationMs": 2260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S041.followup2.v1.wav",
+        "sha256": "471fdd75bbdba4137e2da02192387ec056d97cefef66d5a3b4a995f3c8f5886f",
+        "url": "https://aka.doubaocdn.com/s/S6WDBLy57o",
+        "durationMs": 2260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S041.prompt.v1",
+      "text": "把这句话说长一点：小朋友在搭积木。",
+      "src": "/assets/demo-audio/speak.S041.prompt.v1-95938a2ffcb2-v1.mp3",
+      "sha256": "ebc1f268a84de07c81c24e3930114dccdea376ab02be58e81388ea11223824a9",
+      "durationMs": 5750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S041.prompt.v1.wav",
+        "sha256": "95938a2ffcb2c8dab4db318c4bef62df2f221bbca388af4bcf5135a9e2f5ff1a",
+        "url": "https://aka.doubaocdn.com/s/dTJ3h5ACsn",
+        "durationMs": 5750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S042.followup1.v1",
+      "text": "他在哪里吃苹果？",
+      "src": "/assets/demo-audio/speak.S042.followup1.v1-3f52442b5f1e-v1.mp3",
+      "sha256": "a90cbc84247f0f04eb656b5362562ce709fb46269f7aaee589c3393ac6939ac9",
+      "durationMs": 2180,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S042.followup1.v1.wav",
+        "sha256": "3f52442b5f1ed01c6bec87f7f47cc48145e0b521902ed94b77ab7daea768a169",
+        "url": "https://aka.doubaocdn.com/s/7dVivGmuT0",
+        "durationMs": 2180,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S042.followup2.v1",
+      "text": "苹果好吃吗？",
+      "src": "/assets/demo-audio/speak.S042.followup2.v1-53fcff3008fb-v1.mp3",
+      "sha256": "929cbf792229551a62e6029e474922de3858959ea7fae5b39116b0b288a948a7",
+      "durationMs": 1760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S042.followup2.v1.wav",
+        "sha256": "53fcff3008fbf2ab65871908cd110e3478c88265a8c6b071b70b4d2c90a850c6",
+        "url": "https://aka.doubaocdn.com/s/JBKQ42RugR",
+        "durationMs": 1760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S042.prompt.v1",
+      "text": "把这句话说长一点：小朋友在吃苹果。",
+      "src": "/assets/demo-audio/speak.S042.prompt.v1-01e4afa3f77d-v1.mp3",
+      "sha256": "7ce9fcfa88c973405dc9668e5c97eca1d78cf9e67e12bf4869bf84b34f3f8592",
+      "durationMs": 4570,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S042.prompt.v1.wav",
+        "sha256": "01e4afa3f77dd9c4f388fd70fc708d22ffdf2767f141e3c0de3c125b860a7e1e",
+        "url": "https://aka.doubaocdn.com/s/ZUfwNuDE8s",
+        "durationMs": 4570,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S043.followup1.v1",
+      "text": "在哪里洗手？",
+      "src": "/assets/demo-audio/speak.S043.followup1.v1-43c4ff3a1ed1-v1.mp3",
+      "sha256": "be9ab9eb6dfa361b126c134ba7f919a969d42421bb8821a57afce3108e2dbe9d",
+      "durationMs": 1410,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S043.followup1.v1.wav",
+        "sha256": "43c4ff3a1ed19593b64ba21d7c91a4f86d27d429d762ba019686540a62086bd8",
+        "url": "https://aka.doubaocdn.com/s/gDiVQ9mfVd",
+        "durationMs": 1410,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S043.followup2.v1",
+      "text": "洗完手要做什么？",
+      "src": "/assets/demo-audio/speak.S043.followup2.v1-15b74ea98e25-v1.mp3",
+      "sha256": "04719039c9b4f6cadc893c731a34ca12cc9ebd7a8b5aba198e8c6389ce6d1917",
+      "durationMs": 2230,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S043.followup2.v1.wav",
+        "sha256": "15b74ea98e25c05846df5ac5ce03c6d32a787658f9be42b6260f2a4bbff4c31f",
+        "url": "https://aka.doubaocdn.com/s/ecCCM2mmtl",
+        "durationMs": 2230,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S043.prompt.v1",
+      "text": "把这句话说长一点：小朋友在洗手。",
+      "src": "/assets/demo-audio/speak.S043.prompt.v1-fcef203db843-v1.mp3",
+      "sha256": "8a403ba8b177cd66b731cca808b953d2fcaba087888132ea761dd0135cc70de0",
+      "durationMs": 5250,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S043.prompt.v1.wav",
+        "sha256": "fcef203db843d78f227f1a4ede260fc69fb9dfb6cf6056bc7a973eb73a70aa22",
+        "url": "https://aka.doubaocdn.com/s/0eKUrnjw7A",
+        "durationMs": 5250,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S044.followup1.v1",
+      "text": "他用什么画？",
+      "src": "/assets/demo-audio/speak.S044.followup1.v1-94716b8e13cb-v1.mp3",
+      "sha256": "049df9a2fe10fb01010adc42550948f2219c8219981abb1a1a7c5b755049b26a",
+      "durationMs": 1340,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 102
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S044.followup1.v1.wav",
+        "sha256": "94716b8e13cb38b4ffa3f1f02d93f0c0da40f1358ad157410a83daf0e8a39978",
+        "url": "https://aka.doubaocdn.com/s/NKhUlk4Of0",
+        "durationMs": 1340,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S044.followup2.v1",
+      "text": "画的是什么？",
+      "src": "/assets/demo-audio/speak.S044.followup2.v1-a61d06caad48-v1.mp3",
+      "sha256": "fcff2dc17a0bf16f8a1f20c46161a40c91ca07e5e5fa115dbaf168ba80e52e79",
+      "durationMs": 1520,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S044.followup2.v1.wav",
+        "sha256": "a61d06caad48abd9917429be0450032b76aa52a95cc016d849002b9b79792940",
+        "url": "https://aka.doubaocdn.com/s/3VHNpM15f3",
+        "durationMs": 1520,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S044.prompt.v1",
+      "text": "把这句话说长一点：小朋友在画画。",
+      "src": "/assets/demo-audio/speak.S044.prompt.v1-147872f42e14-v1.mp3",
+      "sha256": "1f1c91a1b9a121939ea649502a13a430153c21d22723c0054faa92454e5b56d2",
+      "durationMs": 5240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S044.prompt.v1.wav",
+        "sha256": "147872f42e148de7245d0fa661289e0f9e44d8855127eb22b8effe861ad2c8f1",
+        "url": "https://aka.doubaocdn.com/s/ucV0RA1D12",
+        "durationMs": 5240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S045.followup1.v1",
+      "text": "这个玩具怎么玩？",
+      "src": "/assets/demo-audio/speak.S045.followup1.v1-0f7e4e79a30f-v1.mp3",
+      "sha256": "c128a4e2c3570e4a3f6dcdf7d2cc70c745b74b4ea2c1f2b8d8222d9b5baac697",
+      "durationMs": 1970,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S045.followup1.v1.wav",
+        "sha256": "0f7e4e79a30f8e12e96577769b3361d4cedc7749eb64e9eaa0cd442c974cdc65",
+        "url": "https://aka.doubaocdn.com/s/limUyyOTVh",
+        "durationMs": 1970,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S045.followup2.v1",
+      "text": "你上次玩它是什么时候？",
+      "src": "/assets/demo-audio/speak.S045.followup2.v1-ebeb67d45c95-v1.mp3",
+      "sha256": "d5305a7f047418ed1162f626bf9e9b2617d7142c20012132bdb63ab27482b275",
+      "durationMs": 2540,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S045.followup2.v1.wav",
+        "sha256": "ebeb67d45c95cfff8057aee0dd5acf7378f2f4c9029179eb03a21c342f393129",
+        "url": "https://aka.doubaocdn.com/s/Am3YHHcVk9",
+        "durationMs": 2540,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S045.prompt.v1",
+      "text": "你喜欢什么玩具？为什么？",
+      "src": "/assets/demo-audio/speak.S045.prompt.v1-4230248f5793-v1.mp3",
+      "sha256": "2dd0ffaf500078e45cd311432cc4c18df113046c6163a69983c834201fafe4b3",
+      "durationMs": 3510,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S045.prompt.v1.wav",
+        "sha256": "4230248f57931120441ff8379b00734d14b417881b0247095fe2d1e7b5be7d1f",
+        "url": "https://aka.doubaocdn.com/s/47rhb5RVrd",
+        "durationMs": 3510,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S046.followup1.v1",
+      "text": "今天早上做了什么？",
+      "src": "/assets/demo-audio/speak.S046.followup1.v1-f3fa2364f1b6-v1.mp3",
+      "sha256": "78348e46ba2af8e82e362014252e04a8c12ba977c05a81047a85d76c856b0ce4",
+      "durationMs": 2340,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S046.followup1.v1.wav",
+        "sha256": "f3fa2364f1b6ba41ef0aed04e2c28822326ade7f8a494383082c4ca11904e381",
+        "url": "https://aka.doubaocdn.com/s/KRnJUl9mWZ",
+        "durationMs": 2340,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S046.followup2.v1",
+      "text": "今天最开心的是什么？",
+      "src": "/assets/demo-audio/speak.S046.followup2.v1-716e2f7032d7-v1.mp3",
+      "sha256": "95ceff54252f91ddcdaf9ad82a25888f4bc0c9650510afa33b2d6ea188fe2f1b",
+      "durationMs": 3000,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S046.followup2.v1.wav",
+        "sha256": "716e2f7032d7207e56ef6d5f2e59c6db0c07402c044dca595d8e993eb3c55fae",
+        "url": "https://aka.doubaocdn.com/s/GbK0RP5WSV",
+        "durationMs": 3000,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S046.prompt.v1",
+      "text": "讲讲你今天做了什么？",
+      "src": "/assets/demo-audio/speak.S046.prompt.v1-e6f6f36150e2-v1.mp3",
+      "sha256": "7b3db40351d0cdf1d5637e31cd2eebbda06f7db5a6241e414f8f7b4e58211896",
+      "durationMs": 2260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S046.prompt.v1.wav",
+        "sha256": "e6f6f36150e2f6e20ec6370ceb3629d2494ec811d8554874e61a175e9837a8d5",
+        "url": "https://aka.doubaocdn.com/s/TUM5NVQZ8h",
+        "durationMs": 2260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S047.followup1.v1",
+      "text": "和谁一起去的？",
+      "src": "/assets/demo-audio/speak.S047.followup1.v1-2f6030c58d95-v1.mp3",
+      "sha256": "4bea5d236a5349b95ae55f32a8ef86e9060a50426033166ca1aa70f50b6f23e3",
+      "durationMs": 2030,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S047.followup1.v1.wav",
+        "sha256": "2f6030c58d952d21879d7380d5efaa0907c9abf64d328af2269bd193d11ede9c",
+        "url": "https://aka.doubaocdn.com/s/7Cct99nfup",
+        "durationMs": 2030,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S047.followup2.v1",
+      "text": "那里好不好玩？",
+      "src": "/assets/demo-audio/speak.S047.followup2.v1-c978ae873794-v1.mp3",
+      "sha256": "863a920cc736086c6e7a28e47f11cf2b2dc1548f230875f46c3c65323a12825b",
+      "durationMs": 1750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S047.followup2.v1.wav",
+        "sha256": "c978ae873794b608f451ea61dca15739afc10a64df634b4a54efe2ad3552b794",
+        "url": "https://aka.doubaocdn.com/s/QgoYjJ1g0V",
+        "durationMs": 1750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S047.prompt.v1",
+      "text": "周末你去了哪里？做了什么？",
+      "src": "/assets/demo-audio/speak.S047.prompt.v1-71f77137f987-v1.mp3",
+      "sha256": "ea5f739f1cb78c5945bcdc959a4a68d02975754ebbaa3c6e1e52a1c5e7e1e49e",
+      "durationMs": 3550,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S047.prompt.v1.wav",
+        "sha256": "71f77137f98781f33190fd960eb6ce3e550b0398ed0fc32cca52400d95a8e03d",
+        "url": "https://aka.doubaocdn.com/s/OJ0enzeEDZ",
+        "durationMs": 3550,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S048.followup1.v1",
+      "text": "你们怎么玩？",
+      "src": "/assets/demo-audio/speak.S048.followup1.v1-1b44f20603a1-v1.mp3",
+      "sha256": "7fb6e7fb2d6406969cff38902eae3f5feeba3f444918e12128c9ef0b60cd9d84",
+      "durationMs": 1330,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S048.followup1.v1.wav",
+        "sha256": "1b44f20603a1a6bcfbc685741bfcd0b9bf3e9549a923bcd9015c10d11860e671",
+        "url": "https://aka.doubaocdn.com/s/2kHDU3Vhyf",
+        "durationMs": 1330,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S048.followup2.v1",
+      "text": "玩的时候开心吗？",
+      "src": "/assets/demo-audio/speak.S048.followup2.v1-8cd09f43fffe-v1.mp3",
+      "sha256": "d920303c1a68df915d9136edc0703e7a765baf6cc9325785f9bdbaa4c48da6ba",
+      "durationMs": 2440,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S048.followup2.v1.wav",
+        "sha256": "8cd09f43fffee85dc9a287632e172a0e8e6c549e4888273edcf139c5e3a0ca10",
+        "url": "https://aka.doubaocdn.com/s/wXYutAU4Sd",
+        "durationMs": 2440,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S048.prompt.v1",
+      "text": "你喜欢和小伙伴玩什么？为什么？",
+      "src": "/assets/demo-audio/speak.S048.prompt.v1-f87dc4421af9-v1.mp3",
+      "sha256": "2601e2dafd409ab76cbbf724e15fb78049f1fb4f565a9c6ee9e683fe96a0f1d7",
+      "durationMs": 5390,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S048.prompt.v1.wav",
+        "sha256": "f87dc4421af947943e4ba85dfa15bb1f4b402c183a285394e69f90eecff36a42",
+        "url": "https://aka.doubaocdn.com/s/eKlqCIbgkm",
+        "durationMs": 5390,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S049.followup1.v1",
+      "text": "手上有细菌会怎样？",
+      "src": "/assets/demo-audio/speak.S049.followup1.v1-5147584e8220-v1.mp3",
+      "sha256": "1a205387bf057cae2db86f23efe38cb6ee7a2fcaa2d94b48f118f45860a59542",
+      "durationMs": 2240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S049.followup1.v1.wav",
+        "sha256": "5147584e82200d413bfe0d0a1f7497b89a29a302a485e80ad9765b9635a24ac7",
+        "url": "https://aka.doubaocdn.com/s/LM0SOZ4LKV",
+        "durationMs": 2240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S049.followup2.v1",
+      "text": "什么时候还要洗手？",
+      "src": "/assets/demo-audio/speak.S049.followup2.v1-77e53904013d-v1.mp3",
+      "sha256": "e4a6772a8b605a7bddbf699dd0b99c46928fdc32618ce440d90642a922dccf7a",
+      "durationMs": 3740,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S049.followup2.v1.wav",
+        "sha256": "77e53904013df866e6c1523505c03e369701c84c226abfca95e6167e42bfd3f3",
+        "url": "https://aka.doubaocdn.com/s/jYF8VmaABB",
+        "durationMs": 3740,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S049.prompt.v1",
+      "text": "为什么吃饭前要洗手？",
+      "src": "/assets/demo-audio/speak.S049.prompt.v1-e09706efd467-v1.mp3",
+      "sha256": "bc6fcc8211f79460a4f8d8ad560b5891d6d6c6d8519e87544e8753dc51b6c0b4",
+      "durationMs": 3240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S049.prompt.v1.wav",
+        "sha256": "e09706efd4676c1f06ec68e54e5fb9d58ce6acecdc4f818a565ee7df297baf38",
+        "url": "https://aka.doubaocdn.com/s/DTC1rlUkGU",
+        "durationMs": 3240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S050.followup1.v1",
+      "text": "淋湿了会怎么样？",
+      "src": "/assets/demo-audio/speak.S050.followup1.v1-8ef25cd5ed9b-v1.mp3",
+      "sha256": "035d65f7dd250d5dd56a29ec35d89f48781f847a3c90a2c8a12384e6d3ae18e3",
+      "durationMs": 2480,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S050.followup1.v1.wav",
+        "sha256": "8ef25cd5ed9b9870057fcfe3ab20e530b5a3a9cb6c18bc2a253df4d9cd6e63c1",
+        "url": "https://aka.doubaocdn.com/s/nxJphE5ecU",
+        "durationMs": 2480,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S050.followup2.v1",
+      "text": "除了打伞还能怎么办？",
+      "src": "/assets/demo-audio/speak.S050.followup2.v1-8c8956e32ad9-v1.mp3",
+      "sha256": "9723221e32566c0f49acaaf984e3749e3e213a4d8b755c56ff3d6569493ea532",
+      "durationMs": 2760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S050.followup2.v1.wav",
+        "sha256": "8c8956e32ad9a0f65173e194fd71aff34eec1c728d52bb73f90339de39de178b",
+        "url": "https://aka.doubaocdn.com/s/0ek9oLcYUY",
+        "durationMs": 2760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S050.prompt.v1",
+      "text": "为什么下雨的时候要打伞？",
+      "src": "/assets/demo-audio/speak.S050.prompt.v1-65e46bd8a368-v1.mp3",
+      "sha256": "2da7a02b137e6dc08f5d780279178d95172b24d2c65878b580d47e040af18e87",
+      "durationMs": 3440,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S050.prompt.v1.wav",
+        "sha256": "65e46bd8a368ba218feb2ecdb70815abc3bd93e9a7de44a3725130af15beb1cd",
+        "url": "https://aka.doubaocdn.com/s/Ar6UGN6KvK",
+        "durationMs": 3440,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S051.followup1.v1",
+      "text": "你会去哪里找？",
+      "src": "/assets/demo-audio/speak.S051.followup1.v1-d6465a7e3f77-v1.mp3",
+      "sha256": "aae15a4f447d431362ee6ec109e2441fac8a6f06ec78c0ec19699ba42505bd33",
+      "durationMs": 1560,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S051.followup1.v1.wav",
+        "sha256": "d6465a7e3f77e3e7db5e399a0bba02225963fef222566b8e2b256fc37374bf04",
+        "url": "https://aka.doubaocdn.com/s/udKVnb0qZA",
+        "durationMs": 1560,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S051.followup2.v1",
+      "text": "找不到可以怎么办？",
+      "src": "/assets/demo-audio/speak.S051.followup2.v1-ad840ff420be-v1.mp3",
+      "sha256": "8c2d58a53d3c4f122db9eeb46c2354d61dbbd942acf31de32b521fe7323e3fac",
+      "durationMs": 1890,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S051.followup2.v1.wav",
+        "sha256": "ad840ff420be0e85701c6ede67b0938b776b0811012cc39172fdec5643ac6cd7",
+        "url": "https://aka.doubaocdn.com/s/CUJfLInWNj",
+        "durationMs": 1890,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S051.prompt.v1",
+      "text": "你最喜欢的玩具找不到了，可以怎么办？",
+      "src": "/assets/demo-audio/speak.S051.prompt.v1-af0f56f584c5-v1.mp3",
+      "sha256": "deca75f6bbd8be401be0dde3c045955de0b994278e5c2b1611c6bca936ee9f22",
+      "durationMs": 4070,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S051.prompt.v1.wav",
+        "sha256": "af0f56f584c506cbed720f9c6f7d7dcd4fe9e7bced2dd5a3a99d46968cebbca4",
+        "url": "https://aka.doubaocdn.com/s/qPBeJEqJwt",
+        "durationMs": 4070,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S052.followup1.v1",
+      "text": "轮流玩怎么安排？",
+      "src": "/assets/demo-audio/speak.S052.followup1.v1-8a5d3559b73d-v1.mp3",
+      "sha256": "6d4cea64ea9cf075d5e883253ddbf4bbe0b1a39f390aaae1ea210f359b1a1db1",
+      "durationMs": 2240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S052.followup1.v1.wav",
+        "sha256": "8a5d3559b73d2b475d307ab5a404eb9e49bee939befb80e38090ba55cb848339",
+        "url": "https://aka.doubaocdn.com/s/u389RFeUOX",
+        "durationMs": 2240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S052.followup2.v1",
+      "text": "抢玩具会发生什么？",
+      "src": "/assets/demo-audio/speak.S052.followup2.v1-1842eb32be96-v1.mp3",
+      "sha256": "a4925455bb0a94629533f733eaec1314a8faf07f505f6818c6940929ac27e291",
+      "durationMs": 3300,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S052.followup2.v1.wav",
+        "sha256": "1842eb32be9662eb3d94fec893f40d735391b0d1a847d2ce85a1f9dd4468577e",
+        "url": "https://aka.doubaocdn.com/s/7fIfqP8i1E",
+        "durationMs": 3300,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S052.prompt.v1",
+      "text": "你和好朋友都想玩同一个玩具，可以怎么办？",
+      "src": "/assets/demo-audio/speak.S052.prompt.v1-c0e2ea168e6f-v1.mp3",
+      "sha256": "d80268e0f410dd08777f3ee16d1ad59266a5a59bd3cfb13a6a460c06b6a73611",
+      "durationMs": 5790,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S052.prompt.v1.wav",
+        "sha256": "c0e2ea168e6f82a95d86aa1d4bdc272bed5822ddf72e6d1b769b6aa2cafc09f4",
+        "url": "https://aka.doubaocdn.com/s/lZoomkJbU5",
+        "durationMs": 5790,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S053.followup1.v1",
+      "text": "借之前要先说什么？",
+      "src": "/assets/demo-audio/speak.S053.followup1.v1-513187cafef2-v1.mp3",
+      "sha256": "bf988a87cf0a7bc594eb9e7bc956efaa6bec5ca84ae2217f0d72f21283ab0575",
+      "durationMs": 2340,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S053.followup1.v1.wav",
+        "sha256": "513187cafef20a26ecba27b1e07c4f368fa75308002a2603b50609cd1d383f44",
+        "url": "https://aka.doubaocdn.com/s/x7JAkCbMAV",
+        "durationMs": 2340,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S053.followup2.v1",
+      "text": "玩完要怎么做？",
+      "src": "/assets/demo-audio/speak.S053.followup2.v1-6e7d1c69350f-v1.mp3",
+      "sha256": "ef53679aae1496929d486d1a88dd617f9ef6c389d943c15cb23b6de87d352b03",
+      "durationMs": 2700,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S053.followup2.v1.wav",
+        "sha256": "6e7d1c69350fb49de066f261e1b419146a04276b28f89efc287adb5adc181235",
+        "url": "https://aka.doubaocdn.com/s/GKUwOzRnyN",
+        "durationMs": 2700,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S053.prompt.v1",
+      "text": "我们来聊一聊：想借别人的玩具时怎么说。",
+      "src": "/assets/demo-audio/speak.S053.prompt.v1-1a379863302b-v1.mp3",
+      "sha256": "9b23fd720b5e034e2179167823a925f33190c3db17b3ce82ddb981edbe16af1f",
+      "durationMs": 6240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S053.prompt.v1.wav",
+        "sha256": "1a379863302b9f29e4f7d0527ac6dc3efba173a324c0bcbc838d82248fa305cf",
+        "url": "https://aka.doubaocdn.com/s/3ZgJRBvzpM",
+        "durationMs": 6240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S053.turn1.v1",
+      "text": "你想玩同伴手里的小汽车。",
+      "src": "/assets/demo-audio/speak.S053.turn1.v1-8d11473cb00f-v1.mp3",
+      "sha256": "26d87583f43929fdfe211f2d11e71fff1ed22079e402c044bdd4e93c1479ff65",
+      "durationMs": 3740,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S053.turn1.v1.wav",
+        "sha256": "8d11473cb00f55136177dc075d8db58169c633a0de14b6ab24da6c3c56514f9f",
+        "url": "https://aka.doubaocdn.com/s/yN5IV62B9R",
+        "durationMs": 3740,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S053.turn3.v1",
+      "text": "同伴说：好呀，不过要小心一点哦。",
+      "src": "/assets/demo-audio/speak.S053.turn3.v1-7b3b3f8682c1-v1.mp3",
+      "sha256": "7da9c454669ea8620ab51cf946b0db5a6d937fdb2742e0427c635e5b2c4a4887",
+      "durationMs": 5590,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S053.turn3.v1.wav",
+        "sha256": "7b3b3f8682c126c3a046175b84f0231e855a46bd001ed233842dc9c6a7e3aed8",
+        "url": "https://aka.doubaocdn.com/s/Cf4PDRE25r",
+        "durationMs": 5590,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S054.followup1.v1",
+      "text": "加入前要怎么说？",
+      "src": "/assets/demo-audio/speak.S054.followup1.v1-9b86c84774de-v1.mp3",
+      "sha256": "4f9f3cf2d1fc629f2031a40e385f3391860ee6b3ea4482abf56af191347c0cee",
+      "durationMs": 2040,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S054.followup1.v1.wav",
+        "sha256": "9b86c84774defdba04561baf40614423692decd019733eb517717978ad312318",
+        "url": "https://aka.doubaocdn.com/s/LlyqENvoB3",
+        "durationMs": 2040,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S054.followup2.v1",
+      "text": "一起玩时要注意什么？",
+      "src": "/assets/demo-audio/speak.S054.followup2.v1-c4424ea2d1de-v1.mp3",
+      "sha256": "49d47ea3c1ccc21bdd40d2e96f33b775a24799e3c09f6819a03464e929debbd9",
+      "durationMs": 3110,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S054.followup2.v1.wav",
+        "sha256": "c4424ea2d1de6859e103efeac3f07aa438a470eedcadbf28df1ebaed16c92e63",
+        "url": "https://aka.doubaocdn.com/s/Tdxy3tGh3J",
+        "durationMs": 3110,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S054.prompt.v1",
+      "text": "我们来聊一聊：想加入别人的游戏时怎么说。",
+      "src": "/assets/demo-audio/speak.S054.prompt.v1-639c9884bebf-v1.mp3",
+      "sha256": "ec5a743ab60557f7c4d4fbfdca6e0c4fc55f5d90803d21f7e8d900544110b1ea",
+      "durationMs": 6080,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S054.prompt.v1.wav",
+        "sha256": "639c9884bebf9bc373de56039678db27123b60b527e7a955a53d4440ec1ce95e",
+        "url": "https://aka.doubaocdn.com/s/zSzk3djlb4",
+        "durationMs": 6080,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S054.turn1.v1",
+      "text": "两个小朋友正在一起搭积木，你也想玩。",
+      "src": "/assets/demo-audio/speak.S054.turn1.v1-71d5c8ae2377-v1.mp3",
+      "sha256": "efd6fc274fa5bb4b97cd53de7271e2d47cf58d23070488b0c73901b8c4ebf42b",
+      "durationMs": 5050,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S054.turn1.v1.wav",
+        "sha256": "71d5c8ae237757192c6fd10b7645450564e09ed054e5ad2aa6d2b7f219ae0860",
+        "url": "https://aka.doubaocdn.com/s/FOWcLqhlUi",
+        "durationMs": 5050,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S054.turn3.v1",
+      "text": "小朋友说：好呀，你来搭这一边吧。",
+      "src": "/assets/demo-audio/speak.S054.turn3.v1-0d3f64675695-v1.mp3",
+      "sha256": "a5bcb3b7b2beb3ff8888fc1d00f2cf7ffc8508537dcf099ec772d301fa39a01c",
+      "durationMs": 3910,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S054.turn3.v1.wav",
+        "sha256": "0d3f64675695e1130e357ebf643a7686fb85043a559d9c6286e47fffefabab8c",
+        "url": "https://aka.doubaocdn.com/s/I7yVUluhEb",
+        "durationMs": 3910,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S055.followup1.v1",
+      "text": "你可以先问什么？",
+      "src": "/assets/demo-audio/speak.S055.followup1.v1-ffe56b446b95-v1.mp3",
+      "sha256": "fc64338c2ecca96b00cb52c37bf7ba389b503d1b76e2e0781ee27c419e0e94ad",
+      "durationMs": 1640,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S055.followup1.v1.wav",
+        "sha256": "ffe56b446b9558801fb4681c683ca8d14cf071ba7433392563280ba9542196fa",
+        "url": "https://aka.doubaocdn.com/s/6cRDkYvasU",
+        "durationMs": 1640,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S055.followup2.v1",
+      "text": "朋友不想说怎么办？",
+      "src": "/assets/demo-audio/speak.S055.followup2.v1-f899ec53557e-v1.mp3",
+      "sha256": "9d0606ffd664d6313a48d90d089340d0f3011311869ef22976b32c8010f0fee7",
+      "durationMs": 2040,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S055.followup2.v1.wav",
+        "sha256": "f899ec53557e7cf01c8c5fad2c80a2f77216eab38ef970baeddd3fb3b18f2ec4",
+        "url": "https://aka.doubaocdn.com/s/QIrmxfAHpo",
+        "durationMs": 2040,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S055.prompt.v1",
+      "text": "我们来聊一聊：朋友难过时说什么。",
+      "src": "/assets/demo-audio/speak.S055.prompt.v1-a2444d37db25-v1.mp3",
+      "sha256": "b773461f5823a74e3ca472a876c5ad0cddee222716de30cbc17c74a9021f7de0",
+      "durationMs": 5310,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S055.prompt.v1.wav",
+        "sha256": "a2444d37db253ff0dd8512b1c18c320e0e3cc0553758627d6c39c1cb9137a882",
+        "url": "https://aka.doubaocdn.com/s/VlBZPyBBYS",
+        "durationMs": 5310,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S055.turn1.v1",
+      "text": "你的朋友低着头，看起来很难过。",
+      "src": "/assets/demo-audio/speak.S055.turn1.v1-88b98795dd01-v1.mp3",
+      "sha256": "3affb03161c36a727450564d017b2ef5b8aaf715d3e6185000062e795f5319ef",
+      "durationMs": 4450,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S055.turn1.v1.wav",
+        "sha256": "88b98795dd01da47e91b74d262cb1987a9051c17d6f4ab2da7a18d1208ba4f73",
+        "url": "https://aka.doubaocdn.com/s/lQ6lgfHt5r",
+        "durationMs": 4450,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S055.turn3.v1",
+      "text": "朋友说：我的画纸破了，有点难过。",
+      "src": "/assets/demo-audio/speak.S055.turn3.v1-05783f92ce95-v1.mp3",
+      "sha256": "b447759aea3bf40c1a7cf557025f2fa064cc8b3a6379ef88c564e594a3af376a",
+      "durationMs": 4290,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S055.turn3.v1.wav",
+        "sha256": "05783f92ce950348c581ec0301a3a82be567d71e6cb882f15e0db7428184cd3b",
+        "url": "https://aka.doubaocdn.com/s/EhjqRuYlfC",
+        "durationMs": 4290,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S056.followup1.v1",
+      "text": "你先问什么？",
+      "src": "/assets/demo-audio/speak.S056.followup1.v1-b45a66cf2d21-v1.mp3",
+      "sha256": "3ad2502ba499468e50e976b59824cafff6eee6a18a1d1d47018f725904d2e1f8",
+      "durationMs": 1520,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S056.followup1.v1.wav",
+        "sha256": "b45a66cf2d21ebaae9e4b985d0ef2b93d0e7b9b7eedd9285c03518f798e1222e",
+        "url": "https://aka.doubaocdn.com/s/j44PJny2hM",
+        "durationMs": 1520,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S056.followup2.v1",
+      "text": "为什么要叫老师？",
+      "src": "/assets/demo-audio/speak.S056.followup2.v1-3a68b2a209f1-v1.mp3",
+      "sha256": "4ec6265dab24914c9539c14a4f0af284df9681556504b012f6a05e9f4685021c",
+      "durationMs": 2901,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S056.followup2.v1.wav",
+        "sha256": "3a68b2a209f1d03a08ae703c922264d65466e32f7583aae910f7999eca81b707",
+        "url": "https://aka.doubaocdn.com/s/nKXVUrIZZ8",
+        "durationMs": 2900,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S056.prompt.v1",
+      "text": "我们来聊一聊：朋友摔倒了怎么说、怎么做。",
+      "src": "/assets/demo-audio/speak.S056.prompt.v1-6a18e1cb7d79-v1.mp3",
+      "sha256": "712162e6c89957544a31f3d5cb8bae2930c4f60ac5fc3985b90411c243f2f971",
+      "durationMs": 6800,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S056.prompt.v1.wav",
+        "sha256": "6a18e1cb7d79250530d39e509c7f5ff2e4b620a1a188dbfebc6389ed4ba98bb7",
+        "url": "https://aka.doubaocdn.com/s/JUUitZslYR",
+        "durationMs": 6800,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S056.turn1.v1",
+      "text": "你的朋友跑着跑着摔倒了。",
+      "src": "/assets/demo-audio/speak.S056.turn1.v1-fa074ddec2b0-v1.mp3",
+      "sha256": "7f9ca7b7128f271827a77adc63334b1046fa8847276f561de2ebae174a099e7e",
+      "durationMs": 3250,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S056.turn1.v1.wav",
+        "sha256": "fa074ddec2b091fe9b70beba684e670c5734c57165b1de48f0b3e58a387673d9",
+        "url": "https://aka.doubaocdn.com/s/rmzXC3HwQH",
+        "durationMs": 3250,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S056.turn3.v1",
+      "text": "朋友说：我的膝盖有点疼。",
+      "src": "/assets/demo-audio/speak.S056.turn3.v1-73da97d8d920-v1.mp3",
+      "sha256": "a59d5c0e6992d8274da7fe289bbc02b900d9a598259201db185acfac9a48d964",
+      "durationMs": 2760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S056.turn3.v1.wav",
+        "sha256": "73da97d8d92094fc45edc0b999a7acdcbd178dd01d2437a6dbee9b802123be35",
+        "url": "https://aka.doubaocdn.com/s/emS02kMrdk",
+        "durationMs": 2760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S057.followup1.v1",
+      "text": "等待的时候可以做什么？",
+      "src": "/assets/demo-audio/speak.S057.followup1.v1-1bc104ebb62d-v1.mp3",
+      "sha256": "5d3ebd7c03070847266d84afbaa49aa1fb311d8766a1e55ff1cf0e88f91e44ac",
+      "durationMs": 2960,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S057.followup1.v1.wav",
+        "sha256": "1bc104ebb62d88d0d15319c1f01c74adfc12dccb4b15ddb415141a687d1197d7",
+        "url": "https://aka.doubaocdn.com/s/YEbkuMAKIl",
+        "durationMs": 2960,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S057.followup2.v1",
+      "text": "插队好不好？",
+      "src": "/assets/demo-audio/speak.S057.followup2.v1-51e348118134-v1.mp3",
+      "sha256": "098b0dc219b62f1fa4ff2ed2e22188d58918527c0012f34dfafcc9ea5099590f",
+      "durationMs": 1280,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 101
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S057.followup2.v1.wav",
+        "sha256": "51e348118134a8355f3322ad1032e782b3031e87769147140b696a59432502bc",
+        "url": "https://aka.doubaocdn.com/s/RxVu2uy8j9",
+        "durationMs": 1280,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S057.prompt.v1",
+      "text": "我们来聊一聊：大家都要玩，排队等待时怎么说。",
+      "src": "/assets/demo-audio/speak.S057.prompt.v1-4037514c8b04-v1.mp3",
+      "sha256": "c9845e9c7de3575a3e0a5ed531bf172751e1db95adcd762852b5cd8b356a00c0",
+      "durationMs": 5710,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S057.prompt.v1.wav",
+        "sha256": "4037514c8b041fd7da6caecde57eaf0b8b0d1fbfa5539517f172edd30c0575bd",
+        "url": "https://aka.doubaocdn.com/s/SdRsX6EoPE",
+        "durationMs": 5710,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S057.turn1.v1",
+      "text": "滑梯前排了好长的队，你也想玩。",
+      "src": "/assets/demo-audio/speak.S057.turn1.v1-7f637c454976-v1.mp3",
+      "sha256": "ec8416add8d165baba75a8b8ec58120abbcc9706991e8ae92b3d0e345aebea67",
+      "durationMs": 4990,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S057.turn1.v1.wav",
+        "sha256": "7f637c454976956066f4a71bafc9b822ed7bdd26ad60e83be898e6f5f189d57f",
+        "url": "https://aka.doubaocdn.com/s/hjfxXaesa9",
+        "durationMs": 4990,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S057.turn3.v1",
+      "text": "前面的人说：快轮到你啦。",
+      "src": "/assets/demo-audio/speak.S057.turn3.v1-b8a2ed401f72-v1.mp3",
+      "sha256": "2f8afe79d0a6b1ebf0ff441d85a962b8da8398f97d9efaad96d330e6c898bec5",
+      "durationMs": 3770,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S057.turn3.v1.wav",
+        "sha256": "b8a2ed401f72ab54a101302306f596d74caf0186b790a4e7c36413a05586aa63",
+        "url": "https://aka.doubaocdn.com/s/DXbK24rLZz",
+        "durationMs": 3770,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S058.followup1.v1",
+      "text": "怎么说比较有礼貌？",
+      "src": "/assets/demo-audio/speak.S058.followup1.v1-e9fa93cae7e4-v1.mp3",
+      "sha256": "ead1afcf1a9f1b3154231f34b777407928e843208dc8bb2f369cfd3e8179b2e7",
+      "durationMs": 2630,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S058.followup1.v1.wav",
+        "sha256": "e9fa93cae7e41f1555c797fb8931f9ffbacae4da9dae613a375f9472fbf1d262",
+        "url": "https://aka.doubaocdn.com/s/fXyau3fMLg",
+        "durationMs": 2630,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S058.followup2.v1",
+      "text": "听懂了可以怎么回应？",
+      "src": "/assets/demo-audio/speak.S058.followup2.v1-c5b6e3efdcda-v1.mp3",
+      "sha256": "413eadc5bccee2dfa529b462a68aafe9f65ba089b01ba4c138ec802fe96b6f8b",
+      "durationMs": 2390,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S058.followup2.v1.wav",
+        "sha256": "c5b6e3efdcda7a60c9ce4deaf571f904920f2908df482bfe25b390c3655cab78",
+        "url": "https://aka.doubaocdn.com/s/sV65QSKQVS",
+        "durationMs": 2390,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S058.prompt.v1",
+      "text": "我们来聊一聊：没听懂别人的话时怎么说。",
+      "src": "/assets/demo-audio/speak.S058.prompt.v1-dc9baeac96f2-v1.mp3",
+      "sha256": "d4b88cf5df78f008ffc9f355f5257b1fc43274a85d5d8d4b4faa4a18b85710bb",
+      "durationMs": 5230,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S058.prompt.v1.wav",
+        "sha256": "dc9baeac96f25a0b88bf83cb85958507116dbde6d477112d833b0efa046eebb7",
+        "url": "https://aka.doubaocdn.com/s/Fa1UOs6aJW",
+        "durationMs": 5230,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S058.turn1.v1",
+      "text": "老师刚说了一件事，你没太听清楚。",
+      "src": "/assets/demo-audio/speak.S058.turn1.v1-92ff30b7b49f-v1.mp3",
+      "sha256": "23d49111991ff139c38241efa7c7a86b648641b04cc21df47336e13758904162",
+      "durationMs": 5030,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S058.turn1.v1.wav",
+        "sha256": "92ff30b7b49fdba74126abda25bde8a5b4cf8331fd36a0a1172e2953581a90ac",
+        "url": "https://aka.doubaocdn.com/s/jUdbtv6FX8",
+        "durationMs": 5030,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S058.turn3.v1",
+      "text": "老师又慢慢说了一遍。",
+      "src": "/assets/demo-audio/speak.S058.turn3.v1-a4a4eaaedbb2-v1.mp3",
+      "sha256": "6629eb496a59028b90e4b023a656c229b6c6e432d861eae52b1e41a4ff7178c7",
+      "durationMs": 2640,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S058.turn3.v1.wav",
+        "sha256": "a4a4eaaedbb27c2995084dc34a39ff25cb8b816d71acc08849987626d9ca02d4",
+        "url": "https://aka.doubaocdn.com/s/iqEbClRvUn",
+        "durationMs": 2640,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S059.followup1.v1",
+      "text": "这件事发生在哪里？",
+      "src": "/assets/demo-audio/speak.S059.followup1.v1-ea1182cbf426-v1.mp3",
+      "sha256": "6c9829dfe714b339212fb71020eae9e29db4cdf5edb3005e20eb2bc5af7429f8",
+      "durationMs": 2550,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S059.followup1.v1.wav",
+        "sha256": "ea1182cbf426b935520171bcb5787b05e800315ed808712e80715e0e710e9e9a",
+        "url": "https://aka.doubaocdn.com/s/aKvMC1OnVb",
+        "durationMs": 2550,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S059.followup2.v1",
+      "text": "为什么那么开心？",
+      "src": "/assets/demo-audio/speak.S059.followup2.v1-47a3577eee00-v1.mp3",
+      "sha256": "f1c83b4dd9d7a520e83c9c60670731b7f64722fe76b088af1bf1aa6dad93c96f",
+      "durationMs": 1750,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S059.followup2.v1.wav",
+        "sha256": "47a3577eee0079a6926aab6cdabc1fe75fd78461f91ccf7aca4aae02b5ece02f",
+        "url": "https://aka.doubaocdn.com/s/JdFFxuZhrP",
+        "durationMs": 1750,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S059.prompt.v1",
+      "text": "讲讲一次让你很开心的事情，好吗？",
+      "src": "/assets/demo-audio/speak.S059.prompt.v1-546474803b88-v1.mp3",
+      "sha256": "78dd3122cb10192920905359ca004cb0b7e21432394d6a41412c6c7c7d5aa735",
+      "durationMs": 4990,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S059.prompt.v1.wav",
+        "sha256": "546474803b888ebfc540866e6eb037e9b08a4e77f40e71d32700b2ed9ae1db2d",
+        "url": "https://aka.doubaocdn.com/s/i0r6Ernehs",
+        "durationMs": 4990,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S060.followup1.v1",
+      "text": "他们在搭什么？",
+      "src": "/assets/demo-audio/speak.S060.followup1.v1-33fc22e685b0-v1.mp3",
+      "sha256": "2a0c2fed34221089bfe6db26d24b571ba75f5d63a8a4e9bfb140058f93a768f8",
+      "durationMs": 2030,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S060.followup1.v1.wav",
+        "sha256": "33fc22e685b0846ce896f2b92b6233631f1dc76f4d29021eb150c903645562a2",
+        "url": "https://aka.doubaocdn.com/s/B32os325Ry",
+        "durationMs": 2030,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S060.followup2.v1",
+      "text": "合作的时候要怎么样？",
+      "src": "/assets/demo-audio/speak.S060.followup2.v1-4904ea8fd12c-v1.mp3",
+      "sha256": "b4d3effb436b8805187fc0a6ba289f7228e6bc8c772e1a5cc44674f06bc82e1f",
+      "durationMs": 2510,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S060.followup2.v1.wav",
+        "sha256": "4904ea8fd12c1fb88cb3f6f000299739d69d942d16105d9b201aabe7321f6a9d",
+        "url": "https://aka.doubaocdn.com/s/Zd8ICY365n",
+        "durationMs": 2510,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S060.prompt.v1",
+      "text": "看看这张图片，说说小朋友们在做什么？",
+      "src": "/assets/demo-audio/speak.S060.prompt.v1-b59bd73d0fcd-v1.mp3",
+      "sha256": "bce10c4276640ee15c51dc43d9b49ba1dcd52d774be1250bbd3b1400c7a64326",
+      "durationMs": 5060,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S060.prompt.v1.wav",
+        "sha256": "b59bd73d0fcd680d0c20a69ff7424611ce2bd2ce35265d35441319119a0ddf83",
+        "url": "https://aka.doubaocdn.com/s/nhaXfBCUfm",
+        "durationMs": 5060,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S061.followup1.v1",
+      "text": "马路上有什么危险？",
+      "src": "/assets/demo-audio/speak.S061.followup1.v1-0eb70a8d44be-v1.mp3",
+      "sha256": "5d74ac820514d1e02ff552b01a38ec9ae548b377e36d011671cb8fc6110ef84c",
+      "durationMs": 3010,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S061.followup1.v1.wav",
+        "sha256": "0eb70a8d44be84671a00acf87a287642bfae01bfec9615ac60233c7f52ce04ab",
+        "url": "https://aka.doubaocdn.com/s/ID19D1EfyO",
+        "durationMs": 3010,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S061.followup2.v1",
+      "text": "过马路还要看什么？",
+      "src": "/assets/demo-audio/speak.S061.followup2.v1-334330cd67f3-v1.mp3",
+      "sha256": "2b13cfe2e9be46d9266ae115dfbd79ecca8d6b4f6b4ee3643bf6987c0315973f",
+      "durationMs": 2460,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S061.followup2.v1.wav",
+        "sha256": "334330cd67f3f30f5f084177a4f46f1a1bb1e7dcddd4b90fcd2b6d8fa1d899eb",
+        "url": "https://aka.doubaocdn.com/s/sy2z2lZPiU",
+        "durationMs": 2460,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S061.prompt.v1",
+      "text": "为什么过马路要牵着大人的手？",
+      "src": "/assets/demo-audio/speak.S061.prompt.v1-3d21c4b035ce-v1.mp3",
+      "sha256": "8acd646313f501ab1fa148d7631d32dd2dce724c0826f2004c1ca1c2bd58fbb7",
+      "durationMs": 3510,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S061.prompt.v1.wav",
+        "sha256": "3d21c4b035ce0fc6076b751e1dd61e032dd389804ab5d42f2a2f828c500f6154",
+        "url": "https://aka.doubaocdn.com/s/CvCse4N1UU",
+        "durationMs": 3510,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S062.followup1.v1",
+      "text": "道歉要说清楚什么？",
+      "src": "/assets/demo-audio/speak.S062.followup1.v1-407538a595de-v1.mp3",
+      "sha256": "0affe293aaf64a3eb5961788462ef52d726d6181fccfc5d8c7309405d71dce2a",
+      "durationMs": 2940,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S062.followup1.v1.wav",
+        "sha256": "407538a595de7f8a1e3e456c39293c04f48356c1ff795bf501c1a330028cf80c",
+        "url": "https://aka.doubaocdn.com/s/ljoGtDzVvO",
+        "durationMs": 2940,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S062.followup2.v1",
+      "text": "还能怎么补救？",
+      "src": "/assets/demo-audio/speak.S062.followup2.v1-7df11151619b-v1.mp3",
+      "sha256": "677b23403f6e08283f226208e83f523e628600a3a93dc88c582650b648acf387",
+      "durationMs": 1640,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 100
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S062.followup2.v1.wav",
+        "sha256": "7df11151619be5f9161bf8810e273c3ecf89b6c6d79e5f756de750a1a7a938d8",
+        "url": "https://aka.doubaocdn.com/s/FfVwCkK6ga",
+        "durationMs": 1640,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S062.prompt.v1",
+      "text": "如果你不小心做错了事，比如打翻了别人的东西，可以怎么办？",
+      "src": "/assets/demo-audio/speak.S062.prompt.v1-c0027f608b60-v1.mp3",
+      "sha256": "081ddfa1ab9d8dca93c64e100f8e292e4f7a30effa03fe64484566678b007e93",
+      "durationMs": 8690,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S062.prompt.v1.wav",
+        "sha256": "c0027f608b60595612cfb417ef0d813512d1ba8101a8d5381257c10efba5df79",
+        "url": "https://aka.doubaocdn.com/s/3aZQnHzpX5",
+        "durationMs": 8690,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S063.followup1.v1",
+      "text": "解释时语气要怎么样？",
+      "src": "/assets/demo-audio/speak.S063.followup1.v1-67f1beeda1a6-v1.mp3",
+      "sha256": "cab76a2dbac01905cc46f1b9999391b6fd2682f539d534aa413e3d1400bee107",
+      "durationMs": 2760,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S063.followup1.v1.wav",
+        "sha256": "67f1beeda1a67e6cb1e7b56c8b7bebe61ebe106d046a7a917a6a0f6d5de28feb",
+        "url": "https://aka.doubaocdn.com/s/PjprKg5CQI",
+        "durationMs": 2760,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S063.followup2.v1",
+      "text": "说清楚后可以怎么做？",
+      "src": "/assets/demo-audio/speak.S063.followup2.v1-978fa569dc47-v1.mp3",
+      "sha256": "ed469999a7d032e69ab335adb7657b75309e46fd39a40af15edfa4181772a1ff",
+      "durationMs": 2920,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S063.followup2.v1.wav",
+        "sha256": "978fa569dc47cb32b7e4ce670eb1a2b0a1471bbeb09cac1c3bf67b991e859e71",
+        "url": "https://aka.doubaocdn.com/s/BlaGu5g9aM",
+        "durationMs": 2920,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S063.prompt.v1",
+      "text": "我们来聊一聊：被别人误会了怎么说。",
+      "src": "/assets/demo-audio/speak.S063.prompt.v1-fcc53564dcf2-v1.mp3",
+      "sha256": "66c5da1d57284475b97d6c4a63b8bbbf93d046a5d0620a0d28348cca89239e91",
+      "durationMs": 5020,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S063.prompt.v1.wav",
+        "sha256": "fcc53564dcf272cc7cca6cf4838cd2488d65e3c1d4e3ebd53849747a1e6102de",
+        "url": "https://aka.doubaocdn.com/s/6gWmTj4DwM",
+        "durationMs": 5020,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S063.turn1.v1",
+      "text": "同伴以为是你弄乱了积木，其实不是你。",
+      "src": "/assets/demo-audio/speak.S063.turn1.v1-b9c59b72a53a-v1.mp3",
+      "sha256": "d29c6332b77db543fb9ee311005ee479e57d5bd56463158fc6b20b6728c142ed",
+      "durationMs": 4770,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S063.turn1.v1.wav",
+        "sha256": "b9c59b72a53aae84d6d1623fd0d39603ad7fecadda4240a76e93a15e00026980",
+        "url": "https://aka.doubaocdn.com/s/75NmqVmGbE",
+        "durationMs": 4770,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S063.turn3.v1",
+      "text": "同伴说：那到底是谁呀？",
+      "src": "/assets/demo-audio/speak.S063.turn3.v1-0ca5dc0c5a5d-v1.mp3",
+      "sha256": "747709cf1690a5917d5c20153eb85e4b6c4a8cc3a52126a578eb0918b3c90ab8",
+      "durationMs": 2850,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S063.turn3.v1.wav",
+        "sha256": "0ca5dc0c5a5d34e9ae989264c60a4110af8d6a6534d9e2dc1fdcb314afc7289c",
+        "url": "https://aka.doubaocdn.com/s/TyVUwrXwzp",
+        "durationMs": 2850,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S064.followup1.v1",
+      "text": "他们可能在说什么？",
+      "src": "/assets/demo-audio/speak.S064.followup1.v1-d3a68c712746-v1.mp3",
+      "sha256": "7d03cdecaf32ec0faa13fff74162952131f20c6f633da32d5352c90437132ec1",
+      "durationMs": 2710,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S064.followup1.v1.wav",
+        "sha256": "d3a68c712746200506c62b7b8d257734be65083eba4749aa5842b7b539cff9c4",
+        "url": "https://aka.doubaocdn.com/s/b3NDAqLjrf",
+        "durationMs": 2710,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S064.followup2.v1",
+      "text": "和朋友聊天要注意什么？",
+      "src": "/assets/demo-audio/speak.S064.followup2.v1-7ffa1c1e2d18-v1.mp3",
+      "sha256": "98302994af2a0f54a5bb42f53cde22e1c798c5bddc21b47ac4dcff75884447ea",
+      "durationMs": 3180,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S064.followup2.v1.wav",
+        "sha256": "7ffa1c1e2d18566de3df39d76930647471c79042cd27e7f2dd08ec59ba396e66",
+        "url": "https://aka.doubaocdn.com/s/3d23N0Z4GU",
+        "durationMs": 3180,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "speak.S064.prompt.v1",
+      "text": "看看这张图片，说说小朋友们在做什么？",
+      "src": "/assets/demo-audio/speak.S064.prompt.v1-e4ab0088e1fa-v1.mp3",
+      "sha256": "e5d2c79ad91ddef94f3bb52dfbde6a1ede239b0786ca04e238d9c15290b6fac2",
+      "durationMs": 5840,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/speak/speak.S064.prompt.v1.wav",
+        "sha256": "e4ab0088e1fa98cc6acb18edc0f6f4c74475e7b0ec0f6b6e03cbc1e901f571d2",
+        "url": "https://aka.doubaocdn.com/s/7H7cUKGkcO",
+        "durationMs": 5840,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST023.model.v1",
+      "text": "早上我去幼儿园，先和朋友搭积木，后来我们一起吃饭，下午还画了画，这一天很开心。",
+      "src": "/assets/demo-audio/story.ST023.model.v1-36052abd3dde-v1.mp3",
+      "sha256": "7d9f92ad26227679fb7ee31472f7ca907bd0fc98280c10da7b46c1542305088e",
+      "durationMs": 9940,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST023.model.v1.wav",
+        "sha256": "36052abd3dde3c25e2883ebcddb1615c2386b905e9ad13e1f92a3f0a64fbf58e",
+        "url": "https://aka.doubaocdn.com/s/tfhQWdvyAo",
+        "durationMs": 9940,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST023.prompt.v1",
+      "text": "看看这张图片。请讲一讲：你在幼儿园的一天做了什么？",
+      "src": "/assets/demo-audio/story.ST023.prompt.v1-61dc073733ba-v1.mp3",
+      "sha256": "24eab6faa0a7642c651296d1df5e86658a31028aca84c1a88efff3ccc9ff1370",
+      "durationMs": 7290,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST023.prompt.v1.wav",
+        "sha256": "61dc073733ba991ea769a7bf7e2a9c5461aa55b9da19831df8c484868e43f7e5",
+        "url": "https://aka.doubaocdn.com/s/UjHwMhdUfs",
+        "durationMs": 7290,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST024.model.v1",
+      "text": "周末我和妈妈去公园放风筝，风一吹，风筝飞得高高的，我拉着线跑，玩得特别开心。",
+      "src": "/assets/demo-audio/story.ST024.model.v1-37f121124a52-v1.mp3",
+      "sha256": "807958b1d2be6805ab3145d777add767918aa3f738afe4eff7065d8217f1ae01",
+      "durationMs": 12250,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST024.model.v1.wav",
+        "sha256": "37f121124a526571b0e0bfd513cdfa37dcf6c6ca80dbf4f8e1c67c0f3e6a3c3a",
+        "url": "https://aka.doubaocdn.com/s/PMSwVnCoAM",
+        "durationMs": 12250,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST024.prompt.v1",
+      "text": "看看这张图片。请讲一讲：周末你和家人去了哪里，做了什么？",
+      "src": "/assets/demo-audio/story.ST024.prompt.v1-f342e9f149f6-v1.mp3",
+      "sha256": "be99fe2c7f6132fc18378adacb9b373f0816811db023c9c712c37fe4e931e1f8",
+      "durationMs": 9350,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST024.prompt.v1.wav",
+        "sha256": "f342e9f149f6fd7e1a0698e7db54f5c75537f81c29311cea0825f7b9a7614a9e",
+        "url": "https://aka.doubaocdn.com/s/WeEScM4NLl",
+        "durationMs": 9350,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST025.model.v1",
+      "text": "有一次朋友摔倒了，我赶紧过去扶他起来，还跑去叫老师，老师来了帮他处理好，朋友对我说谢谢，我心里暖暖的。",
+      "src": "/assets/demo-audio/story.ST025.model.v1-699bcdb30a4b-v1.mp3",
+      "sha256": "ea35bef52d303f3b71291c6724766540dd53f77397550622a4cf7063ab00073f",
+      "durationMs": 12910,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST025.model.v1.wav",
+        "sha256": "699bcdb30a4be05a88320f58145318e88c0bb0e6bf1f86c73381b8df33932409",
+        "url": "https://aka.doubaocdn.com/s/VIeS8D2CFY",
+        "durationMs": 12910,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST025.prompt.v1",
+      "text": "看看这张图片。请讲一讲：你有没有帮助过别人？发生了什么？",
+      "src": "/assets/demo-audio/story.ST025.prompt.v1-7e0627d17621-v1.mp3",
+      "sha256": "5df4c07ce87ebb718df5b7225cc74ebbb70f527185637f44e61c48e10a2dc912",
+      "durationMs": 8600,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST025.prompt.v1.wav",
+        "sha256": "7e0627d176219d42cba10806903e8aa0587bffb769e52dd8c45d9d8e95a14503",
+        "url": "https://aka.doubaocdn.com/s/DVA8lLVYfm",
+        "durationMs": 8600,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST026.model.v1",
+      "text": "我和朋友都想玩同一个玩具，我们没有抢，而是商量好轮流玩，他玩一会儿轮到我，我们都玩得很开心。",
+      "src": "/assets/demo-audio/story.ST026.model.v1-43f23a0b22d7-v1.mp3",
+      "sha256": "9c9cd5ee38afa84b4964153590de5cb2bc7e749710302d7bee3ea9b576a5a82e",
+      "durationMs": 12720,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 96
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST026.model.v1.wav",
+        "sha256": "43f23a0b22d7a2fb82379690f9b00f8ad2f165fcb18c4e4fe00618bc23d17fc7",
+        "url": "https://aka.doubaocdn.com/s/51GHIUvqEQ",
+        "durationMs": 12720,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST026.prompt.v1",
+      "text": "看看这张图片。请讲一讲：和朋友一起玩时，你们是怎么商量、怎么轮流的？",
+      "src": "/assets/demo-audio/story.ST026.prompt.v1-6566072321fe-v1.mp3",
+      "sha256": "1df408bcbd4f53c18df107beb9ce8810817f5d1d7f299a4c2dd3e8949f5ff4ce",
+      "durationMs": 9110,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST026.prompt.v1.wav",
+        "sha256": "6566072321fecd673674f0b75535ec06e90847eb818d4be142a4cd5326a5d794",
+        "url": "https://aka.doubaocdn.com/s/eXV3Zdiexn",
+        "durationMs": 9110,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST027.model.v1",
+      "text": "有一次我的画纸破了，我心里很难过，朋友走过来关心我，陪我重新画了一张，我又开心起来了。",
+      "src": "/assets/demo-audio/story.ST027.model.v1-4e68262ab719-v1.mp3",
+      "sha256": "42716979adf1126967d934d16c292aa03bd63900d369f2bac17e7ab28480e41c",
+      "durationMs": 9380,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST027.model.v1.wav",
+        "sha256": "4e68262ab719597a6fd8e1d0b2c16d792f76f47d78fcd0e2f1d42c7c044a038a",
+        "url": "https://aka.doubaocdn.com/s/VyYPKTRFrq",
+        "durationMs": 9380,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST027.prompt.v1",
+      "text": "看看这张图片。请讲一讲：你有过难过的时候吗？为什么难过？后来怎么样了？",
+      "src": "/assets/demo-audio/story.ST027.prompt.v1-e18156b23760-v1.mp3",
+      "sha256": "0f0746277d8cbe43bce2651383c4a328589c0dacffdfb64daa3e35ab36e1842e",
+      "durationMs": 7260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST027.prompt.v1.wav",
+        "sha256": "e18156b23760c35cbef50a604a5a462b6ef5dc3f938170872a01cf5f100e9839",
+        "url": "https://aka.doubaocdn.com/s/5nboQyP9UG",
+        "durationMs": 7260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST028.model.v1",
+      "text": "我的球找不到了，我就去经常玩的地方找，还在椅子下面看了看，最后在沙发底下找到了，我以后用完就把它收好。",
+      "src": "/assets/demo-audio/story.ST028.model.v1-e2647f51d6ee-v1.mp3",
+      "sha256": "d34fee43bd3e208d01709cf8207599094968f2a432a7f6046ccaefba3ee9e5a5",
+      "durationMs": 10230,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST028.model.v1.wav",
+        "sha256": "e2647f51d6eeb37d8fcde92fadec6d46a0bb2dcab7214f727dc726bb2793f182",
+        "url": "https://aka.doubaocdn.com/s/UAVE4qOWcs",
+        "durationMs": 10230,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST028.prompt.v1",
+      "text": "看看这张图片。请讲一讲：你有没有找不到东西的时候？后来是怎么找到的？",
+      "src": "/assets/demo-audio/story.ST028.prompt.v1-aae6291bd994-v1.mp3",
+      "sha256": "b15731019ecd42c603c7c0c5e91304b7ab9af814101b98b60d8f87a75d1bd510",
+      "durationMs": 8410,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST028.prompt.v1.wav",
+        "sha256": "aae6291bd994e258951c1b048ed7eea476fb092456afb0c1dff98c8b029641ac",
+        "url": "https://aka.doubaocdn.com/s/iNGoAmgjcB",
+        "durationMs": 8410,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST029.model.v1",
+      "text": "我和朋友一起搭积木城堡，我负责递积木，他负责往上搭，我们配合得很好，最后搭成了一座高高的城堡，特别开心。",
+      "src": "/assets/demo-audio/story.ST029.model.v1-368efc55a6cb-v1.mp3",
+      "sha256": "81a80427344505433c17efcd6a6a96b4ec4323eb829fb21f917dcd77ed3ea878",
+      "durationMs": 9020,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST029.model.v1.wav",
+        "sha256": "368efc55a6cb04ccf8c9485d8732c8d48ba14c62c8c7b525bfa50f0070d38e7d",
+        "url": "https://aka.doubaocdn.com/s/Gl7zGYkY3R",
+        "durationMs": 9020,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST029.prompt.v1",
+      "text": "看看这张图片。请讲一讲：你和别人一起完成过什么？你们是怎么合作的？",
+      "src": "/assets/demo-audio/story.ST029.prompt.v1-d781a5e8dd15-v1.mp3",
+      "sha256": "70a42c8fa1952e97f4153c0369fe380fc5b6a422ce7dafa41f665f4ed5ed7de7",
+      "durationMs": 6450,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST029.prompt.v1.wav",
+        "sha256": "d781a5e8dd1542f2744eeb7dcc220a30d37f639385c2db717c3383d6a9af0699",
+        "url": "https://aka.doubaocdn.com/s/bQHbFOLnuL",
+        "durationMs": 6450,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST030.model.v1",
+      "text": "洗手时，我先打开水龙头把手打湿，再打上洗手液搓出泡泡，然后用清水冲干净，最后用毛巾把手擦干。",
+      "src": "/assets/demo-audio/story.ST030.model.v1-66c2fe74fa50-v1.mp3",
+      "sha256": "0eb6a42d1c05b76a4dc69426f1d7a397c56478f1246e1361a27582ba07aa76ee",
+      "durationMs": 10770,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST030.model.v1.wav",
+        "sha256": "66c2fe74fa5049e8fb363fcdf35765d70d22f931cdf9e3b6cb638db4e1ac977c",
+        "url": "https://aka.doubaocdn.com/s/Kuziv8dhxW",
+        "durationMs": 10770,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST030.prompt.v1",
+      "text": "看看这张图片。请讲一讲：洗手的时候要先做什么，再做什么？",
+      "src": "/assets/demo-audio/story.ST030.prompt.v1-143ebe628a46-v1.mp3",
+      "sha256": "d405698f623d49dd9c16022fd80bc6052df8a6fdaf9009cda74b1d8aac285046",
+      "durationMs": 7960,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST030.prompt.v1.wav",
+        "sha256": "143ebe628a463916d26a396153c5ea18e0dd77dd4f973804a31a1e30afad7e15",
+        "url": "https://aka.doubaocdn.com/s/3m5EVzeSzX",
+        "durationMs": 7960,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST031.model.v1",
+      "text": "我把一粒种子放进花盆，盖上土浇了水，还让它晒太阳，过了许多天，花盆里长出了一株绿绿的小芽，我特别高兴。",
+      "src": "/assets/demo-audio/story.ST031.model.v1-add1789a821f-v1.mp3",
+      "sha256": "225b93b3048472baf1f653e4351f642f343ac33f78f91ed4e6cbbfbfc0c4ef68",
+      "durationMs": 10220,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST031.model.v1.wav",
+        "sha256": "add1789a821f3b50189e2f941d1389c8688ffbdec5dbb74d50b2a043a6923203",
+        "url": "https://aka.doubaocdn.com/s/RhEddqbM2c",
+        "durationMs": 10220,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST031.prompt.v1",
+      "text": "看看这张图片。请讲一讲：种子是怎么长成小苗的？",
+      "src": "/assets/demo-audio/story.ST031.prompt.v1-43859cfec7d0-v1.mp3",
+      "sha256": "e13e1502eee6c0210199535d40a9c58f7e6dfcadd6b8f9318107aa43bfbeaecf",
+      "durationMs": 9180,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST031.prompt.v1.wav",
+        "sha256": "43859cfec7d0fa3baa347b90dab67ff990ad0cf873eecd737a07aa2491015b94",
+        "url": "https://aka.doubaocdn.com/s/GiyFO2c7Cg",
+        "durationMs": 9180,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST032.model.v1",
+      "text": "生日那天，家里摆好了蛋糕，客人们来了大家一起唱生日歌，我许愿吹灭蜡烛，最后我们在一起分享蛋糕，非常开心。",
+      "src": "/assets/demo-audio/story.ST032.model.v1-4224e7bd39d2-v1.mp3",
+      "sha256": "a2ff0b214b7c039e059e38498d22bf8597285800015f9516ad3ba4754c3c7c0a",
+      "durationMs": 10740,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST032.model.v1.wav",
+        "sha256": "4224e7bd39d2837c2f8cd8ef7dce886d729aa7942b6d6d833097e415334d320b",
+        "url": "https://aka.doubaocdn.com/s/4VUmXTooFX",
+        "durationMs": 10740,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST032.prompt.v1",
+      "text": "看看这张图片。请讲一讲：生日聚会上都做了什么？",
+      "src": "/assets/demo-audio/story.ST032.prompt.v1-9c2202408926-v1.mp3",
+      "sha256": "96f84570d789daa22e3b41d1fce7156a18d091d17a88de3574aec480c4dbc23e",
+      "durationMs": 6830,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST032.prompt.v1.wav",
+        "sha256": "9c2202408926413f6141e718bb2f75b3994f154e978298b3c71d5edbabcffe00",
+        "url": "https://aka.doubaocdn.com/s/MVySDkYZhB",
+        "durationMs": 6830,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST033.model.v1",
+      "text": "我们都想玩同一个玩具，就商量好轮流玩，他先玩一会儿，我在旁边等一等，然后换我玩，最后我们还交换了玩具，都很开心。",
+      "src": "/assets/demo-audio/story.ST033.model.v1-effcb91d1e03-v1.mp3",
+      "sha256": "2a4aed6ee5172d1a113add46b8087a89d5530da06382e4326f6eaa327d4f9522",
+      "durationMs": 9070,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST033.model.v1.wav",
+        "sha256": "effcb91d1e03622b551c95e430e129a61b4f1e1475959b2b9225970b56d57e11",
+        "url": "https://aka.doubaocdn.com/s/5CiWJ9kGCd",
+        "durationMs": 9070,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST033.prompt.v1",
+      "text": "看看这张图片。请讲一讲：大家都想玩的时候，是怎么轮流的？",
+      "src": "/assets/demo-audio/story.ST033.prompt.v1-01e697e46008-v1.mp3",
+      "sha256": "413b90a12e5186ae6cfe42ba73590a1c05b5911a4f33cfb8e65ea64eebed1194",
+      "durationMs": 7550,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST033.prompt.v1.wav",
+        "sha256": "01e697e460089c81b9d19b9686bd46a3fbece1a52301e055ef685fc534f4d6f5",
+        "url": "https://aka.doubaocdn.com/s/kd8W4pKUJ5",
+        "durationMs": 7550,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST034.model.v1",
+      "text": "上一次我和好朋友去游乐场，我最喜欢荡秋千，坐上去越荡越高，风从耳边吹过，我笑得合不拢嘴，那是我最开心的一天。",
+      "src": "/assets/demo-audio/story.ST034.model.v1-72acb485c310-v1.mp3",
+      "sha256": "fb8b722021f2fbf84714fd984de0131428a2065da8332d3767f1206d520b079b",
+      "durationMs": 9220,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST034.model.v1.wav",
+        "sha256": "72acb485c310266fbc0cfdd87e103d253f58e9fb2643aead78620137822b52b7",
+        "url": "https://aka.doubaocdn.com/s/4bzuhNCjuA",
+        "durationMs": 9220,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST034.prompt.v1",
+      "text": "看看这张图片。请用自己的话讲一讲：你最开心的一次游玩是什么样的？",
+      "src": "/assets/demo-audio/story.ST034.prompt.v1-c7f34a0eef4d-v1.mp3",
+      "sha256": "e777769c32634078740dcadc9e76b2e0bad9728d18c5670edd620bce8f067d74",
+      "durationMs": 6530,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST034.prompt.v1.wav",
+        "sha256": "c7f34a0eef4de78bd6d4e730744ab8692e0c7bdfc3c8674415c997b0d39f9450",
+        "url": "https://aka.doubaocdn.com/s/Y2PUbJB7WU",
+        "durationMs": 6530,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST035.model.v1",
+      "text": "小朋友吃饭前先打开水龙头，把双手打湿，再涂上洗手液仔细搓洗，然后用清水冲洗干净，最后用毛巾擦干双手，这样吃饭才卫生。",
+      "src": "/assets/demo-audio/story.ST035.model.v1-228f2e2a1865-v1.mp3",
+      "sha256": "c083136c503832aefc64c904150ce0bc3ccde0f08ed8845975b8de994bd033bb",
+      "durationMs": 12730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST035.model.v1.wav",
+        "sha256": "228f2e2a18658c5b5ea7c2e7f51834544648a426040a0f385e88d800c268a07b",
+        "url": "https://aka.doubaocdn.com/s/aNvzUEQOnV",
+        "durationMs": 12730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST035.prompt.v1",
+      "text": "请把图片排好，再讲一讲：为什么吃饭前要洗手？",
+      "src": "/assets/demo-audio/story.ST035.prompt.v1-a7128438ba5c-v1.mp3",
+      "sha256": "89587ae598a403e0d85818402cff09c440790ef8da350eda47269f8bc60e8a81",
+      "durationMs": 2940,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST035.prompt.v1.wav",
+        "sha256": "a7128438ba5c79357d8990ca5ad036029f34aa62a4f6dcdd0166874a7bbc689b",
+        "url": "https://aka.doubaocdn.com/s/nG7gB13E9g",
+        "durationMs": 2940,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST036.model.v1",
+      "text": "早上出门前，小朋友先准备好自己的鞋子，坐在椅子上把鞋子穿好，最后拉着家长的手一起高高兴兴地出门。",
+      "src": "/assets/demo-audio/story.ST036.model.v1-be9657a5e65b-v1.mp3",
+      "sha256": "cbe803149afd6123e21cf830fdfc1272dbb989860610da0c782d85d201dca515",
+      "durationMs": 8850,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST036.model.v1.wav",
+        "sha256": "be9657a5e65be0d4af882e52e2985dd4c4f6335a56744a1565452b1f9aa1d65d",
+        "url": "https://aka.doubaocdn.com/s/JqgsRtVXkk",
+        "durationMs": 8850,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST036.prompt.v1",
+      "text": "请把图片排好，再讲一讲穿鞋出门。",
+      "src": "/assets/demo-audio/story.ST036.prompt.v1-963d68b196f2-v1.mp3",
+      "sha256": "14c7596e6603aab290435d0026f5f898fb7ee1732971715d8094f849ada4f669",
+      "durationMs": 2500,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST036.prompt.v1.wav",
+        "sha256": "963d68b196f29d9eb803cb0f780824c323e3e31c005c52a9bcd20f0698132863",
+        "url": "https://aka.doubaocdn.com/s/7fMvdQ4WRj",
+        "durationMs": 2500,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST037.model.v1",
+      "text": "小朋友整理书包时，先看看今天需要带什么东西，再把书本一本本整理好放进书包，接着放好水杯，最后检查一遍并把书包关好。",
+      "src": "/assets/demo-audio/story.ST037.model.v1-0ddc13cce710-v1.mp3",
+      "sha256": "9a451424ff050cf56cc25c9e7a000ecfbf2bfb7f7c8a480d91de4708dcb704c6",
+      "durationMs": 11210,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST037.model.v1.wav",
+        "sha256": "0ddc13cce71077c7a802085f9d97e9f0c9aecc920d1c47bf2d221dc16b0adf9f",
+        "url": "https://aka.doubaocdn.com/s/9PGzsR85KS",
+        "durationMs": 11210,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST037.prompt.v1",
+      "text": "请把图片排好，再讲一讲整理书包。",
+      "src": "/assets/demo-audio/story.ST037.prompt.v1-1f89a12cb3b6-v1.mp3",
+      "sha256": "57904938cf34d0ed2e6bee61dd0177d33727c6f4bd39ff55ad2c062bbe336434",
+      "durationMs": 2540,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST037.prompt.v1.wav",
+        "sha256": "1f89a12cb3b68aef4e2a937cb95a66feeb5ac513f85aa1a1fb6fcdc0ca95c799",
+        "url": "https://aka.doubaocdn.com/s/dmGTkHmJLj",
+        "durationMs": 2540,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST038.model.v1",
+      "text": "小朋友看见外面下起了雨，赶紧拿好雨伞，和家长一起撑着伞出门，到了目的地以后把雨伞收好，身上一点也没有淋湿。",
+      "src": "/assets/demo-audio/story.ST038.model.v1-6e6151ab7d69-v1.mp3",
+      "sha256": "b05b1e4c0f7f5406d35371d8874b3306d1ad8be5332eeed1e25b9e6710b2c05f",
+      "durationMs": 12910,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST038.model.v1.wav",
+        "sha256": "6e6151ab7d696d7ce5b68ed156adc8ec68e35af89de966cc49dc937265a975ba",
+        "url": "https://aka.doubaocdn.com/s/AOLzYjDrFE",
+        "durationMs": 12910,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST038.prompt.v1",
+      "text": "请把图片排好，再讲一讲下雨了怎么办。",
+      "src": "/assets/demo-audio/story.ST038.prompt.v1-ad0cc4b712d8-v1.mp3",
+      "sha256": "6a41d439f5182b4095c077c1c033b8487f6b02295be3382fca5b222a6b339cb4",
+      "durationMs": 5230,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST038.prompt.v1.wav",
+        "sha256": "ad0cc4b712d86e16aa91122ff449dcca5344e3f2a561a1e12715f8157de1f9e9",
+        "url": "https://aka.doubaocdn.com/s/QDUUhckfpS",
+        "durationMs": 5230,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST039.model.v1",
+      "text": "小朋友先搭起一座积木塔，没想到塔一下子倒了，他没有放弃，重新把大积木放在底下稳稳地往上搭，最后搭成了一座高高的塔，开心地拍起手来。",
+      "src": "/assets/demo-audio/story.ST039.model.v1-aa262a2e7d82-v1.mp3",
+      "sha256": "8644245470fa2a362130be4b3fe9c4cab583d9d0d500178d44e6185b069e8926",
+      "durationMs": 8240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST039.model.v1.wav",
+        "sha256": "aa262a2e7d822f6fe879fe447f45ed71bd7893ee1be951a186ce36e646bd9ba6",
+        "url": "https://aka.doubaocdn.com/s/KqxAewyzcm",
+        "durationMs": 8240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST039.prompt.v1",
+      "text": "请把图片排好，再讲一讲积木塔倒了怎么办。",
+      "src": "/assets/demo-audio/story.ST039.prompt.v1-b7787749bb15-v1.mp3",
+      "sha256": "c61d9efd71dd4efac018bfb1844425bbe991cc3266b200a758d9e334fce946c6",
+      "durationMs": 2240,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST039.prompt.v1.wav",
+        "sha256": "b7787749bb1586d789217f6483948d8da7fa77168f68ff1d0aaf1b1fb68c0ecf",
+        "url": "https://aka.doubaocdn.com/s/Le67oJpFPs",
+        "durationMs": 2240,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST040.model.v1",
+      "text": "两个小朋友一起搭城堡，他们先商量好怎么搭，再分工合作搭建，然后一起调整细节，最后欣赏漂亮的城堡，非常开心。",
+      "src": "/assets/demo-audio/story.ST040.model.v1-a97179802d84-v1.mp3",
+      "sha256": "77d0dadf2b56ae41c1c68747305a98078e85f9b547fe726baa877a6d4efa2740",
+      "durationMs": 9771,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST040.model.v1.wav",
+        "sha256": "a97179802d84cf1773338689c9ee5a4b152e3b607c84c044974aa3ed3ce5851c",
+        "url": "https://aka.doubaocdn.com/s/FIyG2yW3NR",
+        "durationMs": 9770,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST040.prompt.v1",
+      "text": "请把图片排好，再讲一讲小朋友怎么一起搭城堡。",
+      "src": "/assets/demo-audio/story.ST040.prompt.v1-5703b1475b4e-v1.mp3",
+      "sha256": "8926d2b7e0e34c01f577c2ca2e8855a6f6de7c69807ee090cad66817d82ed870",
+      "durationMs": 2520,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST040.prompt.v1.wav",
+        "sha256": "5703b1475b4efb6a26af0c88c24230c82ba08cc9f90719d817e2952d6fefc661",
+        "url": "https://aka.doubaocdn.com/s/BGADowGcwG",
+        "durationMs": 2520,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST041.model.v1",
+      "text": "两个小朋友都想玩同一个玩具，他们没有争抢，而是提出轮流玩的建议，一个人玩的时候另一个人在旁边等一等，最后还开心地交换了玩具。",
+      "src": "/assets/demo-audio/story.ST041.model.v1-3c4f25504e90-v1.mp3",
+      "sha256": "e596eb0f8ca66f2f7d71320696abd4031d6c1d8fcf540edbec0d34648f4092ff",
+      "durationMs": 15270,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 96
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST041.model.v1.wav",
+        "sha256": "3c4f25504e90773c95ade5830d878e2929d2732ea1bc60990de7b514b41e038e",
+        "url": "https://aka.doubaocdn.com/s/X5lFQLS313",
+        "durationMs": 15270,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST041.prompt.v1",
+      "text": "请把图片排好，再讲一讲大家怎么轮流玩。",
+      "src": "/assets/demo-audio/story.ST041.prompt.v1-a74eb940d602-v1.mp3",
+      "sha256": "aeecf8e03f0f3b9bdfb4253753a9bfa82a22f3df7a09dc4b574d7550bb310a3f",
+      "durationMs": 3310,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST041.prompt.v1.wav",
+        "sha256": "a74eb940d6025ae445a93d711cde39287c3099a4c90980e64aa6031e78c7b38c",
+        "url": "https://aka.doubaocdn.com/s/K7KM8Lm7tL",
+        "durationMs": 3310,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST042.model.v1",
+      "text": "一家人在公园野餐，先铺好野餐垫，没想到下起了小雨，大家商量着去附近的凉亭，把东西搬进凉亭里避雨，雨停以后收好东西开开心心地回家。",
+      "src": "/assets/demo-audio/story.ST042.model.v1-8cfa6eb2ccd8-v1.mp3",
+      "sha256": "dbc5f30b097fe8be4ef54075f12665294a67b4a303f14c538e978538b2d5b737",
+      "durationMs": 11730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST042.model.v1.wav",
+        "sha256": "8cfa6eb2ccd8f2a63a912f598bf5921e2b9bb844cdd153859dc5dc7bf51df5e1",
+        "url": "https://aka.doubaocdn.com/s/hHSegcmx8k",
+        "durationMs": 11730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST042.prompt.v1",
+      "text": "请把图片排好，再讲一讲野餐时遇到小雨怎么办。",
+      "src": "/assets/demo-audio/story.ST042.prompt.v1-138ea93ef7b6-v1.mp3",
+      "sha256": "254c49919909c75950713cbe68a293d9aebea170f5edc358c632ed304ccc3f07",
+      "durationMs": 4260,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST042.prompt.v1.wav",
+        "sha256": "138ea93ef7b6342eec473c8868fb6e73b19d425833b32293719a76c39e85389e",
+        "url": "https://aka.doubaocdn.com/s/P710UrY1Rt",
+        "durationMs": 4260,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST043.model.v1",
+      "text": "早上起床后，小朋友先把皱巴巴的被子铺平，再把被子对折叠整齐，最后把枕头摆放在床头，床铺一下子变得整整齐齐。",
+      "src": "/assets/demo-audio/story.ST043.model.v1-072462d42b8f-v1.mp3",
+      "sha256": "3ef1ce6233e9fd6085f31aa6fb14245dafbb78f5f9c0c5c9631880773958d099",
+      "durationMs": 11060,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST043.model.v1.wav",
+        "sha256": "072462d42b8f2731f72f286d4cb1434fb71e884e78ef7c1274a6ea825de657d7",
+        "url": "https://aka.doubaocdn.com/s/V78GiNjVhT",
+        "durationMs": 11060,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST043.prompt.v1",
+      "text": "请把图片排好，再讲一讲早上怎么整理床铺。",
+      "src": "/assets/demo-audio/story.ST043.prompt.v1-1ec14a615fe8-v1.mp3",
+      "sha256": "2fcf4498648bb5fee8efd6354c55769ad2be98c41e4e6f2b02323ed8f15a3986",
+      "durationMs": 4320,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST043.prompt.v1.wav",
+        "sha256": "1ec14a615fe86e66e080f0cd15344887c1bafd70636b93e18d65d93e7e11c476",
+        "url": "https://aka.doubaocdn.com/s/zBTCuV4UZl",
+        "durationMs": 4320,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST044.model.v1",
+      "text": "小朋友自己穿衣服，先拿起上衣准备好，再把胳膊伸进袖子里，最后把衣服拉得平平整整，穿好后特别有成就感。",
+      "src": "/assets/demo-audio/story.ST044.model.v1-8f0803120d5f-v1.mp3",
+      "sha256": "10a7cc465d65aad974a35d651d8ffddba405e1cb59d7b8fde6267701c1f5d903",
+      "durationMs": 10840,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST044.model.v1.wav",
+        "sha256": "8f0803120d5f5afd7d5bb5f9770c893af52601bcf58d4ccd6580eeb4e6f418f3",
+        "url": "https://aka.doubaocdn.com/s/az2htNdF6e",
+        "durationMs": 10840,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST044.prompt.v1",
+      "text": "请把图片排好，再讲一讲怎么自己穿衣服。",
+      "src": "/assets/demo-audio/story.ST044.prompt.v1-aabe3f608b07-v1.mp3",
+      "sha256": "a29fe14b5d6e38e52fb868cb08601c6099b9254fba7f838d67376b70a44c4721",
+      "durationMs": 4320,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST044.prompt.v1.wav",
+        "sha256": "aabe3f608b0754b41f5301a2694ec0620fbd813747eb49eb96d69f964d635554",
+        "url": "https://aka.doubaocdn.com/s/Jg7F2ld7Uw",
+        "durationMs": 4320,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST045.model.v1",
+      "text": "花盆不小心被碰倒了，土撒了一地，小朋友赶紧扶起花盆，把撒出来的土重新填回去，轻轻扶正，花又直直地站好了。",
+      "src": "/assets/demo-audio/story.ST045.model.v1-923edf9e9c77-v1.mp3",
+      "sha256": "d51a9d258b72501ec01a3d95c452010b36795af84c2741fac9a24322a232a661",
+      "durationMs": 9730,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST045.model.v1.wav",
+        "sha256": "923edf9e9c77b73db3cc597250d53933866527ae07b4993089fddbc49eec9a6e",
+        "url": "https://aka.doubaocdn.com/s/k0xemNj9Ug",
+        "durationMs": 9730,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST045.prompt.v1",
+      "text": "请把图片排好，再讲一讲花盆打翻了怎么办。",
+      "src": "/assets/demo-audio/story.ST045.prompt.v1-f600ddb0ff02-v1.mp3",
+      "sha256": "0e5a0cc0a8c914fd0287ec37feb57ac5d276ac59972b18fa6672d67dc42fb5a1",
+      "durationMs": 2720,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST045.prompt.v1.wav",
+        "sha256": "f600ddb0ff0243565f6e015ad1030d65cfa6e48d0171b57d6e0cb3e215659deb",
+        "url": "https://aka.doubaocdn.com/s/Dqh3gGCFmL",
+        "durationMs": 2720,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST046.model.v1",
+      "text": "牛奶杯不小心被碰倒，牛奶洒在了桌面上，小朋友拿来抹布，仔细地把桌子擦了一遍，最后桌面被擦得干干净净。",
+      "src": "/assets/demo-audio/story.ST046.model.v1-dcb78d31cddb-v1.mp3",
+      "sha256": "c2c7ea58445ca86abd620c08c57349a279455c8375b5c65570b2286545f11e23",
+      "durationMs": 7820,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST046.model.v1.wav",
+        "sha256": "dcb78d31cddb881c14aee9d6f524b80ba7018cb50ec6107f4d14f8d1decf2998",
+        "url": "https://aka.doubaocdn.com/s/mTHviStukT",
+        "durationMs": 7820,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST046.prompt.v1",
+      "text": "请把图片排好，再讲一讲牛奶洒了怎么办。",
+      "src": "/assets/demo-audio/story.ST046.prompt.v1-64716e629178-v1.mp3",
+      "sha256": "53837189850cc84597da467708832fb1cc3046667ecb82f782bba0075014a1f0",
+      "durationMs": 5130,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST046.prompt.v1.wav",
+        "sha256": "64716e629178a0f74f319fd16ad4177cfd462dbbc99bc22f7fa79f6a2edf685d",
+        "url": "https://aka.doubaocdn.com/s/9SUBkDqXhv",
+        "durationMs": 5130,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST047.model.v1",
+      "text": "玩具掉到了高高的柜子上，小朋友怎么够都够不到，于是请大人来帮忙，大人把玩具拿了下来，小朋友开心地接过玩具并说了谢谢。",
+      "src": "/assets/demo-audio/story.ST047.model.v1-3091df580adb-v1.mp3",
+      "sha256": "1c0efbd852dccbf34c9cf04ab34cd0fffa3ca0bfecf42c3f02f1024400065ae0",
+      "durationMs": 9530,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST047.model.v1.wav",
+        "sha256": "3091df580adb03911e2070cd6c834d144ba198daf4cff50415f0f07d94010af9",
+        "url": "https://aka.doubaocdn.com/s/rVqWI97EXU",
+        "durationMs": 9530,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST047.prompt.v1",
+      "text": "请把图片排好，再讲一讲玩具够不到怎么办。",
+      "src": "/assets/demo-audio/story.ST047.prompt.v1-230614692699-v1.mp3",
+      "sha256": "f67b3168e185a9f1440085d662a73583cfff4885f595392f0240491b115f2a3b",
+      "durationMs": 2640,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST047.prompt.v1.wav",
+        "sha256": "230614692699b08fb50030f7f9a57d0f4546c5b53438eecbdf9a6124728d8d58",
+        "url": "https://aka.doubaocdn.com/s/LVTSeFH2cE",
+        "durationMs": 2640,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST048.model.v1",
+      "text": "小朋友在商场里和爸爸妈妈走散了，他没有乱跑，而是待在原地，请穿制服的工作人员帮忙，最后工作人员帮他找到了爸爸妈妈。",
+      "src": "/assets/demo-audio/story.ST048.model.v1-34f150b42cd1-v1.mp3",
+      "sha256": "809c1785cac726c9c78b33dbbe8490a9cd01835c3ee754453b445336cb86fbff",
+      "durationMs": 9310,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST048.model.v1.wav",
+        "sha256": "34f150b42cd1bb31e8b947e383a876222cf1930682772c286b580006dddb31e4",
+        "url": "https://aka.doubaocdn.com/s/tCLZVlhKo8",
+        "durationMs": 9310,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST048.prompt.v1",
+      "text": "请把图片排好，再讲一讲在商场和爸爸妈妈走散了怎么办。",
+      "src": "/assets/demo-audio/story.ST048.prompt.v1-65ce1b9a082a-v1.mp3",
+      "sha256": "7ffef4dcfc5a555a50128a3c675574b5f2d0c8a9a1c60f74f4342d27ce7e5b9a",
+      "durationMs": 4640,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST048.prompt.v1.wav",
+        "sha256": "65ce1b9a082a2bdfdff5c7ad937fc04351d3e1e86f75f02b0d31e51fedd32b2c",
+        "url": "https://aka.doubaocdn.com/s/RuSGmnjc2n",
+        "durationMs": 4640,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST049.model.v1",
+      "text": "两个小朋友一起做手工，他们先准备好彩纸、剪刀和胶水，再一个人剪图形、一个人涂胶水往上贴，最后一起完成了一幅漂亮的贴画。",
+      "src": "/assets/demo-audio/story.ST049.model.v1-1757e467d6f0-v1.mp3",
+      "sha256": "82d387ba6fa1d6d27eebedb4e8775499c7e6a6b9e84aa0ae4c76444475732e41",
+      "durationMs": 10210,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST049.model.v1.wav",
+        "sha256": "1757e467d6f0a9b626a914702ad66c4c1b85fd9bbff2f26f51d7ee3592e85bec",
+        "url": "https://aka.doubaocdn.com/s/LU3Am9NuSp",
+        "durationMs": 10210,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST049.prompt.v1",
+      "text": "请把图片排好，再讲一讲小朋友怎么一起做手工。",
+      "src": "/assets/demo-audio/story.ST049.prompt.v1-3f68bd8e6c74-v1.mp3",
+      "sha256": "651499c574f81bb7f37f12f174140f029fe686880a6aa071e8ac6c6386345f6e",
+      "durationMs": 3230,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 98
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST049.prompt.v1.wav",
+        "sha256": "3f68bd8e6c745ae3aaac61656143d0a4ed03497ab2a9835d9eec4f924a8a8d35",
+        "url": "https://aka.doubaocdn.com/s/freoDOvv4O",
+        "durationMs": 3230,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST050.model.v1",
+      "text": "小朋友拿出一包好吃的饼干，主动分给旁边的好朋友一半，朋友笑着对他说谢谢，两个人坐在一起开心地分享零食。",
+      "src": "/assets/demo-audio/story.ST050.model.v1-b7d1ea2e3a4a-v1.mp3",
+      "sha256": "a05b574a05ca3505fea7d3f19d2952fa6aa758863e97b522a76923364d159e2b",
+      "durationMs": 9520,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST050.model.v1.wav",
+        "sha256": "b7d1ea2e3a4a22fb40d21e88f89cd3f056427cea9eb304bbac162b0d6e977313",
+        "url": "https://aka.doubaocdn.com/s/JX6tqTAGxx",
+        "durationMs": 9520,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST050.prompt.v1",
+      "text": "请把图片排好，再讲一讲小朋友怎么和朋友分享零食。",
+      "src": "/assets/demo-audio/story.ST050.prompt.v1-4793f8d0add6-v1.mp3",
+      "sha256": "136fe34e8eb3d3fac2e01ebeb9345def078ffb9436192fae297f67b9bc517560",
+      "durationMs": 2901,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 99
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST050.prompt.v1.wav",
+        "sha256": "4793f8d0add689445d6701b9fb317b9b32cf1cf5b310a3ab00c5a9a379c6c8fa",
+        "url": "https://aka.doubaocdn.com/s/siQlkXqCI6",
+        "durationMs": 2900,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST051.model.v1",
+      "text": "小朋友第一次骑自行车，一开始有点紧张，爸爸在后面扶着车帮他练习，骑了一会儿他就能自己骑了，开心地笑了起来。",
+      "src": "/assets/demo-audio/story.ST051.model.v1-cea2a27e5076-v1.mp3",
+      "sha256": "b4713b566018a7639f3168d24284534eb9332c402a31d94e23006a5b80c24ad4",
+      "durationMs": 11410,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST051.model.v1.wav",
+        "sha256": "cea2a27e5076f9952bb854fd235353455d2e78ae90fad1cd21242122b9ea5b3d",
+        "url": "https://aka.doubaocdn.com/s/2x2Ss7D02b",
+        "durationMs": 11410,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST051.prompt.v1",
+      "text": "请把图片排好，再讲一讲第一次骑自行车。",
+      "src": "/assets/demo-audio/story.ST051.prompt.v1-43028f9a5798-v1.mp3",
+      "sha256": "707a97058958ac3cc8cb55713f2156120b323fc4c6f340cb1778307ea6884750",
+      "durationMs": 5820,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST051.prompt.v1.wav",
+        "sha256": "43028f9a5798fd02a5bf732bfdbba407f9901f9fe88485337b783f8c590b77c3",
+        "url": "https://aka.doubaocdn.com/s/oSdYt1evMD",
+        "durationMs": 5820,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST052.model.v1",
+      "text": "几个小朋友想给同伴一个生日惊喜，他们先悄悄商量好，再一起布置房间并把礼物藏起来，等寿星一进门，大家跳出来送上祝福，寿星又惊又喜。",
+      "src": "/assets/demo-audio/story.ST052.model.v1-aa4f4d42a19c-v1.mp3",
+      "sha256": "a2af07cea8fad7620f486df284c46d6978d37c29d835483b718d1f2f9ffb8fe1",
+      "durationMs": 13020,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST052.model.v1.wav",
+        "sha256": "aa4f4d42a19c6a164170f7cd1fcaaf4b0e033a8d5ce6f8586a7fd8fcba5280ce",
+        "url": "https://aka.doubaocdn.com/s/gNxDsksiya",
+        "durationMs": 13020,
+        "deliveryBatch": "2026-11-17"
+      }
+    },
+    {
+      "key": "story.ST052.prompt.v1",
+      "text": "请把图片排好，再讲一讲大家怎么准备生日惊喜。",
+      "src": "/assets/demo-audio/story.ST052.prompt.v1-136722abd297-v1.mp3",
+      "sha256": "9727027d2f8fbfe5e223003da74fe7359a6276b17d938aec4628cfde9af72c11",
+      "durationMs": 5040,
+      "encoding": {
+        "format": "mp3",
+        "sampleRate": 44100,
+        "channels": 1,
+        "bitRateKbps": 97
+      },
+      "source": {
+        "file": "/assets/audio/story/story.ST052.prompt.v1.wav",
+        "sha256": "136722abd297b44d222103ab228c5ba7ee899f2250f2cd341f3bcc02463b3e6b",
+        "url": "https://aka.doubaocdn.com/s/VuSoSVoQVl",
+        "durationMs": 5040,
+        "deliveryBatch": "2026-11-17"
+      }
     }
   ]
 }

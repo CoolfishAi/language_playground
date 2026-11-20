@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-18",
+  "sourceCount": 194,
+  "sourceBytes": 153608064,
+  "sourceDurationSeconds": 959.74,
+  "candidateCount": 0,
+  "candidateBytes": 0,
+  "sourceHashMatchCount": 194,
+  "streamingWavHeaderRepairedInCopyCount": 194,
+  "sourcePcmUnchanged": false,
+  "normalizedWavFullDecodeCount": 194,
+  "mp3FullDecodeCount": 0,
+  "candidateProvider": "doubao",
+  "providerEvidence": "TTS 原始产物 URL 见 delivery-manifest.json 的 sourceUrl",
+  "model": null,
+  "voiceId": null,
+  "reviewStatus": "pending",
+  "formalPublishedCount": 0
+}
