@@ -2,11 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { effectiveLevel, playableCount, playablePool } from '@/lib/content/playable-pool';
 
 const questions = [
- { id: 'A1', moduleId: 'listen', mode: 'teaching', skillId: 'animal_recognition', difficulty: 1 },
- { id: 'A2', moduleId: 'listen', mode: 'generalization', skillId: 'animal_recognition', difficulty: 1 },
- { id: 'B1', moduleId: 'listen', mode: 'generalization', skillId: 'object_recognition', difficulty: 2 },
- { id: 'B2', moduleId: 'listen', mode: 'teaching', skillId: 'object_recognition', difficulty: 2 },
- { id: 'S1', moduleId: 'speak', mode: 'teaching', skillId: 'picture_description', difficulty: 1 },
+ { id: 'A1', moduleId: 'listen', mode: 'teaching', skillId: 'animal_recognition', difficulty: 1, version: 1 },
+ { id: 'A2', moduleId: 'listen', mode: 'generalization', skillId: 'animal_recognition', difficulty: 1, version: 1 },
+ { id: 'B1', moduleId: 'listen', mode: 'generalization', skillId: 'object_recognition', difficulty: 2, version: 1 },
+ { id: 'B2', moduleId: 'listen', mode: 'teaching', skillId: 'object_recognition', difficulty: 2, version: 1 },
+ { id: 'S1', moduleId: 'speak', mode: 'teaching', skillId: 'picture_description', difficulty: 1, version: 1 },
 ];
 
 describe('可玩池包含两种模式（2026-11-20）', () => {
