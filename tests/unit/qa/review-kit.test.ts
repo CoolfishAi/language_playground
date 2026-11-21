@@ -1,7 +1,7 @@
 // @vitest-environment node
 import {cpSync,mkdirSync,mkdtempSync,readFileSync,rmSync,symlinkSync,writeFileSync} from 'node:fs';
 import {tmpdir} from 'node:os';
-import {dirname,join,resolve} from 'node:path';
+import {basename,dirname,join,resolve} from 'node:path';
 import {describe,expect,it} from 'vitest';
 import {prepareReviewKit,writeReviewKit} from '../../../scripts/qa/prepare-review-kit';
 import {parsePublishedBundle} from '../../../src/lib/content/published-bundle';
@@ -91,7 +91,19 @@ describe('正式内容只读检查材料',()=>{
    expect(()=>prepareReviewKit(root,'http://127.0.0.1:3100')).toThrow(/链接|越界/);
    rmSync(join(root,'src/linked'));
    const asset=Object.values(bundle.manifest.audio)[0];const path=join(root,'public'+asset.src);const target=join(external,'outside.mp3');
-   cpSync(path,target);rmSync(path);symlinkSync(target,path,'file');
+   cpSync(path,target);rmSync(path);
+   try{
+    // Unix / 特权进程：直接把音频文件替换为指向外部的符号链接。
+    symlinkSync(target,path,'file');
+   }catch{
+    // Windows 普通进程没有创建文件符号链接的权限（EEXIST/EPERM）：退化为把资产
+    // 父目录整体替换为指向外部的目录联接（junction，无需特权），资产 realpath
+    // 同样越界，覆盖同一个「文件越界」拒绝逻辑。
+    const dir=dirname(path);
+    cpSync(target,join(external,'fallback',basename(path)));
+    rmSync(dir,{recursive:true,force:true});
+    symlinkSync(join(external,'fallback'),dir,'junction');
+   }
    expect(()=>prepareReviewKit(root,'http://127.0.0.1:3100')).toThrow(/链接|越界/);
   }finally{rmSync(external,{recursive:true,force:true});}
  }));
