@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import Link from '@/components/navigation/link';
 import { ActionLink, ResponsiveContainer } from '@/components/ui';
-import { focusGameCount, focusGameGroups, focusGameList, type FocusGameGroup } from '@/config/focus-game-catalog';
+import { focusGameCount, focusGameGroups, focusGameList, focusGameRoutes, type FocusGameGroup } from '@/config/focus-game-catalog';
 import { playGameList } from '@/config/play-games';
 import { useAppRuntime } from '@/features/child-app/runtime';
 import styles from './play.module.css';
@@ -58,9 +58,10 @@ export function PlayCatalogPage(): React.JSX.Element {
             <div><dt>适合场景</dt><dd>{game.scenario}</dd></div>
           </dl>
           <p className={styles.catalogGroup}>{game.group}</p>
+          {focusGameRoutes[game.id] && <Link href={runtime.href(focusGameRoutes[game.id])} className={styles.catalogPlay}>开始玩 →</Link>}
         </li>)}
       </ul>
     </section>
-    <p className={styles.note}>清单来自专注力小游戏选题资料：上方三个小游戏现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
+    <p className={styles.note}>清单来自专注力小游戏选题资料：上方三个小游戏和已接入的选题卡片现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
   </ResponsiveContainer></main>;
 }

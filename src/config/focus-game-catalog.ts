@@ -5,6 +5,11 @@ import { focusGameGroups, parseFocusGameCatalog, type FocusGame, type FocusGameG
 export const focusGameCatalog = parseFocusGameCatalog(catalogJson);
 export const focusGameList: FocusGame[] = focusGameCatalog.games;
 
+/** 已按开发提示词接入的选题：编号 → 路由，清单卡片据此显示可玩入口。 */
+export const focusGameRoutes: Record<string, string> = {
+  A1: '/child/play/a1',
+};
+
 export { focusGameGroups };
 export type { FocusGame, FocusGameGroup };
 

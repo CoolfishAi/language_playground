@@ -9,6 +9,7 @@ for (const width of [320, 375, 768, 1440]) {
       '/child': 'home',
       '/child/play': 'play-hub',
       '/child/play/games': 'play-catalog',
+      '/child/play/a1': 'play-a1',
       '/child/play/schulte': 'play-schulte',
       '/child/play/find': 'play-find',
       '/child/play/memory': 'play-memory',

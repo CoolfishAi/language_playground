@@ -38,6 +38,19 @@
 
 数据来自 `专注力小游戏选题清单_30项.xlsx` 的「选题清单」工作表：名称、玩法、训练维度、时长、方向分组和优先级按原文登记；原表没有「适合场景」字段，该项依据同表机制说明与备注整理为家庭使用建议，并在 JSON 的 `note` 中说明。来源表标注目标年龄为 6～12 岁小学生，与本项目儿童端 5～7 岁的定位不同，清单仅作选题展示，不改变现有题目与训练计划。除上方三个小游戏外，其余选题尚未实现，页面明确标注，不提供虚假入口。
 
+## 按提示词逐项开发的选题游戏
+
+开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求一次只做一个游戏，完成后等待确认再做下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
+
+### A1 冰块舒尔特（`/child/play/a1`）
+
+- 游戏目标：在无序数字冰块中按 1→N 顺序完成视觉搜索，同时保持“下一个数”的顺序。
+- 核心玩法：默认 5×5；从第一次点击开始计时，点完最后一个数字停止；点对变绿并轻微弹跳，点错扣 0.5 秒并给出提示与视觉抖动，不中断本局；成绩 = 完成秒数 + 点错次数。
+- 操作方式：说明页点「开始找数字」进入；点击数字格；可点「中途退出」；结束后可「再玩一次」或返回清单。键盘可聚焦每个格子，状态用 `role="status"` 播报。
+- 基本界面：说明页含 3×3 示意图和规则；游戏页含关卡/进度/用时/点错、冰面质感网格、下一个数字提示；结果页含用时、点错、成绩和鼓励语。
+- 必要逻辑：可调参数集中在 `ICE_SCHULTE_CONFIG`，支持 URL 覆盖（`size` / `distractors` / `limit` / `penalty` / `unlock8=1`）；8×8 需显式解锁；最近三局正确率 >90% 升一档、<60% 降一档，并在 `window.__telemetry` 记录 start/level_up/level_down/end/exit；结束或退出写入本地 `tt_a1` 并在控制台输出汇总。
+- 与提示词的技术约束差异：不交付独立 `index.html`，而是按本项目规范实现为复用共享组件的 React 页面；不引入任何外部依赖或第三方追踪；本地汇总不写训练记录表、不发星星。要求 10 秒的阅读时间改为可自行停留的说明页，不强制等待。
+
 ## 记录与奖励
 
 - 小游戏不写训练记录、不增加星星，也不影响首页“今天完成 X 次 / X 颗星星”。
@@ -53,6 +66,7 @@
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选与计数 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
+| `src/features/play/ice-schulte.tsx` / `ice-schulte-logic.ts` | A1 冰块舒尔特：题板、自适应档位与本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
@@ -72,7 +86,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
 单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化，以及清单 30 项数据完整性、方向/优先级汇总和 Zod 校验失败场景；E2E 覆盖首页入口、清单展示与筛选、可玩入口、三个小游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
