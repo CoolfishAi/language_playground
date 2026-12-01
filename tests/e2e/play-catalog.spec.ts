@@ -1,0 +1,39 @@
+import { expect, test } from '@playwright/test';
+
+test('玩一玩首页可进入专注力游戏清单，清单展示 30 项及五项信息', async ({ page }) => {
+  await page.goto('/child/play');
+  await page.getByRole('link', { name: '查看清单 →' }).click();
+  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page.getByRole('heading', { level: 1, name: '专注力游戏清单' })).toBeVisible();
+
+  const list = page.getByRole('list', { name: '专注力游戏选题' });
+  await expect(list.getByRole('listitem')).toHaveCount(30);
+  const first = list.getByRole('listitem').first();
+  await expect(first.getByRole('heading', { name: '冰块舒尔特' })).toBeVisible();
+  for (const label of ['训练重点', '预计时长', '适合场景']) {
+    await expect(first.getByText(label, { exact: true })).toBeVisible();
+  }
+  await expect(first.getByText('在冰封的数字方块中按 1→N 顺序点击，逐级放大网格')).toBeVisible();
+  await expect(first.getByText('60-90 秒')).toBeVisible();
+  await expect(first.getByText('做题时容易漏看，想练按顺序逐个找')).toBeVisible();
+});
+
+test('按训练方向筛选后只显示该方向的选题', async ({ page }) => {
+  await page.goto('/child/play/games');
+  const list = page.getByRole('list', { name: '专注力游戏选题' });
+  const memory = page.getByRole('button', { name: '工作记忆 6' });
+  await memory.click();
+  await expect(list.getByRole('listitem')).toHaveCount(6);
+  await expect(page.getByRole('status')).toContainText('共 6 项');
+  await expect(memory).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: /^全部/ }).click();
+  await expect(list.getByRole('listitem')).toHaveCount(30);
+});
+
+test('清单中的可玩入口能进入对应小游戏', async ({ page }) => {
+  await page.goto('/child/play/games');
+  const playable = page.getByRole('region', { name: '现在就能玩' });
+  await expect(playable.getByRole('link')).toHaveCount(3);
+  await playable.getByRole('link', { name: /数字小侦探/ }).click();
+  await expect(page.getByRole('heading', { name: '数字小侦探' })).toBeVisible();
+});

@@ -1,3 +1,5 @@
+import { playEmojiIcons } from './icons';
+
 export type PlayShape = 'circle' | 'square' | 'triangle' | 'star' | 'heart' | 'diamond';
 
 export const playShapes: readonly PlayShape[] = ['circle', 'square', 'triangle', 'star', 'heart', 'diamond'];
@@ -79,19 +81,19 @@ export function createFindBoard(config: FindRoundConfig, random: RandomSource = 
   return shuffle(cells, random).map((cell, index) => ({ ...cell, id: `cell-${index}` }));
 }
 
-export interface MemoryCard {
+export interface EmojiCard {
   id: string;
-  shape: PlayShape;
+  iconId: string;
 }
 
-/** 记忆翻翻乐：每种图形两张，一共 pairs 对，位置打乱。 */
-export function createMemoryDeck(pairs: number, random: RandomSource = Math.random): MemoryCard[] {
-  if (!Number.isInteger(pairs) || pairs < 1 || pairs > playShapes.length) {
-    throw new Error(`Memory pairs must be between 1 and ${playShapes.length}`);
+/** 记忆翻翻乐：每种图标两张，一共 pairs 对，位置打乱。 */
+export function createEmojiDeck(pairs: number, random: RandomSource = Math.random): EmojiCard[] {
+  if (!Number.isInteger(pairs) || pairs < 1 || pairs > playEmojiIcons.length) {
+    throw new Error(`Memory pairs must be between 1 and ${playEmojiIcons.length}`);
   }
-  const cards = playShapes.slice(0, pairs).flatMap((shape, pairIndex) => [
-    { id: `card-${pairIndex}-a`, shape },
-    { id: `card-${pairIndex}-b`, shape },
+  const cards = playEmojiIcons.slice(0, pairs).flatMap((icon, pairIndex) => [
+    { id: `card-${pairIndex}-a`, iconId: icon.id },
+    { id: `card-${pairIndex}-b`, iconId: icon.id },
   ]);
   return shuffle(cards, random).map((card, index) => ({ ...card, id: `card-${index}` }));
 }

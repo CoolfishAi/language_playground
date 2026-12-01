@@ -4,7 +4,7 @@ import { ChildButton, ExerciseProgress } from '@/components/ui';
 import { createSchulteRound, type PlaySummary } from './logic';
 import styles from './play.module.css';
 
-const ROUND_SIZES = [3, 4] as const;
+const ROUND_SIZES = [3, 4, 5] as const;
 
 export function SchulteGame({ onDone }: { onDone: (summary: PlaySummary) => void }): React.JSX.Element {
   const [roundIndex, setRoundIndex] = useState(0);
@@ -45,13 +45,13 @@ export function SchulteGame({ onDone }: { onDone: (summary: PlaySummary) => void
     setMessage(`找到 ${value} 了！下一个是 ${value + 1}。`);
   };
 
-  return <section className={styles.boardCard} aria-label={`数字小侦探，第 ${roundIndex + 1} 关`}>
+  return <section className={styles.boardCard} data-compact={round.size >= 5 || undefined} aria-label={`数字小侦探，第 ${roundIndex + 1} 关`}>
     <div className={styles.boardHead}>
       <p className={styles.boardTitle}>第 {roundIndex + 1} 关 · {round.size}×{round.size}</p>
       <p className={styles.boardHint}>下一个找：<strong>{next}</strong></p>
     </div>
     <ExerciseProgress current={next - 1} total={total} label="本关进度" />
-    <div className={styles.schulteGrid} style={{ gridTemplateColumns: `repeat(${round.size}, minmax(0, 1fr))` }} role="group" aria-label="数字格子">
+    <div className={styles.schulteGrid} data-size={round.size} style={{ gridTemplateColumns: `repeat(${round.size}, minmax(0, 1fr))` }} role="group" aria-label="数字格子">
       {round.values.map(value => {
         const found = value < next;
         return <ChildButton key={value} className={styles.numberCell} variant={found ? 'secondary' : 'primary'} disabled={found} aria-label={found ? `数字 ${value}，已找到` : `数字 ${value}`} aria-pressed={found} onClick={() => tap(value)}>{value}{found && <span className={styles.cellCheck} aria-hidden="true">✓</span>}</ChildButton>;

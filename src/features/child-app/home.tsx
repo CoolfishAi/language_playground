@@ -22,7 +22,7 @@ export function ChildHomeView({ stats, error = false }: { stats: Stats | null; e
     <p className={homeStyles.playEyebrow}>不动嘴，也能练专注</p>
     <h2 id="play-hub-heading">玩一玩</h2>
     <p className={homeStyles.playList}>{playGameList.map(game => <span key={game.id} className={homeStyles.playName}>{game.title}</span>)}</p>
-    <p className={homeStyles.playDesc}>三个专注力小游戏，每次 2～3 分钟，不影响训练进度。</p>
+    <p className={homeStyles.playDesc}>三个专注力小游戏，每次 3～5 分钟，不影响训练进度。</p>
    </div>
    <ActionLink href={runtime.href('/child/play')} variant="primary" className={homeStyles.playAction}>去玩一玩 →</ActionLink>
   </section>

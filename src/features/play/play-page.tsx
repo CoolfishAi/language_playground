@@ -7,6 +7,7 @@ import { playGames, type PlayGameId } from '@/config/play-games';
 import { useAppRuntime } from '@/features/child-app/runtime';
 import { Rabbit } from '@/features/child-app/rabbit';
 import { formatDuration, type PlaySummary } from './logic';
+import { playEmojiIcons } from './icons';
 import { ShapeGlyph } from './shapes';
 import styles from './play.module.css';
 
@@ -26,7 +27,7 @@ function GameArt({ id }: { id: PlayGameId }): React.JSX.Element {
   if (id === 'find') {
     return <span className={styles.shapeArt} aria-hidden="true"><span className={styles.artChip}><ShapeGlyph shape="circle" size={30} /></span><span className={styles.artChip}><ShapeGlyph shape="star" size={34} /></span><span className={styles.artChip}><ShapeGlyph shape="triangle" size={30} /></span></span>;
   }
-  return <span className={styles.cardArt} aria-hidden="true"><span className={styles.miniCard}><ShapeGlyph shape="star" size={28} /></span><span className={styles.miniCard}>?</span></span>;
+  return <span className={styles.cardArt} aria-hidden="true"><span className={styles.miniCard}><span className={styles.emojiPiece}>{playEmojiIcons[0].emoji}</span></span><span className={styles.miniCard}>?</span></span>;
 }
 
 export function PlayHub(): React.JSX.Element {
@@ -40,7 +41,7 @@ export function PlayHub(): React.JSX.Element {
       <div className={styles.heroText}>
         <p className={styles.eyebrow}>不动嘴，也能练专注</p>
         <h1>玩一玩</h1>
-        <p>三个专注力小游戏，每次 2～3 分钟。不用答题，也不影响训练进度。</p>
+        <p>三个专注力小游戏，每次 3～5 分钟。不用答题，也不影响训练进度。</p>
       </div>
       {runtime.designArtwork && <div className={styles.heroArt} aria-hidden="true"><Rabbit /></div>}
     </section>
@@ -57,6 +58,13 @@ export function PlayHub(): React.JSX.Element {
           <span className={styles.gameEnter}>开始玩 →</span>
         </Link>)}
       </div>
+    </section>
+    <section aria-labelledby="play-catalog-entry-heading" className={styles.catalogEntry}>
+      <div>
+        <h2 id="play-catalog-entry-heading">专注力游戏清单</h2>
+        <p>30 项选题按训练方向整理，含训练重点、预计时长和适合场景，挑一个再玩。</p>
+      </div>
+      <ActionLink href={runtime.href('/child/play/games')} variant="primary">查看清单 →</ActionLink>
     </section>
     <p className={styles.note}>家长可以陪着一起玩：小游戏不记星星，也不写训练记录，孩子想停下来随时可以停。</p>
   </ResponsiveContainer></main>;

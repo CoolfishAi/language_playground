@@ -1,13 +1,14 @@
 import { mkdirSync } from 'node:fs';
 import { expect, test } from '@playwright/test';
 
-for (const width of [375, 768, 1440]) {
+for (const width of [320, 375, 768, 1440]) {
   test(`玩一玩栏目和小游戏页面在 ${width}px 下不横向溢出`, async ({ page }) => {
     await page.setViewportSize({ width, height: 1024 });
     mkdirSync('output/playwright/play', { recursive: true });
     const pages: Record<string, string> = {
       '/child': 'home',
       '/child/play': 'play-hub',
+      '/child/play/games': 'play-catalog',
       '/child/play/schulte': 'play-schulte',
       '/child/play/find': 'play-find',
       '/child/play/memory': 'play-memory',
@@ -28,3 +29,19 @@ for (const width of [375, 768, 1440]) {
     expect(box!.width).toBeGreaterThanOrEqual(48);
   });
 }
+
+test('数字小侦探 5×5 在 320px 仍保持 48px 触摸目标', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await page.goto('/child/play/schulte');
+  for (let value = 1; value <= 9; value++) await page.getByRole('button', { name: `数字 ${value}`, exact: true }).click();
+  await expect(page.getByRole('status')).toContainText('第 1 关完成');
+  for (let value = 1; value <= 16; value++) await page.getByRole('button', { name: `数字 ${value}`, exact: true }).click();
+  await expect(page.getByRole('status')).toContainText('第 2 关完成');
+  const cells = page.getByRole('group', { name: '数字格子' }).getByRole('button');
+  await expect(cells).toHaveCount(25);
+  const boxes = await cells.evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()));
+  for (const box of boxes) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+});

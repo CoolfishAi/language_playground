@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { createFindBoard, createMemoryDeck, createSchulteRound, formatDuration, playShapes, shapeLabels, shuffle } from '@/features/play/logic';
+import { createEmojiDeck, createFindBoard, createSchulteRound, formatDuration, playShapes, shapeLabels, shuffle } from '@/features/play/logic';
+import { playEmojiIcons } from '@/features/play/icons';
 
 const fixedRandom = (values: number[]): (() => number) => {
   let index = 0;
@@ -52,20 +53,20 @@ describe('createFindBoard', () => {
   });
 });
 
-describe('createMemoryDeck', () => {
-  it('每种图形两张，卡片编号唯一', () => {
-    const deck = createMemoryDeck(4);
+describe('createEmojiDeck', () => {
+  it('每种图标两张，卡片编号唯一', () => {
+    const deck = createEmojiDeck(4);
     expect(deck).toHaveLength(8);
     expect(new Set(deck.map(card => card.id)).size).toBe(8);
-    for (const shape of playShapes.slice(0, 4)) {
-      expect(deck.filter(card => card.shape === shape)).toHaveLength(2);
+    for (const icon of playEmojiIcons.slice(0, 4)) {
+      expect(deck.filter(card => card.iconId === icon.id)).toHaveLength(2);
     }
   });
 
-  it('6 对用满全部图形，超出范围报错', () => {
-    expect(createMemoryDeck(6)).toHaveLength(12);
-    expect(() => createMemoryDeck(playShapes.length + 1)).toThrow();
-    expect(() => createMemoryDeck(0)).toThrow();
+  it('8 对是当前上限，超出范围报错', () => {
+    expect(createEmojiDeck(8)).toHaveLength(16);
+    expect(() => createEmojiDeck(playEmojiIcons.length + 1)).toThrow();
+    expect(() => createEmojiDeck(0)).toThrow();
   });
 });
 

@@ -16,6 +16,9 @@ const ROUNDS: readonly FindRound[] = [
   { target: 'circle', targetCount: 3, rows: 4, cols: 4 },
   { target: 'star', targetCount: 4, rows: 4, cols: 4 },
   { target: 'triangle', targetCount: 4, rows: 4, cols: 4 },
+  { target: 'heart', targetCount: 5, rows: 4, cols: 4 },
+  { target: 'diamond', targetCount: 5, rows: 4, cols: 4 },
+  { target: 'square', targetCount: 6, rows: 4, cols: 4 },
 ];
 
 export function FindGame({ onDone }: { onDone: (summary: PlaySummary) => void }): React.JSX.Element {
