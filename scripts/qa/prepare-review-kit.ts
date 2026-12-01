@@ -4,6 +4,7 @@ import { isAbsolute, join, relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { z } from 'zod';
 import { parsePublishedBundle } from '../../src/lib/content/published-bundle.ts';
+import { parseRetiredExercises, retiredIds } from '../../src/lib/content/retired.ts';
 import { manifestSchema, validateBank } from '../../src/lib/content/schema.ts';
 import { collectReferences } from '../../src/lib/content/assets.ts';
 import { makeEntry } from '../content-review/review.ts';
@@ -66,7 +67,12 @@ export function prepareReviewKit(projectRoot: string, previewOrigin: string, opt
  // not write review records or turn check results into a product access gate.
  const entries = new Map(bank.map(q => [q.id, makeEntry(q, manifest, fileHash)]));
  const originals = new Map(sourceBank.map(q => [q.id, q]));
- const pendingIds = new Set(options.pendingExerciseIds ?? []);
+ // 2026-12-01：内容去重后，正式包比源题库少的是“已登记退役的重复题”；默认按 retired.json 声明，
+ // 调用方仍可显式传入 pendingExerciseIds 覆盖，避免把漏编题当成退役题放过。
+ const retiredPath = join(root, 'content/demo/retired.json');
+ const declaredPending = options.pendingExerciseIds
+  ?? (existsSync(retiredPath) ? retiredIds(parseRetiredExercises(json('content/demo/retired.json'))) : []);
+ const pendingIds = new Set(declaredPending);
  for (const id of pendingIds) if (!originals.has(id)) throw new Error(`待接入题目不存在于源题库: ${id}`);
  if (sourceBank.length - pendingIds.size !== bank.length) throw new Error('正式题目与原题不一致: 数量或题号缺失');
  for (const q of bank) {
