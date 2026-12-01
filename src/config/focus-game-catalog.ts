@@ -8,6 +8,7 @@ export const focusGameList: FocusGame[] = focusGameCatalog.games;
 /** 已按开发提示词接入的选题：编号 → 路由，清单卡片据此显示可玩入口。 */
 export const focusGameRoutes: Record<string, string> = {
   A1: '/child/play/a1',
+  A2: '/child/play/a2',
 };
 
 export { focusGameGroups };

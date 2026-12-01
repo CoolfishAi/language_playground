@@ -15,6 +15,8 @@
 | `/child/play/schulte` | 数字小侦探 |
 | `/child/play/find` | 火眼金睛 |
 | `/child/play/memory` | 记忆翻翻乐 |
+| `/child/play/a1` | A1 冰块舒尔特 |
+| `/child/play/a2` | A2 倒序舒尔特 |
 
 未知 `gameId` 返回 404。
 
@@ -36,11 +38,11 @@
 
 清单用于展示和挑选专注力训练小游戏，不是新增的第四个训练模块。每张卡片显示游戏名称、一句话玩法（简短介绍）、训练重点（主/次训练维度）、预计时长、适合场景，并标注方向分组与 P0/P1/P2 优先级。页面顶部「现在就能玩」列出三个已接入游戏并链接到各自页面；下方 30 项选题可按六个训练方向筛选，筛选按钮用 `aria-pressed` 标明当前状态，结果数量实时播报。
 
-数据来自 `专注力小游戏选题清单_30项.xlsx` 的「选题清单」工作表：名称、玩法、训练维度、时长、方向分组和优先级按原文登记；原表没有「适合场景」字段，该项依据同表机制说明与备注整理为家庭使用建议，并在 JSON 的 `note` 中说明。来源表标注目标年龄为 6～12 岁小学生，与本项目儿童端 5～7 岁的定位不同，清单仅作选题展示，不改变现有题目与训练计划。除上方三个小游戏外，其余选题尚未实现，页面明确标注，不提供虚假入口。
+数据来自 `专注力小游戏选题清单_30项.xlsx` 的「选题清单」工作表：名称、玩法、训练维度、时长、方向分组和优先级按原文登记；原表没有「适合场景」字段，该项依据同表机制说明与备注整理为家庭使用建议，并在 JSON 的 `note` 中说明。来源表标注目标年龄为 6～12 岁小学生，与本项目儿童端 5～7 岁的定位不同，清单仅作选题展示，不改变现有题目与训练计划。已实现选题在卡片上显示「开始玩 →」，未实现的选题不提供虚假入口。
 
 ## 按提示词逐项开发的选题游戏
 
-开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求一次只做一个游戏，完成后等待确认再做下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
+开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求按表格顺序逐个开发（A2→A6→B1→…→F4），每个游戏实现并完成全量回归后提交 git，再继续下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
 
 ### A1 冰块舒尔特（`/child/play/a1`）
 
@@ -50,6 +52,22 @@
 - 基本界面：说明页含 3×3 示意图和规则；游戏页含关卡/进度/用时/点错、冰面质感网格、下一个数字提示；结果页含用时、点错、成绩和鼓励语。
 - 必要逻辑：可调参数集中在 `ICE_SCHULTE_CONFIG`，支持 URL 覆盖（`size` / `distractors` / `limit` / `penalty` / `unlock8=1`）；8×8 需显式解锁；最近三局正确率 >90% 升一档、<60% 降一档，并在 `window.__telemetry` 记录 start/level_up/level_down/end/exit；结束或退出写入本地 `tt_a1` 并在控制台输出汇总。
 - 与提示词的技术约束差异：不交付独立 `index.html`，而是按本项目规范实现为复用共享组件的 React 页面；不引入任何外部依赖或第三方追踪；本地汇总不写训练记录表、不发星星。要求 10 秒的阅读时间改为可自行停留的说明页，不强制等待。
+
+### A2 倒序舒尔特（`/child/play/a2`）
+
+- 游戏目标：在舒尔特方格上完成规则切换——从大到小、先偶后奇交替，训练任务切换与顺序保持。
+- 核心玩法：默认 5×5、6 轮，每 3 轮换一次规则；每轮开始有 1.5 秒规则横幅，横幅期间不接收点击；点错闪烁并累计，不结束本轮；成绩 = 用时 + 点错次数 + 换规则次数。
+- 操作方式：说明页点「开始闯关」；按当前规则点完所有数字自动进入下一轮；可「中途退出」；结果页可「再玩一次」或返回清单。格子有行列 `aria-label`，状态用 `role="status"` 播报。
+- 基本界面：说明页含 3×3 逆序示意图；游戏页含轮次/规则/用时/点错/换规则数、规则横幅、进度条与数字网格；结果页含四项统计和鼓励语。
+- 必要逻辑：参数集中在 `REVERSE_SCHULTE_CONFIG`，URL 覆盖 `size` / `rounds` / `switchEvery` / `banner` / `limit`；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写入本地 `tt_a2` 并控制台汇总。
+- 已知限制：提示词未说明“先偶后奇”的方向，本实现采用偶数降序后奇数降序；每轮换规则时清空已点状态并重新开始本轮点击，总用时持续累计作为成绩。不交付独立 `index.html`。
+
+## 开发进度
+
+| 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
+|---|---|---|---|---|---|
+| A1 | 冰块舒尔特 | `/child/play/a1` | `33bb74c` | lint/typecheck/unit/integration/E2E/build 全绿 | 单 HTML 改为 React 页面；10 秒说明页不自强制 |
+| A2 | 倒序舒尔特 | `/child/play/a2` | 待提交 | 待提交 | 先偶后奇采用降序；总用时持续累计 |
 
 ## 记录与奖励
 
@@ -64,15 +82,18 @@
 | `src/config/play-games.ts` | 栏目与小游戏元数据（标题、说明、规则、配色） |
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
-| `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选与计数 |
+| `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
+| `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
+| `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
 | `src/features/play/ice-schulte.tsx` / `ice-schulte-logic.ts` | A1 冰块舒尔特：题板、自适应档位与本地汇总 |
+| `src/features/play/reverse-schulte.tsx` / `reverse-schulte-logic.ts` | A2 倒序舒尔特：规则切换、轮次与本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`、`a2`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -86,7 +107,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化，以及清单 30 项数据完整性、方向/优先级汇总和 Zod 校验失败场景；E2E 覆盖首页入口、清单展示与筛选、可玩入口、三个小游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景，以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。

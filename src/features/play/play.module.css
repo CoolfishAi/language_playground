@@ -188,6 +188,10 @@
   .iceActions > * { width: 100%; }
 }
 
+.reverseBanner { margin: 8px 0; padding: 12px 16px; border-left: 4px solid var(--color-focus); border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 18px; font-weight: 700; }
+.iceCell[data-dim="true"] { opacity: 0.45; }
+.iceCell[data-hidden="true"] { visibility: hidden; }
+
 @media (prefers-reduced-motion: reduce) {
   .gameCard, .playableLink, .filterChip { transition: none; }
   .iceBoard .iceCell { animation: none !important; }
