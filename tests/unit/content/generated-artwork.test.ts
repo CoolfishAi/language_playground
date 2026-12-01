@@ -21,12 +21,11 @@ it('ships actual generated files with matching hashes and unchanged source exerc
  }));
  const artwork = artworkCatalogSchema.parse(read('content/demo/illustrations.json'));
  // The demo bundle projects the selected course list onto the source bank.
- // L031-L040 (2026-11-16 batch) are in the bank but not yet in the selection:
- // their audio is pending delivery (B4). Once selected and rebuilt, this
- // equality covers the full bank again.
+ // 2026-12-01 去重：源题库保留 208 条历史记录，其中 41 道重复题已登记在 retired.json 并移出正式包，
+ // 因此这里的集合断言只能是 selection 的子集，而不是整个源题库。
  const selection = z.array(z.string()).parse((read('content/demo/courses.json') as { exerciseIds: string[] }).exerciseIds);
  expect(bundle.questions.map(question => question.id).sort()).toEqual(source.filter(question => selection.includes(question.id)).map(question => question.id).sort());
- expect(bundle.questions).toHaveLength(208);
+ expect(bundle.questions).toHaveLength(167);
  expect(Object.keys(bundle.manifest.images)).toHaveLength(300);
  for (const question of bundle.questions) {
   expect(question).toEqual({...source.find(item => item.id === question.id)!, review: undefined, status: 'published'});
@@ -62,7 +61,7 @@ it('registers every active comic as a traceable draft without approving content 
  const checks = publicChecks('public');
  const historical = bundle.questions.filter(q => ledger.entries.some(e => e.id === q.id));
  expect(historical).toHaveLength(ledger.entries.length);
- expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id))).toHaveLength(138);
+ expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id))).toHaveLength(97);
  expect(bundle.questions.filter(q => !ledger.entries.some(e => e.id === q.id)).map(q => q.id)).toEqual(expect.arrayContaining(['LG002','LG003','SG002','STG001','STX501','LG501']));
  for (const q of historical) {
   const entry = ledger.entries.find(e => e.id === q.id)!;
@@ -70,5 +69,5 @@ it('registers every active comic as a traceable draft without approving content 
   expect(entry.conclusion).toBe('pending'); expect(entry.review).toBeNull();
   expect(Object.values(entry.checks).every(c => c.status === 'pending')).toBe(true);
  }
- expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(208);
+ expect(z.object({ questions: z.array(z.unknown()) }).parse(read('public/content/published.json')).questions).toHaveLength(167);
 }, 30000);

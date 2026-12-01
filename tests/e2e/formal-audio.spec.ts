@@ -7,7 +7,8 @@ test('正式目录真实 MP3 可解码，正式训练入口可用且保留真实
  const sourceManifest = manifestSchema.parse(JSON.parse(readFileSync('content/manifest.json', 'utf8')));
  const bundle = parsePublishedBundle(await (await page.request.get('/content/published.json')).json());
  const manifest=bundle.manifest;
- const entries = ['common.encourage.v1', 'listen.L001.prompt.v1', 'speak.S001.prompt.v1', 'story.ST001.model.v1', 'listen.L041.prompt.v1', 'speak.S035.prompt.v1', 'story.ST023.model.v1'].map(key => manifest.audio[key]);
+ // 2026-12-01 去重：S035 已作为重复题退役，改用同批仍在正式包的 S038 保留“11-17 批次”取源覆盖。
+ const entries = ['common.encourage.v1', 'listen.L001.prompt.v1', 'speak.S001.prompt.v1', 'story.ST001.model.v1', 'listen.L041.prompt.v1', 'speak.S038.prompt.v1', 'story.ST023.model.v1'].map(key => manifest.audio[key]);
  expect(entries.every(item => item.status === 'published' && item.provider === 'doubao')).toBe(true);
  for(const key of ['common.encourage.v1','listen.L001.prompt.v1','speak.S001.prompt.v1','story.ST001.model.v1'])expect(manifest.audio[key].provider).toBe(sourceManifest.audio[key].provider);
  await page.goto('/child/module/listen');

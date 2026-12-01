@@ -8,9 +8,9 @@ import {parsePublishedBundle} from '../../../src/lib/content/published-bundle';
 import {collectReferences} from '../../../src/lib/content/assets';
 
 const current=():ReturnType<typeof parsePublishedBundle>=>parsePublishedBundle(JSON.parse(readFileSync('public/content/published.json','utf8')));
-// 2026-11-17 起所有题目（含两批音频待补题）已汇总进正式包，源题库与正式包均为 208 题，
-// 无挂起豁免。保留空数组以维持 prepareReviewKit 的显式接口。
-const pendingBatch: string[] = [];
+// 2026-12-01 去重：源题库 208 题、正式包 167 题，差额 41 题在 retired.json 中显式声明为退役重复题，
+// 由 pendingExerciseIds 传入，避免把“漏编题”当成“已退役题”放过。
+const pendingBatch: string[] = (JSON.parse(readFileSync('content/demo/retired.json','utf8')) as {entries:{id:string}[]}).entries.map(entry=>entry.id);
 const pendingOptions = { pendingExerciseIds: pendingBatch };
 function withFixture(check:(root:string,bundle:ReturnType<typeof parsePublishedBundle>)=>void):void{
  const root=mkdtempSync(join(tmpdir(),'language-check-materials-'));

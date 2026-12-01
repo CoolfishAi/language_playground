@@ -88,12 +88,12 @@ describe('deployment public asset inventory',()=>{
   const result=spawnSync(process.execPath,['--experimental-strip-types',script],{cwd:root,encoding:'utf8',timeout:15000});
   expect(result.status).toBe(1);expect(readdirSync(outside)).toEqual([]);
  }),20000);
- it('covers the real 208-question catalog without WAV, source SVG or delivery archives',()=>{
+ it('covers the real 167-question catalog without WAV, source SVG or delivery archives',()=>{
   const ledger=readFileSync('content/reviews/ledger.json');
   const report=auditPublicAssets(process.cwd());
-  expect(report.summary).toMatchObject({publishedQuestions:208});
-  // 2026-11-18 课程侧补齐 194 条运行时 MP3 后，发布包运行时音频为 430 条（429 个题库 audioKey + common.encourage.v1）
-  expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(430);
+  expect(report.summary).toMatchObject({publishedQuestions:167});
+  // 2026-12-01 去重后正式包 167 题，运行时音频 337 条；源题库 430 条交付音频仍作为排除项留在归档。
+  expect(report.runtime.filter(file=>file.roles.includes('published') && file.src.endsWith('.mp3'))).toHaveLength(337);
   expect(report.runtime.some(file=>/\.(wav|zip)$|\/assets\/images\//i.test(file.src))).toBe(false);
   expect(report.runtime.filter(file=>/stg001-garden-/.test(file.src))).toHaveLength(4);
   // 2026-11-17 两批补齐后，原始交付 WAV 共 430 个（429 个题库 audioKey + common.encourage.v1）

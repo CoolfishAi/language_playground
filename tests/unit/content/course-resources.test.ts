@@ -9,8 +9,8 @@ const bundle = parsePublishedBundle(JSON.parse(readFileSync('public/content/publ
 
 it('maps every formal question and real resource, including corrected audio sources', () => {
   const doc = generateCourseResources(bundle);
-  expect(doc).toContain('208 道课程题目');
-  expect(doc).toContain('430 个音频键');
+  expect(doc).toContain('167 道课程题目');
+  expect(doc).toContain('337 个音频键');
   for (const q of bundle.questions) {
     expect(doc).toContain(`### ${q.id}`);
     expect(doc).toContain(q.prompt.text);

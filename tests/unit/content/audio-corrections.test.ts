@@ -3,18 +3,35 @@ import { createHash } from 'node:crypto';
 import { expect, it } from 'vitest';
 import { demoAudioCatalogSchema } from '../../../src/lib/content/demo-audio';
 import { parsePublishedBundle } from '../../../src/lib/content/published-bundle';
+import { collectReferences } from '../../../src/lib/content/assets';
+import { parseRetiredExercises } from '../../../src/lib/content/retired';
+import { validateBank, type Exercise } from '../../../src/lib/content/schema';
 import { correctAudioBindings } from '../../../scripts/tts/audio-corrections';
 import { z } from 'zod';
 
-it('binds every shipped audio key and wording to a file that has actual transcription evidence', () => {
+const bankQuestions = (): Exercise[] => validateBank(['listen', 'speak', 'story'].flatMap(module => JSON.parse(readFileSync(`content/question-bank/${module}.json`, 'utf8')) as unknown[]));
+const audioKeysOf = (questions: readonly Exercise[]): Set<string> => new Set(questions.flatMap(question => collectReferences(question).filter(ref => ref.kind === 'audio').map(ref => ref.key)));
+
+it('binds every bank audio key to a file that has actual transcription evidence, whether shipped or retired', () => {
  const corpus = z.object({ version: z.literal(1), items: z.array(z.object({
   key: z.string().min(1), text: z.string().min(1), sha256: z.string().regex(/^[a-f0-9]{64}$/),
   transcript: z.string().min(1), model: z.string().min(1), comparison: z.enum(['exact', 'phonetic-match', 'independent-exact']),
  })) }).parse(JSON.parse(readFileSync('content/audio-transcripts.json', 'utf8')));
  const published = parsePublishedBundle(JSON.parse(readFileSync('public/content/published.json', 'utf8')));
- expect(corpus.items.map(item => item.key).sort()).toEqual(Object.keys(published.manifest.audio).sort());
+ // 2026-12-01 去重：源题库 208 题保留全部历史音频（430 键 = 429 个题库键 + common），正式包只发 337 键。
+ const bank = bankQuestions();
+ const bankKeys = audioKeysOf(bank);
+ bankKeys.add('common.encourage.v1');
+ expect(corpus.items.map(item => item.key).sort()).toEqual([...bankKeys].sort());
+ const retired = parseRetiredExercises(JSON.parse(readFileSync('content/demo/retired.json', 'utf8')));
+ const retiredIds = new Set(retired.entries.map(entry => entry.id));
+ const retiredKeys = audioKeysOf(bank.filter(question => retiredIds.has(question.id)));
  for (const entry of corpus.items) {
   const audio = published.manifest.audio[entry.key];
+  if (!audio) {
+   expect(retiredKeys.has(entry.key), `${entry.key}: 未编入正式包，但也不属于任何退役重复题`).toBe(true);
+   continue;
+  }
   expect(audio.text, `${entry.key}: changed wording needs audio realignment`).toBe(entry.text);
   expect(audio.contentHash, `${entry.key}: changed audio needs new transcription evidence`).toBe(entry.sha256);
   expect(createHash('sha256').update(readFileSync(`public${audio.src}`)).digest('hex')).toBe(entry.sha256);

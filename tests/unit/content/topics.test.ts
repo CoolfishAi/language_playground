@@ -6,9 +6,9 @@ import { availabilityOf, buildTopicLibrary, categoriesForModule, filterTopicLibr
 const catalog = parseTopicCatalog(JSON.parse(readFileSync('content/topic-catalog.json', 'utf8')));
 const questions = validateBank(JSON.parse(readFileSync('public/content/published.json', 'utf8')).questions);
 
-// 正式包基线：2026-11-17 全量汇总后，三批次题目（原 88 + 11-16 批 30 + 11-17 批 90）共 208 题。
+// 正式包基线：2026-11-17 全量汇总 208 题，2026-12-01 去重后移出 41 道重复题，正式包 167 题。
 // 内容扩充只需更新本常量；筛选类断言由题库独立计算，避免把内容变更误判为逻辑回归。
-const BASELINE = { total: 208, listen: 78, speak: 70, story: 60 } as const;
+const BASELINE = { total: 167, listen: 62, speak: 53, story: 52 } as const;
 const skillCategories = new Map(catalog.skills.map(skill => [skill.id, skill.categoryId]));
 const countQuestions = (predicate: (question: (typeof questions)[number]) => boolean): number => questions.filter(predicate).length;
 
@@ -38,7 +38,7 @@ describe('主题库分类台账', () => {
 describe('主题库全量展示与筛选', () => {
  const entries = buildTopicLibrary(catalog, questions);
 
- it('默认全量展示 208 个主题条目，字段与素材引用完整', () => {
+ it('默认全量展示 167 个主题条目，字段与素材引用完整', () => {
   expect(entries).toHaveLength(BASELINE.total);
   expect(filterTopicLibrary(entries).matched).toBe(BASELINE.total);
   const first = entries[0];
