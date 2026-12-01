@@ -2,7 +2,7 @@
 
 本文是「语言小乐园」音频从生成到进入课程的**唯一规范**。生成侧的提示词与批次记录见 [AUDIO_GENERATION.md](AUDIO_GENERATION.md)；资源总表见 [COURSE_RESOURCES.md](COURSE_RESOURCES.md)。
 
-整理日期：2026-11-18。当前口径：题库 208 题，运行时音频键 **430** 个（429 个题目 audioKey + `common.encourage.v1`），全部为 MP3。
+整理日期：2026-12-01。当前口径：源题库 208 题（保留全部历史交付与转写证据），正式包 167 题、运行时音频键 **337** 个；2026-12-01 去重时移出 41 道重复题，其 85 个音频键仍留在交付归档与语料中，见 [content/demo/retired.json](content/demo/retired.json)。
 
 ## 1. 一句话原则
 

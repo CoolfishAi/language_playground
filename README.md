@@ -121,9 +121,9 @@ docker run --rm --init --name language-playground-webkit -p 127.0.0.1:3900:3900 
 
 另一终端从项目根目录执行 `pnpm build` 和 `pnpm test:e2e:webkit:remote`。该入口自动管理 3100 生产服务，通过 `<loopback>` 访问本机应用，默认连接 `ws://127.0.0.1:3900/`；可用 `PLAYWRIGHT_WEBKIT_WS_ENDPOINT` 指定浏览器服务地址。日志/JSON 报告在 `output/qa/linux-webkit`，trace 在 `test-results/webkit-remote`。结束后执行 `docker stop language-playground-webkit`。升级项目 Playwright 时同步更新镜像与容器内服务版本。
 
-E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖源题库 118 道候选题，正式包为 88 题（由 `content/demo/courses.json` 选题并做三集合断言）。`pnpm validate:assets` 校验正式包引用的真实资源，`pnpm validate:orphan` 输出未引用图片报告；构建会在题库与 courses.json 不一致时失败，不会静默丢题。
+E2E 使用独立的 3100 端口启动 production 服务，需先构建。现有测试覆盖三模块九题型、音频、恢复与家长后台，使用隔离测试夹具；完整产品验收进度见 TESTING.md。内容校验覆盖源题库 208 道候选题，正式包为 167 题（由 `content/demo/courses.json` 选题，未编入的 41 道重复题必须登记在 `content/demo/retired.json`，构建做四集合断言）。`pnpm validate:assets` 校验正式包引用的真实资源，`pnpm validate:orphan` 输出未引用图片报告；构建会在题库、courses.json 与退役清单不一致时失败，不会静默丢题。
 
-`pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 为 88 题正式内容；`pnpm build:published` 重新导出。
+`pnpm dev` 和 `pnpm build` 会先导出静态 `public/content/published.json`。浏览器只读取经过 Schema、审核状态和真实资源检查的发布 bundle，不直接加载草稿库。当前 bundle 为 167 题正式内容；`pnpm build:published` 重新导出。
 
 最低系统及浏览器版本尚待确认；Next.js 当前基线为 Chrome/Edge 111、Firefox 111、Safari 16.4，不能代替目标设备实测。
 
