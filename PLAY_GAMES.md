@@ -23,6 +23,7 @@
 | `/child/play/a6` | A6 找不同 · 像素侦探 |
 | `/child/play/b1` | B1 红绿灯 · 反应刹车 |
 | `/child/play/b2` | B2 急刹车 · Stop-Signal |
+| `/child/play/b3` | B3 萤火虫追踪 |
 
 未知 `gameId` 返回 404。
 
@@ -50,7 +51,7 @@
 
 ## 按提示词逐项开发的选题游戏
 
-开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求按表格顺序逐个开发（A2→A6→B1→B2→…→F4），每个游戏实现并完成全量回归后提交 git，再继续下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
+开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求按表格顺序逐个开发（A2→A6→B1→B2→B3→…→F4），每个游戏实现并完成全量回归后提交 git，再继续下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
 
 ### A1 冰块舒尔特（`/child/play/a1`）
 
@@ -124,6 +125,15 @@
 - 必要逻辑：参数集中在 `STOP_CONFIG`，URL 覆盖 `level` / `trials` / `isi` / `go` / `stopratio` / `limit` / `ssd` / `ssdstep` / `ssdmin` / `ssdmax` / `stopwait` / `brake`；单局固定试次数（24→40）为主、60 秒限时兜底；stop 数量精确且连续 stop 不超过 2 次，X 出现时机由运行时 SSD 决定（`performance.now()` 实测）；局内 SSD staircase 与跨局档位完全隔离；`accuracy = goHits / goTotal` 驱动最近三局 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，`misses` 字段填冲过头次数，结束或退出写本地 `tt_b2` 并控制台汇总。
 - 已知限制：提示词「SSRT≈平均 SSD−平均 RT」符号疑似笔误（典型参数下为负值），本实现采用学术标准 `SSRT = 平均 Go RT − 平均 SSD`；25% 是起始档、Go 60% 是最高档；提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；`performance.now()` 受浏览器帧率影响，结果页注明「浏览器计时，仅作趋势参考」；严格遵循 `prefers-reduced-motion` 时不播放动画。
 
+### B3 萤火虫追踪（`/child/play/b3`）
+
+- 游戏目标：多目标注意追踪（MOT）。多只萤火虫同色同速随机游走，持续追踪开局带光环的那一辆，训练注意分配与持续性注意。
+- 核心玩法：1 只目标 + 3→10 只干扰物；目标光环 2 秒后消失，此后所有萤火虫外观完全一致；孩子用手指按住目标并跟着它移动，松手或离开目标超过 2 秒算一次脱离。主指标为追踪保持率。
+- 操作方式：说明页点「开始追踪」；光环期记住目标，之后按住目标跟随；松开或跟丢超过 2 秒记一次脱离，重新按住可恢复；可「中途退出」；结果页可「再玩一次」或返回玩一玩。
+- 基本界面：说明页含夜色草丛与带光环萤火虫示意图；游戏页含追踪进度、保持率、脱离次数、暗色追踪场与发光萤火虫；结果页含保持率（主指标）、脱离次数、有效追踪、用时、档位五项统计与鼓励语。
+- 必要逻辑：参数集中在 `FIREFLY_CONFIG`，URL 覆盖 `level` / `limit` / `mark` / `speed` / `distractors` / `detach` / `wander` / `ramp` / `grab` / `autohold`；`requestAnimationFrame` 驱动运动并直接写 DOM `transform`（UI 每 100ms 节流刷新）；所有萤火虫速度模长恒等、四边反弹；`accuracy = keepMs / (keepMs + failMs + graceMs)` 驱动最近三局 >90% 升档、<60% 降档；宽限期计入分母但不算失败，持续脱离超过 2 秒才累加失败时长并记一次脱离；`window.__telemetry` 记录 start/level_up/level_down/end/exit，`misses` 填脱离次数，结束或退出写本地 `tt_b3` 并控制台汇总。
+- 已知限制：提示词「目标数 1→4」与「按住其中一只」在触屏上冲突，按已确认决策简化为单目标按住，难度改用运动速度 + 干扰物数 + 光环时长三轴（提示词自述 6-8 岁多目标挫败感强）；`?autohold=1` 仅供 E2E 自动锁定目标，产品默认关闭；页面切到后台时暂停计时；提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；`prefers-reduced-motion` 仅关闭装饰性光环动画，运动本身是核心玩法不可关闭。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
@@ -136,6 +146,7 @@
 | A6 | 找不同 · 像素侦探 | `/child/play/a6` | `574f06e` | lint/typecheck/unit/integration/E2E/build 全绿 | 差异为程序化矢量图形；独立 CSS |
 | B1 | 红绿灯 · 反应刹车 | `/child/play/b1` | `b882df7` | lint/typecheck/unit/integration/E2E/build 全绿（全量 448 通过/3 个无关基线失败） | 反向灯仅最高档或 `reverse=1`；独立 CSS |
 | B2 | 急刹车 · Stop-Signal | `/child/play/b2` | `10c06df` | lint/typecheck/unit/integration/E2E/build 全绿（全量 457 通过/3 个无关基线失败） | SSD−RT 符号按学术标准修正；独立 CSS |
+| B3 | 萤火虫追踪 | `/child/play/b3` | `9cef8c4` | lint/typecheck/unit/integration/build 全绿；B3 E2E 8/8、play 67/67；全量 463 通过、3 个已知基线失败、2 个并发抖动（隔离复测通过） | 单目标按住（目标数轴简化）；独立 CSS |
 
 ## 记录与奖励
 
@@ -151,7 +162,7 @@
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
-| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与十一种封面图案 `GameArt`，首页与清单共用 |
+| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与十二种封面图案 `GameArt`，首页与清单共用 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
 | `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
@@ -163,12 +174,13 @@
 | `src/features/play/diff-detect.tsx` / `diff-detect-logic.ts` / `diff-detect.module.css` | A6 找不同：程序化矢量双图、差异生成、星标与震动提示 |
 | `src/features/play/traffic-light.tsx` / `traffic-light-logic.ts` / `traffic-light.module.css` | B1 红绿灯：Go/No-Go 试次序列、反向灯、急刹、虚警/漏判分与本地汇总 |
 | `src/features/play/stop-signal.tsx` / `stop-signal-logic.ts` / `stop-signal.module.css` | B2 急刹车：Go/X 试次序列、SSD staircase、抢跑/冲过头判分、SSRT 与本地汇总 |
+| `src/features/play/firefly.tsx` / `firefly-logic.ts` / `firefly.module.css` | B3 萤火虫追踪：rAF 运动、pointer 按住跟随、脱离宽限与保持率、本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`、`b1`、`b2`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`、`b1`～`b3`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -182,7 +194,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-b1.spec.ts tests/e2e/play-b2.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-b1.spec.ts tests/e2e/play-b2.spec.ts tests/e2e/play-b3.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（十一张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界（含 B1 的 Go/No-Go 试次序列、No-Go 比例、连续抑制上限、反向灯、虚警率/漏报率判分；B2 的 stop 比例、连续 stop 上限、SSD staircase、抢跑/冲过头/成功抑制判分、Go 命中率与 SSRT 计算）；E2E 覆盖首页入口（十一个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程（含 B1 误触急刹、漏报、反向灯、限时兜底、320px 触摸目标；B2 冲过头急刹、抢跑、X 出现时机核对、Go 超时、限时兜底、320px 触摸目标）、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（十二张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界（含 B1 的 Go/No-Go 试次序列、No-Go 比例、连续抑制上限、反向灯、虚警率/漏报率判分；B2 的 stop 比例、连续 stop 上限、SSD staircase、抢跑/冲过头/成功抑制判分、Go 命中率与 SSRT 计算；B3 的萤火虫场景生成、同速运动与四边反弹、宽限期拆分与脱离计数、保持率与自适应）；E2E 覆盖首页入口（十二个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程（含 B1 误触急刹、漏报、反向灯、限时兜底、320px 触摸目标；B2 冲过头急刹、抢跑、X 出现时机核对、Go 超时、限时兜底、320px 触摸目标；B3 autohold 快速通关、手动按住跟随、松手脱离、重新按住恢复、限时兜底、320px 热区）、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
