@@ -26,6 +26,9 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'stroke') {
     return <span className={styles.numberArt} aria-hidden="true"><span>8</span><span>6</span><span>8</span><span>9</span></span>;
   }
+  if (art === 'hanzi') {
+    return <span className={styles.numberArt} aria-hidden="true"><span>未</span><span>末</span><span>未</span><span>木</span></span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 

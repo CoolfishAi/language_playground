@@ -18,6 +18,8 @@
 | `/child/play/a1` | A1 冰块舒尔特 |
 | `/child/play/a2` | A2 倒序舒尔特 |
 | `/child/play/a3` | A3 残影舒尔特 |
+| `/child/play/a4` | A4 数字划消 · 找 8 |
+| `/child/play/a5` | A5 形近字划消 |
 
 未知 `gameId` 返回 404。
 
@@ -74,13 +76,33 @@
 - 必要逻辑：参数集中在 `AFTERIMAGE_SCHULTE_CONFIG`，URL 覆盖 `size` / `fade` / `gray` / `limit`；`fade` 钳制 200–800ms、`gray=1` 开低龄变灰档（数字保留并标 ✓，仍可点）；渐隐时长随档位 800→500→200ms、网格 5×5→7×7；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_a3` 并控制台汇总。
 - 已知限制：提示词未说明低龄档判定方式，本实现用 `gray=1` 手动开启；渐隐完成的格子保留可点击状态以便重复点击计错。不交付独立 `index.html`，10 秒说明页改为可自行停留。
 
+### A4 数字划消 · 找 8（`/child/play/a4`）
+
+- 游戏目标：在数字矩阵中圈出所有目标数字 8，区分形似的 6/9/0/3，训练持续性注意与视觉辨别。
+- 核心玩法：8×8 起数字方阵；点选或按住手指滑动多选目标；漏划不提示，交卷后统一高亮；分别输出漏划数与误划数；成绩 = 漏划 + 误划（越小越好）。
+- 操作方式：说明页点「开始找数字」；点选/划选格子；点「交卷看结果」；结果页可「再玩一次」或返回玩一玩。格子有 `aria-label` 与 `aria-pressed`，状态用 `role="status"` 播报。
+- 基本界面：说明页含 3×3 目标/干扰示意图；游戏页含用时、已划数、数字方阵；结果页含用时、漏划、误划、成绩四项统计，并在方阵上用红虚线标漏划、黄虚线标误划、绿色标找对。
+- 必要逻辑：参数集中在 `STROKE_CANCEL_CONFIG`，URL 覆盖 `size` / `ratio` / `limit`；网格 8×8→14×14，目标占比可调；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_a4` 并控制台汇总。
+- 已知限制：提示词要求单文件 `index.html`，本实现按项目规范用 React 页面 + 独立 CSS；限时到点自动交卷；交卷后高亮在结果页展示（游戏中不逐格提示）。
+
+### A5 形近字划消（`/child/play/a5`）
+
+- 游戏目标：在汉字串中圈出所有目标字，区分形近字，训练持续性注意与汉字视觉辨别。
+- 核心玩法：默认三四年级字表「未」与干扰「末/木/体」；矩形网格 6×8→12×14；点选或滑动多选；判分口径与 A4 相同，分别统计漏划与误划；成绩 = 漏划 + 误划。
+- 操作方式：说明页点「开始找字」；点选/划选汉字；点「交卷看结果」；结果页可「再玩一次」或返回玩一玩。汉字按钮有 `aria-label` 与 `aria-pressed`。
+- 基本界面：说明页含目标/形近字示意图与年级标注；游戏页含用时、已划数、汉字方阵；结果页含四项统计并在方阵上分类高亮漏划/误划/找对。
+- 必要逻辑：参数集中在 `HANZI_CANCEL_CONFIG`，URL 覆盖 `rows` / `cols` / `grade` / `ratio` / `limit`；字表按年级三档（g12/g34/g56）内置人工校验过的常见形近字对，不出现超纲字；自适应沿用最近三局正确率规则；`window.__telemetry` 五时机埋点，结束或退出写本地 `tt_a5` 并控制台汇总。
+- 已知限制：字表为内置静态预校验数据，未接入语文老师在线审校流程；提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
 |---|---|---|---|---|---|
 | A1 | 冰块舒尔特 | `/child/play/a1` | `33bb74c` | lint/typecheck/unit/integration/E2E/build 全绿 | 单 HTML 改为 React 页面；10 秒说明页不自强制 |
 | A2 | 倒序舒尔特 | `/child/play/a2` | `dd72b29` | lint/typecheck/unit/integration/E2E/build 全绿 | 先偶后奇采用降序；总用时持续累计 |
-| A3 | 残影舒尔特 | `/child/play/a3` | 待提交 | 待提交 | 低龄档用 `gray=1` 手动开启；渐隐格保留可点 |
+| A3 | 残影舒尔特 | `/child/play/a3` | `b77c771` | 全量回归通过（424 通过/3 个无关基线失败） | 低龄档用 `gray=1` 手动开启；渐隐格保留可点 |
+| A4 | 数字划消 · 找 8 | `/child/play/a4` | `5d89992` | lint/typecheck/unit/integration/E2E/build 全绿 | 交卷后高亮在结果页展示；独立 CSS |
+| A5 | 形近字划消 | `/child/play/a5` | 待提交 | 待提交 | 字表为内置预校验静态数据；独立 CSS |
 
 ## 记录与奖励
 
@@ -96,19 +118,21 @@
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
-| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与六种封面图案 `GameArt`，首页与清单共用 |
+| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与八种封面图案 `GameArt`，首页与清单共用 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
 | `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
 | `src/features/play/ice-schulte.tsx` / `ice-schulte-logic.ts` | A1 冰块舒尔特：题板、自适应档位与本地汇总 |
 | `src/features/play/reverse-schulte.tsx` / `reverse-schulte-logic.ts` | A2 倒序舒尔特：规则切换、轮次与本地汇总 |
 | `src/features/play/afterimage-schulte.tsx` / `afterimage-schulte-logic.ts` | A3 残影舒尔特：渐隐、重复点击计错、低龄变灰档与本地汇总 |
+| `src/features/play/stroke-cancel.tsx` / `stroke-cancel-logic.ts` / `stroke-cancel.module.css` | A4 数字划消：矩形划选、漏划/误划判分与结果页高亮 |
+| `src/features/play/hanzi-cancel.tsx` / `hanzi-cancel-logic.ts` / `hanzi-cancel.module.css` | A5 形近字划消：年级字表、矩形划选与漏划/误划判分 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`、`a2`、`a3`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a5`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -122,7 +146,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（六张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口（六个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（八张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口（八个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
