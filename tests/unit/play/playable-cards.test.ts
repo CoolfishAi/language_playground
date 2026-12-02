@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly'];
 
-  it('注册三个小游戏与八个已接入选题，共十一张卡', () => {
-    expect(playableGameCards).toHaveLength(11);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2']);
+  it('注册三个小游戏与九个已接入选题，共十二张卡', () => {
+    expect(playableGameCards).toHaveLength(12);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -48,6 +48,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(focusGameRoutes).toHaveProperty('A3');
     expect(focusGameRoutes).toHaveProperty('B1');
     expect(focusGameRoutes).toHaveProperty('B2');
+    expect(focusGameRoutes).toHaveProperty('B3');
   });
 
   it('选题卡片信息来自清单原文', () => {
@@ -67,5 +68,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(traffic).toMatchObject({ title: '红绿灯·反应刹车', focus: '抑制控制', minutes: '45-60 秒' });
     const brake = playableGameCards.find(card => card.id === 'b2');
     expect(brake).toMatchObject({ title: '急刹车·Stop-Signal', focus: '抑制控制', minutes: '60 秒' });
+    const firefly = playableGameCards.find(card => card.id === 'b3');
+    expect(firefly).toMatchObject({ title: '萤火虫追踪', focus: '注意分配', minutes: '60-90 秒' });
   });
 });

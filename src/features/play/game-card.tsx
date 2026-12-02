@@ -38,6 +38,9 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'brake') {
     return <span className={styles.brakeArt} aria-hidden="true"><span className={styles.brakeCar} /><span className={styles.brakeX}>✕</span></span>;
   }
+  if (art === 'firefly') {
+    return <span className={styles.fireflyArt} aria-hidden="true"><span className={styles.fireflyDot} /><span className={styles.fireflyDot} /><span className={styles.fireflyDotHalo} /><span className={styles.fireflyDot} /></span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 
