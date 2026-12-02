@@ -24,7 +24,10 @@ async function playAll(page: Page, onStop?: (index: number) => Promise<void>): P
       // The board unmounts as soon as the final trial resolves into the result page.
       await expect(page.getByRole('heading', { name: '刹得不错！' })).toBeVisible();
     } else {
-      await expect(board).toHaveAttribute('data-resolved-count', String(index + 1));
+      // Stop trials can auto-resolve while Playwright is clicking a nearby Go
+      // trial, so the counter may jump ahead; it must never lag behind.
+      await expect.poll(async () => Number(await board.getAttribute('data-resolved-count')))
+        .toBeGreaterThanOrEqual(index + 1);
     }
   }
   return answers;
@@ -106,13 +109,10 @@ test('B2 X 在 SSD 后出现且时机可核对', async ({ page }) => {
     await expect(stimulus).toHaveAttribute('data-accepting', 'true');
     if (answers[index] === 'stop') {
       await expect(stimulus).toHaveAttribute('data-x-shown', 'true');
-      // Read all values in one evaluate so they come from the same render;
-      // separate getAttribute calls can straddle a trial transition.
-      const snap = await stimulus.evaluate((el) => ({
-        goAt: Number(el.getAttribute('data-go-at')),
-        xAt: Number(el.getAttribute('data-x-at')),
-        ssd: Number(el.getAttribute('data-ssd')),
-      }));
+      // The component writes one timing snapshot when X appears; reading three
+      // separate attributes can straddle a fast trial transition under load.
+      const raw = await stimulus.evaluate(el => el.getAttribute('data-timing'));
+      const snap = JSON.parse(raw ?? '{}') as { goAt: number; xAt: number; ssd: number };
       expect(snap.xAt - snap.goAt).toBeGreaterThanOrEqual(200);
       expect(snap.xAt - snap.goAt).toBeLessThanOrEqual(450);
       expect(snap.ssd).toBeGreaterThanOrEqual(200);

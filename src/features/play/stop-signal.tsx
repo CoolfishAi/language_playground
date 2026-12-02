@@ -50,6 +50,8 @@ export function StopSignalGame(): React.JSX.Element {
   const [rtSample, setRtSample] = useState<number | null>(null);
   const [goAt, setGoAt] = useState(0);
   const [xAt, setXAt] = useState(0);
+  /** X timing is written once per trial so E2E reads one atomic snapshot. */
+  const [timingSnapshot, setTimingSnapshot] = useState('');
   const [actualSsd, setActualSsd] = useState<number | null>(null);
   const [resolvedCount, setResolvedCount] = useState(0);
 
@@ -147,6 +149,7 @@ export function StopSignalGame(): React.JSX.Element {
     setRtSample(null);
     setActualSsd(null);
     setXAt(0);
+    setTimingSnapshot('');
     setAccepting(true);
     goAtRef.current = performance.now();
     setGoAt(goAtRef.current);
@@ -156,8 +159,12 @@ export function StopSignalGame(): React.JSX.Element {
       xTimerRef.current = window.setTimeout(() => {
         if (finishedRef.current || respondedRef.current) return;
         trialXShownRef.current = true;
-        trialSsdRef.current = performance.now() - goAtRef.current;
-        setXAt(performance.now());
+        const shownAt = performance.now();
+        trialSsdRef.current = shownAt - goAtRef.current;
+        setXAt(shownAt);
+        setTimingSnapshot(JSON.stringify({
+          goAt: goAtRef.current, xAt: shownAt, ssd: Math.round(trialSsdRef.current),
+        }));
         setActualSsd(Math.round(trialSsdRef.current));
         setXShown(true);
         if (config.stopWaitMs > 0) {
@@ -322,6 +329,7 @@ export function StopSignalGame(): React.JSX.Element {
         data-sequence={sequence?.trials.map(trial => trial.expectedAction).join(',') ?? ''}
         data-go-at={goAt}
         data-x-at={xAt}
+        data-timing={timingSnapshot || undefined}
         data-ssd={currentTrial?.isStop ? (actualSsd ?? ssdMs) : ''}
         role="group"
         aria-label="当前刺激"
