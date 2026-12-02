@@ -27,6 +27,7 @@
 | `/child/play/b4` | B4 嘈杂教室 · 找目标 |
 | `/child/play/b5` | B5 接住小球 · 视觉追踪 |
 | `/child/play/c1` | C1 格子亮了 · 记忆矩阵 |
+| `/child/play/c2` | C2 荷叶序列 · 青蛙跳 |
 
 未知 `gameId` 返回 404。
 
@@ -54,7 +55,7 @@
 
 ## 按提示词逐项开发的选题游戏
 
-开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求按表格顺序逐个开发（A2→A6→B1→B2→B3→B4→B5→C1→…→F4），每个游戏实现并完成全量回归后提交 git，再继续下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
+开发提示词来自 `专注力小游戏选题清单_30项 (2).xlsx` 的「开发提示词」工作表。按用户要求按表格顺序逐个开发（A2→A6→B1→B2→B3→B4→B5→C1→C2→…→F4），每个游戏实现并完成全量回归后提交 git，再继续下一个；已接入的选题在清单卡片上显示「开始玩 →」，路由见 `src/config/focus-game-catalog.ts` 的 `focusGameRoutes`。
 
 ### A1 冰块舒尔特（`/child/play/a1`）
 
@@ -164,6 +165,15 @@
 - 必要逻辑：参数集中在 `MATRIX_CONFIG`，URL 覆盖 `level` / `limit` / `size` / `span` / `percell`；呈现时长按层计算，点错或漏点立即判失败并按阶梯回退；`accuracy = passed / attempts` 驱动最近三局 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，`misses` 为点错次数+失败层数，结束或退出写本地 `tt_c1` 并控制台汇总。
 - 已知限制：提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；`?autosolve=1` / `?wrongfirst=1` 仅供 E2E 自动判定，产品默认关闭；题板在输入期保留 `data-solution` 供测试读取，正式玩法不显示；`prefers-reduced-motion` 只关闭装饰过渡。
 
+### C2 荷叶序列 · 青蛙跳（`/child/play/c2`）
+
+- 游戏目标：Corsi 方块敲击的空间版本。荷叶依次亮起，按同样顺序点回去，训练工作记忆与空间注意。
+- 核心玩法：序列长 3→9、干扰荷叶 9→20、呈现间隔 600→320ms；「亮—灭—输入」三态，每片荷叶配不同音高的短音；严格按顺序点回，点错任意位置立即结束本序列并回退一关（阶梯法）；广度=最长正确序列长度。
+- 操作方式：说明页点「开始跳荷叶」；亮起时只看不点，熄灭后按原样顺序点回荷叶；结果页可「再玩一次」或返回清单。
+- 基本界面：说明页含三片编号荷叶的示意；游戏页含圆形荷塘、关卡、广度/连对反馈、三态提示；结果页含广度、正确率、通关关数、点错次数、综合成绩、用时六项统计与鼓励语。
+- 必要逻辑：与 C3 共用 `corsi-logic.ts`（序列生成、呈现计划、严格按位判分、阶梯与广度、埋点）与 `corsi-stage.tsx` 荷塘舞台；C2 固定 `direction=forward`，`C2_CONFIG` 默认 75 秒；URL 覆盖 `level` / `limit` / `span` / `pads` / `interval` / `voice`，方向不可被覆盖；`accuracy = passed / attempts` 驱动最近三局 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_c2` 并控制台汇总。
+- 已知限制：提示词要求单文件 HTML，本实现用 React 页面 + 独立 CSS；音高由 Web Audio 在用户点「开始」后合成，无外部音频文件，浏览器不支持时静默跳过；`?autosolve=1` / `?wrongfirst=1` / `?voice=0` 仅供 E2E，产品默认关闭；`prefers-reduced-motion` 只关闭装饰过渡。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
@@ -180,6 +190,7 @@
 | B4 | 嘈杂教室 · 找目标 | `/child/play/b4` | `ef6dd91` | lint/typecheck/unit/integration/build 全绿；B4 E2E 9/9、play 76/76；全量 472 通过、3 个已知基线失败、2 个并发超时（隔离复测通过） | 环境音本地生成、默认关闭且二次确认；窄屏横向滚动保 48px 热区 |
 | B5 | 接住小球 · 视觉追踪 | `/child/play/b5` | `bb6beaf` | lint/typecheck/unit(522)/integration(111)/build 全绿；B5 E2E 9/9、play 85/85；全量 481 通过、3 个已知基线失败、2 个并发抖动（隔离复测通过） | 球径随连击缩小；E2E 自动接/漏开关默认关闭 |
 | C1 | 格子亮了 · 记忆矩阵 | `/child/play/c1` | `b374cc6` | lint/typecheck/unit/integration/build 全绿；C1 E2E 10/10、play 95/95；全量 E2E 288 项 C1 相关用例全绿（3 个已知基线失败、2 个并发抖动，隔离复测通过） | 阶梯一次只加一格；E2E 自动答/先点错开关默认关闭 |
+| C2 | 荷叶序列 · 青蛙跳 | `/child/play/c2` | `222edae` | lint/typecheck/unit(578)/integration(111)/build 全绿；C2 E2E 10/10、play 118/118；全量 516 通过、3 个已知基线失败 | 与 C3 共用 Corsi 题板；音高 Web Audio 合成；E2E 自动答/先点错开关默认关闭 |
 
 期间另有稳定性修复 `495d116`：B3 萤火虫热区由 48px 调到 49px 避免亚像素舍入低于 48px；B2 的 X 时序改为单次快照写入，自动结算计数断言改为不小于预期值。
 
@@ -197,7 +208,7 @@
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
-| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与十五种封面图案 `GameArt`，首页与清单共用 |
+| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与十六种封面图案 `GameArt`，首页与清单共用 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
 | `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
@@ -213,12 +224,14 @@
 | `src/features/play/noisy-classroom.tsx` / `noisy-classroom-logic.ts` / `noisy-classroom.module.css` | B4 嘈杂教室：三档漂浮干扰、Web Audio 本地噪声与二次确认、划消判分与本地汇总 |
 | `src/features/play/catch-ball.tsx` / `catch-ball-logic.ts` / `catch-ball.module.css` | B5 接住小球：rAF 下落与球拍跟随、加速缩径、双球档、接球率与连击汇总 |
 | `src/features/play/matrix-memory.tsx` / `matrix-memory-logic.ts` / `matrix-memory.module.css` | C1 记忆矩阵：亮—灭—输入三态、阶梯升降层、广度统计与本地汇总 |
+| `src/features/play/corsi-logic.ts` / `corsi-stage.tsx` / `corsi-stage.module.css` / `corsi-game.module.css` | C2/C3 共用：荷叶题板生成、呈现计划、严格按位判分、阶梯广度、Web Audio 音高与荷塘舞台 |
+| `src/features/play/c2.tsx` / `c2-logic.ts` | C2 荷叶序列：Corsi 正序、75 秒限时、本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`、`b1`～`b5`、`c1`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`、`b1`～`b5`、`c1`、`c2`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -232,7 +245,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-b1.spec.ts tests/e2e/play-b2.spec.ts tests/e2e/play-b3.spec.ts tests/e2e/play-b4.spec.ts tests/e2e/play-b5.spec.ts tests/e2e/play-c1.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-b1.spec.ts tests/e2e/play-b2.spec.ts tests/e2e/play-b3.spec.ts tests/e2e/play-b4.spec.ts tests/e2e/play-b5.spec.ts tests/e2e/play-c1.spec.ts tests/e2e/play-c2.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（十五张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界（含 B1 的 Go/No-Go 试次序列、No-Go 比例、连续抑制上限、反向灯、虚警率/漏报率判分；B2 的 stop 比例、连续 stop 上限、SSD staircase、抢跑/冲过头/成功抑制判分、Go 命中率与 SSRT 计算；B3 的萤火虫场景生成、同速运动与四边反弹、宽限期拆分与脱离计数、保持率与自适应；B4 的三档干扰与相似数字池、漂浮物数量与位置、URL 覆盖、漏划/误划判分与埋点；B5 的三档球速/双球、生成与边界反弹、每 5 球加速缩径、接球/漏球连击与埋点；C1 的阶梯网格/亮格/呈现时长、亮格去重、三态输入判定、升降层与广度统计）；E2E 覆盖首页入口（十五个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程（含 B1 误触急刹、漏报、反向灯、限时兜底、320px 触摸目标；B2 冲过头急刹、抢跑、X 出现时机核对、Go 超时、限时兜底、320px 触摸目标；B3 autohold 快速通关、手动按住跟随、松手脱离、重新按住恢复、限时兜底、320px 热区；B4 全对交卷、漏划/误划、干扰数量与相似度、环境音二次确认与关闭、升档、退出、限时兜底、320px 热区；B5 自动接球限时结束、3 漏结束、鼠标跟随接球、加速缩径、双球、升档、退出、320px 热区；C1 三态切换、按亮格点回升层、点错回退、自动答完与连续点错、升档、退出、限时兜底、320px 热区）、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（十六张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界（含 B1 的 Go/No-Go 试次序列、No-Go 比例、连续抑制上限、反向灯、虚警率/漏报率判分；B2 的 stop 比例、连续 stop 上限、SSD staircase、抢跑/冲过头/成功抑制判分、Go 命中率与 SSRT 计算；B3 的萤火虫场景生成、同速运动与四边反弹、宽限期拆分与脱离计数、保持率与自适应；B4 的三档干扰与相似数字池、漂浮物数量与位置、URL 覆盖、漏划/误划判分与埋点；B5 的三档球速/双球、生成与边界反弹、每 5 球加速缩径、接球/漏球连击与埋点；C1 的阶梯网格/亮格/呈现时长、亮格去重、三态输入判定、升降层与广度统计；C2 的荷叶分布/序列生成/严格按位判分/正序答案/升降层与广度；E2E 覆盖首页入口（十六个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程（含 B1 误触急刹、漏报、反向灯、限时兜底、320px 触摸目标；B2 冲过头急刹、抢跑、X 出现时机核对、Go 超时、限时兜底、320px 触摸目标；B3 autohold 快速通关、手动按住跟随、松手脱离、重新按住恢复、限时兜底、320px 热区；B4 全对交卷、漏划/误划、干扰数量与相似度、环境音二次确认与关闭、升档、退出、限时兜底、320px 热区；B5 自动接球限时结束、3 漏结束、鼠标跟随接球、加速缩径、双球、升档、退出、320px 热区；C1 三态切换、按亮格点回升层、点错回退、自动答完与连续点错、升档、退出、限时兜底、320px 热区；C2 亮灭输入三态、正序点回、点错回退、自动答完与连续点错、升档、退出、限时兜底、320px 热区）、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
