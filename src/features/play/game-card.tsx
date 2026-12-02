@@ -54,6 +54,11 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
       <span /><span /><span data-lit="true" />
     </span>;
   }
+  if (art === 'lotus') {
+    return <span className={styles.lotusArt} aria-hidden="true">
+      <span data-lotus="lit" /><span /><span data-lotus="lit" /><span />
+    </span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 

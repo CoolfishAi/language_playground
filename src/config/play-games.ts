@@ -67,7 +67,7 @@ export function isPlayGameId(value: string): value is PlayGameId {
 }
 
 /** 统一游戏卡片的封面图案类型：三个小游戏沿用各自道具，选题游戏按玩法取名。 */
-export type PlayCardArt = 'schulte' | 'find' | 'memory' | 'ice' | 'reverse' | 'afterimage' | 'stroke' | 'hanzi' | 'diff' | 'traffic' | 'brake' | 'firefly' | 'classroom' | 'ball' | 'matrix';
+export type PlayCardArt = 'schulte' | 'find' | 'memory' | 'ice' | 'reverse' | 'afterimage' | 'stroke' | 'hanzi' | 'diff' | 'traffic' | 'brake' | 'firefly' | 'classroom' | 'ball' | 'matrix' | 'lotus';
 
 /** 已完成游戏的统一卡片描述：玩一玩首页与清单页的「现在就能玩」共用同一份注册表。 */
 export interface PlayableGameCard {
@@ -95,6 +95,7 @@ const playableFocusCardMeta: Record<string, { id: string; color: string; art: Pl
   B4: { id: 'b4', color: 'var(--color-primary-light)', art: 'classroom' },
   B5: { id: 'b5', color: 'var(--color-yellow-light)', art: 'ball' },
   C1: { id: 'c1', color: 'var(--color-primary-light)', art: 'matrix' },
+  C2: { id: 'c2', color: 'var(--color-secondary-light)', art: 'lotus' },
 };
 
 const playableFocusGameCards: PlayableGameCard[] = Object.entries(focusGameRoutes)

@@ -65,6 +65,11 @@
 .matrixArt span { width: 18px; height: 18px; border: 1px solid var(--color-border-subtle); border-radius: 4px; background: var(--color-surface); }
 .matrixArt span[data-lit="true"] { background: var(--color-warning); border-color: var(--color-warning); }
 
+.lotusArt { display: flex; gap: 6px; padding: 8px; border-radius: 12px; background: var(--color-secondary-light); }
+.lotusArt span { width: 22px; height: 22px; border: 2px solid #5fa06b; border-radius: 50% 50% 44% 44%; background: #8fd9a0; }
+.lotusArt span[data-lotus="lit"] { background: radial-gradient(circle at 42% 34%, #fffde0, #ffd55c 62%, #f5a623); border-color: var(--color-warning); box-shadow: 0 0 8px 3px rgba(255, 213, 92, .55); }
+
+
 
 .note { margin: 24px 0 0; padding: 16px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.6; }
 

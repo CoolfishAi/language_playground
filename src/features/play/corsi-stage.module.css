@@ -1,0 +1,20 @@
+/* C2/C3 共享荷塘舞台。荷叶按百分比坐标绝对定位，热区不小于 48px。 */
+.pond { position: relative; width: 100%; max-width: 460px; margin: 12px auto; padding: 0; aspect-ratio: 1 / 1; border-radius: 50%; background: radial-gradient(circle at 50% 45%, #d9f2fb 0%, #bfe4f4 62%, #a7d6ec 100%); border: 3px solid #8fc6dd; overflow: hidden; }
+.pondInner { position: absolute; inset: 0; }
+.pad { position: absolute; width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 0; border: 0; border-radius: 50%; background: transparent; cursor: pointer; touch-action: manipulation; }
+.pad:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.pad:disabled { cursor: default; }
+.padFace { display: block; width: 100%; height: 100%; border: 2px solid #5fa06b; border-radius: 50% 50% 46% 46%; background: radial-gradient(circle at 42% 34%, #9fe0a8, #5fbf77 62%, #3f9e5b); box-shadow: 0 3px 0 rgba(38, 105, 62, .35), inset 0 -4px 6px rgba(28, 90, 48, .18); transition: transform .15s ease, box-shadow .15s ease, background .15s ease; }
+.pad[data-lit="true"] .padFace { background: radial-gradient(circle at 42% 34%, #fffde0, #ffd55c 62%, #f5a623); border-color: var(--color-warning); box-shadow: 0 0 18px 8px rgba(255, 213, 92, .7); transform: scale(1.12); }
+.pad[data-selected="true"] .padFace { border-color: var(--color-primary); background: radial-gradient(circle at 42% 34%, #d9ecff, #8fc4ff 62%, #5a9be8); box-shadow: 0 3px 0 rgba(60, 110, 180, .35), 0 0 0 3px rgba(90, 155, 232, .35); }
+.pad[data-wrong="true"] .padFace { border: 3px dashed var(--color-danger, #d64545); background: radial-gradient(circle at 42% 34%, #ffe3e3, #f4a6a6 62%, #d97272); }
+.pond[data-motion="off"] .padFace { transition: none; }
+
+@media (max-width: 767px) {
+  .pond { max-width: 100%; border-width: 2px; }
+  .pad { width: 48px; height: 48px; margin: -24px 0 0 -24px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .padFace { transition: none; }
+}

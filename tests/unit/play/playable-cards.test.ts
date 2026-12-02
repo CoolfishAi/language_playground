@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus'];
 
-  it('注册三个小游戏与十二个已接入选题，共十五张卡', () => {
-    expect(playableGameCards).toHaveLength(15);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1']);
+  it('注册三个小游戏与十三个已接入选题，共十六张卡', () => {
+    expect(playableGameCards).toHaveLength(16);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -52,6 +52,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(focusGameRoutes).toHaveProperty('B4');
     expect(focusGameRoutes).toHaveProperty('B5');
     expect(focusGameRoutes).toHaveProperty('C1');
+    expect(focusGameRoutes).toHaveProperty('C2');
   });
 
   it('选题卡片信息来自清单原文', () => {
@@ -79,5 +80,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(catchBall).toMatchObject({ title: '接住小球·视觉追踪', focus: '持续性注意', minutes: '60 秒' });
     const matrix = playableGameCards.find(card => card.id === 'c1');
     expect(matrix).toMatchObject({ title: '格子亮了·记忆矩阵', focus: '工作记忆', minutes: '60 秒' });
+    const lotus = playableGameCards.find(card => card.id === 'c2');
+    expect(lotus).toMatchObject({ title: '荷叶序列·青蛙跳', focus: '工作记忆', minutes: '60-90 秒' });
   });
 });
