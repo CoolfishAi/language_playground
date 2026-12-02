@@ -8,10 +8,11 @@ test('儿童首页可进入玩一玩栏目，训练模块仍保持三个', async
   await expect(play).toBeVisible();
   await play.getByRole('link', { name: '去玩一玩 →' }).click();
   await expect(page.getByRole('heading', { level: 1, name: '玩一玩' })).toBeVisible();
-  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐']) {
+  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特']) {
     await expect(page.getByRole('link', { name: new RegExp(title) })).toBeVisible();
   }
   await expect(page.getByRole('link', { name: /数字小侦探/ })).toHaveAttribute('href', '/child/play/schulte');
+  await expect(page.getByRole('link', { name: /残影舒尔特/ })).toHaveAttribute('href', '/child/play/a3');
 });
 
 test('数字小侦探按顺序点完三关后给出结果', async ({ page }) => {

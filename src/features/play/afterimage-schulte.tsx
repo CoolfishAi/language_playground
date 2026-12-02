@@ -201,7 +201,7 @@ export function AfterimageSchulteGame(): React.JSX.Element {
 
   return <main><ResponsiveContainer className={styles.shell}>
     <header className={styles.header}>
-      <ActionLink href={runtime.href('/child/play/games')}>← 返回清单</ActionLink>
+      <ActionLink href={runtime.href('/child/play')}>← 返回玩一玩</ActionLink>
       <span className={styles.brand}>语言小乐园</span>
     </header>
 
@@ -234,7 +234,7 @@ export function AfterimageSchulteGame(): React.JSX.Element {
       />
       <p className={styles.iceProgress}>下一个找：<strong>{nextValue}</strong></p>
       <p className={styles.status} role="status" aria-live="polite">{message}</p>
-      <ActionLink href={runtime.href('/child/play/games')} variant="secondary" onClick={() => { finish('exit', hits); }}>中途退出</ActionLink>
+      <ActionLink href={runtime.href('/child/play')} variant="secondary" onClick={() => { finish('exit', hits); }}>中途退出</ActionLink>
     </section>}
 
     {phase === 'result' && <section className={styles.iceResult} aria-label="残影舒尔特完成结果">
@@ -250,7 +250,7 @@ export function AfterimageSchulteGame(): React.JSX.Element {
       <p className={styles.resultTip}>成绩是用时秒数加错误次数，数字越小越好。</p>
       <div className={styles.iceActions}>
         <ChildButton variant="primary" onClick={start}>再玩一次</ChildButton>
-        <ActionLink href={runtime.href('/child/play/games')} variant="secondary">返回清单</ActionLink>
+        <ActionLink href={runtime.href('/child/play')} variant="secondary">返回玩一玩</ActionLink>
       </div>
     </section>}
   </ResponsiveContainer></main>;

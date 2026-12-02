@@ -1,3 +1,5 @@
+import { focusGameList, focusGameRoutes } from '@/config/focus-game-catalog';
+
 export const playGameIds = ['schulte', 'find', 'memory'] as const;
 export type PlayGameId = (typeof playGameIds)[number];
 
@@ -63,3 +65,59 @@ export const playGameList: PlayGame[] = playGameIds.map(id => playGames[id]);
 export function isPlayGameId(value: string): value is PlayGameId {
   return (playGameIds as readonly string[]).includes(value);
 }
+
+/** 统一游戏卡片的封面图案类型：三个小游戏沿用各自道具，选题游戏按玩法取名。 */
+export type PlayCardArt = 'schulte' | 'find' | 'memory' | 'ice' | 'reverse' | 'afterimage' | 'stroke';
+
+/** 已完成游戏的统一卡片描述：玩一玩首页与清单页的「现在就能玩」共用同一份注册表。 */
+export interface PlayableGameCard {
+  id: string;
+  title: string;
+  tagline: string;
+  focus: string;
+  minutes: string;
+  color: string;
+  route: string;
+  art: PlayCardArt;
+}
+
+/** 选题游戏的卡片展示信息：名称、玩法、训练重点与时长来自选题清单，配色与封面在此登记。 */
+const playableFocusCardMeta: Record<string, { id: string; color: string; art: PlayCardArt }> = {
+  A1: { id: 'a1', color: 'var(--color-secondary-light)', art: 'ice' },
+  A2: { id: 'a2', color: 'var(--color-yellow-light)', art: 'reverse' },
+  A3: { id: 'a3', color: 'var(--color-primary-light)', art: 'afterimage' },
+  A4: { id: 'a4', color: 'var(--color-secondary-light)', art: 'stroke' },
+};
+
+const playableFocusGameCards: PlayableGameCard[] = Object.entries(focusGameRoutes)
+  .filter(([code]) => playableFocusCardMeta[code] !== undefined)
+  .map(([code, route]) => {
+    const game = focusGameList.find(item => item.id === code);
+    if (!game) throw new Error(`可玩选题 ${code} 不在专注力游戏清单中`);
+    const meta = playableFocusCardMeta[code];
+    return {
+      id: meta.id,
+      title: game.name,
+      tagline: game.intro,
+      focus: game.focus,
+      minutes: game.duration,
+      color: meta.color,
+      route,
+      art: meta.art,
+    };
+  });
+
+/** 全部已完成游戏（三个小游戏 + 已接入选题），按接入顺序排列，卡片展示全项目唯一来源。 */
+export const playableGameCards: PlayableGameCard[] = [
+  ...playGameList.map((game): PlayableGameCard => ({
+    id: game.id,
+    title: game.title,
+    tagline: game.tagline,
+    focus: game.focus,
+    minutes: game.minutes,
+    color: game.color,
+    route: `/child/play/${game.id}`,
+    art: game.id,
+  })),
+  ...playableFocusGameCards,
+];

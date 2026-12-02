@@ -3,8 +3,9 @@ import { useState } from 'react';
 import Link from '@/components/navigation/link';
 import { ActionLink, ResponsiveContainer } from '@/components/ui';
 import { focusGameCount, focusGameGroups, focusGameList, focusGameRoutes, type FocusGameGroup } from '@/config/focus-game-catalog';
-import { playGameList } from '@/config/play-games';
+import { playableGameCards } from '@/config/play-games';
 import { useAppRuntime } from '@/features/child-app/runtime';
+import { PlayGameCardView } from './game-card';
 import styles from './play.module.css';
 
 type CatalogFilter = FocusGameGroup | 'all';
@@ -28,12 +29,8 @@ export function PlayCatalogPage(): React.JSX.Element {
     </section>
     <section aria-labelledby="playable-games-heading">
       <h2 id="playable-games-heading" className={styles.sectionTitle}>现在就能玩</h2>
-      <div className={styles.playableList}>
-        {playGameList.map(game => <Link key={game.id} href={runtime.href(`/child/play/${game.id}`)} className={styles.playableLink}>
-          <strong>{game.title}</strong>
-          <span>{game.focus} · {game.minutes}</span>
-          <span aria-hidden="true">开始玩 →</span>
-        </Link>)}
+      <div className={styles.cards}>
+        {playableGameCards.map(game => <PlayGameCardView key={game.id} game={game} />)}
       </div>
     </section>
     <section aria-labelledby="focus-catalog-heading">
@@ -62,6 +59,6 @@ export function PlayCatalogPage(): React.JSX.Element {
         </li>)}
       </ul>
     </section>
-    <p className={styles.note}>清单来自专注力小游戏选题资料：上方三个小游戏和已接入的选题卡片现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
+    <p className={styles.note}>清单来自专注力小游戏选题资料：上方的六个已完成游戏和已接入的选题卡片现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
   </ResponsiveContainer></main>;
 }

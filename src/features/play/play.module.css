@@ -31,6 +31,13 @@
 .artChip { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--color-surface); }
 .cardArt { display: flex; align-items: center; gap: 12px; }
 .miniCard { display: grid; place-items: center; width: 52px; height: 64px; border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); font-size: 26px; font-weight: 700; }
+.iceArtGrid { display: grid; grid-template-columns: repeat(3, 44px); gap: 8px; }
+.iceArtGrid span { display: grid; place-items: center; min-height: 44px; border: 1px solid #b9d9ec; border-radius: 12px; background: linear-gradient(160deg, #f4fbff, #dceefa); font-size: 20px; font-weight: 700; }
+.fadeArtRow { display: flex; align-items: center; gap: 12px; }
+.fadeArtTile { display: grid; place-items: center; width: 52px; height: 64px; border: 1.5px dashed var(--color-border); border-radius: 14px; background: var(--color-surface); font-size: 24px; font-weight: 700; }
+.fadeArtTile[data-fade="full"] { border-color: var(--color-border); color: var(--color-text); }
+.fadeArtTile[data-fade="half"] { opacity: .55; color: var(--color-text-muted); }
+.fadeArtTile[data-fade="gone"] { opacity: .3; color: var(--color-muted); }
 
 .note { margin: 24px 0 0; padding: 16px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.6; }
 
@@ -92,14 +99,6 @@
 .resultActions { width: 100%; }
 .resultActions > * { flex: 1 1 160px; }
 
-.playableList { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; }
-.playableLink { display: grid; gap: 4px; min-height: 72px; padding: 12px 16px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-button); background: var(--color-surface); color: var(--color-text); text-decoration: none; box-shadow: var(--shadow-card); transition: border-color var(--control-transition), box-shadow var(--control-transition); }
-.playableLink strong { font-size: 20px; line-height: 1.4; }
-.playableLink span { font-size: 16px; line-height: 1.5; color: var(--color-text-muted); }
-.playableLink span:last-child { color: var(--color-focus); font-weight: 700; }
-.playableLink:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
-@media (hover: hover) { .playableLink:hover { border-color: var(--color-focus); box-shadow: var(--shadow-card-hover); } }
-
 .catalogHead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; }
 .catalogCount { margin: 0; font-size: 16px; color: var(--color-text-muted); }
 .filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
@@ -119,11 +118,6 @@
 .catalogFacts dt { font-size: 14px; color: var(--color-text-muted); }
 .catalogFacts dd { margin: 0; font-size: 16px; line-height: 1.5; }
 .catalogGroup { margin: 0; padding-top: 8px; border-top: 1px solid var(--color-border-subtle); font-size: 14px; color: var(--color-focus); }
-
-@media (min-width: 768px) and (max-width: 1023px) {
-  .cards > :last-child { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 24px; min-height: 0; }
-  .cards > :last-child .gameEnter { min-width: 200px; }
-}
 
 @media (max-width: 767px) {
   .brand { font-size: 18px; }
@@ -202,7 +196,7 @@
 .iceCell[data-gray="true"] .cellCheck { color: var(--color-text-muted); }
 
 @media (prefers-reduced-motion: reduce) {
-  .gameCard, .playableLink, .filterChip { transition: none; }
+  .gameCard, .filterChip { transition: none; }
   .iceBoard .iceCell { animation: none !important; }
   .iceBoard .iceCell[data-fading="true"] { opacity: 0; }
 }

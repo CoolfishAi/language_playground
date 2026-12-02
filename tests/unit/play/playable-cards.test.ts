@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import { focusGameRoutes } from '@/config/focus-game-catalog';
+import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
+
+describe('已完成游戏统一卡片注册表', () => {
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage'];
+
+  it('注册三个小游戏与三个已接入选题，共六张卡', () => {
+    expect(playableGameCards).toHaveLength(6);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3']);
+  });
+
+  it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
+    for (const card of playableGameCards) {
+      for (const field of ['title', 'tagline', 'focus', 'minutes', 'color'] as const) {
+        expect(card[field].trim().length, `${card.id}.${field}`).toBeGreaterThan(0);
+      }
+      expect(artKinds).toContain(card.art);
+    }
+  });
+
+  it('六张卡片路由唯一且都在 /child/play 下', () => {
+    const routes = playableGameCards.map(card => card.route);
+    expect(new Set(routes).size).toBe(routes.length);
+    for (const route of routes) {
+      expect(route.startsWith('/child/play/')).toBe(true);
+    }
+  });
+
+  it('三个小游戏卡片沿用 playGames 元数据并指向动态路由', () => {
+    for (const id of playGameIds) {
+      const card = playableGameCards.find(item => item.id === id);
+      expect(card).toBeDefined();
+      expect(card?.route).toBe(`/child/play/${id}`);
+      expect(card?.art).toBe(id);
+    }
+  });
+
+  it('选题卡片与清单可玩路由映射一致', () => {
+    for (const [code, route] of Object.entries(focusGameRoutes)) {
+      const card = playableGameCards.find(item => item.route === route);
+      expect(card, `${code} 应有统一卡片`).toBeDefined();
+      expect(card?.id).toBe(code.toLowerCase());
+      expect(card?.route).toBe(route);
+    }
+    expect(focusGameRoutes).toHaveProperty('A1');
+    expect(focusGameRoutes).toHaveProperty('A2');
+    expect(focusGameRoutes).toHaveProperty('A3');
+  });
+
+  it('选题卡片信息来自清单原文', () => {
+    const ice = playableGameCards.find(card => card.id === 'a1');
+    expect(ice).toMatchObject({ title: '冰块舒尔特', focus: '选择性注意', minutes: '60-90 秒' });
+    const reverse = playableGameCards.find(card => card.id === 'a2');
+    expect(reverse).toMatchObject({ title: '倒序舒尔特', focus: '认知灵活性' });
+    const afterimage = playableGameCards.find(card => card.id === 'a3');
+    expect(afterimage).toMatchObject({ title: '残影舒尔特', focus: '工作记忆' });
+  });
+});

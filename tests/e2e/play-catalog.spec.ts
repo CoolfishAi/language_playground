@@ -33,7 +33,12 @@ test('按训练方向筛选后只显示该方向的选题', async ({ page }) => 
 test('清单中的可玩入口能进入对应小游戏', async ({ page }) => {
   await page.goto('/child/play/games');
   const playable = page.getByRole('region', { name: '现在就能玩' });
-  await expect(playable.getByRole('link')).toHaveCount(3);
+  const links = playable.getByRole('link');
+  await expect(links).toHaveCount(6);
+  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特']) {
+    await expect(links.filter({ hasText: title })).toHaveCount(1);
+  }
+  await expect(playable.getByRole('link', { name: /冰块舒尔特/ })).toHaveAttribute('href', '/child/play/a1');
   await playable.getByRole('link', { name: /数字小侦探/ }).click();
   await expect(page.getByRole('heading', { name: '数字小侦探' })).toBeVisible();
 });

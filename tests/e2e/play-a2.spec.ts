@@ -31,7 +31,7 @@ test('A2 点错给出提示，中途退出记录 exit 事件', async ({ page }) 
   await expect(page.getByRole('status')).toContainText('下一个是 16');
   await expect(page.getByText('点错 1 次')).toBeVisible();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_a2') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
 });

@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 import Link from '@/components/navigation/link';
 import { ActionLink, ResponsiveContainer } from '@/components/ui';
 import { trainingModules } from '@/config/training-modules';
-import { playGameList } from '@/config/play-games';
+import { playableGameCards } from '@/config/play-games';
 import { useAppRuntime } from './runtime';
 import { Rabbit } from './rabbit';
 import styles from './child.module.css';
@@ -21,8 +21,8 @@ export function ChildHomeView({ stats, error = false }: { stats: Stats | null; e
    <div className={homeStyles.playText}>
     <p className={homeStyles.playEyebrow}>不动嘴，也能练专注</p>
     <h2 id="play-hub-heading">玩一玩</h2>
-    <p className={homeStyles.playList}>{playGameList.map(game => <span key={game.id} className={homeStyles.playName}>{game.title}</span>)}</p>
-    <p className={homeStyles.playDesc}>三个专注力小游戏，每次 3～5 分钟，不影响训练进度。</p>
+    <p className={homeStyles.playList}>{playableGameCards.map(game => <span key={game.id} className={homeStyles.playName}>{game.title}</span>)}</p>
+    <p className={homeStyles.playDesc}>六个专注力小游戏，单局一两分钟到五分钟，不影响训练进度。</p>
    </div>
    <ActionLink href={runtime.href('/child/play')} variant="primary" className={homeStyles.playAction}>去玩一玩 →</ActionLink>
   </section>

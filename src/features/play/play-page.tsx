@@ -1,14 +1,12 @@
 'use client';
 import dynamic from 'next/dynamic';
 import { useEffect, useState } from 'react';
-import Link from '@/components/navigation/link';
 import { ActionGroup, ActionLink, ChildButton, ResponsiveContainer } from '@/components/ui';
-import { playGames, type PlayGameId } from '@/config/play-games';
+import { playGames, playableGameCards, type PlayGameId } from '@/config/play-games';
 import { useAppRuntime } from '@/features/child-app/runtime';
 import { Rabbit } from '@/features/child-app/rabbit';
 import { formatDuration, type PlaySummary } from './logic';
-import { playEmojiIcons } from './icons';
-import { ShapeGlyph } from './shapes';
+import { PlayGameCardView } from './game-card';
 import styles from './play.module.css';
 
 function GameLoading(): React.JSX.Element {
@@ -19,16 +17,6 @@ function GameLoading(): React.JSX.Element {
 const SchulteGame = dynamic(() => import('./schulte').then(module => module.SchulteGame), { ssr: false, loading: GameLoading });
 const FindGame = dynamic(() => import('./find').then(module => module.FindGame), { ssr: false, loading: GameLoading });
 const MemoryGame = dynamic(() => import('./memory').then(module => module.MemoryGame), { ssr: false, loading: GameLoading });
-
-function GameArt({ id }: { id: PlayGameId }): React.JSX.Element {
-  if (id === 'schulte') {
-    return <span className={styles.numberArt} aria-hidden="true"><span>3</span><span>1</span><span>2</span><span>4</span></span>;
-  }
-  if (id === 'find') {
-    return <span className={styles.shapeArt} aria-hidden="true"><span className={styles.artChip}><ShapeGlyph shape="circle" size={30} /></span><span className={styles.artChip}><ShapeGlyph shape="star" size={34} /></span><span className={styles.artChip}><ShapeGlyph shape="triangle" size={30} /></span></span>;
-  }
-  return <span className={styles.cardArt} aria-hidden="true"><span className={styles.miniCard}><span className={styles.emojiPiece}>{playEmojiIcons[0].emoji}</span></span><span className={styles.miniCard}>?</span></span>;
-}
 
 export function PlayHub(): React.JSX.Element {
   const runtime = useAppRuntime();
@@ -41,22 +29,14 @@ export function PlayHub(): React.JSX.Element {
       <div className={styles.heroText}>
         <p className={styles.eyebrow}>不动嘴，也能练专注</p>
         <h1>玩一玩</h1>
-        <p>三个专注力小游戏，每次 3～5 分钟。不用答题，也不影响训练进度。</p>
+        <p>六个专注力小游戏，单局一两分钟到五分钟。不用答题，也不影响训练进度。</p>
       </div>
       {runtime.designArtwork && <div className={styles.heroArt} aria-hidden="true"><Rabbit /></div>}
     </section>
     <section aria-labelledby="play-games-heading">
       <h2 id="play-games-heading" className={styles.sectionTitle}>选一个小游戏</h2>
       <div className={styles.cards}>
-        {(Object.values(playGames)).map(game => <Link key={game.id} href={runtime.href(`/child/play/${game.id}`)} className={styles.gameCard} style={{ background: game.color }}>
-          <span className={styles.gameArt}><GameArt id={game.id} /></span>
-          <span className={styles.gameBody}>
-            <strong>{game.title}</strong>
-            <span className={styles.gameTagline}>{game.tagline}</span>
-            <span className={styles.gameMeta}>{game.focus} · {game.minutes}</span>
-          </span>
-          <span className={styles.gameEnter}>开始玩 →</span>
-        </Link>)}
+        {playableGameCards.map(game => <PlayGameCardView key={game.id} game={game} />)}
       </div>
     </section>
     <section aria-labelledby="play-catalog-entry-heading" className={styles.catalogEntry}>

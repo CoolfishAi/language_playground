@@ -70,7 +70,7 @@ test('A3 中途退出记录 exit 事件且不增加近期成绩', async ({ page 
   await page.goto('/child/play/a3?size=4&limit=0');
   await page.getByRole('button', { name: '开始闯关' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_a3') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

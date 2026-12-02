@@ -31,7 +31,7 @@ test('A1 中途退出记录 exit 事件并返回清单', async ({ page }) => {
   await page.goto('/child/play/a1?size=3');
   await page.getByRole('button', { name: '开始找数字' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play$/);
   const stored = await page.evaluate(() => localStorage.getItem('tt_a1'));
   const record = JSON.parse(stored as string) as { events: { type: string }[] };
   expect(record.events.map(event => event.type)).toContain('exit');
