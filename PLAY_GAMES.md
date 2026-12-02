@@ -307,17 +307,17 @@
 | B5 | 接住小球 · 视觉追踪 | `/child/play/b5` | `bb6beaf` | lint/typecheck/unit(522)/integration(111)/build 全绿；B5 E2E 9/9、play 85/85；全量 481 通过、3 个已知基线失败、2 个并发抖动（隔离复测通过） | 球径随连击缩小；E2E 自动接/漏开关默认关闭 |
 | C1 | 格子亮了 · 记忆矩阵 | `/child/play/c1` | `b374cc6` | lint/typecheck/unit/integration/build 全绿；C1 E2E 10/10、play 95/95；全量 E2E C1 相关用例全绿（3 个已知基线失败、2 个并发抖动，隔离复测通过） | 阶梯一次只加一格；E2E 自动答/先点错开关默认关闭 |
 | C2 | 荷叶序列 · 青蛙跳 | `/child/play/c2` | `222edae` | lint/typecheck/unit(578)/integration(111)/build 全绿；C2 E2E 10/10、play 118/118；全量 516 通过、3 个已知基线失败 | 与 C3 共用 Corsi 题板；音高 Web Audio 合成；E2E 自动答/先点错开关默认关闭 |
-| C3 | 倒着跳 · 逆序复现 | `/child/play/c3` | 待提交 | 待提交 | 与 C2 共用题板仅反转答案；常驻倒着跳图标 |
-| C4 | 闪烁舒尔特 · 捕光 | `/child/play/c4` | 待提交 | 待提交 | 年龄档改为难度档；6×6 窄屏容器内滚动；E2E 自动点/先点错开关默认关闭 |
-| C5 | 双流小侦探 · n-back | `/child/play/c5` | 待提交 | 待提交 | 双流默认关闭仅 `dual=1` 家长开启；字母语音依赖设备；不作智力评价 |
-| E1 | 听数报数 · 数字捕获 | `/child/play/e1` | 待提交 | lint/typecheck/unit(32)/integration(111)/build 全绿；E1 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | 浏览器语音合成替代预录音频；音色依赖设备 |
-| E2 | 听词做动作 · 规则反转 | `/child/play/e2` | 待提交 | lint/typecheck/unit(32)/integration(111)/build 全绿；E2 E2E 7/7、E1–E4 E2E 25/25、catalog/layout 34/34 | 点按替代拍手/跺脚；语音合成 |
-| E3 | 声音在哪里 · 听声辨位 | `/child/play/e3` | 待提交 | lint/typecheck/unit(32)/integration(111)/build 全绿；E3 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | HRTF 可能退化为立体声；耳机只能按设备名检测 |
-| E4 | 节奏模仿 · 拍手复刻 | `/child/play/e4` | 待提交 | lint/typecheck/unit(32)/integration(111)/build 全绿；E4 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | AudioContext 调度；移动端延迟需校准 |
-| F1 | 限时拼图 · 碎片复原 | `/child/play/f1` | 待提交 | lint/typecheck/unit/build 全绿；F1 E2E 3/3、play 108/108、integration 111 通过 | 未旋转档不随机转；24/48 档可旋转；E2E 自动拼/先放错开关默认关闭 |
-| F2 | 迷宫寻宝 | `/child/play/f2` | 待提交 | lint/typecheck/unit/build 全绿；F2 E2E 3/3、play 108/108、integration 111 通过 | 宝物优先死路；大棋盘容器内滚动 |
-| F3 | 数字迷宫 · 按序通路 | `/child/play/f3` | 待提交 | lint/typecheck/unit/build 全绿；F3 E2E 3/3、play 108/108、integration 111 通过 | 走错先展示再回退；与 F2 共用生成器 |
-| F4 | 专注小树 · 番茄钟 | `/child/play/f4` | 待提交 | lint/typecheck/unit/build 全绿；F4 E2E 3/3、play 108/108、integration 111 通过 | H5 后台不常驻；通知需授权；`?seconds=` 仅测试 |
+| C3 | 倒着跳 · 逆序复现 | `/child/play/c3` | `33bf346` | C3 单测 4/4、E2E 9/9、catalog/layout 9/9 全绿 | 与 C2 共用题板仅反转答案；常驻倒着跳图标 |
+| C4 | 闪烁舒尔特 · 捕光 | `/child/play/c4` | `ba0a155` | HEAD 单测 9/9、C4 E2E 9/9、catalog/layout 9/9；typecheck 通过 | 年龄档改为难度档；6×6 窄屏容器内滚动；E2E 自动点/先点错开关默认关闭 |
+| C5 | 双流小侦探 · n-back | `/child/play/c5` | `ba0a155` | HEAD 单测 12/12、C5 E2E 9/9、catalog/layout 9/9；typecheck 通过 | 双流默认关闭仅 `dual=1` 家长开启；字母语音依赖设备；不作智力评价 |
+| E1 | 听数报数 · 数字捕获 | `/child/play/e1` | `33bf346` | lint/typecheck/unit(32)/integration(111)/build 全绿；E1 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | 浏览器语音合成替代预录音频；音色依赖设备 |
+| E2 | 听词做动作 · 规则反转 | `/child/play/e2` | `33bf346` | lint/typecheck/unit(32)/integration(111)/build 全绿；E2 E2E 7/7、E1–E4 E2E 25/25、catalog/layout 34/34 | 点按替代拍手/跺脚；语音合成 |
+| E3 | 声音在哪里 · 听声辨位 | `/child/play/e3` | `33bf346` | lint/typecheck/unit(32)/integration(111)/build 全绿；E3 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | HRTF 可能退化为立体声；耳机只能按设备名检测 |
+| E4 | 节奏模仿 · 拍手复刻 | `/child/play/e4` | `33bf346` | lint/typecheck/unit(32)/integration(111)/build 全绿；E4 E2E 6/6、E1–E4 E2E 25/25、catalog/layout 34/34 | AudioContext 调度；移动端延迟需校准 |
+| F1 | 限时拼图 · 碎片复原 | `/child/play/f1` | `33bf346` | lint/typecheck/unit/build 全绿；F1 E2E 3/3、play 108/108、integration 111 通过 | 未旋转档不随机转；24/48 档可旋转；E2E 自动拼/先放错开关默认关闭 |
+| F2 | 迷宫寻宝 | `/child/play/f2` | `33bf346` | lint/typecheck/unit/build 全绿；F2 E2E 3/3、play 108/108、integration 111 通过 | 宝物优先死路；大棋盘容器内滚动 |
+| F3 | 数字迷宫 · 按序通路 | `/child/play/f3` | `33bf346` | lint/typecheck/unit/build 全绿；F3 E2E 3/3、play 108/108、integration 111 通过 | 走错先展示再回退；与 F2 共用生成器 |
+| F4 | 专注小树 · 番茄钟 | `/child/play/f4` | `33bf346` | lint/typecheck/unit/build 全绿；F4 E2E 3/3、play 108/108、integration 111 通过 | H5 后台不常驻；通知需授权；`?seconds=` 仅测试 |
 
 期间另有稳定性修复 `495d116`：B3 萤火虫热区由 48px 调到 49px 避免亚像素舍入低于 48px；B2 的 X 时序改为单次快照写入，自动结算计数断言改为不小于预期值。
 
