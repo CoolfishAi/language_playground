@@ -20,6 +20,7 @@
 | `/child/play/a3` | A3 残影舒尔特 |
 | `/child/play/a4` | A4 数字划消 · 找 8 |
 | `/child/play/a5` | A5 形近字划消 |
+| `/child/play/a6` | A6 找不同 · 像素侦探 |
 
 未知 `gameId` 返回 404。
 
@@ -94,6 +95,15 @@
 - 必要逻辑：参数集中在 `HANZI_CANCEL_CONFIG`，URL 覆盖 `rows` / `cols` / `grade` / `ratio` / `limit`；字表按年级三档（g12/g34/g56）内置人工校验过的常见形近字对，不出现超纲字；自适应沿用最近三局正确率规则；`window.__telemetry` 五时机埋点，结束或退出写本地 `tt_a5` 并控制台汇总。
 - 已知限制：字表为内置静态预校验数据，未接入语文老师在线审校流程；提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS。
 
+### A6 找不同 · 像素侦探（`/child/play/a6`）
+
+- 游戏目标：在两幅矢量图中找出所有不同之处，训练视觉辨别与细节观察。
+- 核心玩法：左图为原图、右图藏着 3→10 处差异；点右图差异位置即标记星标，点错震动提示但不扣时；找出全部差异即过关；成绩 = 找出差异数/总数（全部找到为满分），用时与点错数单独展示。
+- 操作方式：说明页点「开始找不同」；点击右图格子；可「中途退出」；结果页可「再玩一次」或返回玩一玩。格子有行列 `aria-label` 与找到标记，状态用 `role="status"` 播报。
+- 基本界面：说明页含两组图形对比示意图（直观展示一处差异）；游戏页含关卡/进度/用时/点错、左右（移动上下）双图与差异星标；结果页含用时、找出数、点错、关数四项统计与鼓励语。
+- 必要逻辑：参数集中在 `DIFF_DETECT_CONFIG`，URL 覆盖 `level` / `diff` / `limit` / `shake`；差异用程序化矢量图形（CSS clip-path 形状 + 配色）生成，类型含颜色 / 形状 / 增删 / 镜像，差异尺寸随档位缩小但点击热区恒 ≥48px；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_a6` 并控制台汇总。
+- 已知限制：提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；差异位置通过程序化生成器植入，不做人工手绘；严格遵循 `prefers-reduced-motion` 时不播放震动动画。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
@@ -102,7 +112,8 @@
 | A2 | 倒序舒尔特 | `/child/play/a2` | `dd72b29` | lint/typecheck/unit/integration/E2E/build 全绿 | 先偶后奇采用降序；总用时持续累计 |
 | A3 | 残影舒尔特 | `/child/play/a3` | `b77c771` | 全量回归通过（424 通过/3 个无关基线失败） | 低龄档用 `gray=1` 手动开启；渐隐格保留可点 |
 | A4 | 数字划消 · 找 8 | `/child/play/a4` | `5d89992` | lint/typecheck/unit/integration/E2E/build 全绿 | 交卷后高亮在结果页展示；独立 CSS |
-| A5 | 形近字划消 | `/child/play/a5` | 待提交 | 待提交 | 字表为内置预校验静态数据；独立 CSS |
+| A5 | 形近字划消 | `/child/play/a5` | `5092875` | lint/typecheck/unit/integration/E2E/build 全绿 | 字表为内置预校验静态数据；独立 CSS |
+| A6 | 找不同 · 像素侦探 | `/child/play/a6` | 待提交 | 待提交 | 差异为程序化矢量图形；独立 CSS |
 
 ## 记录与奖励
 
@@ -118,7 +129,7 @@
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
-| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与八种封面图案 `GameArt`，首页与清单共用 |
+| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与九种封面图案 `GameArt`，首页与清单共用 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
 | `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
@@ -127,12 +138,13 @@
 | `src/features/play/afterimage-schulte.tsx` / `afterimage-schulte-logic.ts` | A3 残影舒尔特：渐隐、重复点击计错、低龄变灰档与本地汇总 |
 | `src/features/play/stroke-cancel.tsx` / `stroke-cancel-logic.ts` / `stroke-cancel.module.css` | A4 数字划消：矩形划选、漏划/误划判分与结果页高亮 |
 | `src/features/play/hanzi-cancel.tsx` / `hanzi-cancel-logic.ts` / `hanzi-cancel.module.css` | A5 形近字划消：年级字表、矩形划选与漏划/误划判分 |
+| `src/features/play/diff-detect.tsx` / `diff-detect-logic.ts` / `diff-detect.module.css` | A6 找不同：程序化矢量双图、差异生成、星标与震动提示 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a5`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -146,7 +158,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（八张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口（八个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（九张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口（九个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。

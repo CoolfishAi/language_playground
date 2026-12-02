@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff'];
 
-  it('注册三个小游戏与五个已接入选题，共八张卡', () => {
-    expect(playableGameCards).toHaveLength(8);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5']);
+  it('注册三个小游戏与六个已接入选题，共九张卡', () => {
+    expect(playableGameCards).toHaveLength(9);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -59,5 +59,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(stroke).toMatchObject({ title: '数字划消·找 8', focus: '持续性注意' });
     const hanzi = playableGameCards.find(card => card.id === 'a5');
     expect(hanzi).toMatchObject({ title: '形近字划消', focus: '持续性注意' });
+    const diff = playableGameCards.find(card => card.id === 'a6');
+    expect(diff).toMatchObject({ title: '找不同·像素侦探', focus: '视觉辨别' });
   });
 });
