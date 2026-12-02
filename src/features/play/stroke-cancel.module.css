@@ -1,0 +1,52 @@
+/* A4 数字划消 · 找 8 —— 独立样式，避免与其他并行的卡片改动交叉。 */
+.shell { display: grid; gap: 16px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { font-size: 16px; font-weight: 700; color: var(--color-text-muted); }
+.eyebrow { margin: 0; font-size: 14px; font-weight: 700; color: var(--color-focus); }
+
+.intro, .result { display: grid; gap: 16px; justify-items: start; max-width: 640px; margin: 24px auto 0; padding: 32px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.intro h1, .result h1 { margin: 0; font-size: 32px; line-height: 1.3; }
+.lead { margin: 0; font-size: 18px; line-height: 1.6; }
+.note { margin: 0; font-size: 16px; line-height: 1.6; color: var(--color-text-muted); }
+.status { margin: 0; padding: 10px 14px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.5; }
+
+.introGrid { display: grid; grid-template-columns: repeat(3, 52px); gap: 8px; }
+.introGrid span { display: grid; place-items: center; min-height: 52px; border: 1px solid #d5d5d5; border-radius: 10px; background: var(--color-surface); font-size: 22px; font-weight: 700; }
+.introGrid span[data-target="true"] { border: 2px solid var(--color-primary); color: var(--color-primary); }
+
+.boardCard { margin: 16px auto 0; max-width: 720px; padding: 20px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.boardHead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.boardTitle { margin: 0; font-size: 20px; font-weight: 700; }
+.meta { margin: 0; font-size: 16px; }
+.hint { margin: 8px 0 0; font-size: 16px; }
+.grid { display: grid; gap: 4px; margin: 14px auto; touch-action: none; }
+.cell { min-width: 0; min-height: 48px; padding: 4px; border: 1.5px solid var(--color-border-subtle); border-radius: 8px; background: var(--color-surface); color: var(--color-text); font-size: 20px; font-weight: 700; user-select: none; -webkit-user-select: none; cursor: pointer; }
+.cell:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+.cell[data-marked="true"] { border-color: var(--color-primary); background: var(--color-primary-light); }
+.cell[data-correct="true"] { border-color: var(--color-success, var(--color-primary)); background: var(--color-primary-light); }
+.cell[data-missed="true"] { border: 2px dashed var(--color-danger, #d64545); color: var(--color-danger, #d64545); }
+.cell[data-false="true"] { border: 2px dashed var(--color-warning); background: var(--color-warning-light); }
+.grid[data-motion="off"] .cell { transition: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; }
+.actions > * { flex: 1 1 160px; }
+.revealNote { margin: 8px 0 0; font-size: 14px; color: var(--color-text-muted); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; width: 100%; margin: 0; }
+.stats div { padding: 12px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-button); background: var(--color-primary-light); text-align: center; }
+.stats dt { margin: 0 0 4px; font-size: 14px; color: var(--color-text-muted); }
+.stats dd { margin: 0; font-size: 22px; font-weight: 700; }
+
+@media (max-width: 767px) {
+  .intro, .result { padding: 24px 16px; }
+  .intro h1, .result h1 { font-size: 28px; }
+  .boardCard { padding: 14px; }
+  .grid { gap: 2px; }
+  .cell { min-height: 48px; font-size: 16px; border-radius: 6px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .actions { flex-direction: column; }
+  .actions > * { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cell { transition: none; }
+}

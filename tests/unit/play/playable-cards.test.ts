@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke'];
 
-  it('注册三个小游戏与三个已接入选题，共六张卡', () => {
-    expect(playableGameCards).toHaveLength(6);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3']);
+  it('注册三个小游戏与四个已接入选题，共七张卡', () => {
+    expect(playableGameCards).toHaveLength(7);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -19,7 +19,7 @@ describe('已完成游戏统一卡片注册表', () => {
     }
   });
 
-  it('六张卡片路由唯一且都在 /child/play 下', () => {
+  it('全部卡片路由唯一且都在 /child/play 下', () => {
     const routes = playableGameCards.map(card => card.route);
     expect(new Set(routes).size).toBe(routes.length);
     for (const route of routes) {
@@ -55,5 +55,7 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(reverse).toMatchObject({ title: '倒序舒尔特', focus: '认知灵活性' });
     const afterimage = playableGameCards.find(card => card.id === 'a3');
     expect(afterimage).toMatchObject({ title: '残影舒尔特', focus: '工作记忆' });
+    const stroke = playableGameCards.find(card => card.id === 'a4');
+    expect(stroke).toMatchObject({ title: '数字划消·找 8', focus: '持续性注意' });
   });
 });

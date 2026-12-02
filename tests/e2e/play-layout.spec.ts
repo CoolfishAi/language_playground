@@ -12,6 +12,7 @@ for (const width of [320, 375, 768, 1440]) {
       '/child/play/a1': 'play-a1',
       '/child/play/a2': 'play-a2',
       '/child/play/a3': 'play-a3',
+      '/child/play/a4': 'play-a4',
       '/child/play/schulte': 'play-schulte',
       '/child/play/find': 'play-find',
       '/child/play/memory': 'play-memory',
