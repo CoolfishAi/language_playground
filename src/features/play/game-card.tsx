@@ -41,6 +41,9 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'firefly') {
     return <span className={styles.fireflyArt} aria-hidden="true"><span className={styles.fireflyDot} /><span className={styles.fireflyDot} /><span className={styles.fireflyDotHalo} /><span className={styles.fireflyDot} /></span>;
   }
+  if (art === 'classroom') {
+    return <span className={styles.classroomArt} aria-hidden="true"><span className={styles.classroomTarget}>8</span><span className={styles.classroomNoise}>6</span><span className={styles.classroomNoise}>9</span><span className={styles.classroomNoise}>3</span></span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 
