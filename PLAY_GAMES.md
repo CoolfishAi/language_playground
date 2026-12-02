@@ -17,6 +17,7 @@
 | `/child/play/memory` | 记忆翻翻乐 |
 | `/child/play/a1` | A1 冰块舒尔特 |
 | `/child/play/a2` | A2 倒序舒尔特 |
+| `/child/play/a3` | A3 残影舒尔特 |
 
 未知 `gameId` 返回 404。
 
@@ -62,12 +63,22 @@
 - 必要逻辑：参数集中在 `REVERSE_SCHULTE_CONFIG`，URL 覆盖 `size` / `rounds` / `switchEvery` / `banner` / `limit`；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写入本地 `tt_a2` 并控制台汇总。
 - 已知限制：提示词未说明“先偶后奇”的方向，本实现采用偶数降序后奇数降序；每轮换规则时清空已点状态并重新开始本轮点击，总用时持续累计作为成绩。不交付独立 `index.html`。
 
+### A3 残影舒尔特（`/child/play/a3`）
+
+- 游戏目标：在舒尔特方格上按 1→N 找数字，同时记住已点位置，训练空间工作记忆与抗干扰。
+- 核心玩法：点过的数字在 200–800ms 内渐隐消失，需凭记忆确认已点位置；重复点已点位置或顺序不对各记一次错误，不中断本局；顶部常驻「已点 n/N」降低心理地图负荷；成绩 = 完成秒数 + 错误次数。
+- 操作方式：说明页点「开始闯关」；按 1 到最后一个数字依次点击；可「中途退出」；结果页可「再玩一次」或返回清单。格子有行列 `aria-label` 与已点标记，状态用 `role="status"` 播报。
+- 基本界面：说明页含 3×3 数字示意图；游戏页含用时/错误/消失时长、已点计数、进度条与数字网格；结果页含用时、错误、已点、成绩和鼓励语。
+- 必要逻辑：参数集中在 `AFTERIMAGE_SCHULTE_CONFIG`，URL 覆盖 `size` / `fade` / `gray` / `limit`；`fade` 钳制 200–800ms、`gray=1` 开低龄变灰档（数字保留并标 ✓，仍可点）；渐隐时长随档位 800→500→200ms、网格 5×5→7×7；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_a3` 并控制台汇总。
+- 已知限制：提示词未说明低龄档判定方式，本实现用 `gray=1` 手动开启；渐隐完成的格子保留可点击状态以便重复点击计错。不交付独立 `index.html`，10 秒说明页改为可自行停留。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
 |---|---|---|---|---|---|
 | A1 | 冰块舒尔特 | `/child/play/a1` | `33bb74c` | lint/typecheck/unit/integration/E2E/build 全绿 | 单 HTML 改为 React 页面；10 秒说明页不自强制 |
-| A2 | 倒序舒尔特 | `/child/play/a2` | 待提交 | 待提交 | 先偶后奇采用降序；总用时持续累计 |
+| A2 | 倒序舒尔特 | `/child/play/a2` | `dd72b29` | lint/typecheck/unit/integration/E2E/build 全绿 | 先偶后奇采用降序；总用时持续累计 |
+| A3 | 残影舒尔特 | `/child/play/a3` | 待提交 | 待提交 | 低龄档用 `gray=1` 手动开启；渐隐格保留可点 |
 
 ## 记录与奖励
 
@@ -88,12 +99,13 @@
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
 | `src/features/play/ice-schulte.tsx` / `ice-schulte-logic.ts` | A1 冰块舒尔特：题板、自适应档位与本地汇总 |
 | `src/features/play/reverse-schulte.tsx` / `reverse-schulte-logic.ts` | A2 倒序舒尔特：规则切换、轮次与本地汇总 |
+| `src/features/play/afterimage-schulte.tsx` / `afterimage-schulte-logic.ts` | A3 残影舒尔特：渐隐、重复点击计错、低龄变灰档与本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`、`a2`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`、`a2`、`a3`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -107,7 +119,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
 单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景，以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。

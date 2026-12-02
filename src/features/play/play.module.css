@@ -192,7 +192,17 @@
 .iceCell[data-dim="true"] { opacity: 0.45; }
 .iceCell[data-hidden="true"] { visibility: hidden; }
 
+/* A3 残影舒尔特：点过的数字渐隐消失，低龄档变灰保留。 */
+.afterimageCount { margin: 8px 0; font-size: 18px; font-weight: 700; }
+.iceCell[data-fading="true"] { animation-name: afterimageFade; animation-timing-function: linear; animation-fill-mode: forwards; }
+@keyframes afterimageFade { from { opacity: 1; } to { opacity: 0; } }
+.iceBoard[data-motion="off"] .iceCell[data-fading="true"] { opacity: 0; animation: none; }
+/* 渐隐完成后数字为空（组件移除文本），格子仍可见可点，便于重复点击计错。 */
+.iceCell[data-gray="true"] { opacity: 1; border-style: dashed; border-color: var(--color-border-subtle); background: var(--color-surface); color: var(--color-text-muted); }
+.iceCell[data-gray="true"] .cellCheck { color: var(--color-text-muted); }
+
 @media (prefers-reduced-motion: reduce) {
   .gameCard, .playableLink, .filterChip { transition: none; }
   .iceBoard .iceCell { animation: none !important; }
+  .iceBoard .iceCell[data-fading="true"] { opacity: 0; }
 }

@@ -9,6 +9,7 @@ export const focusGameList: FocusGame[] = focusGameCatalog.games;
 export const focusGameRoutes: Record<string, string> = {
   A1: '/child/play/a1',
   A2: '/child/play/a2',
+  A3: '/child/play/a3',
 };
 
 export { focusGameGroups };
