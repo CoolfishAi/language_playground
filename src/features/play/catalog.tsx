@@ -59,6 +59,6 @@ export function PlayCatalogPage(): React.JSX.Element {
         </li>)}
       </ul>
     </section>
-    <p className={styles.note}>清单来自专注力小游戏选题资料：上方的六个已完成游戏和已接入的选题卡片现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
+    <p className={styles.note}>清单来自专注力小游戏选题资料：上方的十一个已完成游戏和已接入的选题卡片现在就能玩，其余为选题，暂未接入。小游戏不写训练记录，也不增加星星。</p>
   </ResponsiveContainer></main>;
 }

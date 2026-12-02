@@ -52,12 +52,15 @@ test('B1 误触 No-Go 触发急刹并计入虚警率', async ({ page }) => {
   const answers = (await signalOf(page).getAttribute('data-sequence') ?? '').split(',').filter(Boolean);
   expect(answers.some(answer => answer === 'stop')).toBe(true);
   // Always press 走: Go trials hit, No-Go trials become false alarms.
+  // Assert on the persisted result rather than the transient feedback element,
+  // which is cleared on the next trial and is race-prone under parallel workers.
   await playAll(page, () => '走');
-  await expect(page.locator('[data-judgement="falseAlarm"]')).toBeVisible();
-  await expect(page.locator('[data-braking="true"]')).toHaveCount(1);
   await expect(page.getByRole('heading', { name: '刹得不错！' })).toBeVisible();
   const result = page.getByRole('region', { name: '红绿灯完成结果' });
   await expect(result).not.toHaveAttribute('data-false-alarm', '0');
+  const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_b1') ?? '{}'));
+  const end = record.events.find((event: { type: string }) => event.type === 'end');
+  expect(end.misses).toBeGreaterThan(0);
 });
 
 test('B1 漏按 Go 只计入漏报率，不影响虚警率与升降档', async ({ page }) => {

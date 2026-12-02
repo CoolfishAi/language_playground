@@ -29,7 +29,7 @@ export function PlayHub(): React.JSX.Element {
       <div className={styles.heroText}>
         <p className={styles.eyebrow}>不动嘴，也能练专注</p>
         <h1>玩一玩</h1>
-        <p>十个专注力小游戏，单局一两分钟到五分钟。不用答题，也不影响训练进度。</p>
+        <p>十一个专注力小游戏，单局一两分钟到五分钟。不用答题，也不影响训练进度。</p>
       </div>
       {runtime.designArtwork && <div className={styles.heroArt} aria-hidden="true"><Rabbit /></div>}
     </section>

@@ -1,0 +1,75 @@
+/* B2 急刹车 · Stop-Signal —— 停止信号任务，独立样式。 */
+.shell { display: grid; gap: 16px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { font-size: 16px; font-weight: 700; color: var(--color-text-muted); }
+.eyebrow { margin: 0; font-size: 14px; font-weight: 700; color: var(--color-focus); }
+
+.intro, .result { display: grid; gap: 16px; justify-items: start; max-width: 640px; margin: 24px auto 0; padding: 32px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.intro h1, .result h1 { margin: 0; font-size: 32px; line-height: 1.3; }
+.lead { margin: 0; font-size: 18px; line-height: 1.6; }
+.note { margin: 0; font-size: 16px; line-height: 1.6; color: var(--color-text-muted); }
+.status { margin: 0; padding: 10px 14px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.5; }
+.celebration { margin: 0; padding: 10px 14px; border: 2px solid var(--color-warning); border-radius: var(--radius-button); background: var(--color-yellow-light); font-size: 16px; font-weight: 700; }
+
+/* Intro road with a car and a big red X, drawn with CSS only. */
+.introRoad { position: relative; display: flex; align-items: center; width: 100%; max-width: 420px; height: 110px; padding: 0 24px; border-radius: var(--radius-card); background: repeating-linear-gradient(90deg, #3c4650 0 40px, #343e47 40px 80px); border: 4px solid #45515c; overflow: hidden; }
+.introCar { position: relative; width: 100px; height: 52px; border-radius: 16px 22px 10px 10px; background: linear-gradient(180deg, var(--color-success), #2f7a54); box-shadow: inset 0 -8px 0 rgba(0, 0, 0, 0.12); }
+.introCar::before, .introCar::after { content: ''; position: absolute; bottom: -10px; width: 20px; height: 20px; border-radius: 50%; background: #26323d; border: 3px solid #6b7681; }
+.introCar::before { left: 16px; }
+.introCar::after { right: 16px; }
+.introX { position: absolute; right: 34px; top: 50%; transform: translateY(-50%); font-size: clamp(48px, 14vw, 80px); font-weight: 900; line-height: 1; color: var(--color-error); text-shadow: 0 0 14px rgba(145, 46, 46, 0.5); }
+
+.board { margin: 16px auto 0; max-width: 720px; padding: 20px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); touch-action: manipulation; }
+.boardHead { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.boardTitle { margin: 0; font-size: 20px; font-weight: 700; }
+.meta { margin: 0; font-size: 16px; }
+
+.stimulus { position: relative; display: flex; align-items: center; justify-content: center; min-height: clamp(140px, 28vw, 220px); margin: 20px auto 4px; border: 4px solid #45515c; border-radius: var(--radius-card); background: repeating-linear-gradient(90deg, #3c4650 0 60px, #343e47 60px 120px); overflow: hidden; touch-action: manipulation; }
+.car { position: relative; width: clamp(90px, 24vw, 140px); aspect-ratio: 3 / 2; border-radius: 18px 26px 12px 12px; background: linear-gradient(180deg, var(--color-success), #2f7a54); box-shadow: inset 0 -10px 0 rgba(0, 0, 0, 0.12), 0 6px 18px rgba(0, 0, 0, 0.25); }
+.car::before, .car::after { content: ''; position: absolute; bottom: -12px; width: 26px; height: 26px; border-radius: 50%; background: #26323d; border: 3px solid #6b7681; }
+.car::before { left: 18%; }
+.car::after { right: 18%; }
+.stopX { position: absolute; inset: 0; display: grid; place-items: center; font-size: clamp(64px, 18vw, 120px); font-weight: 900; line-height: 1; color: var(--color-error); text-shadow: 0 0 18px rgba(145, 46, 46, 0.8); background: rgba(255, 255, 255, 0.12); }
+.stimulusHint { margin: 8px 0 0; font-size: 18px; font-weight: 700; text-align: center; color: var(--color-text-muted); }
+
+.board[data-motion="on"][data-braking="true"] .stimulus { animation: brakeShake var(--brake-ms, 350ms) ease-out; }
+@keyframes brakeShake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-10px); box-shadow: inset 0 0 0 4px var(--color-error); }
+  55% { transform: translateX(10px); }
+  100% { transform: translateX(0); }
+}
+.board[data-motion="on"] .stopX { animation: xPop 140ms ease-out; }
+@keyframes xPop {
+  0% { transform: scale(0.4); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.feedback { margin: 0; padding: 10px 14px; border-radius: var(--radius-button); font-size: 18px; font-weight: 700; text-align: center; }
+.feedback[data-judgement="goHit"], .feedback[data-judgement="stopCorrect"] { background: var(--color-primary-light); color: var(--color-focus); }
+.feedback[data-judgement="goMiss"] { background: var(--color-warning-light); }
+.feedback[data-judgement="failedStop"], .feedback[data-judgement="falseStart"] { background: #fbe9e9; color: var(--color-error); }
+
+.actions { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 12px; }
+.actionButton { min-height: var(--touch-target-min); font-size: 20px; background: var(--color-success); color: #fff; touch-action: manipulation; }
+.exitRow { display: flex; justify-content: center; margin-top: 12px; }
+.exitRow > * { min-height: var(--touch-target-min); }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; width: 100%; margin: 0; }
+.stats div { padding: 12px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-button); background: var(--color-primary-light); text-align: center; }
+.stats dt { margin: 0 0 4px; font-size: 14px; color: var(--color-text-muted); }
+.stats dd { margin: 0; font-size: 22px; font-weight: 700; }
+
+@media (max-width: 767px) {
+  .intro, .result { padding: 24px 16px; }
+  .intro h1, .result h1 { font-size: 28px; }
+  .board { padding: 14px; }
+  .stimulus { min-height: 150px; }
+  .introRoad { height: 90px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .actionButton { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board .stimulus, .board .stopX { animation: none !important; }
+}
