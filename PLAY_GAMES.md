@@ -21,6 +21,7 @@
 | `/child/play/a4` | A4 数字划消 · 找 8 |
 | `/child/play/a5` | A5 形近字划消 |
 | `/child/play/a6` | A6 找不同 · 像素侦探 |
+| `/child/play/b1` | B1 红绿灯 · 反应刹车 |
 
 未知 `gameId` 返回 404。
 
@@ -104,6 +105,15 @@
 - 必要逻辑：参数集中在 `DIFF_DETECT_CONFIG`，URL 覆盖 `level` / `diff` / `limit` / `shake`；差异用程序化矢量图形（CSS clip-path 形状 + 配色）生成，类型含颜色 / 形状 / 增删 / 镜像，差异尺寸随档位缩小但点击热区恒 ≥48px；自适应沿用最近三局正确率 >90% 升档、<60% 降档；`window.__telemetry` 记录 start/level_up/level_down/end/exit，结束或退出写本地 `tt_a6` 并控制台汇总。
 - 已知限制：提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；差异位置通过程序化生成器植入，不做人工手绘；严格遵循 `prefers-reduced-motion` 时不播放震动动画。
 
+### B1 红绿灯 · 反应刹车（`/child/play/b1`）
+
+- 游戏目标：绿灯点「走」、红灯点「停」，在少数试次中压制已启动的反应，训练抑制控制与持续性注意（Go/No-Go 范式）。
+- 核心玩法：刺激间隔 ISI 从 1200ms 逐级缩到 500ms、No-Go 比例 20%→40%；第 5 档引入反向灯（绿灯停、红灯走）；No-Go 误触触发「急刹」动画；分别输出虚警率与漏报率，虚警率为主指标。
+- 操作方式：说明页点「开始反应刹车」；看灯点「走」或「停」，响应窗口内不点则按超时判定（Go 记漏报、No-Go 记正确抑制）；可「中途退出」；结果页可「再玩一次」或返回玩一玩。信号灯与按钮有可读标注，状态用 `role="status"` 播报。
+- 基本界面：说明页含红黄绿三灯示意图；游戏页含档位/进度/用时/急刹次数、发光三灯箱与「走/停」大按钮；结果页含虚警率（主指标）、漏报率、用时、档位四项统计与鼓励语。
+- 必要逻辑：参数集中在 `TRAFFIC_CONFIG`，URL 覆盖 `level` / `trials` / `interval` / `nogo` / `limit` / `stimulus` / `brake` / `reverse`；单局固定试次数（24→40）为主、60 秒限时兜底，单试次 = 800ms 响应窗口 + ISI，实测约 48–52 秒；No-Go 数量精确且连续 No-Go 不超过 2 次；`accuracy = 1 − 虚警率` 驱动最近三局 >90% 升档、<60% 降档（漏报率不参与升降档）；`window.__telemetry` 记录 start/level_up/level_down/end/exit，`misses` 字段填虚警次数，结束或退出写本地 `tt_b1` 并控制台汇总。
+- 已知限制：反向灯只由最高档或 URL `reverse=1` 开启且整局恒定、中途不变规则；提示词要求单文件 `index.html`，本实现用 React 页面 + 独立 CSS；10 秒说明页改为可自行停留；严格遵循 `prefers-reduced-motion` 时不播放急刹动画。
+
 ## 开发进度
 
 | 编号 | 名称 | 路由 | Commit | 回归结果 | 已知限制 |
@@ -113,7 +123,8 @@
 | A3 | 残影舒尔特 | `/child/play/a3` | `b77c771` | 全量回归通过（424 通过/3 个无关基线失败） | 低龄档用 `gray=1` 手动开启；渐隐格保留可点 |
 | A4 | 数字划消 · 找 8 | `/child/play/a4` | `5d89992` | lint/typecheck/unit/integration/E2E/build 全绿 | 交卷后高亮在结果页展示；独立 CSS |
 | A5 | 形近字划消 | `/child/play/a5` | `5092875` | lint/typecheck/unit/integration/E2E/build 全绿 | 字表为内置预校验静态数据；独立 CSS |
-| A6 | 找不同 · 像素侦探 | `/child/play/a6` | 待提交 | 待提交 | 差异为程序化矢量图形；独立 CSS |
+| A6 | 找不同 · 像素侦探 | `/child/play/a6` | `574f06e` | lint/typecheck/unit/integration/E2E/build 全绿 | 差异为程序化矢量图形；独立 CSS |
+| B1 | 红绿灯 · 反应刹车 | `/child/play/b1` | 待提交 | 待提交 | 反向灯仅最高档或 `reverse=1`；独立 CSS |
 
 ## 记录与奖励
 
@@ -129,7 +140,7 @@
 | `content/play-game-catalog.json` | 30 项选题清单数据，含来源与字段口径说明 |
 | `src/lib/content/play-games-catalog.ts` | Zod Schema 与解析：字段非空、编号/名称唯一、方向与优先级限定 |
 | `src/config/focus-game-catalog.ts` | 清单单一出口，提供按方向筛选、计数与可玩路由映射 |
-| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与九种封面图案 `GameArt`，首页与清单共用 |
+| `src/features/play/game-card.tsx` | 统一游戏卡片 `PlayGameCardView` 与十种封面图案 `GameArt`，首页与清单共用 |
 | `src/features/play/catalog.tsx` | 清单页面：可玩入口、方向筛选与选题卡片 |
 | `src/features/play/focus-game-kit.ts` | 共享埋点、自适应难度与 URL 参数读取工具 |
 | `src/features/play/schulte-board.tsx` | A2/A3 共用的舒尔特数字网格 |
@@ -139,12 +150,13 @@
 | `src/features/play/stroke-cancel.tsx` / `stroke-cancel-logic.ts` / `stroke-cancel.module.css` | A4 数字划消：矩形划选、漏划/误划判分与结果页高亮 |
 | `src/features/play/hanzi-cancel.tsx` / `hanzi-cancel-logic.ts` / `hanzi-cancel.module.css` | A5 形近字划消：年级字表、矩形划选与漏划/误划判分 |
 | `src/features/play/diff-detect.tsx` / `diff-detect-logic.ts` / `diff-detect.module.css` | A6 找不同：程序化矢量双图、差异生成、星标与震动提示 |
+| `src/features/play/traffic-light.tsx` / `traffic-light-logic.ts` / `traffic-light.module.css` | B1 红绿灯：Go/No-Go 试次序列、反向灯、急刹、虚警/漏判分与本地汇总 |
 | `src/features/play/logic.ts` | 纯逻辑：洗牌、舒尔特棋盘、找图形棋盘、翻牌牌组、用时格式化 |
 | `src/features/play/shapes.tsx` | 图形道具（SVG，形状与颜色双重区分） |
 | `src/features/play/schulte.tsx` / `find.tsx` / `memory.tsx` | 三个小游戏 |
 | `src/features/play/play-page.tsx` | 栏目首页、游戏页、结果页与清单入口 |
 | `src/features/play/play.module.css` | 栏目、棋盘与清单样式 |
-| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`） |
+| `src/app/(child)/child/play/**` | 路由（含 `/games`、`a1`～`a6`、`b1`） |
 | `src/features/child-app/home.tsx` | 首页“玩一玩”入口卡片 |
 
 ## 工程约束
@@ -158,7 +170,7 @@
 
 ```bash
 pnpm vitest run tests/unit/play
-pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-layout.spec.ts
+pnpm playwright test tests/e2e/play.spec.ts tests/e2e/play-catalog.spec.ts tests/e2e/play-a1.spec.ts tests/e2e/play-a2.spec.ts tests/e2e/play-a3.spec.ts tests/e2e/play-a4.spec.ts tests/e2e/play-a5.spec.ts tests/e2e/play-a6.spec.ts tests/e2e/play-b1.spec.ts tests/e2e/play-layout.spec.ts
 ```
 
-单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（九张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界；E2E 覆盖首页入口（九个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。
+单测覆盖洗牌、三种棋盘/牌组的数量与合法性、计时格式化、清单 30 项数据完整性与 Zod 校验失败场景、统一卡片注册表（十张卡、路由唯一、字段非空、与选题路由对齐），以及各选题游戏的规则序列、参数覆盖与自适应边界（含 B1 的 Go/No-Go 试次序列、No-Go 比例、连续抑制上限、反向灯、虚警率/漏报率判分）；E2E 覆盖首页入口（十个游戏统一卡片）、清单展示与筛选、可玩入口、三个小游戏与各选题游戏的完整或关键流程（含 B1 误触急刹、漏报、反向灯、限时兜底、320px 触摸目标）、训练模块仍为三个，以及清单页在手机/平板/PC 下不横向溢出。

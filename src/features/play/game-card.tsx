@@ -32,6 +32,9 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'diff') {
     return <span className={styles.numberArt} aria-hidden="true"><span>★</span><span>☆</span><span>★</span><span>☆</span></span>;
   }
+  if (art === 'traffic') {
+    return <span className={styles.trafficArt} aria-hidden="true"><span data-lamp="red" /><span data-lamp="amber" /><span data-lamp="green" /></span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 

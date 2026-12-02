@@ -34,8 +34,8 @@ test('清单中的可玩入口能进入对应小游戏', async ({ page }) => {
   await page.goto('/child/play/games');
   const playable = page.getByRole('region', { name: '现在就能玩' });
   const links = playable.getByRole('link');
-  await expect(links).toHaveCount(9);
-  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特', '数字划消·找 8', '形近字划消', '找不同·像素侦探']) {
+  await expect(links).toHaveCount(10);
+  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特', '数字划消·找 8', '形近字划消', '找不同·像素侦探', '红绿灯·反应刹车']) {
     await expect(links.filter({ hasText: title })).toHaveCount(1);
   }
   await expect(playable.getByRole('link', { name: /冰块舒尔特/ })).toHaveAttribute('href', '/child/play/a1');

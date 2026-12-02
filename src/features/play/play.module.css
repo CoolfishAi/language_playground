@@ -38,6 +38,11 @@
 .fadeArtTile[data-fade="full"] { border-color: var(--color-border); color: var(--color-text); }
 .fadeArtTile[data-fade="half"] { opacity: .55; color: var(--color-text-muted); }
 .fadeArtTile[data-fade="gone"] { opacity: .3; color: var(--color-muted); }
+.trafficArt { display: flex; flex-direction: row; align-items: center; gap: 10px; padding: 10px 16px; border: 3px solid #45515c; border-radius: 999px; background: #26323d; }
+.trafficArt > span { width: 26px; height: 26px; border-radius: 50%; }
+.trafficArt [data-lamp="red"] { background: var(--color-error); }
+.trafficArt [data-lamp="amber"] { background: var(--color-warning); }
+.trafficArt [data-lamp="green"] { background: var(--color-success); }
 
 .note { margin: 24px 0 0; padding: 16px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.6; }
 
