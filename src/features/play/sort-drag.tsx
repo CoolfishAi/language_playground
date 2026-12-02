@@ -55,19 +55,25 @@ export function SortDragBoard({ items, bins, selectedId, onSelect, onDrop, disab
     return null;
   }, []);
 
+  const bounce = useCallback((itemId: string): void => {
+    setBounceId(itemId);
+    if (bounceTimer.current !== null) window.clearTimeout(bounceTimer.current);
+    bounceTimer.current = window.setTimeout(() => setBounceId(null), 520);
+  }, []);
+
+  const place = useCallback((itemId: string, binId: string): void => {
+    const accepted = onDrop(itemId, binId);
+    if (!accepted) bounce(itemId);
+  }, [bounce, onDrop]);
+
   const finishAt = useCallback((x: number, y: number, itemId: string): void => {
     const binId = binAt(x, y);
     dragRef.current = null;
     setDrag(null);
     setOverBin(null);
     if (!binId) { onSelect(itemId); return; }
-    const accepted = onDrop(itemId, binId);
-    if (!accepted) {
-      setBounceId(itemId);
-      if (bounceTimer.current !== null) window.clearTimeout(bounceTimer.current);
-      bounceTimer.current = window.setTimeout(() => setBounceId(null), 520);
-    }
-  }, [binAt, onDrop, onSelect]);
+    place(itemId, binId);
+  }, [binAt, onSelect, place]);
 
   const startDrag = (event: ReactPointerEvent<HTMLButtonElement>, itemId: string): void => {
     if (disabled) return;
@@ -115,7 +121,7 @@ export function SortDragBoard({ items, bins, selectedId, onSelect, onDrop, disab
         data-over={overBin === bin.id || undefined}
         aria-label={`放进${bin.label}`}
         disabled={disabled}
-        onClick={() => { if (selectedId) onDrop(selectedId, bin.id); }}
+        onClick={() => { if (selectedId) place(selectedId, bin.id); }}
       >
         <span className={styles.binLabel}>{bin.label}</span>
         {bin.sublabel && <span className={styles.binSub}>{bin.sublabel}</span>}
@@ -137,7 +143,7 @@ export function SortDragBoard({ items, bins, selectedId, onSelect, onDrop, disab
         onPointerMove={moveDrag}
         onPointerUp={endDrag}
         onPointerCancel={cancelDrag}
-        onClick={() => onSelect(selectedId === item.id ? null : item.id)}
+        onClick={() => onSelect(item.id)}
       >
         {item.content}
       </button>)}

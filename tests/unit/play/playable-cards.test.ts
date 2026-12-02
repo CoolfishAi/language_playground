@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus', 'lotusBack', 'puzzle', 'maze', 'numberMaze', 'tree', 'ear', 'word', 'sound', 'rhythm', 'colorWord', 'flash', 'nback'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus', 'lotusBack', 'puzzle', 'maze', 'numberMaze', 'tree', 'ear', 'word', 'sound', 'rhythm', 'colorWord', 'wordColor', 'sortTask', 'backpack', 'sequence', 'flash', 'nback'];
 
-  it('注册三个小游戏与二十五个已接入选题，共二十八张卡', () => {
-    expect(playableGameCards).toHaveLength(28);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'd1', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4']);
+  it('注册三个小游戏与二十九个已接入选题，共三十二张卡', () => {
+    expect(playableGameCards).toHaveLength(32);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'd1', 'd2', 'd3', 'd4', 'd5', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -57,6 +57,10 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(focusGameRoutes).toHaveProperty('C4');
     expect(focusGameRoutes).toHaveProperty('C5');
     expect(focusGameRoutes).toHaveProperty('D1');
+    expect(focusGameRoutes).toHaveProperty('D2');
+    expect(focusGameRoutes).toHaveProperty('D3');
+    expect(focusGameRoutes).toHaveProperty('D4');
+    expect(focusGameRoutes).toHaveProperty('D5');
     expect(focusGameRoutes).toHaveProperty('E1');
     expect(focusGameRoutes).toHaveProperty('E2');
     expect(focusGameRoutes).toHaveProperty('E3');
@@ -102,6 +106,14 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(c5Nback).toMatchObject({ title: '双流小侦探·n-back', focus: '工作记忆刷新', minutes: '90 秒' });
     const stroop = playableGameCards.find(card => card.id === 'd1');
     expect(stroop).toMatchObject({ title: '色词大作战·Stroop', focus: '抑制控制', minutes: '60 秒' });
+    const reverseStroop = playableGameCards.find(card => card.id === 'd2');
+    expect(reverseStroop).toMatchObject({ title: '反转 Stroop·读字', focus: '认知灵活性', minutes: '60 秒' });
+    const taskSwitch = playableGameCards.find(card => card.id === 'd3');
+    expect(taskSwitch).toMatchObject({ title: '颜色 / 形状裁判', focus: '认知灵活性', minutes: '60-90 秒' });
+    const classify = playableGameCards.find(card => card.id === 'd4');
+    expect(classify).toMatchObject({ title: '整理书包·多维分类', focus: '执行功能', minutes: '90 秒' });
+    const sequence = playableGameCards.find(card => card.id === 'd5');
+    expect(sequence).toMatchObject({ title: '找规律·数字接龙', focus: '选择性注意', minutes: '60 秒' });
     const auditoryCount = playableGameCards.find(card => card.id === 'e1');
     expect(auditoryCount).toMatchObject({ title: '听数报数·数字捕获', focus: '听觉注意', minutes: '60 秒' });
     const ruleReversal = playableGameCards.find(card => card.id === 'e2');
