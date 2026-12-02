@@ -1,0 +1,76 @@
+.shell { display: grid; gap: 20px; padding-block: 20px 48px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { color: #6b5a1d; font-size: 14px; font-weight: 700; }
+.eyebrow { margin: 0; color: #8a6a12; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
+.intro, .result, .playing { display: grid; gap: 18px; }
+.intro h1, .result h1 { margin: 0; color: #4a3615; font-size: clamp(28px, 7vw, 42px); line-height: 1.2; }
+.lead { max-width: 62ch; margin: 0; color: #5d4a22; font-size: 16px; line-height: 1.7; }
+.previewCard { display: flex; align-items: center; gap: 16px; padding: 14px 16px; border-radius: 22px; background: linear-gradient(135deg, #fff7db, #ffeab5); }
+.previewCard > div { flex: none; }
+.previewCard > div:last-child { flex: 1 1 0; min-width: 0; }
+.previewCard strong { display: block; color: #4a3615; font-size: 18px; }
+.previewCard p { margin: 4px 0 0; color: #6b552a; font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.drumArt { position: relative; width: 110px; height: 110px; flex: none; }
+.drumBody { position: absolute; left: 16%; top: 42%; width: 68%; height: 44%; border-radius: 50%; background: radial-gradient(circle at 40% 30%, #ffb55c, #e36b2d 62%, #b8481e); box-shadow: 0 7px 0 #8f3a1a, 0 10px 16px rgba(93, 53, 17, .25); }
+.drumBody::after { content: ''; position: absolute; inset: 12% 20%; border-radius: 50%; border: 2px dashed rgba(255, 255, 255, .55); }
+.drumStick { position: absolute; right: 2%; top: 12%; width: 12%; height: 58%; border-radius: 999px; background: linear-gradient(90deg, #d9a56b, #8a5a2d); transform: rotate(-22deg); transform-origin: 50% 90%; }
+.drumStick::after { content: ''; position: absolute; bottom: -8%; left: -22%; width: 145%; height: 22%; border-radius: 50%; background: #f6dfb5; box-shadow: 0 2px 0 #c9a370; }
+.drumRing { position: absolute; left: 8%; bottom: 4%; width: 84%; height: 18%; border-radius: 50%; border: 3px solid #e4b45a; opacity: .65; }
+.drumWave { position: absolute; top: 30%; width: 14%; height: 18%; border-radius: 50%; background: #ffd889; opacity: 0; }
+.drumWave:nth-of-type(1) { left: -6%; }
+.drumWave:nth-of-type(2) { right: -6%; }
+.drumWave:nth-of-type(3) { left: 44%; top: 4%; }
+.drumArt[data-pulse]:not([data-pulse="0"]) .drumWave { animation: drumWave .55s ease-out; }
+.drumArt[data-pulse]:not([data-pulse="0"]) .drumBody { animation: drumHit .2s ease-out; }
+@keyframes drumHit { 50% { transform: translateY(4px) scaleX(1.04); } }
+@keyframes drumWave { 0% { opacity: .9; transform: scale(.7); } 100% { opacity: 0; transform: scale(1.5); } }
+.levelRow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.level { display: grid; place-items: center; gap: 2px; min-height: 72px; padding: 8px; border: 2px solid transparent; border-radius: 16px; background: #fff5d8; color: #6b4d1a; cursor: pointer; touch-action: manipulation; }
+.level strong { font-size: clamp(16px, 5vw, 20px); line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.level strong small { font-size: 12px; margin-left: 1px; }
+.level span { color: #8a6c35; font-size: 12px; }
+.level[data-selected] { border-color: #e0aa44; background: #ffe8ad; box-shadow: 0 6px 16px rgba(120, 82, 22, .15); }
+.rules { display: grid; gap: 10px; margin: 0; padding: 16px 18px 16px 36px; border-radius: 18px; background: #fff9e6; color: #5d4a22; font-size: 15px; line-height: 1.65; }
+.celebration, .status { margin: 0; color: #7a5a12; font-size: 15px; font-weight: 700; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.playing { padding: 18px; border-radius: 26px; background: #fffbf0; box-shadow: 0 12px 30px rgba(120, 84, 26, .14); }
+.stageHead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 10px; }
+.stageHead h2 { margin: 4px 0 0; color: #4a3615; font-size: clamp(20px, 5vw, 26px); }
+.timer { margin: 0; padding: 6px 12px; border-radius: 999px; background: #ffeec2; color: #6b4d1a; font-size: 14px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pulseStage { display: grid; place-items: center; gap: 10px; padding-block: 12px; }
+.pulseStage .drumArt { width: min(46vw, 180px); height: min(46vw, 180px); }
+.pulseStage[data-listening] .drumBody { animation: listenGlow 1.2s ease-in-out infinite alternate; }
+@keyframes listenGlow { from { box-shadow: 0 7px 0 #8f3a1a, 0 0 0 0 rgba(227, 168, 79, 0), 0 10px 16px rgba(93, 53, 17, .25); } to { box-shadow: 0 7px 0 #8f3a1a, 0 0 0 14px rgba(227, 168, 79, .13), 0 10px 16px rgba(93, 53, 17, .25); } }
+.pulseHint { margin: 0; color: #7a5a12; font-size: 16px; font-weight: 700; }
+.tapRow { display: grid; gap: 10px; }
+.tapButton { display: grid; place-items: center; gap: 2px; min-height: 116px; padding: 18px; border: 3px solid #e6b85c; border-radius: 26px; background: radial-gradient(circle at 50% 20%, #fff6dd, #ffe19a); color: #4a3615; cursor: pointer; touch-action: manipulation; user-select: none; }
+.tapButton strong { font-size: clamp(26px, 8vw, 38px); line-height: 1.1; }
+.tapButton span { color: #7a5a12; font-size: 14px; font-weight: 700; }
+.tapButton:active { transform: translateY(3px) scale(.99); }
+.tapButton:disabled { opacity: .55; cursor: default; }
+.tapButton:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
+.tapGuide { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; color: #8a6c35; font-size: 13px; }
+.feedback { margin: 0; padding: 10px 14px; border-radius: 14px; background: #fff4d6; color: #6b4d1a; font-size: 15px; font-weight: 700; }
+
+.result { padding: 22px; border-radius: 24px; background: #fffbf0; box-shadow: 0 12px 30px rgba(120, 84, 26, .1); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 0; }
+.stats div { padding: 12px 14px; border-radius: 16px; background: #fff2cd; }
+.stats dt { color: #8a6c35; font-size: 13px; }
+.stats dd { margin: 4px 0 0; color: #4a3615; font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.note { margin: 0; color: #8a6c35; font-size: 13px; line-height: 1.6; }
+
+@media (max-width: 380px) {
+  .level { min-height: 64px; }
+  .level strong { font-size: 18px; }
+  .playing { padding: 12px; }
+  .previewCard { align-items: flex-start; }
+  .tapButton { min-height: 100px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pulseStage[data-listening] .drumBody,
+  .drumArt[data-pulse]:not([data-pulse="0"]) .drumWave,
+  .drumArt[data-pulse]:not([data-pulse="0"]) .drumBody { animation: none; }
+  .tapButton:active { transform: none; }
+}

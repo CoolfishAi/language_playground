@@ -1,0 +1,68 @@
+.shell { display: grid; gap: 20px; padding-block: 20px 48px; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { color: #2b5f86; font-size: 14px; font-weight: 700; }
+.eyebrow { margin: 0; color: #2d6b95; font-size: 14px; font-weight: 700; letter-spacing: .04em; }
+.intro, .result, .playing { display: grid; gap: 18px; }
+.intro h1, .result h1 { margin: 0; color: #173a51; font-size: clamp(28px, 7vw, 42px); line-height: 1.2; }
+.lead { max-width: 62ch; margin: 0; color: #31566e; font-size: 16px; line-height: 1.7; }
+.rulePreview { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 22px; background: linear-gradient(135deg, #eaf6ff, #d9efff); }
+.rulePreview > div { flex: 1; min-width: 110px; padding: 10px 12px; border-radius: 16px; background: #fff; }
+.rulePreview span { display: block; color: #5d7d91; font-size: 12px; font-weight: 700; }
+.rulePreview strong { display: block; margin: 2px 0; color: #173a51; font-size: 22px; }
+.rulePreview small { color: #2d6b95; font-size: 13px; font-weight: 700; }
+.waveBadge { display: inline-flex; align-items: center; gap: 3px; padding: 8px 10px; border-radius: 999px; background: #173a51; color: #dff2ff; }
+.waveBadge span { font-size: 16px; line-height: 1; }
+.waveBadge i { display: block; width: 3px; height: 12px; border-radius: 999px; background: #a9defb; animation: wave 1.1s ease-in-out infinite; }
+.waveBadge i:nth-child(4) { animation-delay: .12s; }
+.waveBadge i:nth-child(5) { animation-delay: .24s; }
+@keyframes wave { 0%, 100% { transform: scaleY(.45); opacity: .55; } 50% { transform: scaleY(1.2); opacity: 1; } }
+.levelRow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.level { display: grid; place-items: center; gap: 2px; min-height: 72px; padding: 8px; border: 2px solid transparent; border-radius: 16px; background: #eef8ff; color: #234a63; cursor: pointer; touch-action: manipulation; }
+.level strong { font-size: 19px; line-height: 1; font-variant-numeric: tabular-nums; }
+.level span { color: #5d7d91; font-size: 12px; }
+.level[data-selected] { border-color: #3b8dbd; background: #d9efff; box-shadow: 0 6px 16px rgba(42, 109, 148, .14); }
+.rules { display: grid; gap: 10px; margin: 0; padding: 16px 18px 16px 36px; border-radius: 18px; background: #eef8ff; color: #31566e; font-size: 15px; line-height: 1.65; }
+.celebration, .status { margin: 0; color: #7a5a12; font-size: 15px; font-weight: 700; }
+.status { color: #2d6b95; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.playing { position: relative; padding: 18px; border-radius: 26px; background: #f3fbff; box-shadow: 0 12px 30px rgba(34, 88, 119, .12); }
+.ruleBanner { padding: 12px 16px; border-radius: 16px; background: #dff2ff; color: #173a51; font-size: clamp(16px, 4vw, 20px); font-weight: 800; text-align: center; transition: background .25s ease, color .25s ease; }
+.ruleBanner[data-reversed] { background: #ffe3d1; color: #7c3414; }
+.ruleBanner[data-flash] { animation: bannerFlash .5s ease; }
+@keyframes bannerFlash { 0% { transform: scale(.96); } 60% { transform: scale(1.02); } 100% { transform: scale(1); } }
+.wordStage { display: grid; justify-items: center; gap: 10px; padding: 18px 8px 8px; }
+.wordStage .waveBadge { padding: 14px 18px; }
+.wordStage .waveBadge span { font-size: 34px; }
+.wordStage .waveBadge i { width: 5px; height: 26px; }
+.ruleHint { margin: 0; color: #5d7d91; font-size: 14px; font-weight: 700; }
+.callButtons { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.callButton { display: grid; place-items: center; gap: 2px; min-height: 96px; padding: 10px; border: 3px solid #9fd3ee; border-radius: 22px; background: #fff; color: #173a51; cursor: pointer; touch-action: manipulation; }
+.callButton span { font-size: 32px; line-height: 1; }
+.callButton strong { font-size: 18px; }
+.callButton[data-pressed] { border-color: #2d6b95; background: #dff2ff; transform: translateY(2px); }
+.callButton[data-side="left"] { box-shadow: inset -5px 0 0 rgba(59, 141, 189, .12); }
+.callButton[data-side="right"] { box-shadow: inset 5px 0 0 rgba(59, 141, 189, .12); }
+.callButton:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+.progressText { margin: 0; color: #5d7d91; font-size: 14px; text-align: center; font-variant-numeric: tabular-nums; }
+.progressTrack { height: 10px; border-radius: 999px; background: #d9efff; overflow: hidden; }
+.progressTrack span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #7fc8ec, #2d8dbb); transition: width .2s linear; }
+
+.result { padding: 22px; border-radius: 24px; background: #f3fbff; box-shadow: 0 12px 30px rgba(34, 88, 119, .1); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 10px; margin: 0; }
+.stats div { padding: 12px 14px; border-radius: 16px; background: #e6f6ff; }
+.stats dt { color: #5d7d91; font-size: 13px; }
+.stats dd { margin: 4px 0 0; color: #173a51; font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.note { margin: 0; color: #5d7d91; font-size: 13px; line-height: 1.6; }
+
+@media (max-width: 380px) {
+  .level { min-height: 64px; }
+  .level strong { font-size: 17px; }
+  .callButton { min-height: 88px; }
+  .playing { padding: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .waveBadge i, .ruleBanner[data-flash] { animation: none; }
+  .progressTrack span, .ruleBanner { transition: none; }
+}

@@ -59,6 +59,63 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
       <span data-lotus="lit" /><span /><span data-lotus="lit" /><span />
     </span>;
   }
+  if (art === 'lotusBack') {
+    return <span className={styles.lotusArt} aria-hidden="true">
+      <span data-lotus="lit" /><span /><span data-lotus="lit" /><span />
+    </span>;
+  }
+  if (art === 'puzzle') {
+    return <span className={styles.puzzleArt} aria-hidden="true">
+      <span data-piece="sky" /><span data-piece="sun" /><span data-piece="grass" /><span data-piece="bud" />
+    </span>;
+  }
+  if (art === 'maze') {
+    return <span className={styles.mazeArt} aria-hidden="true"><span className={styles.mazeMaze} /><span className={styles.mazeGem}>◆</span></span>;
+  }
+  if (art === 'numberMaze') {
+    return <span className={styles.numberMazeArt} aria-hidden="true">
+      <span>1</span><span>2</span><span>3</span><span>4</span><span>★</span><span>6</span>
+    </span>;
+  }
+  if (art === 'tree') {
+    return <span className={styles.treeArt} aria-hidden="true"><span className={styles.treeCrown} /><span className={styles.treeTrunk} /><span className={styles.treePot} /></span>;
+  }
+  if (art === 'ear') {
+    return <span className={styles.earArt} aria-hidden="true"><span className={styles.earGlyph}>👂</span><span className={styles.earCount}>3</span><span className={styles.earWave} /><span className={styles.earWave} /></span>;
+  }
+  if (art === 'word') {
+    return <span className={styles.wordArt} aria-hidden="true"><span data-side="left">🐰 左</span><span data-side="right">🍎 右</span></span>;
+  }
+  if (art === 'sound') {
+    return <span className={styles.soundArt} aria-hidden="true"><span className={styles.soundRing} /><span className={styles.soundDot} /><span data-dir="front">前</span><span data-dir="right">右</span><span data-dir="back">后</span><span data-dir="left">左</span></span>;
+  }
+  if (art === 'rhythm') {
+    return <span className={styles.rhythmArt} aria-hidden="true"><span /><span /><span /><span /><i /></span>;
+  }
+  if (art === 'colorWord') {
+    return <span className={styles.colorWordArt} aria-hidden="true"><span className={styles.colorWordText}>蓝</span><span className={styles.colorWordDots}><i data-dot="red" /><i data-dot="yellow" /><i data-dot="blue" /></span></span>;
+  }
+  if (art === 'wordColor') {
+    return <span className={styles.colorWordArt} aria-hidden="true"><span className={styles.wordColorText}>黄</span><span className={styles.colorWordDots}><i data-dot="green" /><i data-dot="purple" /><i data-dot="yellow" /><i data-dot="blue" /></span></span>;
+  }
+  if (art === 'sortTask') {
+    return <span className={styles.sortArt} aria-hidden="true"><span className={styles.sortItem}>◆</span><span className={styles.sortBins}><i>圆</i><i>星</i></span></span>;
+  }
+  if (art === 'backpack') {
+    return <span className={styles.backpackArt} aria-hidden="true"><span className={styles.backpackBag}>🎒</span><span className={styles.backpackBits}><i>📘</i><i>✏️</i></span></span>;
+  }
+  if (art === 'sequence') {
+    return <span className={styles.sequenceArt} aria-hidden="true"><i>2</i><i>4</i><i>6</i><i data-unknown="true">?</i></span>;
+  }
+  if (art === 'flash') {
+    return <span className={styles.flashArt} aria-hidden="true"><span>1</span><span>2</span><span data-gone="true">·</span><span data-gone="true">·</span><span>5</span><span>6</span></span>;
+  }
+  if (art === 'nback') {
+    return <span className={styles.nbackArt} aria-hidden="true">
+      <span className={styles.nbackGrid}><i /><i data-lit="true" /><i /><i /><i /><i /><i /><i /><i /></span>
+      <span className={styles.nbackLetter}>A</span>
+    </span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 

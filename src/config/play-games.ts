@@ -67,7 +67,7 @@ export function isPlayGameId(value: string): value is PlayGameId {
 }
 
 /** 统一游戏卡片的封面图案类型：三个小游戏沿用各自道具，选题游戏按玩法取名。 */
-export type PlayCardArt = 'schulte' | 'find' | 'memory' | 'ice' | 'reverse' | 'afterimage' | 'stroke' | 'hanzi' | 'diff' | 'traffic' | 'brake' | 'firefly' | 'classroom' | 'ball' | 'matrix' | 'lotus';
+export type PlayCardArt = 'schulte' | 'find' | 'memory' | 'ice' | 'reverse' | 'afterimage' | 'stroke' | 'hanzi' | 'diff' | 'traffic' | 'brake' | 'firefly' | 'classroom' | 'ball' | 'matrix' | 'lotus' | 'lotusBack' | 'puzzle' | 'maze' | 'numberMaze' | 'tree' | 'ear' | 'word' | 'sound' | 'rhythm' | 'colorWord' | 'wordColor' | 'sortTask' | 'backpack' | 'sequence' | 'flash' | 'nback';
 
 /** 已完成游戏的统一卡片描述：玩一玩首页与清单页的「现在就能玩」共用同一份注册表。 */
 export interface PlayableGameCard {
@@ -96,6 +96,16 @@ const playableFocusCardMeta: Record<string, { id: string; color: string; art: Pl
   B5: { id: 'b5', color: 'var(--color-yellow-light)', art: 'ball' },
   C1: { id: 'c1', color: 'var(--color-primary-light)', art: 'matrix' },
   C2: { id: 'c2', color: 'var(--color-secondary-light)', art: 'lotus' },
+  C3: { id: 'c3', color: 'var(--color-primary-light)', art: 'lotusBack' },
+  D1: { id: 'd1', color: 'var(--color-yellow-light)', art: 'colorWord' },
+  E1: { id: 'e1', color: 'var(--color-yellow-light)', art: 'ear' },
+  E2: { id: 'e2', color: 'var(--color-secondary-light)', art: 'word' },
+  E3: { id: 'e3', color: 'var(--color-secondary-light)', art: 'sound' },
+  E4: { id: 'e4', color: 'var(--color-yellow-light)', art: 'rhythm' },
+  F1: { id: 'f1', color: 'var(--color-secondary-light)', art: 'puzzle' },
+  F2: { id: 'f2', color: 'var(--color-yellow-light)', art: 'maze' },
+  F3: { id: 'f3', color: 'var(--color-primary-light)', art: 'numberMaze' },
+  F4: { id: 'f4', color: 'var(--color-secondary-light)', art: 'tree' },
 };
 
 const playableFocusGameCards: PlayableGameCard[] = Object.entries(focusGameRoutes)

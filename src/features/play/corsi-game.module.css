@@ -17,6 +17,7 @@
 .boardCard { margin: 16px auto 0; max-width: 680px; padding: 20px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
 .boardHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .boardHead h2 { margin: 4px 0 0; font-size: 20px; }
+.reverseHint { margin: 0; padding: 8px 14px; border: 2px solid var(--color-focus); border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; font-weight: 700; color: var(--color-focus); white-space: nowrap; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 12px; width: 100%; }
 .actions > * { flex: 1 1 160px; }

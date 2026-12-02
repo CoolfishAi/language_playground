@@ -3,11 +3,11 @@ import { focusGameRoutes } from '@/config/focus-game-catalog';
 import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-games';
 
 describe('已完成游戏统一卡片注册表', () => {
-  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus'];
+  const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus', 'lotusBack', 'puzzle', 'maze', 'numberMaze', 'tree', 'ear', 'word', 'sound', 'rhythm', 'colorWord', 'flash', 'nback'];
 
-  it('注册三个小游戏与十三个已接入选题，共十六张卡', () => {
-    expect(playableGameCards).toHaveLength(16);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2']);
+  it('注册三个小游戏与二十三个已接入选题，共二十六张卡', () => {
+    expect(playableGameCards).toHaveLength(26);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'd1', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -53,6 +53,16 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(focusGameRoutes).toHaveProperty('B5');
     expect(focusGameRoutes).toHaveProperty('C1');
     expect(focusGameRoutes).toHaveProperty('C2');
+    expect(focusGameRoutes).toHaveProperty('C3');
+    expect(focusGameRoutes).toHaveProperty('D1');
+    expect(focusGameRoutes).toHaveProperty('E1');
+    expect(focusGameRoutes).toHaveProperty('E2');
+    expect(focusGameRoutes).toHaveProperty('E3');
+    expect(focusGameRoutes).toHaveProperty('E4');
+    expect(focusGameRoutes).toHaveProperty('F1');
+    expect(focusGameRoutes).toHaveProperty('F2');
+    expect(focusGameRoutes).toHaveProperty('F3');
+    expect(focusGameRoutes).toHaveProperty('F4');
   });
 
   it('选题卡片信息来自清单原文', () => {
@@ -82,5 +92,25 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(matrix).toMatchObject({ title: '格子亮了·记忆矩阵', focus: '工作记忆', minutes: '60 秒' });
     const lotus = playableGameCards.find(card => card.id === 'c2');
     expect(lotus).toMatchObject({ title: '荷叶序列·青蛙跳', focus: '工作记忆', minutes: '60-90 秒' });
+    const c3Reverse = playableGameCards.find(card => card.id === 'c3');
+    expect(c3Reverse).toMatchObject({ title: '倒着跳·逆序复现', focus: '工作记忆', minutes: '60 秒' });
+    const stroop = playableGameCards.find(card => card.id === 'd1');
+    expect(stroop).toMatchObject({ title: '色词大作战·Stroop', focus: '抑制控制', minutes: '60 秒' });
+    const auditoryCount = playableGameCards.find(card => card.id === 'e1');
+    expect(auditoryCount).toMatchObject({ title: '听数报数·数字捕获', focus: '听觉注意', minutes: '60 秒' });
+    const ruleReversal = playableGameCards.find(card => card.id === 'e2');
+    expect(ruleReversal).toMatchObject({ title: '听词做动作·规则反转', focus: '听觉注意', minutes: '60 秒' });
+    const soundLocalization = playableGameCards.find(card => card.id === 'e3');
+    expect(soundLocalization).toMatchObject({ title: '声音在哪里·听声辨位', focus: '听觉空间注意', minutes: '45 秒' });
+    const rhythm = playableGameCards.find(card => card.id === 'e4');
+    expect(rhythm).toMatchObject({ title: '节奏模仿·拍手复刻', focus: '时间知觉', minutes: '45-60 秒' });
+    const puzzle = playableGameCards.find(card => card.id === 'f1');
+    expect(puzzle).toMatchObject({ title: '限时拼图·碎片复原', focus: '视空加工', minutes: '120 秒' });
+    const treasure = playableGameCards.find(card => card.id === 'f2');
+    expect(treasure).toMatchObject({ title: '迷宫寻宝', focus: '计划性', minutes: '90 秒' });
+    const numberMaze = playableGameCards.find(card => card.id === 'f3');
+    expect(numberMaze).toMatchObject({ title: '数字迷宫·按序通路', focus: '计划性', minutes: '90 秒' });
+    const tree = playableGameCards.find(card => card.id === 'f4');
+    expect(tree).toMatchObject({ title: '专注小树·番茄钟', focus: '专注习惯', minutes: '25 分钟' });
   });
 });

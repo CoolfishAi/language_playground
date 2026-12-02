@@ -22,6 +22,16 @@ for (const width of [320, 375, 768, 1440]) {
       '/child/play/b5': 'play-b5',
       '/child/play/c1': 'play-c1',
       '/child/play/c2': 'play-c2',
+      '/child/play/c3': 'play-c3',
+      '/child/play/d1': 'play-d1',
+      '/child/play/e1': 'play-e1',
+      '/child/play/e2': 'play-e2',
+      '/child/play/e3': 'play-e3',
+      '/child/play/e4': 'play-e4',
+      '/child/play/f1': 'play-f1',
+      '/child/play/f2': 'play-f2',
+      '/child/play/f3': 'play-f3',
+      '/child/play/f4': 'play-f4',
       '/child/play/schulte': 'play-schulte',
       '/child/play/find': 'play-find',
       '/child/play/memory': 'play-memory',
@@ -42,6 +52,42 @@ for (const width of [320, 375, 768, 1440]) {
     expect(box!.width).toBeGreaterThanOrEqual(48);
   });
 }
+
+test('F1–F4 在 320px 仍保持 48px 触摸目标', async ({ page }) => {
+  test.setTimeout(90_000);
+  await page.setViewportSize({ width: 320, height: 800 });
+
+  await page.goto('/child/play/f1?level=0&pieces=6&limit=30&preview=0');
+  await page.getByRole('button', { name: '开始拼图' }).click();
+  for (const box of await page.locator('[data-slot-index]').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()))) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+  for (const box of await page.getByRole('list', { name: '待拼碎片' }).locator('button').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()))) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+
+  await page.goto('/child/play/f2?level=0&size=8&treasures=3&seed=20261202&limit=30');
+  await page.getByRole('button', { name: '出发寻宝' }).click();
+  for (const box of await page.locator('[data-maze-cell]').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()))) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+
+  await page.goto('/child/play/f3?level=0&size=7&numbers=10&seed=20261202&limit=30');
+  await page.getByRole('button', { name: '按顺序出发' }).click();
+  for (const box of await page.getByRole('group', { name: /数字迷宫/ }).locator('[data-maze-cell]').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()))) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+
+  await page.goto('/child/play/f4?notify=0');
+  for (const box of await page.getByRole('group', { name: '选择专注时长' }).getByRole('button').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect()))) {
+    expect(box.width).toBeGreaterThanOrEqual(48);
+    expect(box.height).toBeGreaterThanOrEqual(48);
+  }
+});
 
 test('数字小侦探 5×5 在 320px 仍保持 48px 触摸目标', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 800 });
