@@ -61,6 +61,11 @@
 .ballDot { position: absolute; left: 52px; top: 8px; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff, #ffb347 65%, #f28c28); }
 .ballPaddle { position: absolute; left: 30px; bottom: 10px; width: 60px; height: 12px; border-radius: 999px; background: var(--color-primary); }
 
+.matrixArt { display: grid; grid-template-columns: repeat(3, 18px); gap: 4px; }
+.matrixArt span { width: 18px; height: 18px; border: 1px solid var(--color-border-subtle); border-radius: 4px; background: var(--color-surface); }
+.matrixArt span[data-lit="true"] { background: var(--color-warning); border-color: var(--color-warning); }
+
+
 .note { margin: 24px 0 0; padding: 16px; border-radius: var(--radius-button); background: var(--color-primary-light); font-size: 16px; line-height: 1.6; }
 
 .catalogEntry { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-top: 24px; padding: 24px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }

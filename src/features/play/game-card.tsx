@@ -47,6 +47,13 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'ball') {
     return <span className={styles.ballArt} aria-hidden="true"><span className={styles.ballDot} /><span className={styles.ballPaddle} /></span>;
   }
+  if (art === 'matrix') {
+    return <span className={styles.matrixArt} aria-hidden="true">
+      <span /><span data-lit="true" /><span />
+      <span data-lit="true" /><span /><span />
+      <span /><span /><span data-lit="true" />
+    </span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 
