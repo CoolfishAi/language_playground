@@ -17,6 +17,7 @@ export const focusGameRoutes: Record<string, string> = {
   B2: '/child/play/b2',
   B3: '/child/play/b3',
   B4: '/child/play/b4',
+  B5: '/child/play/b5',
 };
 
 export { focusGameGroups };

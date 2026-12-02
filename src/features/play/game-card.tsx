@@ -44,6 +44,9 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
   if (art === 'classroom') {
     return <span className={styles.classroomArt} aria-hidden="true"><span className={styles.classroomTarget}>8</span><span className={styles.classroomNoise}>6</span><span className={styles.classroomNoise}>9</span><span className={styles.classroomNoise}>3</span></span>;
   }
+  if (art === 'ball') {
+    return <span className={styles.ballArt} aria-hidden="true"><span className={styles.ballDot} /><span className={styles.ballPaddle} /></span>;
+  }
   return <span className={styles.fadeArtRow} aria-hidden="true"><span className={styles.fadeArtTile} data-fade="full">1</span><span className={styles.fadeArtTile} data-fade="half">2</span><span className={styles.fadeArtTile} data-fade="gone">3</span></span>;
 }
 
