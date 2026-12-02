@@ -23,6 +23,8 @@ for (const width of [320, 375, 768, 1440]) {
       '/child/play/c1': 'play-c1',
       '/child/play/c2': 'play-c2',
       '/child/play/c3': 'play-c3',
+      '/child/play/c4': 'play-c4',
+      '/child/play/c5': 'play-c5',
       '/child/play/d1': 'play-d1',
       '/child/play/e1': 'play-e1',
       '/child/play/e2': 'play-e2',

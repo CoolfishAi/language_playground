@@ -97,6 +97,8 @@ const playableFocusCardMeta: Record<string, { id: string; color: string; art: Pl
   C1: { id: 'c1', color: 'var(--color-primary-light)', art: 'matrix' },
   C2: { id: 'c2', color: 'var(--color-secondary-light)', art: 'lotus' },
   C3: { id: 'c3', color: 'var(--color-primary-light)', art: 'lotusBack' },
+  C4: { id: 'c4', color: 'var(--color-yellow-light)', art: 'flash' },
+  C5: { id: 'c5', color: 'var(--color-secondary-light)', art: 'nback' },
   D1: { id: 'd1', color: 'var(--color-yellow-light)', art: 'colorWord' },
   E1: { id: 'e1', color: 'var(--color-yellow-light)', art: 'ear' },
   E2: { id: 'e2', color: 'var(--color-secondary-light)', art: 'word' },

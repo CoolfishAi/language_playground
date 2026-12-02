@@ -34,8 +34,8 @@ test('清单中的可玩入口能进入对应小游戏', async ({ page }) => {
   await page.goto('/child/play/games');
   const playable = page.getByRole('region', { name: '现在就能玩' });
   const links = playable.getByRole('link');
-  await expect(links).toHaveCount(26);
-  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特', '数字划消·找 8', '形近字划消', '找不同·像素侦探', '红绿灯·反应刹车', '急刹车·Stop-Signal', '萤火虫追踪', '嘈杂教室·找目标', '接住小球·视觉追踪', '格子亮了·记忆矩阵', '荷叶序列·青蛙跳', '倒着跳·逆序复现', '色词大作战·Stroop', '听数报数·数字捕获', '听词做动作·规则反转', '声音在哪里·听声辨位', '节奏模仿·拍手复刻', '限时拼图·碎片复原', '迷宫寻宝', '数字迷宫·按序通路', '专注小树·番茄钟']) {
+  await expect(links).toHaveCount(28);
+  for (const title of ['数字小侦探', '火眼金睛', '记忆翻翻乐', '冰块舒尔特', '倒序舒尔特', '残影舒尔特', '数字划消·找 8', '形近字划消', '找不同·像素侦探', '红绿灯·反应刹车', '急刹车·Stop-Signal', '萤火虫追踪', '嘈杂教室·找目标', '接住小球·视觉追踪', '格子亮了·记忆矩阵', '荷叶序列·青蛙跳', '倒着跳·逆序复现', '闪烁舒尔特·捕光', '双流小侦探·n-back', '色词大作战·Stroop', '听数报数·数字捕获', '听词做动作·规则反转', '声音在哪里·听声辨位', '节奏模仿·拍手复刻', '限时拼图·碎片复原', '迷宫寻宝', '数字迷宫·按序通路', '专注小树·番茄钟']) {
     await expect(links.filter({ hasText: title })).toHaveCount(1);
   }
   await expect(playable.getByRole('link', { name: /冰块舒尔特/ })).toHaveAttribute('href', '/child/play/a1');

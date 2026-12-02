@@ -5,9 +5,9 @@ import { playableGameCards, playGameIds, type PlayCardArt } from '@/config/play-
 describe('已完成游戏统一卡片注册表', () => {
   const artKinds: PlayCardArt[] = ['schulte', 'find', 'memory', 'ice', 'reverse', 'afterimage', 'stroke', 'hanzi', 'diff', 'traffic', 'brake', 'firefly', 'classroom', 'ball', 'matrix', 'lotus', 'lotusBack', 'puzzle', 'maze', 'numberMaze', 'tree', 'ear', 'word', 'sound', 'rhythm', 'colorWord', 'flash', 'nback'];
 
-  it('注册三个小游戏与二十三个已接入选题，共二十六张卡', () => {
-    expect(playableGameCards).toHaveLength(26);
-    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'd1', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4']);
+  it('注册三个小游戏与二十五个已接入选题，共二十八张卡', () => {
+    expect(playableGameCards).toHaveLength(28);
+    expect(playableGameCards.map(card => card.id)).toEqual(['schulte', 'find', 'memory', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6', 'b1', 'b2', 'b3', 'b4', 'b5', 'c1', 'c2', 'c3', 'c4', 'c5', 'd1', 'e1', 'e2', 'e3', 'e4', 'f1', 'f2', 'f3', 'f4']);
   });
 
   it('每张卡片的标题、玩法、训练重点、时长、配色与封面都非空', () => {
@@ -54,6 +54,8 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(focusGameRoutes).toHaveProperty('C1');
     expect(focusGameRoutes).toHaveProperty('C2');
     expect(focusGameRoutes).toHaveProperty('C3');
+    expect(focusGameRoutes).toHaveProperty('C4');
+    expect(focusGameRoutes).toHaveProperty('C5');
     expect(focusGameRoutes).toHaveProperty('D1');
     expect(focusGameRoutes).toHaveProperty('E1');
     expect(focusGameRoutes).toHaveProperty('E2');
@@ -94,6 +96,10 @@ describe('已完成游戏统一卡片注册表', () => {
     expect(lotus).toMatchObject({ title: '荷叶序列·青蛙跳', focus: '工作记忆', minutes: '60-90 秒' });
     const c3Reverse = playableGameCards.find(card => card.id === 'c3');
     expect(c3Reverse).toMatchObject({ title: '倒着跳·逆序复现', focus: '工作记忆', minutes: '60 秒' });
+    const c4Flash = playableGameCards.find(card => card.id === 'c4');
+    expect(c4Flash).toMatchObject({ title: '闪烁舒尔特·捕光', focus: '工作记忆', minutes: '90 秒' });
+    const c5Nback = playableGameCards.find(card => card.id === 'c5');
+    expect(c5Nback).toMatchObject({ title: '双流小侦探·n-back', focus: '工作记忆刷新', minutes: '90 秒' });
     const stroop = playableGameCards.find(card => card.id === 'd1');
     expect(stroop).toMatchObject({ title: '色词大作战·Stroop', focus: '抑制控制', minutes: '60 秒' });
     const auditoryCount = playableGameCards.find(card => card.id === 'e1');

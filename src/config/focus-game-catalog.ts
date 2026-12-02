@@ -21,6 +21,8 @@ export const focusGameRoutes: Record<string, string> = {
   C1: '/child/play/c1',
   C2: '/child/play/c2',
   C3: '/child/play/c3',
+  C4: '/child/play/c4',
+  C5: '/child/play/c5',
   D1: '/child/play/d1',
   E1: '/child/play/e1',
   E2: '/child/play/e2',
