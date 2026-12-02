@@ -135,7 +135,7 @@
 | A5 | 形近字划消 | `/child/play/a5` | `5092875` | lint/typecheck/unit/integration/E2E/build 全绿 | 字表为内置预校验静态数据；独立 CSS |
 | A6 | 找不同 · 像素侦探 | `/child/play/a6` | `574f06e` | lint/typecheck/unit/integration/E2E/build 全绿 | 差异为程序化矢量图形；独立 CSS |
 | B1 | 红绿灯 · 反应刹车 | `/child/play/b1` | `b882df7` | lint/typecheck/unit/integration/E2E/build 全绿（全量 448 通过/3 个无关基线失败） | 反向灯仅最高档或 `reverse=1`；独立 CSS |
-| B2 | 急刹车 · Stop-Signal | `/child/play/b2` | 待提交 | 待提交 | SSD−RT 符号按学术标准修正；独立 CSS |
+| B2 | 急刹车 · Stop-Signal | `/child/play/b2` | `10c06df` | lint/typecheck/unit/integration/E2E/build 全绿（全量 457 通过/3 个无关基线失败） | SSD−RT 符号按学术标准修正；独立 CSS |
 
 ## 记录与奖励
 
