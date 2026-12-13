@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { z } from 'zod';
+import { withPublicPath } from '@/lib/public-path';
 import rawCatalog from '../../../content/characters/catalog.json';
 
 const image = z.strictObject({ src: z.string().regex(/^\/assets\/(characters|demo)\/[A-Za-z0-9._-]+\.png$/), alt: z.string().min(1), width: z.number().int().positive(), height: z.number().int().positive() });
@@ -36,5 +37,5 @@ export function CharacterIllustration(props: CharacterIllustrationProps): React.
   case 'child-girl': artwork = characterCatalog.characters['child-girl'].poses[props.pose ?? 'portrait']; break;
   default: artwork = characterCatalog.characters[props.characterId].poses.portrait;
  }
- return <Image src={artwork.src} alt={decorative ? '' : artwork.alt} width={artwork.width} height={artwork.height} className={className} priority={priority} sizes="(max-width: 767px) 90vw, 440px" />;
+ return <Image src={withPublicPath(artwork.src)} alt={decorative ? '' : artwork.alt} width={artwork.width} height={artwork.height} className={className} priority={priority} sizes="(max-width: 767px) 90vw, 440px" />;
 }

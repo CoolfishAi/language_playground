@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { z } from 'zod';
+import { withPublicPath } from '@/lib/public-path';
 import rawLibrary from '../../../content/illustrations/library.json';
 
 export const illustrationIds = ['family-sister-reading', 'family-nini-blocks', 'family-father-pictures', 'family-grandmother-listening', 'family-grandfather-watering', 'ui-mascot', 'ui-welcome', 'ui-empty', 'ui-error', 'ui-celebration', 'ui-preparing'] as const;
@@ -21,5 +22,5 @@ export function AppIllustration({ illustrationId, decorative = false, className,
  illustrationId: IllustrationId; decorative?: boolean; className?: string; priority?: boolean;
 }): React.JSX.Element {
  const artwork = illustrationLibrary.images[illustrationId];
- return <Image src={artwork.src} width={artwork.width} height={artwork.height} alt={decorative ? '' : artwork.alt} className={className} priority={priority} sizes="(max-width: 767px) 90vw, 440px" />;
+ return <Image src={withPublicPath(artwork.src)} width={artwork.width} height={artwork.height} alt={decorative ? '' : artwork.alt} className={className} priority={priority} sizes="(max-width: 767px) 90vw, 440px" />;
 }

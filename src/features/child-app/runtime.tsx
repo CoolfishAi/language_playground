@@ -4,6 +4,7 @@ import Link from '@/components/navigation/link';
 import { getBrowserRepository, type AppRepository } from '@/lib/db';
 import { parsePublishedBundle, type PublishedBundle } from '@/lib/content/published-bundle';
 import { parseDemoBundle } from '@/lib/content/demo-bundle';
+import { mapBundleAssetPaths } from '@/lib/content/runtime-assets';
 
 interface AppRuntime {
   demo: boolean;
@@ -15,8 +16,8 @@ interface AppRuntime {
 }
 // 静态托管（GitHub Pages）部署在子路径时，内容包路径需要带 basePath 前缀。
 const publicBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
-const published: AppRuntime = { demo: false, designArtwork: true, contentUrl: `${publicBasePath}/content/published.json`, href: path => path, getRepository: () => getBrowserRepository(), parseBundle: parsePublishedBundle };
-const draftDemo: AppRuntime = { demo: true, designArtwork: true, contentUrl: `${publicBasePath}/content/demo.json`, href: path => `/demo${path}`, getRepository: () => getBrowserRepository('demo'), parseBundle: parseDemoBundle };
+const published: AppRuntime = { demo: false, designArtwork: true, contentUrl: `${publicBasePath}/content/published.json`, href: path => path, getRepository: () => getBrowserRepository(), parseBundle: input => mapBundleAssetPaths(parsePublishedBundle(input)) };
+const draftDemo: AppRuntime = { demo: true, designArtwork: true, contentUrl: `${publicBasePath}/content/demo.json`, href: path => `/demo${path}`, getRepository: () => getBrowserRepository('demo'), parseBundle: input => mapBundleAssetPaths(parseDemoBundle(input)) };
 const RuntimeContext = createContext<AppRuntime>(published);
 export function useAppRuntime(): AppRuntime { return useContext(RuntimeContext); }
 export function DemoRuntimeProvider({ children }: { children: ReactNode }): React.JSX.Element { return <RuntimeContext.Provider value={draftDemo}>{children}</RuntimeContext.Provider>; }
