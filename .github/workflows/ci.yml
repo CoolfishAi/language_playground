@@ -52,17 +52,17 @@ jobs:
           pnpm test --maxWorkers=2 --reporter=default --reporter=json --outputFile=output/ci/vitest.json
       - name: Production build
         run: pnpm build
-      - name: Package the tested build
+      - name: Package the tested static build
         run: |
           mkdir -p output/ci
           git rev-parse HEAD > output/ci/commit.txt
-          cp .next/BUILD_ID output/ci/build-id.txt
-          tar --exclude='.next/cache' -czf output/ci/production-build.tar.gz .next public/content
+          test -f out/index.html
+          tar -czf output/ci/static-site.tar.gz out
       - name: Share production build
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: production-build
-          path: output/ci/production-build.tar.gz
+          path: output/ci/static-site.tar.gz
           if-no-files-found: error
           retention-days: 1
           compression-level: 0
@@ -74,7 +74,6 @@ jobs:
           path: |
             output/ci/vitest.json
             output/ci/commit.txt
-            output/ci/build-id.txt
           if-no-files-found: warn
           retention-days: 3
 
@@ -114,7 +113,7 @@ jobs:
           name: production-build
           path: output/ci
       - name: Restore production build
-        run: tar -xzf output/ci/production-build.tar.gz
+        run: tar -xzf output/ci/static-site.tar.gz
       - name: Run browser tests
         run: pnpm test:e2e:ci --project=${{ matrix.browser }}
       - name: Save browser reports and evidence
