@@ -2,7 +2,7 @@
 import dynamic from 'next/dynamic';
 import { useEffect, useState } from 'react';
 import { ActionGroup, ActionLink, ChildButton, ResponsiveContainer } from '@/components/ui';
-import { playGames, playableGameCards, type PlayGameId } from '@/config/play-games';
+import { playGameCategories, playGames, playableGameCards, type PlayGameId } from '@/config/play-games';
 import { useAppRuntime } from '@/features/child-app/runtime';
 import { Rabbit } from '@/features/child-app/rabbit';
 import { formatDuration, type PlaySummary } from './logic';
@@ -29,16 +29,23 @@ export function PlayHub(): React.JSX.Element {
       <div className={styles.heroText}>
         <p className={styles.eyebrow}>不动嘴，也能练专注</p>
         <h1>玩一玩</h1>
-        <p>{playableGameCards.length} 个专注力小游戏，单局一两分钟到五分钟。不用答题，也不影响训练进度。</p>
+        <p>{playableGameCards.length} 个专注力小游戏，按训练本领分成 {playGameCategories.length} 栏，单局一两分钟到五分钟。不用答题，也不影响训练进度。</p>
       </div>
       {runtime.designArtwork && <div className={styles.heroArt} aria-hidden="true"><Rabbit /></div>}
     </section>
-    <section aria-labelledby="play-games-heading">
-      <h2 id="play-games-heading" className={styles.sectionTitle}>选一个小游戏</h2>
-      <div className={styles.cards}>
-        {playableGameCards.map(game => <PlayGameCardView key={game.id} game={game} />)}
+    <nav aria-label="游戏分类速览" className={styles.categoryNav}>
+      {playGameCategories.map(category => <a key={category.id} href={`#${category.id}`} className={styles.categoryNavLink}>{category.title}</a>)}
+    </nav>
+    {playGameCategories.map(category => <section key={category.id} id={category.id} data-play-category={category.id} aria-labelledby={`${category.id}-heading`} className={styles.categorySection}>
+      <div className={styles.categoryHead}>
+        <h2 id={`${category.id}-heading`} className={styles.categoryTitle}>{category.title}</h2>
+        <span className={styles.categoryCount}>{category.cards.length} 个小游戏</span>
       </div>
-    </section>
+      <p className={styles.categoryDesc}>{category.description}</p>
+      <div className={styles.cards}>
+        {category.cards.map(game => <PlayGameCardView key={game.id} game={game} />)}
+      </div>
+    </section>)}
     <section aria-labelledby="play-catalog-entry-heading" className={styles.catalogEntry}>
       <div>
         <h2 id="play-catalog-entry-heading">专注力游戏清单</h2>

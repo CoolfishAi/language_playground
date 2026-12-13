@@ -1,4 +1,4 @@
-import { focusGameList, focusGameRoutes } from '@/config/focus-game-catalog';
+import { focusGameGroups, focusGameList, focusGameRoutes, type FocusGameGroup } from '@/config/focus-game-catalog';
 
 export const playGameIds = ['schulte', 'find', 'memory'] as const;
 export type PlayGameId = (typeof playGameIds)[number];
@@ -79,6 +79,8 @@ export interface PlayableGameCard {
   color: string;
   route: string;
   art: PlayCardArt;
+  /** 选题卡片所属的专注力训练方向；三个内置小游戏未分组（归入「先热身」）。 */
+  group?: FocusGameGroup;
 }
 
 /** 选题游戏的卡片展示信息：名称、玩法、训练重点与时长来自选题清单，配色与封面在此登记。 */
@@ -129,6 +131,7 @@ const playableFocusGameCards: PlayableGameCard[] = Object.entries(focusGameRoute
       color: meta.color,
       route,
       art: meta.art,
+      group: game.group,
     };
   });
 
@@ -145,4 +148,42 @@ export const playableGameCards: PlayableGameCard[] = [
     art: game.id,
   })),
   ...playableFocusGameCards,
+];
+
+/** 玩一玩首页的一个分区：一个童趣标题 + 一句说明 + 属于该方向的游戏卡片。 */
+export interface PlayGameCategory {
+  /** 分区稳定标识，同时作为页内锚点 id。 */
+  id: string;
+  title: string;
+  description: string;
+  /** 训练方向分组；「先热身」分区无对应训练方向。 */
+  group?: FocusGameGroup;
+  cards: PlayableGameCard[];
+}
+
+/** 各训练方向的锚点 id、童趣标题与一句话说明，键为清单中的训练方向原名。 */
+const categoryCopy: Record<FocusGameGroup, { id: string; title: string; description: string }> = {
+  '视觉搜索与选择性注意': { id: 'search', title: '找一找小学家', description: '在一堆图形和数字里，把目标一个个揪出来。' },
+  '持续警觉与抗干扰': { id: 'alert', title: '专心小卫士', description: '外面再热闹，也能盯住眼前的目标不跑神。' },
+  '工作记忆': { id: 'memory', title: '记忆小高手', description: '记住刚看过的位置和顺序，动动脑筋找出来。' },
+  '抑制控制与认知灵活性': { id: 'control', title: '刹得住小司机', description: '该停就停、该换就换，学会管住自己。' },
+  '听觉注意与多通道': { id: 'listening', title: '竖起小耳朵', description: '用耳朵听线索，眼睛和耳朵一起合作。' },
+  '执行功能与综合任务': { id: 'planning', title: '小小规划师', description: '想办法、排顺序，完成一整个挑战。' },
+};
+
+/** 玩一玩首页分区注册表：先热身（内置三小游戏）+ 六个训练方向，顺序即页面展示顺序。 */
+export const playGameCategories: PlayGameCategory[] = [
+  {
+    id: 'warmup',
+    title: '先热身',
+    description: '三个最简单的小游戏，先活动一下小脑筋。',
+    cards: playableGameCards.filter(card => card.group === undefined),
+  },
+  ...focusGameGroups.map((group): PlayGameCategory => ({
+    id: categoryCopy[group].id,
+    title: categoryCopy[group].title,
+    description: categoryCopy[group].description,
+    group,
+    cards: playableGameCards.filter(card => card.group === group),
+  })),
 ];

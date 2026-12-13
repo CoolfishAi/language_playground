@@ -14,6 +14,19 @@
 
 .sectionTitle { margin: 24px 0 16px; font-size: 26px; line-height: 1.5; }
 
+/* 分类速览：一排可点击锚点，点一下跳到对应训练方向的分区。 */
+.categoryNav { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0 8px; padding: 16px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); background: var(--color-surface); box-shadow: var(--shadow-card); }
+.categoryNavLink { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 16px; border: 1.5px solid var(--color-border); border-radius: var(--radius-pill); color: var(--color-text); font-size: 16px; font-weight: 700; line-height: 1.5; text-decoration: none; transition: border-color var(--control-transition), background var(--control-transition); scroll-margin-top: 24px; }
+.categoryNavLink:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+@media (hover: hover) { .categoryNavLink:hover { border-color: var(--color-focus); background: var(--color-primary-light); } }
+
+/* 分区：一个训练方向一栏，标题条 + 说明 + 卡片网格。 */
+.categorySection { margin-top: 32px; padding-top: 8px; scroll-margin-top: 24px; }
+.categoryHead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.categoryTitle { margin: 0; font-size: 26px; line-height: 1.5; }
+.categoryCount { padding: 4px 12px; border-radius: var(--radius-pill); background: var(--color-primary-light); color: var(--color-focus); font-size: 15px; font-weight: 700; line-height: 1.5; }
+.categoryDesc { margin: 4px 0 16px; font-size: 18px; line-height: 1.6; color: var(--color-text-muted); }
+
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 24px; }
 .gameCard { display: flex; flex-direction: column; gap: 16px; padding: 24px; min-height: 232px; border: 1px solid var(--color-border-subtle); border-radius: var(--radius-card); color: var(--color-text); text-decoration: none; box-shadow: var(--shadow-card); transition: box-shadow var(--control-transition), border-color var(--control-transition); }
 .gameCard:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 3px; }
@@ -246,6 +259,11 @@
   .hero { flex-direction: column; align-items: stretch; padding: 24px; }
   .heroArt { align-self: center; }
   .hero p { font-size: 18px; }
+  .categoryNav { gap: 8px; padding: 12px; }
+  .categoryNavLink { padding: 8px 12px; font-size: 15px; }
+  .categorySection { margin-top: 28px; }
+  .categoryTitle { font-size: 22px; }
+  .categoryDesc { font-size: 17px; }
   .gameCard { min-height: 0; padding: 16px; }
   .gameBody strong { font-size: 24px; }
   .gameHero { padding: 24px; }
@@ -318,7 +336,7 @@
 .iceCell[data-gray="true"] .cellCheck { color: var(--color-text-muted); }
 
 @media (prefers-reduced-motion: reduce) {
-  .gameCard, .filterChip { transition: none; }
+  .gameCard, .filterChip, .categoryNavLink { transition: none; }
   .iceBoard .iceCell { animation: none !important; }
   .iceBoard .iceCell[data-fading="true"] { opacity: 0; }
 }
