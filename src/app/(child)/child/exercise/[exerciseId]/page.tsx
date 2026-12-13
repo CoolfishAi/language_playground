@@ -1,8 +1,13 @@
-import { notFound } from 'next/navigation';
-import { ExercisePage } from '@/features/child-app/exercise';
-export default async function Page({params, searchParams}: {params:Promise<{exerciseId:string}>;searchParams:Promise<{module?:string;session?:string;theme?:string;new?:string;single?:string;level?:string}>}):Promise<React.JSX.Element> {
- const {exerciseId} = await params; const query = await searchParams; const moduleId = exerciseId === 'listen' || exerciseId === 'speak' || exerciseId === 'story' ? exerciseId : query.module;
- if (moduleId !== 'listen' && moduleId !== 'speak' && moduleId !== 'story') notFound();
- const level = query.level !== undefined && Number.isInteger(Number(query.level)) && Number(query.level) >= 1 && Number(query.level) <= 5 ? Number(query.level) : undefined;
- return <ExercisePage moduleId={moduleId} exerciseId={exerciseId} sessionId={query.session} theme={query.theme} startNew={query.new === '1'} singleExercise={query.single === '1'} level={level} />;
+import { Suspense } from 'react';
+import { ExerciseEntry } from '@/features/child-app/exercise-entry';
+import { publishedExerciseIds } from '@/lib/content/published-exercise-ids';
+
+// 静态导出：正式包全部题目 + 三个模块入口都要生成独立 HTML。
+export function generateStaticParams(): { exerciseId: string }[] {
+  return [...new Set(['listen', 'speak', 'story', ...publishedExerciseIds()])].map(exerciseId => ({ exerciseId }));
+}
+
+export default async function Page({ params }: { params: Promise<{ exerciseId: string }> }): Promise<React.JSX.Element> {
+  const { exerciseId } = await params;
+  return <Suspense fallback={<p>正在加载…</p>}><ExerciseEntry exerciseId={exerciseId} /></Suspense>;
 }

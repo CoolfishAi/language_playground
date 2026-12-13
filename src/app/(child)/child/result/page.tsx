@@ -1,2 +1,13 @@
+'use client';
+import { Suspense } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { ResultPage } from '@/features/child-app/result';
-export default async function Page({searchParams}: {searchParams:Promise<{session?:string}>}):Promise<React.JSX.Element> { const {session} = await searchParams; return <ResultPage sessionId={session ?? ''} />; }
+
+function SessionEntry(): React.JSX.Element {
+  const query = useSearchParams();
+  return <ResultPage sessionId={query.get('session') ?? ''} />;
+}
+
+export default function Page(): React.JSX.Element {
+  return <Suspense fallback={<p>正在加载…</p>}><SessionEntry /></Suspense>;
+}
