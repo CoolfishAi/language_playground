@@ -36,7 +36,7 @@ export interface FocusTreeLevel {
 }
 
 export const FOCUS_TREE_LADDER: FocusTreeLevel[] = [
-  { minutes: 15 }, { minutes: 25 }, { minutes: 45 },
+  { minutes: 5 }, { minutes: 10 }, { minutes: 20 },
 ];
 
 export interface FocusTreeConfig {
@@ -63,7 +63,7 @@ export function parseFocusTreeConfig(search: string): FocusTreeConfig {
   const level = readBoundedInt(params, 'level', FOCUS_TREE_CONFIG.startLevel, 0, FOCUS_TREE_LADDER.length - 1);
   const levels = FOCUS_TREE_LADDER.map(item => ({ ...item }));
   if (params.has('minutes')) {
-    const minutes = readBoundedInt(params, 'minutes', 25, 1, 60);
+    const minutes = readBoundedInt(params, 'minutes', 10, 1, 60);
     for (const item of levels) item.minutes = minutes;
   }
   const speciesParam = params.get('species');

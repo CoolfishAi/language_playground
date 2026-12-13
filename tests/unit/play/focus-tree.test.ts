@@ -6,10 +6,10 @@ import {
 } from '@/features/play/focus-tree-logic';
 
 describe('专注小树计时规则', () => {
-  it('三档时长 15 / 25 / 45 分钟，默认 25 分钟', () => {
-    expect(FOCUS_TREE_LADDER.map(level => level.minutes)).toEqual([15, 25, 45]);
+  it('三档时长 5 / 10 / 20 分钟，默认 10 分钟', () => {
+    expect(FOCUS_TREE_LADDER.map(level => level.minutes)).toEqual([5, 10, 20]);
     expect(FOCUS_TREE_CONFIG.startLevel).toBe(1);
-    expect(durationMs(FOCUS_TREE_LADDER[1], null)).toBe(25 * 60_000);
+    expect(durationMs(FOCUS_TREE_LADDER[1], null)).toBe(10 * 60_000);
     expect(durationMs(FOCUS_TREE_LADDER[0], 6)).toBe(6000);
   });
 

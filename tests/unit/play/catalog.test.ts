@@ -40,7 +40,7 @@ describe('专注力游戏清单', () => {
 
   it('保留来源表原文的首尾条目和时长', () => {
     expect(focusGameList[0]).toMatchObject({ id: 'A1', name: '冰块舒尔特', duration: '60-90 秒' });
-    expect(focusGameList[29]).toMatchObject({ id: 'F4', name: '专注小树·番茄钟', duration: '25 分钟' });
+    expect(focusGameList[29]).toMatchObject({ id: 'F4', name: '专注小树·番茄钟', duration: '10 分钟' });
     expect(focusGameCatalog.version).toBe(1);
   });
 });

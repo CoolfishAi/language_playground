@@ -48,7 +48,7 @@ export function FocusTreeGame(): React.JSX.Element {
   const configRef = useRef<FocusTreeConfig>(FOCUS_TREE_CONFIG);
   const levelIndexRef = useRef(1);
   const speciesRef = useRef<TreeSpeciesId>('apple');
-  const targetRef = useRef(25 * 60_000);
+  const targetRef = useRef(10 * 60_000);
   const startedAtRef = useRef<number | null>(null);
   const violationsRef = useRef(0);
   const elapsedRef = useRef(0);

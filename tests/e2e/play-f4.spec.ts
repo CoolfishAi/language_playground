@@ -13,14 +13,14 @@ test('清单中的 F4 卡片可进入专注小树', async ({ page }) => {
   await expect(page.getByText('超过 10 秒', { exact: false }).first()).toBeVisible();
 });
 
-test('F4 三档时长可切换，默认 25 分钟', async ({ page }) => {
+test('F4 三档时长可切换，默认 10 分钟', async ({ page }) => {
   await page.goto('/child/play/f4?notify=0');
   const durations = page.getByRole('group', { name: '选择专注时长' });
   await expect(durations.getByRole('button')).toHaveCount(3);
-  await expect(durations.getByRole('button', { name: /25/ })).toHaveAttribute('aria-pressed', 'true');
-  await durations.getByRole('button', { name: /45/ }).click();
-  await expect(durations.getByRole('button', { name: /45/ })).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.getByRole('button', { name: '开始专注 45 分钟' })).toBeVisible();
+  await expect(durations.getByRole('button', { name: /10/ })).toHaveAttribute('aria-pressed', 'true');
+  await durations.getByRole('button', { name: /20/ }).click();
+  await expect(durations.getByRole('button', { name: /20/ })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByRole('button', { name: '开始专注 20 分钟' })).toBeVisible();
 });
 
 test('F4 完成短时长后结算、写 tt_f4 并解锁树种', async ({ page }) => {

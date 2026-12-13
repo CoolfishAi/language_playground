@@ -129,6 +129,6 @@ describe('已完成游戏统一卡片注册表', () => {
     const numberMaze = playableGameCards.find(card => card.id === 'f3');
     expect(numberMaze).toMatchObject({ title: '数字迷宫·按序通路', focus: '计划性', minutes: '90 秒' });
     const tree = playableGameCards.find(card => card.id === 'f4');
-    expect(tree).toMatchObject({ title: '专注小树·番茄钟', focus: '专注习惯', minutes: '25 分钟' });
+    expect(tree).toMatchObject({ title: '专注小树·番茄钟', focus: '专注习惯', minutes: '10 分钟' });
   });
 });
