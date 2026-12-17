@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { createEmojiDeck, createFindBoard, createSchulteRound, formatDuration, playShapes, shapeLabels, shuffle } from '@/features/play/logic';
-import { playEmojiIcons } from '@/features/play/icons';
+import { playIcons } from '@/features/play/icons';
 
 const fixedRandom = (values: number[]): (() => number) => {
   let index = 0;
@@ -58,14 +58,30 @@ describe('createEmojiDeck', () => {
     const deck = createEmojiDeck(4);
     expect(deck).toHaveLength(8);
     expect(new Set(deck.map(card => card.id)).size).toBe(8);
-    for (const icon of playEmojiIcons.slice(0, 4)) {
+    for (const icon of playIcons.slice(0, 4)) {
       expect(deck.filter(card => card.iconId === icon.id)).toHaveLength(2);
     }
   });
 
+  it('第 4 关 8 对牌由 8 种不同图标组成，每种恰好两张', () => {
+    const deck = createEmojiDeck(8);
+    expect(deck).toHaveLength(16);
+    expect(new Set(deck.map(card => card.id)).size).toBe(16);
+    expect(new Set(deck.map(card => card.iconId)).size).toBe(8);
+    for (const icon of playIcons.slice(0, 8)) {
+      expect(deck.filter(card => card.iconId === icon.id)).toHaveLength(2);
+    }
+  });
+
+  it('图标清单 id 与名称均无重复', () => {
+    expect(playIcons).toHaveLength(12);
+    expect(new Set(playIcons.map(icon => icon.id)).size).toBe(12);
+    expect(new Set(playIcons.map(icon => icon.label)).size).toBe(12);
+  });
+
   it('8 对是当前上限，超出范围报错', () => {
     expect(createEmojiDeck(8)).toHaveLength(16);
-    expect(() => createEmojiDeck(playEmojiIcons.length + 1)).toThrow();
+    expect(() => createEmojiDeck(playIcons.length + 1)).toThrow();
     expect(() => createEmojiDeck(0)).toThrow();
   });
 });

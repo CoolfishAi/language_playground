@@ -1,7 +1,7 @@
 'use client';
 import Link from '@/components/navigation/link';
 import { useAppRuntime } from '@/features/child-app/runtime';
-import { playEmojiIcons } from './icons';
+import { PlayIconGlyph } from './icon-art';
 import { ShapeGlyph } from './shapes';
 import type { PlayableGameCard } from '@/config/play-games';
 import styles from './play.module.css';
@@ -15,7 +15,7 @@ export function GameArt({ art }: { art: PlayableGameCard['art'] }): React.JSX.El
     return <span className={styles.shapeArt} aria-hidden="true"><span className={styles.artChip}><ShapeGlyph shape="circle" size={30} /></span><span className={styles.artChip}><ShapeGlyph shape="star" size={34} /></span><span className={styles.artChip}><ShapeGlyph shape="triangle" size={30} /></span></span>;
   }
   if (art === 'memory') {
-    return <span className={styles.cardArt} aria-hidden="true"><span className={styles.miniCard}><span className={styles.emojiPiece}>{playEmojiIcons[0].emoji}</span></span><span className={styles.miniCard}>?</span></span>;
+    return <span className={styles.cardArt} aria-hidden="true"><span className={styles.miniCard}><PlayIconGlyph id="rabbit" /></span><span className={styles.miniCard}>?</span></span>;
   }
   if (art === 'ice') {
     return <span className={styles.iceArtGrid} aria-hidden="true"><span>4</span><span>1</span><span>6</span><span>3</span><span>9</span><span>2</span></span>;

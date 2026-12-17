@@ -1,4 +1,4 @@
-import { playEmojiIcons } from './icons';
+import { playIcons, type PlayIconId } from './icons';
 
 export type PlayShape = 'circle' | 'square' | 'triangle' | 'star' | 'heart' | 'diamond';
 
@@ -83,15 +83,15 @@ export function createFindBoard(config: FindRoundConfig, random: RandomSource = 
 
 export interface EmojiCard {
   id: string;
-  iconId: string;
+  iconId: PlayIconId;
 }
 
 /** 记忆翻翻乐：每种图标两张，一共 pairs 对，位置打乱。 */
 export function createEmojiDeck(pairs: number, random: RandomSource = Math.random): EmojiCard[] {
-  if (!Number.isInteger(pairs) || pairs < 1 || pairs > playEmojiIcons.length) {
-    throw new Error(`Memory pairs must be between 1 and ${playEmojiIcons.length}`);
+  if (!Number.isInteger(pairs) || pairs < 1 || pairs > playIcons.length) {
+    throw new Error(`Memory pairs must be between 1 and ${playIcons.length}`);
   }
-  const cards = playEmojiIcons.slice(0, pairs).flatMap((icon, pairIndex) => [
+  const cards = playIcons.slice(0, pairs).flatMap((icon, pairIndex) => [
     { id: `card-${pairIndex}-a`, iconId: icon.id },
     { id: `card-${pairIndex}-b`, iconId: icon.id },
   ]);
