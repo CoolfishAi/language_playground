@@ -41,6 +41,9 @@ async function resolveFile(urlPath) {
   if (pathname.endsWith('/')) return fileIfExists(join(full, 'index.html'));
   const direct = await fileIfExists(full);
   if (direct) return direct;
+  // trailingSlash 导出把页面放在同名目录下，无斜杠访问时回退到目录里的 index.html。
+  const directoryIndex = await fileIfExists(join(full, 'index.html'));
+  if (directoryIndex) return directoryIndex;
   return fileIfExists(`${full}.html`);
 }
 
