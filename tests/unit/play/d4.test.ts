@@ -56,6 +56,36 @@ describe('D4 配置与格子', () => {
     expect(judgeD4(item, 'chinese-textbook')).toBe(true);
     expect(judgeD4(item, 'math-textbook')).toBe(false);
   });
+
+  it('每件非干扰物品的名称和图标都与目标格子的科目、类型一致', () => {
+    const textbookName: Record<string, string> = { chinese: '语文书', math: '数学书', english: '英语书' };
+    const textbookEmoji: Record<string, string> = { chinese: '📕', math: '📘', english: '📗' };
+    const workbookNames: Record<string, string[]> = {
+      chinese: ['语文练习本', '生字本'], math: ['数学练习本', '口算本'], english: ['英语练习本', '单词卡'],
+    };
+    const workbookEmoji: Record<string, string> = { chinese: '📓', math: '📒', english: '📔' };
+    for (const spec of D4_LADDER) {
+      for (const item of buildD4Items(spec)) {
+        if (item.distractor) {
+          expect(item.binId).toBe('desk');
+          continue;
+        }
+        const subject = item.subject;
+        expect(subject).not.toBeNull();
+        if (subject === null) continue;
+        if (item.use === 'textbook') {
+          expect(item.name).toBe(textbookName[subject]);
+          expect(item.emoji).toBe(textbookEmoji[subject]);
+        } else if (item.use === 'workbook') {
+          expect(workbookNames[subject]).toContain(item.name);
+          expect(workbookEmoji[subject]).toBe(item.emoji);
+          expect(item.name.endsWith('书')).toBe(false);
+        }
+      }
+    }
+    expect(new Set(Object.values(textbookEmoji)).size).toBe(3);
+    expect(new Set(Object.values(workbookEmoji)).size).toBe(3);
+  });
 });
 
 describe('D4 判分与埋点', () => {

@@ -63,7 +63,7 @@ export function d4Bins(spec: D4LevelSpec): D4BinSpec[] {
   return bins;
 }
 
-export type D4Emoji = '📘' | '📗' | '📕' | '📒' | '📓' | '✏️' | '🖍️' | '📏' | '🧸' | '🍬' | '🎈';
+export type D4Emoji = '📘' | '📗' | '📕' | '📒' | '📓' | '📔' | '✏️' | '🖍️' | '📏' | '🧸' | '🍬' | '🎈';
 
 export interface D4Item {
   id: number;
@@ -76,13 +76,18 @@ export interface D4Item {
 }
 
 const SUBJECT_BOOK_EMOJI: Record<D4Subject, D4Emoji> = { chinese: '📕', math: '📘', english: '📗' };
-const WORKBOOK_EMOJI: Record<D4Subject, D4Emoji> = { chinese: '📓', math: '📒', english: '📒' };
-const STATIONERY_EMOJI: readonly D4Emoji[] = ['✏️', '🖍️', '📏'];
-const SUBJECT_ITEMS: Record<D4Subject, readonly string[]> = {
-  chinese: ['语文书', '语文练习本', '生字本'],
-  math: ['数学书', '口算本', '尺子'],
-  english: ['英语书', '英语练习本', '单词卡'],
+const WORKBOOK_EMOJI: Record<D4Subject, D4Emoji> = { chinese: '📓', math: '📒', english: '📔' };
+const TEXTBOOK_NAME: Record<D4Subject, string> = { chinese: '语文书', math: '数学书', english: '英语书' };
+const WORKBOOK_NAMES: Record<D4Subject, readonly string[]> = {
+  chinese: ['语文练习本', '生字本'],
+  math: ['数学练习本', '口算本'],
+  english: ['英语练习本', '单词卡'],
 };
+const STATIONERY_ITEMS: readonly { name: string; emoji: D4Emoji }[] = [
+  { name: '铅笔', emoji: '✏️' },
+  { name: '蜡笔', emoji: '🖍️' },
+  { name: '尺子', emoji: '📏' },
+];
 const DISTRACTIONS: readonly { name: string; emoji: D4Emoji }[] = [
   { name: '小熊玩偶', emoji: '🧸' },
   { name: '水果糖', emoji: '🍬' },
@@ -90,7 +95,6 @@ const DISTRACTIONS: readonly { name: string; emoji: D4Emoji }[] = [
 ];
 
 export function createD4Item(index: number, spec: D4LevelSpec): D4Item {
-  const bins = d4Bins(spec).filter(bin => !bin.desk);
   if (index >= spec.items - spec.distractors) {
     const distractor = DISTRACTIONS[index % DISTRACTIONS.length];
     return { id: index, name: distractor.name, emoji: distractor.emoji, subject: null, use: null, binId: 'desk', distractor: true };
@@ -98,14 +102,24 @@ export function createD4Item(index: number, spec: D4LevelSpec): D4Item {
   const subject = spec.subjects[index % spec.subjects.length];
   const use = spec.uses[Math.floor(index / spec.subjects.length) % spec.uses.length];
   const binId = spec.dimensions.includes('use') ? `${subject}-${use}` : subject;
-  const bin = bins.find(candidate => candidate.id === binId);
-  const name = SUBJECT_ITEMS[subject][(index + (use === 'workbook' ? 1 : 0)) % SUBJECT_ITEMS[subject].length];
-  const emoji = use === 'textbook' ? SUBJECT_BOOK_EMOJI[subject]
-    : use === 'workbook' ? WORKBOOK_EMOJI[subject]
-      : STATIONERY_EMOJI[index % STATIONERY_EMOJI.length];
+  const cycle = Math.floor(index / (spec.subjects.length * spec.uses.length));
+  let name: string;
+  let emoji: D4Emoji;
+  if (use === 'textbook') {
+    name = TEXTBOOK_NAME[subject];
+    emoji = SUBJECT_BOOK_EMOJI[subject];
+  } else if (use === 'workbook') {
+    const names = WORKBOOK_NAMES[subject];
+    name = names[cycle % names.length];
+    emoji = WORKBOOK_EMOJI[subject];
+  } else {
+    const stationery = STATIONERY_ITEMS[(index + cycle) % STATIONERY_ITEMS.length];
+    name = stationery.name;
+    emoji = stationery.emoji;
+  }
   return {
     id: index,
-    name: bin ? `${name}` : name,
+    name,
     emoji,
     subject,
     use,
