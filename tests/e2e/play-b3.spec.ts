@@ -34,7 +34,7 @@ const snapshotOf = (page: Page): Promise<FieldSnapshot | null> => page.evaluate(
 test('清单中的 B3 卡片可进入萤火虫追踪', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '萤火虫追踪' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/b3');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/b3\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '萤火虫追踪' })).toBeVisible();
 });
@@ -145,7 +145,7 @@ test('B3 中途退出记录 exit 且不增加近期成绩', async ({ page }) => 
   await page.getByRole('button', { name: '开始追踪' }).click();
   await expect(fieldOf(page)).toBeVisible();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await recordOf(page);
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

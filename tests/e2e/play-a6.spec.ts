@@ -8,7 +8,7 @@ const answersOf = async (page: import('@playwright/test').Page): Promise<number[
 test('清单中的 A6 卡片可进入找不同', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '找不同·像素侦探' }) });
-  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', '/child/play/a6');
+  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', /^\/child\/play\/a6\/?$/);
   await card.getByRole('link', { name: '开始玩 →' }).click();
   await expect(page.getByRole('heading', { name: '找不同 · 像素侦探' })).toBeVisible();
 });
@@ -50,7 +50,7 @@ test('A6 中途退出记录 exit 事件且不增加近期成绩', async ({ page 
   await page.goto('/child/play/a6?level=0&limit=0');
   await page.getByRole('button', { name: '开始找不同' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_a6') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

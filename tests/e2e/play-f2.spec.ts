@@ -7,7 +7,7 @@ const recordOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.get
 test('清单中的 F2 卡片可进入迷宫寻宝', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '迷宫寻宝' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/f2');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/f2\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '迷宫寻宝' })).toBeVisible();
   await expect(page.getByText('同一天，大家拿到的迷宫是一样的', { exact: false })).toBeVisible();

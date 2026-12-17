@@ -14,7 +14,7 @@ async function startWithHeadphones(page: Page): Promise<void> {
 test('清单中的 E3 卡片可进入听声辨位', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '声音在哪里·听声辨位' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/e3');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/e3\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '声音在哪里·听声辨位' })).toBeVisible();
   await expect(page.getByText('手机外放会让左右、前后失真', { exact: false })).toBeVisible();
@@ -59,7 +59,7 @@ test('E3 中途退出记录 exit，不写入近期成绩', async ({ page }) => {
   await page.goto('/child/play/e3?level=0&seconds=10&noise=0&mute=1&headphones=1');
   await startWithHeadphones(page);
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await recordOf(page);
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

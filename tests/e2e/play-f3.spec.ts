@@ -7,7 +7,7 @@ const recordOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.get
 test('清单中的 F3 卡片可进入数字迷宫', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '数字迷宫·按序通路' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/f3');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/f3\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '数字迷宫·按序通路' })).toBeVisible();
   await expect(page.getByText('走错数字会自动退回', { exact: false })).toBeVisible();

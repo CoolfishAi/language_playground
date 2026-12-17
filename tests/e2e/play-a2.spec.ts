@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('清单中的 A2 卡片可进入倒序舒尔特', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '倒序舒尔特' }) });
-  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', '/child/play/a2');
+  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', /^\/child\/play\/a2\/?$/);
   await card.getByRole('link', { name: '开始玩 →' }).click();
   await expect(page.getByRole('heading', { name: '倒序舒尔特' })).toBeVisible();
 });
@@ -31,7 +31,7 @@ test('A2 点错给出提示，中途退出记录 exit 事件', async ({ page }) 
   await expect(page.getByRole('status')).toContainText('下一个是 16');
   await expect(page.getByText('点错 1 次')).toBeVisible();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play$/);
+  await expect(page).toHaveURL(/\/child\/play\/?$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_a2') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
 });

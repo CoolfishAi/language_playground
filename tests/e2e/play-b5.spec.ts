@@ -23,7 +23,7 @@ const ballSnapshotOf = (page: Page): Promise<BallSnapshot | null> => page.evalua
 test('清单中的 B5 卡片可进入接住小球', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '接住小球·视觉追踪' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/b5');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/b5\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '接住小球' })).toBeVisible();
 });
@@ -105,7 +105,7 @@ test('B5 中途退出记录 exit 且不增加近期成绩', async ({ page }) => 
   await page.goto('/child/play/b5?limit=10');
   await page.getByRole('button', { name: '开始接球' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await recordOf(page);
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

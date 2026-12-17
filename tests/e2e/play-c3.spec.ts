@@ -7,7 +7,7 @@ const recordOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.get
 test('清单中的 C3 卡片可进入倒着跳', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '倒着跳·逆序复现' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/c3');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/c3\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '倒着跳·逆序复现' })).toBeVisible();
 });
@@ -84,7 +84,7 @@ test('C3 中途退出记录 exit 且不增加近期成绩', async ({ page }) => 
   await page.goto('/child/play/c3?limit=10&interval=120');
   await page.getByRole('button', { name: '开始倒着跳' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await recordOf(page);
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

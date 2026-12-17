@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('清单中的 A1 卡片可进入冰块舒尔特', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '冰块舒尔特' }) });
-  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', '/child/play/a1');
+  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', /^\/child\/play\/a1\/?$/);
   await card.getByRole('link', { name: '开始玩 →' }).click();
   await expect(page.getByRole('heading', { name: '冰块舒尔特' })).toBeVisible();
 });
@@ -31,7 +31,7 @@ test('A1 中途退出记录 exit 事件并返回清单', async ({ page }) => {
   await page.goto('/child/play/a1?size=3');
   await page.getByRole('button', { name: '开始找数字' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play$/);
+  await expect(page).toHaveURL(/\/child\/play\/?$/);
   const stored = await page.evaluate(() => localStorage.getItem('tt_a1'));
   const record = JSON.parse(stored as string) as { events: { type: string }[] };
   expect(record.events.map(event => event.type)).toContain('exit');

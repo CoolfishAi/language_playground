@@ -7,7 +7,7 @@ const speciesOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.ge
 test('清单中的 F4 卡片可进入专注小树', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '专注小树·番茄钟' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/f4');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/f4\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '专注小树·番茄钟' })).toBeVisible();
   await expect(page.getByText('超过 10 秒', { exact: false }).first()).toBeVisible();

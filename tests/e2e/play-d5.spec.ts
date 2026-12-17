@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('清单中的 D5 卡片可进入找规律数字接龙', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '找规律·数字接龙' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/d5');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/d5\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '找规律·数字接龙' })).toBeVisible();
 });
@@ -37,7 +37,7 @@ test('D5 中途退出记录 exit 且不增加近期成绩', async ({ page }) => 
   await page.goto('/child/play/d5?limit=20');
   await page.getByRole('button', { name: '开始接龙' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_d5') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

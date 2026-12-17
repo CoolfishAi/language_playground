@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('清单中的 A5 卡片可进入形近字划消', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '形近字划消' }) });
-  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', '/child/play/a5');
+  await expect(card.getByRole('link', { name: '开始玩 →' })).toHaveAttribute('href', /^\/child\/play\/a5\/?$/);
   await card.getByRole('link', { name: '开始玩 →' }).click();
   await expect(page.getByRole('heading', { name: '形近字划消' })).toBeVisible();
 });
@@ -53,7 +53,7 @@ test('A5 中途退出记录 exit 事件且不增加近期成绩', async ({ page 
   await page.goto('/child/play/a5?rows=4&cols=5&limit=0');
   await page.getByRole('button', { name: '开始找字' }).click();
   await page.getByRole('link', { name: '中途退出' }).click();
-  await expect(page).toHaveURL(/\/child\/play\/games$/);
+  await expect(page).toHaveURL(/\/child\/play\/games\/?$/);
   const record = await page.evaluate(() => JSON.parse(localStorage.getItem('tt_a5') ?? '{}'));
   expect(record.events.some((event: { type: string }) => event.type === 'exit')).toBe(true);
   expect(record.recentAccuracy).toHaveLength(0);

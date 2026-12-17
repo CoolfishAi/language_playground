@@ -7,7 +7,7 @@ const recordOf = (page: Page) => page.evaluate(() => JSON.parse(localStorage.get
 test('清单中的 F1 卡片可进入限时拼图', async ({ page }) => {
   await page.goto('/child/play/games');
   const card = page.getByRole('listitem').filter({ has: page.getByRole('heading', { name: '限时拼图·碎片复原' }) });
-  await expect(card.getByRole('link')).toHaveAttribute('href', '/child/play/f1');
+  await expect(card.getByRole('link')).toHaveAttribute('href', /^\/child\/play\/f1\/?$/);
   await card.getByRole('link').click();
   await expect(page.getByRole('heading', { name: '限时拼图·碎片复原' })).toBeVisible();
   await expect(page.getByText('双击碎片', { exact: false })).toBeVisible();
