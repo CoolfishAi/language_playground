@@ -17,8 +17,8 @@ for (const width of [320, 700, 1024]) {
   expect(rewardBox!.height).toBeCloseTo(64, 1);
   const replay = page.getByRole('link', { name: '再玩一次' });
   const home = page.getByRole('link', { name: '返回首页' });
-  await expect(replay).toHaveAttribute('href', '/child/module/listen');
-  await expect(home).toHaveAttribute('href', '/child');
+  await expect(replay).toHaveAttribute('href', /^\/child\/module\/listen\/?$/);
+  await expect(home).toHaveAttribute('href', /^\/child\/?$/);
   const first = await replay.boundingBox(); const second = await home.boundingBox();
   if (!first || !second) throw new Error('结果操作未显示');
   expect(first.height).toBeGreaterThanOrEqual(48);

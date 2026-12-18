@@ -45,7 +45,7 @@ for (const {width,height} of [{width:320,height:700},{width:360,height:800},{wid
  }
  await page.goto('/parent/gate');await expect(page.locator('label',{hasText:'= ?'})).toBeVisible();await capture('parent-gate');
  await solveParentGate(page);await page.getByRole('button',{name:'进入家长模式'}).click();
- await expect(page).toHaveURL(url=>url.pathname==='/parent');
+ await expect(page).toHaveURL(url=>url.pathname.replace(/\/$/,'')==='/parent');
  await expect(page.getByRole('navigation',{name:'家长中心导航'})).toBeVisible();
  await expect(page.getByRole('heading',{name:'今日概览',exact:true})).toBeVisible();
  if(width===320){

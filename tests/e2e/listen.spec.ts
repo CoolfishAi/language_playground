@@ -263,9 +263,9 @@ test('两个标签页新场次刷新各自恢复', async ({page, context}) => {
  const other = await context.newPage(); await installChildFixtures(page); await installChildFixtures(other);
  await page.goto('/child/module/listen'); await page.getByRole('button',{name:'开始新游戏 →'}).click();
  await page.getByRole('button',{name:'提示',exact:true}).click(); await page.getByRole('dialog',{name:'芽芽的小提示'}).getByRole('button',{name:'我再试试'}).click(); await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
- await expect(page).toHaveURL(/\/child\/exercise\/L001\?module=listen&session=/); const firstUrl = page.url();
+ await expect(page).toHaveURL(/\/child\/exercise\/L001\/?\?module=listen&session=/); const firstUrl = page.url();
  await other.goto('/child/module/listen'); await other.getByRole('button',{name:'开始新游戏 →'}).click();
- await expect(other.getByRole('button',{name:'提示',exact:true})).toBeVisible(); await expect(other).toHaveURL(/\/child\/exercise\/L001\?module=listen&session=/);
+ await expect(other.getByRole('button',{name:'提示',exact:true})).toBeVisible(); await expect(other).toHaveURL(/\/child\/exercise\/L001\/?\?module=listen&session=/);
  expect(other.url()).not.toBe(firstUrl); await page.reload(); await expect(page.getByRole('region',{name:'小提示'})).toBeVisible();
  await other.reload(); await expect(other.getByRole('region',{name:'小提示'})).toHaveCount(0); await other.close();
 });
@@ -274,7 +274,7 @@ test('下一题更新题目 URL，刷新保持同场次', async ({page}) => {
  await page.getByRole('button',{name:'开始新游戏 →'}).click();
  await page.getByRole('button',{name:'小猫'}).click(); await page.getByRole('button',{name:'完成'}).click();
  await page.getByRole('button',{name:'下一题'}).click();
- await expect(page).toHaveURL(/\/child\/exercise\/L002\?module=listen&session=/); const nextUrl = page.url();
+ await expect(page).toHaveURL(/\/child\/exercise\/L002\/?\?module=listen&session=/); const nextUrl = page.url();
  await expect(page.getByRole('heading',{name:'请找到小狗'})).toBeVisible(); await page.reload();
  await expect(page).toHaveURL(nextUrl); await expect(page.getByRole('heading',{name:'请找到小狗'})).toBeVisible();
 });

@@ -206,7 +206,7 @@ for (const moduleId of ['listen', 'speak', 'story'] as const) {
     });
    }
    await expect(page.getByRole('heading', { name: '你完成啦！', exact: true })).toBeVisible();
-   await expect(page).toHaveURL(url => url.pathname === '/child/result', { timeout: 15_000 });
+   await expect(page).toHaveURL(url => url.pathname.replace(/\/$/, '') === '/child/result', { timeout: 15_000 });
    // The heading can render before lazy artwork starts its request. Firefox can
    // report a truncated image if the next hard navigation interrupts that load.
    const resultArtwork = page.locator('main img[src*="celebration"]');

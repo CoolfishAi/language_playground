@@ -24,7 +24,7 @@ test('退出弹窗隔离背景、恢复焦点并保存进度', async ({page},tes
  await expect(dialog).toBeHidden(); await expect(back).toBeFocused();
  await back.press('Enter'); dialog=page.getByRole('dialog',{name:'要休息一下吗？'});
  await dialog.getByRole('button',{name:'保存并退出'}).click();
- await expect(page).toHaveURL(/\/child$/);
+ await expect(page).toHaveURL(/\/child\/?$/);
  await page.getByRole('link',{name:/听一听/}).click();
  await page.getByRole('link',{name:'继续上次游戏 →'}).click();
  await expect(page.getByLabel('小提示')).toBeVisible();

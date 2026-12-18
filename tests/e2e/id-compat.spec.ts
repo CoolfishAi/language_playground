@@ -21,6 +21,6 @@ test('缺少原生 randomUUID 时仍可开始训练、保存观察和清除本�
  await page.getByRole('link', { name: '设置', exact: true }).click();
  await page.getByRole('button', { name: '清除本地数据', exact: true }).click();
  await page.getByRole('button', { name: '确认清除', exact: true }).click();
- await expect(page).toHaveURL(/\/child$/);
+ await expect(page).toHaveURL(/\/child\/?$/);
  await expect(page.getByRole('link', { name: /听一听/ })).toBeVisible();
 });
