@@ -55,6 +55,32 @@ createServer(async (req, res) => {
     res.writeHead(404, { 'Content-Type': fallback ? types['.html'] : 'text/plain' }).end(body);
     return;
   }
-  res.writeHead(200, { 'Content-Type': types[extname(target).toLowerCase()] ?? 'application/octet-stream' });
-  res.end(await readFile(target));
+  const body = await readFile(target);
+  const type = types[extname(target).toLowerCase()] ?? 'application/octet-stream';
+  const range = typeof req.headers.range === 'string' ? /^bytes=(\d*)-(\d*)$/.exec(req.headers.range) : null;
+  if (range && (range[1] !== '' || range[2] !== '')) {
+    let start = range[1] === '' ? NaN : Number(range[1]);
+    let end = range[2] === '' ? NaN : Number(range[2]);
+    if (Number.isNaN(start)) {
+      start = Math.max(0, body.length - end);
+      end = body.length - 1;
+    } else if (Number.isNaN(end)) {
+      end = body.length - 1;
+    }
+    if (start < 0 || start > end || start >= body.length) {
+      res.writeHead(416, { 'Content-Range': `bytes */${body.length}`, 'Accept-Ranges': 'bytes' }).end();
+      return;
+    }
+    end = Math.min(end, body.length - 1);
+    res.writeHead(206, {
+      'Content-Type': type,
+      'Content-Length': end - start + 1,
+      'Content-Range': `bytes ${start}-${end}/${body.length}`,
+      'Accept-Ranges': 'bytes',
+    });
+    res.end(body.subarray(start, end + 1));
+    return;
+  }
+  res.writeHead(200, { 'Content-Type': type, 'Content-Length': body.length, 'Accept-Ranges': 'bytes' });
+  res.end(body);
 }).listen(port, '127.0.0.1', () => console.log(`静态站点预览: http://127.0.0.1:${port}/ (root: ${root})`));
